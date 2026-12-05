@@ -69603,7 +69603,11 @@
         "free":  true,
         "sid":  456,
         "photos":  [
-
+                       {
+                           "file":  "photos/oahu-bh-waahila-ridge-1.jpg",
+                           "credit":  "Katrina Valcourt / HONOLULU Magazine",
+                           "page_url":  "https://www.honolulumagazine.com/oahu-hike-of-the-month-waahila-ridge-trail/"
+                       }
                    ]
     },
     {
@@ -74027,7 +74031,16 @@
                       ],
         "sid":  493,
         "photos":  [
-
+                       {
+                           "file":  "photos/oahu-pd-maitai-catamaran-sunset-sail-1.jpg",
+                           "credit":  "Maitai Catamaran via HawaiiActivities (VELTRA) booking page",
+                           "page_url":  "https://www.hawaiiactivities.com/en/hawaii/oahu/waikiki/a/16698/images"
+                       },
+                       {
+                           "file":  "photos/oahu-pd-maitai-catamaran-sunset-sail-2.jpg",
+                           "credit":  "Maitai Catamaran via HawaiiActivities (VELTRA) booking page",
+                           "page_url":  "https://www.hawaiiactivities.com/en/hawaii/oahu/waikiki/a/16698/images"
+                       }
                    ]
     },
     {
@@ -78807,7 +78820,11 @@
                      },
         "sid":  536,
         "photos":  [
-
+                       {
+                           "file":  "photos/oahu-nl-la-mariana-sailing-club-1.jpg",
+                           "credit":  "Keith Allison / Alcohol Professor (blog)",
+                           "page_url":  "https://www.alcoholprofessor.com/blog-posts/la-mariana-sailing-club-honolulus-last-old-school-tiki-bar"
+                       }
                    ]
     },
     {
@@ -81522,7 +81539,16 @@
         "adults_only":  true,
         "sid":  566,
         "photos":  [
-
+                       {
+                           "file":  "photos/oahu-ev-atsuko-okatsuka-hawaii-theatre-2026-1.jpg",
+                           "credit":  "Aaron K. Yoshino / HAWAII Magazine",
+                           "page_url":  "https://www.hawaiimagazine.com/visit-historic-hawaii-theatre/"
+                       },
+                       {
+                           "file":  "photos/oahu-ev-atsuko-okatsuka-hawaii-theatre-2026-2.jpg",
+                           "credit":  "HAWAII Magazine (photographer not named)",
+                           "page_url":  "https://www.hawaiimagazine.com/visit-historic-hawaii-theatre/"
+                       }
                    ]
     },
     {
@@ -81664,7 +81690,16 @@
                       ],
         "sid":  568,
         "photos":  [
-
+                       {
+                           "file":  "photos/oahu-ev-masters-of-illusion-hawaii-theatre-2026-1.jpg",
+                           "credit":  "Aaron K. Yoshino / HAWAII Magazine",
+                           "page_url":  "https://www.hawaiimagazine.com/visit-historic-hawaii-theatre/"
+                       },
+                       {
+                           "file":  "photos/oahu-ev-masters-of-illusion-hawaii-theatre-2026-2.jpg",
+                           "credit":  "HAWAII Magazine (photographer not named)",
+                           "page_url":  "https://www.hawaiimagazine.com/visit-historic-hawaii-theatre/"
+                       }
                    ]
     },
     {
@@ -81792,7 +81827,16 @@
         "price_known":  false,
         "sid":  570,
         "photos":  [
-
+                       {
+                           "file":  "photos/oahu-ev-jiaoying-summers-hawaii-theatre-2026-1.jpg",
+                           "credit":  "Aaron K. Yoshino / HAWAII Magazine",
+                           "page_url":  "https://www.hawaiimagazine.com/visit-historic-hawaii-theatre/"
+                       },
+                       {
+                           "file":  "photos/oahu-ev-jiaoying-summers-hawaii-theatre-2026-2.jpg",
+                           "credit":  "HAWAII Magazine (photographer not named)",
+                           "page_url":  "https://www.hawaiimagazine.com/visit-historic-hawaii-theatre/"
+                       }
                    ]
     },
     {
@@ -81933,7 +81977,16 @@
                       ],
         "sid":  572,
         "photos":  [
-
+                       {
+                           "file":  "photos/oahu-ev-whose-live-anyway-hawaii-theatre-2026-1.jpg",
+                           "credit":  "Aaron K. Yoshino / HAWAII Magazine",
+                           "page_url":  "https://www.hawaiimagazine.com/visit-historic-hawaii-theatre/"
+                       },
+                       {
+                           "file":  "photos/oahu-ev-whose-live-anyway-hawaii-theatre-2026-2.jpg",
+                           "credit":  "HAWAII Magazine (photographer not named)",
+                           "page_url":  "https://www.hawaiimagazine.com/visit-historic-hawaii-theatre/"
+                       }
                    ]
     },
     {
@@ -82073,7 +82126,16 @@
         "price_known":  false,
         "sid":  574,
         "photos":  [
-
+                       {
+                           "file":  "photos/oahu-ev-dark-side-of-the-beach-nye-hawaii-theatre-2026-1.jpg",
+                           "credit":  "Aaron K. Yoshino / HAWAII Magazine",
+                           "page_url":  "https://www.hawaiimagazine.com/visit-historic-hawaii-theatre/"
+                       },
+                       {
+                           "file":  "photos/oahu-ev-dark-side-of-the-beach-nye-hawaii-theatre-2026-2.jpg",
+                           "credit":  "HAWAII Magazine (photographer not named)",
+                           "page_url":  "https://www.hawaiimagazine.com/visit-historic-hawaii-theatre/"
+                       }
                    ]
     },
     {
