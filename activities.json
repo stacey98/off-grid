@@ -65179,17 +65179,13 @@
         "lng":  -157.8224713,
         "indoor_outdoor":  "indoor",
         "price_level":  "$$",
-        "price_note":  "",
         "duration_minutes":  null,
         "min_minutes":  30,
-        "hours":  null,
-        "hours_note":  "Hours not posted; check with the hotel before you go.",
         "closed_dates":  [
 
                          ],
         "booking":  "walk-in",
         "age_note":  "",
-        "phone":  "",
         "website":  "https://www.marriott.com/en-us/hotels/hnlmc-waikiki-beach-marriott-resort-and-spa/experiences/",
         "source_urls":  [
                             "https://www.marriott.com/en-us/hotels/hnlmc-waikiki-beach-marriott-resort-and-spa/experiences/",
@@ -65200,11 +65196,6 @@
                          "date",
                          "family"
                      ],
-        "verified":  {
-                         "status":  "unverified",
-                         "checked_on":  "2026-11-14",
-                         "evidence_url":  "https://www.marriott.com/en-us/hotels/hnlmc-waikiki-beach-marriott-resort-and-spa/experiences/"
-                     },
         "weather":  {
                         "wind_sensitive":  false,
                         "snow_friendly":  false,
@@ -65215,6 +65206,68 @@
                           "kids",
                           "teens"
                       ],
+        "hours":  {
+                      "mon":  [
+                                  [
+                                      "07:00",
+                                      "24:00"
+                                  ]
+                              ],
+                      "tue":  [
+                                  [
+                                      "07:00",
+                                      "24:00"
+                                  ]
+                              ],
+                      "wed":  [
+                                  [
+                                      "07:00",
+                                      "24:00"
+                                  ]
+                              ],
+                      "thu":  [
+                                  [
+                                      "07:00",
+                                      "24:00"
+                                  ]
+                              ],
+                      "fri":  [
+                                  [
+                                      "07:00",
+                                      "24:00"
+                                  ]
+                              ],
+                      "sat":  [
+                                  [
+                                      "07:00",
+                                      "24:00"
+                                  ]
+                              ],
+                      "sun":  [
+                                  [
+                                      "07:00",
+                                      "24:00"
+                                  ]
+                              ]
+                  },
+        "hours_note":  "Open daily 7 am-midnight. Holiday hours (Dec 24, 25, 31, Jan 1) not posted; call the hotel first.",
+        "date_hours":  {
+                           "2026-12-24":  "unknown",
+                           "2026-12-25":  "unknown",
+                           "2026-12-31":  "unknown",
+                           "2027-01-01":  "unknown"
+                       },
+        "price_note":  "Free to walk in.",
+        "phone":  "808-922-6611",
+        "verified":  {
+                         "status":  "verified",
+                         "checked":  "2026-12-05",
+                         "checked_on":  "2026-12-05",
+                         "evidence_url":  "https://www.marriott.com/en-us/hotels/hnlmc-waikiki-beach-marriott-resort-and-spa/experiences/",
+                         "sources":  [
+                                         "https://www.marriott.com/en-us/hotels/hnlmc-waikiki-beach-marriott-resort-and-spa/experiences/"
+                                     ]
+                     },
         "sid":  415,
         "photos":  [
 
@@ -65358,11 +65411,8 @@
         "lng":  -157.8418532,
         "indoor_outdoor":  "indoor",
         "price_level":  "$$$",
-        "price_note":  "",
         "duration_minutes":  null,
         "min_minutes":  60,
-        "hours":  null,
-        "hours_note":  "Hours not posted online; call before you go.",
         "closed_dates":  [
 
                          ],
@@ -65378,17 +65428,75 @@
                          "date",
                          "friends"
                      ],
-        "verified":  {
-                         "status":  "unverified",
-                         "checked_on":  "2026-11-14",
-                         "evidence_url":  "https://www.ayagolflounge.com/"
-                     },
         "weather":  {
                         "wind_sensitive":  false,
                         "snow_friendly":  false,
                         "rain_ok":  true
                     },
         "price_known":  false,
+        "hours":  {
+                      "mon":  [
+                                  [
+                                      "11:00",
+                                      "02:00"
+                                  ]
+                              ],
+                      "tue":  [
+                                  [
+                                      "11:00",
+                                      "02:00"
+                                  ]
+                              ],
+                      "wed":  [
+                                  [
+                                      "11:00",
+                                      "02:00"
+                                  ]
+                              ],
+                      "thu":  [
+                                  [
+                                      "11:00",
+                                      "02:00"
+                                  ]
+                              ],
+                      "fri":  [
+                                  [
+                                      "11:00",
+                                      "02:00"
+                                  ]
+                              ],
+                      "sat":  [
+                                  [
+                                      "11:00",
+                                      "02:00"
+                                  ]
+                              ],
+                      "sun":  [
+                                  [
+                                      "08:00",
+                                      "02:00"
+                                  ]
+                              ]
+                  },
+        "hours_note":  "Open until 2 am every night; opens 11 am (8 am Sundays). Holiday hours not posted; call first.",
+        "date_hours":  {
+                           "2026-12-24":  "unknown",
+                           "2026-12-25":  "unknown",
+                           "2026-12-31":  "unknown",
+                           "2027-01-01":  "unknown"
+                       },
+        "price_note":  "Simulator suites from $75 an hour (Sun-Thu 11 am-5 pm), $100 an hour Sun-Thu evenings, $150 an hour Fri-Sat. VIP suite $100-$180 an hour. Groups of 1-2 get 50% off golf, except Fri-Sat nights. Up to 6 players per simulator.",
+        "verified":  {
+                         "status":  "verified",
+                         "checked":  "2026-12-05",
+                         "checked_on":  "2026-12-05",
+                         "evidence_url":  "https://ayagolflounge.com/contact-us",
+                         "sources":  [
+                                         "https://ayagolflounge.com/contact-us",
+                                         "https://ayagolflounge.com/reservations",
+                                         "https://ayagolflounge.com/simulators"
+                                     ]
+                     },
         "sid":  417,
         "photos":  [
                        {
@@ -66184,7 +66292,6 @@
                                 "start":  "2026-12-18T19:45"
                             }
                         ],
-        "hours_note":  "Fridays at 7:45 pm. Times can change; check the resort calendar.",
         "closed_dates":  [
 
                          ],
@@ -66201,11 +66308,6 @@
                          "friends",
                          "family"
                      ],
-        "verified":  {
-                         "status":  "unverified",
-                         "checked_on":  "2026-11-14",
-                         "evidence_url":  "https://hiltonhawaiianvillage.com/activities-and-events/"
-                     },
         "weather":  {
                         "wind_sensitive":  false,
                         "snow_friendly":  false,
@@ -66225,6 +66327,20 @@
                           "kids",
                           "teens"
                       ],
+        "hours_note":  "Fridays at 7:45 pm. Times can change; check the resort calendar. Not confirmed for Christmas Day or New Year\u0027s Day.",
+        "date_hours":  {
+                           "2026-12-25":  "unknown",
+                           "2027-01-01":  "unknown"
+                       },
+        "verified":  {
+                         "status":  "unverified",
+                         "checked":  "2026-12-05",
+                         "checked_on":  "2026-12-05",
+                         "evidence_url":  "https://www.sailholokai.com/adventures-cruises/fireworks-sail/",
+                         "sources":  [
+                                         "https://www.sailholokai.com/adventures-cruises/fireworks-sail/"
+                                     ]
+                     },
         "sid":  425,
         "photos":  [
                        {
@@ -66753,7 +66869,6 @@
                          ],
         "booking":  "required",
         "booking_url":  "https://www.sailholokai.com/adventures-cruises/whale-watching-sail/",
-        "age_note":  "",
         "phone":  "(808) 922-2210",
         "website":  "https://www.sailholokai.com/",
         "source_urls":  [
@@ -66763,18 +66878,11 @@
                          "date",
                          "friends"
                      ],
-        "price_note":  "From $50.",
-        "hours_note":  "Sails 3:00-4:30 pm.",
         "season":  {
                        "open_from":  "2026-12-01",
                        "open_to":  "2027-03-31",
                        "note":  "Whale season sailing, December 1 to March 31."
                    },
-        "verified":  {
-                         "status":  "unverified",
-                         "checked_on":  "2026-11-14",
-                         "evidence_url":  "https://www.sailholokai.com/"
-                     },
         "weather":  {
                         "wind_sensitive":  true,
                         "snow_friendly":  false,
@@ -66786,6 +66894,25 @@
         "price_known":  true,
         "price_from_usd":  50,
         "price_unit":  "per person",
+        "hours_note":  "Sails 3:00-4:30 pm, December 1 to March 31. Check in 2:30 pm at the Outrigger Reef. If you see no whale, you get one free return sail by March 31. Holiday sailings not posted; call first.",
+        "date_hours":  {
+                           "2026-12-24":  "unknown",
+                           "2026-12-25":  "unknown",
+                           "2026-12-31":  "unknown",
+                           "2027-01-01":  "unknown"
+                       },
+        "price_note":  "$50 ages 13+, $30 ages 4-12, under 4 free. Open bar included.",
+        "age_note":  "All ages. Under 18 must sail with a parent or guardian. Alcohol 21+ with ID.",
+        "verified":  {
+                         "status":  "verified",
+                         "checked":  "2026-12-05",
+                         "checked_on":  "2026-12-05",
+                         "evidence_url":  "https://www.sailholokai.com/adventures-cruises/whale-watching-sail/",
+                         "sources":  [
+                                         "https://www.sailholokai.com/adventures-cruises/whale-watching-sail/",
+                                         "https://www.sailholokai.com/"
+                                     ]
+                     },
         "sid":  430,
         "photos":  [
                        {
@@ -66848,17 +66975,11 @@
                          "family"
                      ],
         "price_note":  "Adults from $149.95, children from $99.95. Paid marina parking $22 if the outer lot is full.",
-        "hours_note":  "Daily 9:00 am to 12:00 pm. Arrive by 8:40 am; boarding closes 10 minutes before departure.",
         "season":  {
                        "open_from":  null,
                        "open_to":  null,
                        "note":  ""
                    },
-        "verified":  {
-                         "status":  "conflicting",
-                         "checked_on":  "2026-11-14",
-                         "evidence_url":  "https://hawaiinautical.com/oahu/ko-olina/west-oahu-dolphin-watch-and-turtle-snorkel-sail-with-lunch/"
-                     },
         "weather":  {
                         "wind_sensitive":  true,
                         "snow_friendly":  false,
@@ -66875,6 +66996,23 @@
                           "kids",
                           "teens"
                       ],
+        "date_hours":  {
+                           "2026-12-24":  "unknown",
+                           "2026-12-25":  "unknown",
+                           "2026-12-31":  "unknown",
+                           "2027-01-01":  "unknown"
+                       },
+        "hours_note":  "Daily 9:00 am to 12:00 pm. Arrive by 8:40 am; boarding closes 10 minutes before departure. Holiday sailings not posted; call first.",
+        "verified":  {
+                         "status":  "conflicting",
+                         "checked":  "2026-12-05",
+                         "checked_on":  "2026-12-05",
+                         "evidence_url":  "https://hawaiinautical.com/oahu/ko-olina/west-oahu-dolphin-watch-and-turtle-snorkel-sail-with-lunch/",
+                         "sources":  [
+                                         "https://hawaiinautical.com/oahu/ko-olina/west-oahu-dolphin-watch-and-turtle-snorkel-sail-with-lunch/",
+                                         "https://hawaiinautical.com/oahu/"
+                                     ]
+                     },
         "sid":  431,
         "photos":  [
                        {
@@ -66934,18 +67072,12 @@
                          "date",
                          "family"
                      ],
-        "price_note":  "Ages 13+: snorkel sail $195 ($225 with round-trip Waikiki transport); sunset sail $130. Children 4-12 and infants pay less.",
         "hours_note":  "Snorkel sails 8:30-11:30 am (check in 8:00) and 1:00-4:00 pm. Sunset sail 4:30-6:30 pm (check in 4:15) January-March and September-December; 5:00-7:00 pm April-August.",
         "season":  {
                        "open_from":  null,
                        "open_to":  null,
                        "note":  ""
                    },
-        "verified":  {
-                         "status":  "unverified",
-                         "checked_on":  "2026-11-14",
-                         "evidence_url":  "https://koolinaoceanadventures.com/"
-                     },
         "weather":  {
                         "wind_sensitive":  true,
                         "snow_friendly":  false,
@@ -66962,6 +67094,25 @@
                           "kids",
                           "teens"
                       ],
+        "price_note":  "Snorkel sail: ages 13+ $195 ($225 with Waikiki transport), ages 4-12 $165 ($195), 3 and under $45 ($55). Sunset sail: $130, ages 4-12 $110, 3 and under $45. Deal: buy 2 adult tickets, get a 3rd free for sails Dec 1-17 (by phone).",
+        "date_hours":  {
+                           "2026-12-24":  "unknown",
+                           "2026-12-25":  "unknown",
+                           "2026-12-31":  "unknown",
+                           "2027-01-01":  "unknown"
+                       },
+        "verified":  {
+                         "status":  "unverified",
+                         "checked":  "2026-12-05",
+                         "checked_on":  "2026-12-05",
+                         "evidence_url":  "https://koolinaoceanadventures.com/tours/morning-catamaran-snorkel-sail/",
+                         "sources":  [
+                                         "https://koolinaoceanadventures.com/tours/morning-catamaran-snorkel-sail/",
+                                         "https://koolinaoceanadventures.com/tours/afternoon-catamaran-snorkel-sail/",
+                                         "https://koolinaoceanadventures.com/tours/sunset-sail/",
+                                         "https://koolinaoceanadventures.com/faq/"
+                                     ]
+                     },
         "sid":  432,
         "photos":  [
                        {
@@ -67004,13 +67155,11 @@
         "price_from":  null,
         "duration_minutes":  50,
         "min_minutes":  95,
-        "hours":  null,
         "closed_dates":  [
 
                          ],
         "booking":  "required",
         "booking_url":  "https://magnumhelicopters.com/",
-        "age_note":  "Ages 10 and up; weight limits apply.",
         "phone":  "(808) 833-4354",
         "website":  "https://magnumhelicopters.com/",
         "source_urls":  [
@@ -67020,18 +67169,11 @@
                          "date",
                          "friends"
                      ],
-        "price_note":  "",
-        "hours_note":  "Flights by reservation. Office phone line daily 8 am-6 pm. Free cancellation up to 48 hours before; weather cancellations are rescheduled or refunded.",
         "season":  {
                        "open_from":  null,
                        "open_to":  null,
                        "note":  ""
                    },
-        "verified":  {
-                         "status":  "unverified",
-                         "checked_on":  "2026-11-14",
-                         "evidence_url":  "https://magnumhelicopters.com/"
-                     },
         "weather":  {
                         "wind_sensitive":  true,
                         "snow_friendly":  false,
@@ -67043,6 +67185,69 @@
                           "kids",
                           "teens"
                       ],
+        "hours":  {
+                      "mon":  [
+                                  [
+                                      "08:00",
+                                      "18:00"
+                                  ]
+                              ],
+                      "tue":  [
+                                  [
+                                      "08:00",
+                                      "18:00"
+                                  ]
+                              ],
+                      "wed":  [
+                                  [
+                                      "08:00",
+                                      "18:00"
+                                  ]
+                              ],
+                      "thu":  [
+                                  [
+                                      "08:00",
+                                      "18:00"
+                                  ]
+                              ],
+                      "fri":  [
+                                  [
+                                      "08:00",
+                                      "18:00"
+                                  ]
+                              ],
+                      "sat":  [
+                                  [
+                                      "08:00",
+                                      "18:00"
+                                  ]
+                              ],
+                      "sun":  [
+                                  [
+                                      "08:00",
+                                      "18:00"
+                                  ]
+                              ]
+                  },
+        "hours_note":  "Flights by reservation, daily 8 am-6 pm. Check in 60 minutes before. Free cancellation up to 48 hours before; weather cancellations are rescheduled or refunded. Holiday hours not posted; call first.",
+        "date_hours":  {
+                           "2026-12-24":  "unknown",
+                           "2026-12-25":  "unknown",
+                           "2026-12-31":  "unknown",
+                           "2027-01-01":  "unknown"
+                       },
+        "price_note":  "From $380-$420 per person.",
+        "age_note":  "Ages 10 and up, seated with an adult. Max 400 lb per passenger.",
+        "verified":  {
+                         "status":  "verified",
+                         "checked":  "2026-12-05",
+                         "checked_on":  "2026-12-05",
+                         "evidence_url":  "https://magnumhelicopters.com/oahu-helicopter-tours",
+                         "sources":  [
+                                         "https://magnumhelicopters.com/oahu-helicopter-tours",
+                                         "https://magnumhelicopters.com/"
+                                     ]
+                     },
         "sid":  433,
         "photos":  [
 
@@ -67096,18 +67301,11 @@
                          "friends",
                          "family"
                      ],
-        "price_note":  "",
-        "hours_note":  "Flights by reservation.",
         "season":  {
                        "open_from":  null,
                        "open_to":  null,
                        "note":  ""
                    },
-        "verified":  {
-                         "status":  "unverified",
-                         "checked_on":  "2026-11-14",
-                         "evidence_url":  "https://www.bluehawaiian.com/en/oahu"
-                     },
         "weather":  {
                         "wind_sensitive":  true,
                         "snow_friendly":  false,
@@ -67118,6 +67316,18 @@
                           "kids",
                           "teens"
                       ],
+        "price_note":  "From $475 per person.",
+        "hours_note":  "Flights by reservation; check in 1 hour before. Flights need at least 4 passengers.",
+        "verified":  {
+                         "status":  "unverified",
+                         "checked":  "2026-12-05",
+                         "checked_on":  "2026-12-05",
+                         "evidence_url":  "https://www.bluehawaiian.com/en/oahu/tours/complete-island-oahu",
+                         "sources":  [
+                                         "https://www.bluehawaiian.com/en/oahu/tours/complete-island-oahu",
+                                         "https://www.bluehawaiian.com/en/oahu"
+                                     ]
+                     },
         "sid":  434,
         "photos":  [
                        {
@@ -67659,7 +67869,6 @@
                          ],
         "booking":  "recommended",
         "booking_url":  "https://hawaiiwatersportscenter.com/",
-        "age_note":  "",
         "phone":  "(808) 395-3773",
         "website":  "https://hawaiiwatersportscenter.com/",
         "source_urls":  [
@@ -67671,17 +67880,11 @@
                          "family"
                      ],
         "price_note":  "Parasailing $89; banana boat or bumper tube $59; wakeboard, waterski or turtle snorkel $129; combos $99-$219.",
-        "hours_note":  "",
         "season":  {
                        "open_from":  null,
                        "open_to":  null,
                        "note":  ""
                    },
-        "verified":  {
-                         "status":  "unverified",
-                         "checked_on":  "2026-11-14",
-                         "evidence_url":  "https://hawaiiwatersportscenter.com/"
-                     },
         "weather":  {
                         "wind_sensitive":  true,
                         "snow_friendly":  false,
@@ -67694,6 +67897,26 @@
                           "kids",
                           "teens"
                       ],
+        "hours_note":  "Open daily 8:30 am-5 pm. Parasailing leaves from Kewalo Bay (near Waikiki); the other rides leave from Koko Marina. Holiday hours not posted; call first.",
+        "date_hours":  {
+                           "2026-12-24":  "unknown",
+                           "2026-12-25":  "unknown",
+                           "2026-12-31":  "unknown",
+                           "2027-01-01":  "unknown"
+                       },
+        "age_note":  "Bumper tube 4+, wakeboarding 12+. Parasail riders must weigh at least 60 lb.",
+        "verified":  {
+                         "status":  "verified",
+                         "checked":  "2026-12-05",
+                         "checked_on":  "2026-12-05",
+                         "evidence_url":  "https://hawaiiwatersportscenter.com/contact-us/",
+                         "sources":  [
+                                         "https://hawaiiwatersportscenter.com/contact-us/",
+                                         "https://hawaiiwatersportscenter.com/package/parasailing/",
+                                         "https://hawaiiwatersportscenter.com/package/bumper-tube-ride/",
+                                         "https://hawaiiwatersportscenter.com/package/wakeboarding/"
+                                     ]
+                     },
         "sid":  440,
         "photos":  [
                        {
@@ -68149,11 +68372,6 @@
                        "open_to":  null,
                        "note":  ""
                    },
-        "verified":  {
-                         "status":  "unverified",
-                         "checked_on":  "2026-11-14",
-                         "evidence_url":  "https://www.atlantisadventures.com/"
-                     },
         "weather":  {
                         "wind_sensitive":  true,
                         "snow_friendly":  false,
@@ -68164,6 +68382,15 @@
                           "kids",
                           "teens"
                       ],
+        "verified":  {
+                         "status":  "unverified",
+                         "checked":  "2026-12-05",
+                         "checked_on":  "2026-12-05",
+                         "evidence_url":  "https://www.atlantisadventures.com/",
+                         "sources":  [
+
+                                     ]
+                     },
         "sid":  445,
         "photos":  [
                        {
@@ -68484,11 +68711,6 @@
                             "https://www.honolulu.gov/dpr/hanauma-bay-nature-preserve/",
                             "https://oceansafety.hawaii.gov/list-of-lifeguarded-beaches/"
                         ],
-        "verified":  {
-                         "status":  "conflicting",
-                         "checked_on":  "2026-11-14",
-                         "evidence_url":  "https://www.honolulu.gov/dpr/hanauma-bay-nature-preserve/"
-                     },
         "genre":  "nature-animals",
         "hook":  "Snorkel a protected reef inside an old crater",
         "moods":  [
@@ -68523,6 +68745,15 @@
                           "kids",
                           "teens"
                       ],
+        "verified":  {
+                         "status":  "conflicting",
+                         "checked":  "2026-12-05",
+                         "checked_on":  "2026-12-05",
+                         "evidence_url":  "https://www.honolulu.gov/dpr/hanauma-bay-nature-preserve/",
+                         "sources":  [
+
+                                     ]
+                     },
         "sid":  448,
         "photos":  [
                        {
@@ -68712,11 +68943,6 @@
                             "https://www.honolulu.gov/dpr/dpr-news/koko-crater-tramway-remains-closed-pending-additional-bunker-sealing/",
                             "https://www.honolulu.gov/dpr/park-closure-hours/"
                         ],
-        "verified":  {
-                         "status":  "conflicting",
-                         "checked_on":  "2026-11-14",
-                         "evidence_url":  "https://www.honolulu.gov/dpr/dpr-news/koko-crater-tramway-remains-closed-pending-additional-bunker-sealing/"
-                     },
         "genre":  "nature-animals",
         "hook":  "Climb 1,000+ old railway steps up a crater",
         "moods":  [
@@ -68745,6 +68971,15 @@
         "kid_bands":  [
                           "kids"
                       ],
+        "verified":  {
+                         "status":  "unverified",
+                         "checked":  "2026-12-05",
+                         "checked_on":  "2026-12-05",
+                         "evidence_url":  "https://www.hawaiinewsnow.com/2025/07/10/koko-crater-trail-reopens-with-warning-signs-caution-tape-after-boys-fall/",
+                         "sources":  [
+                                         "https://www.hawaiinewsnow.com/2025/07/10/koko-crater-trail-reopens-with-warning-signs-caution-tape-after-boys-fall/"
+                                     ]
+                     },
         "sid":  450,
         "photos":  [
                        {
@@ -68801,11 +69036,6 @@
         "source_urls":  [
                             "https://www.honolulu.gov/dpr/honolulu-botanical-gardens/koko-crater-botanical-garden/"
                         ],
-        "verified":  {
-                         "status":  "unverified",
-                         "checked_on":  "2026-11-14",
-                         "evidence_url":  "https://www.honolulu.gov/dpr/honolulu-botanical-gardens/koko-crater-botanical-garden/"
-                     },
         "genre":  "nature-animals",
         "hook":  "A quiet desert-plant loop inside a crater",
         "moods":  [
@@ -68832,6 +69062,15 @@
         "price_known":  true,
         "price_from_usd":  0,
         "free":  true,
+        "verified":  {
+                         "status":  "unverified",
+                         "checked":  "2026-12-05",
+                         "checked_on":  "2026-12-05",
+                         "evidence_url":  "https://www.honolulu.gov/dpr/honolulu-botanical-gardens/koko-crater-botanical-garden/",
+                         "sources":  [
+
+                                     ]
+                     },
         "sid":  451,
         "photos":  [
                        {
@@ -68889,11 +69128,6 @@
                             "https://governor.hawaii.gov/?p=11072",
                             "https://dlnr.hawaii.gov/blog/2024/07/03/nr24-83/"
                         ],
-        "verified":  {
-                         "status":  "unverified",
-                         "checked_on":  "2026-11-14",
-                         "evidence_url":  "https://hawaiitrails.ehawaii.gov/trails/#/trail/mnoa-falls-trail/225"
-                     },
         "genre":  "nature-animals",
         "hook":  "Rainforest walk to a tall waterfall",
         "moods":  [
@@ -68926,6 +69160,15 @@
                           "kids",
                           "teens"
                       ],
+        "verified":  {
+                         "status":  "unverified",
+                         "checked":  "2026-12-05",
+                         "checked_on":  "2026-12-05",
+                         "evidence_url":  "https://hawaiitrails.ehawaii.gov/trails/#/trail/mnoa-falls-trail/225",
+                         "sources":  [
+
+                                     ]
+                     },
         "sid":  452,
         "photos":  [
                        {
@@ -68982,11 +69225,6 @@
         "source_urls":  [
                             "https://hawaiitrails.ehawaii.gov/trails/#/trail/kaiwa-ridge-lanikai-pill-box/304"
                         ],
-        "verified":  {
-                         "status":  "unverified",
-                         "checked_on":  "2026-11-14",
-                         "evidence_url":  "https://hawaiitrails.ehawaii.gov/trails/#/trail/kaiwa-ridge-lanikai-pill-box/304"
-                     },
         "genre":  "nature-animals",
         "hook":  "Bunkers on a ridge above the Mokulua islands",
         "moods":  [
@@ -69013,6 +69251,15 @@
         "price_known":  true,
         "price_from_usd":  0,
         "free":  true,
+        "verified":  {
+                         "status":  "unverified",
+                         "checked":  "2026-12-05",
+                         "checked_on":  "2026-12-05",
+                         "evidence_url":  "https://hawaiitrails.ehawaii.gov/trails/#/trail/kaiwa-ridge-lanikai-pill-box/304",
+                         "sources":  [
+
+                                     ]
+                     },
         "sid":  453,
         "photos":  [
                        {
@@ -69066,11 +69313,6 @@
         "source_urls":  [
                             "https://hawaiitrails.ehawaii.gov/trails/#/trail/kuliouou-ridge-trail/205"
                         ],
-        "verified":  {
-                         "status":  "unverified",
-                         "checked_on":  "2026-11-14",
-                         "evidence_url":  "https://hawaiitrails.ehawaii.gov/trails/#/trail/kuliouou-ridge-trail/205"
-                     },
         "genre":  "nature-animals",
         "hook":  "A real ridge hike to the Koʻolau summit",
         "moods":  [
@@ -69095,6 +69337,15 @@
         "price_known":  true,
         "price_from_usd":  0,
         "free":  true,
+        "verified":  {
+                         "status":  "unverified",
+                         "checked":  "2026-12-05",
+                         "checked_on":  "2026-12-05",
+                         "evidence_url":  "https://hawaiitrails.ehawaii.gov/trails/#/trail/kuliouou-ridge-trail/205",
+                         "sources":  [
+
+                                     ]
+                     },
         "sid":  454,
         "photos":  [
                        {
@@ -69446,11 +69697,6 @@
                             "https://www.honolulu.gov/dpr/park-closure-hours/",
                             "https://oceansafety.hawaii.gov/list-of-lifeguarded-beaches/"
                         ],
-        "verified":  {
-                         "status":  "unverified",
-                         "checked_on":  "2026-11-14",
-                         "evidence_url":  "https://www.honolulu.gov/dpr/ala-moana-regional-park/"
-                     },
         "genre":  "nature-animals",
         "hook":  "Calm city beach with a sunset peninsula",
         "moods":  [
@@ -69484,6 +69730,15 @@
                           "kids",
                           "teens"
                       ],
+        "verified":  {
+                         "status":  "unverified",
+                         "checked":  "2026-12-05",
+                         "checked_on":  "2026-12-05",
+                         "evidence_url":  "https://www.honolulu.gov/dpr/ala-moana-regional-park/",
+                         "sources":  [
+
+                                     ]
+                     },
         "sid":  457,
         "photos":  [
                        {
@@ -69581,11 +69836,6 @@
                             "https://www.honolulu.gov/dpr/park-closure-hours/",
                             "https://oceansafety.hawaii.gov/list-of-lifeguarded-beaches/"
                         ],
-        "verified":  {
-                         "status":  "unverified",
-                         "checked_on":  "2026-11-14",
-                         "evidence_url":  "https://www.honolulu.gov/dpr/park-closure-hours/"
-                     },
         "genre":  "nature-animals",
         "hook":  "The famous Waikīkī swim-and-surf beach",
         "moods":  [
@@ -69622,6 +69872,15 @@
                           "kids",
                           "teens"
                       ],
+        "verified":  {
+                         "status":  "unverified",
+                         "checked":  "2026-12-05",
+                         "checked_on":  "2026-12-05",
+                         "evidence_url":  "https://www.honolulu.gov/dpr/park-closure-hours/",
+                         "sources":  [
+
+                                     ]
+                     },
         "sid":  458,
         "photos":  [
                        {
@@ -69674,11 +69933,6 @@
         "source_urls":  [
                             "https://oceansafety.hawaii.gov/list-of-lifeguarded-beaches/"
                         ],
-        "verified":  {
-                         "status":  "unverified",
-                         "checked_on":  "2026-11-14",
-                         "evidence_url":  "https://oceansafety.hawaii.gov/list-of-lifeguarded-beaches/"
-                     },
         "genre":  "nature-animals",
         "hook":  "Waikīkī\u0027s calmer, local-feeling beach",
         "moods":  [
@@ -69706,6 +69960,15 @@
         "price_known":  true,
         "price_from_usd":  0,
         "free":  true,
+        "verified":  {
+                         "status":  "unverified",
+                         "checked":  "2026-12-05",
+                         "checked_on":  "2026-12-05",
+                         "evidence_url":  "https://oceansafety.hawaii.gov/list-of-lifeguarded-beaches/",
+                         "sources":  [
+
+                                     ]
+                     },
         "sid":  459,
         "photos":  [
                        {
@@ -69759,11 +70022,6 @@
                             "https://www.honolulu.gov/dpr/park-closure-hours/",
                             "https://oceansafety.hawaii.gov/ocean-hazards-dangerous-shorebreak/"
                         ],
-        "verified":  {
-                         "status":  "unverified",
-                         "checked_on":  "2026-11-14",
-                         "evidence_url":  "https://oceansafety.hawaii.gov/list-of-lifeguarded-beaches/"
-                     },
         "genre":  "nature-animals",
         "hook":  "Watch expert bodysurfers in big shorebreak",
         "moods":  [
@@ -69788,6 +70046,15 @@
         "price_known":  true,
         "price_from_usd":  0,
         "free":  true,
+        "verified":  {
+                         "status":  "unverified",
+                         "checked":  "2026-12-05",
+                         "checked_on":  "2026-12-05",
+                         "evidence_url":  "https://oceansafety.hawaii.gov/list-of-lifeguarded-beaches/",
+                         "sources":  [
+
+                                     ]
+                     },
         "sid":  460,
         "photos":  [
                        {
@@ -69840,11 +70107,6 @@
         "source_urls":  [
                             "https://oceansafety.hawaii.gov/list-of-lifeguarded-beaches/"
                         ],
-        "verified":  {
-                         "status":  "unverified",
-                         "checked_on":  "2026-11-14",
-                         "evidence_url":  "https://oceansafety.hawaii.gov/list-of-lifeguarded-beaches/"
-                     },
         "genre":  "nature-animals",
         "hook":  "Dramatic beach under the Makapuʻu cliffs",
         "moods":  [
@@ -69870,6 +70132,15 @@
         "price_known":  true,
         "price_from_usd":  0,
         "free":  true,
+        "verified":  {
+                         "status":  "unverified",
+                         "checked":  "2026-12-05",
+                         "checked_on":  "2026-12-05",
+                         "evidence_url":  "https://oceansafety.hawaii.gov/list-of-lifeguarded-beaches/",
+                         "sources":  [
+
+                                     ]
+                     },
         "sid":  461,
         "photos":  [
                        {
@@ -69967,11 +70238,6 @@
                             "https://www.honolulu.gov/dpr/park-closure-hours/",
                             "https://oceansafety.hawaii.gov/list-of-lifeguarded-beaches/"
                         ],
-        "verified":  {
-                         "status":  "unverified",
-                         "checked_on":  "2026-11-14",
-                         "evidence_url":  "https://www.honolulu.gov/dpr/park-closure-hours/"
-                     },
         "genre":  "nature-animals",
         "hook":  "Long, uncrowded east-shore sand",
         "moods":  [
@@ -70004,6 +70270,15 @@
                           "kids",
                           "teens"
                       ],
+        "verified":  {
+                         "status":  "unverified",
+                         "checked":  "2026-12-05",
+                         "checked_on":  "2026-12-05",
+                         "evidence_url":  "https://www.honolulu.gov/dpr/park-closure-hours/",
+                         "sources":  [
+
+                                     ]
+                     },
         "sid":  462,
         "photos":  [
                        {
@@ -70098,11 +70373,6 @@
         "source_urls":  [
                             "https://www.honolulu.gov/dpr/park-closure-hours/"
                         ],
-        "verified":  {
-                         "status":  "unverified",
-                         "checked_on":  "2026-11-14",
-                         "evidence_url":  "https://www.honolulu.gov/dpr/park-closure-hours/"
-                     },
         "genre":  "nature-animals",
         "hook":  "Sunset over the harbor mouth, no crowds",
         "moods":  [
@@ -70130,6 +70400,15 @@
         "price_known":  true,
         "price_from_usd":  0,
         "free":  true,
+        "verified":  {
+                         "status":  "unverified",
+                         "checked":  "2026-12-05",
+                         "checked_on":  "2026-12-05",
+                         "evidence_url":  "https://www.honolulu.gov/dpr/park-closure-hours/",
+                         "sources":  [
+
+                                     ]
+                     },
         "sid":  463,
         "photos":  [
                        {
@@ -70205,6 +70484,52 @@
                                   ]
                               ]
                   },
+        "closed_dates":  [
+                             "2026-11-26",
+                             "2026-12-25"
+                         ],
+        "season":  null,
+        "booking":  "ticket",
+        "booking_url":  "https://book.singenuity.com/813/catalog/activities",
+        "age_note":  "",
+        "phone":  "(808) 638-7766",
+        "website":  "https://www.waimeavalley.net/",
+        "source_urls":  [
+                            "https://www.waimeavalley.net/",
+                            "https://www.waimeavalley.net/admission"
+                        ],
+        "genre":  "nature-animals",
+        "good_for":  [
+                         "date",
+                         "friends",
+                         "family"
+                     ],
+        "tags":  [
+                     "nature",
+                     "garden",
+                     "waterfalls",
+                     "culture",
+                     "outdoor",
+                     "photo"
+                 ],
+        "weather":  {
+                        "wind_sensitive":  false,
+                        "snow_friendly":  false,
+                        "rain_ok":  false,
+                        "things_to_do":  [
+                                             "walk",
+                                             "waterfall",
+                                             "swim"
+                                         ]
+                    },
+        "price_known":  true,
+        "price_from_usd":  26,
+        "price_unit":  "per adult",
+        "kid_bands":  [
+                          "kids",
+                          "teens"
+                      ],
+        "hours_note":  "Open daily 9 am-4 pm through Dec 30 (normally closed Mondays). Christmas Eve and New Year\u0027s Eve close at 3 pm; closed Christmas Day. New Year\u0027s Day hours not posted; call first.",
         "date_hours":  {
                            "2026-11-25":  [
                                               [
@@ -70247,59 +70572,19 @@
                                                   "09:00",
                                                   "15:00"
                                               ]
-                                          ]
+                                          ],
+                           "2027-01-01":  "unknown"
                        },
-        "closed_dates":  [
-                             "2026-11-26",
-                             "2026-12-25"
-                         ],
-        "hours_note":  "Closed Mondays, except open daily Dec 1-30. Closes 3 pm on Thanksgiving Eve, Christmas Eve and New Year\u0027s Eve. Holiday hours may vary.",
-        "season":  null,
-        "booking":  "ticket",
-        "booking_url":  "https://book.singenuity.com/813/catalog/activities",
-        "age_note":  "",
-        "phone":  "(808) 638-7766",
-        "website":  "https://www.waimeavalley.net/",
-        "source_urls":  [
-                            "https://www.waimeavalley.net/",
-                            "https://www.waimeavalley.net/admission"
-                        ],
-        "genre":  "nature-animals",
-        "good_for":  [
-                         "date",
-                         "friends",
-                         "family"
-                     ],
-        "tags":  [
-                     "nature",
-                     "garden",
-                     "waterfalls",
-                     "culture",
-                     "outdoor",
-                     "photo"
-                 ],
         "verified":  {
-                         "status":  "unverified",
-                         "checked_on":  "2026-11-14",
-                         "evidence_url":  "https://www.waimeavalley.net/"
+                         "status":  "verified",
+                         "checked":  "2026-12-05",
+                         "checked_on":  "2026-12-05",
+                         "evidence_url":  "https://www.waimeavalley.net/admission",
+                         "sources":  [
+                                         "https://www.waimeavalley.net/admission",
+                                         "https://www.waimeavalley.net/"
+                                     ]
                      },
-        "weather":  {
-                        "wind_sensitive":  false,
-                        "snow_friendly":  false,
-                        "rain_ok":  false,
-                        "things_to_do":  [
-                                             "walk",
-                                             "waterfall",
-                                             "swim"
-                                         ]
-                    },
-        "price_known":  true,
-        "price_from_usd":  26,
-        "price_unit":  "per adult",
-        "kid_bands":  [
-                          "kids",
-                          "teens"
-                      ],
         "sid":  464,
         "photos":  [
                        {
@@ -70488,12 +70773,9 @@
         "price_level":  "$$$",
         "duration_minutes":  150,
         "min_minutes":  90,
-        "hours":  null,
-        "hours_note":  "Tours by reservation; check-in time is on your booking. Phone line open daily 8 am-4:30 pm.",
         "season":  null,
         "booking":  "required",
         "booking_url":  "https://booking.kualoa.com/en/",
-        "age_note":  "Depends on tour: zipline and horseback 10+, UTV children 5-12 ride along, movie sites tour all ages",
         "phone":  "(808) 237-7321",
         "website":  "https://www.kualoa.com/",
         "source_urls":  [
@@ -70515,18 +70797,12 @@
                      "outdoor",
                      "iconic"
                  ],
-        "verified":  {
-                         "status":  "unverified",
-                         "checked_on":  "2026-11-14",
-                         "evidence_url":  "https://www.kualoa.com/"
-                     },
         "weather":  {
                         "wind_sensitive":  false,
                         "snow_friendly":  false,
                         "rain_ok":  false
                     },
         "description":  "A private ranch on the windward coast where dozens of films were shot, with tours through Kaaawa Valley by bus, UTV, e-bike, horseback, zipline or boat to a secret island beach. Full- and half-day packages combine several tours with a buffet lunch.",
-        "price_note":  "Tour prices vary by tour, roughly $40-$165 per person; see the booking page for each tour.",
         "price_from":  39.95,
         "price_known":  true,
         "price_from_usd":  40,
@@ -70535,6 +70811,67 @@
                           "kids",
                           "teens"
                       ],
+        "hours":  {
+                      "mon":  [
+                                  [
+                                      "07:30",
+                                      "18:00"
+                                  ]
+                              ],
+                      "tue":  [
+                                  [
+                                      "07:30",
+                                      "18:00"
+                                  ]
+                              ],
+                      "wed":  [
+                                  [
+                                      "07:30",
+                                      "18:00"
+                                  ]
+                              ],
+                      "thu":  [
+                                  [
+                                      "07:30",
+                                      "18:00"
+                                  ]
+                              ],
+                      "fri":  [
+                                  [
+                                      "07:30",
+                                      "18:00"
+                                  ]
+                              ],
+                      "sat":  [
+                                  [
+                                      "07:30",
+                                      "18:00"
+                                  ]
+                              ],
+                      "sun":  [
+                                  [
+                                      "07:30",
+                                      "18:00"
+                                  ]
+                              ]
+                  },
+        "hours_note":  "Ranch open daily 7:30 am-6 pm. Tours by reservation; your check-in time is on your booking. Closed Christmas Day and New Year\u0027s Day.",
+        "closed_dates":  [
+                             "2026-12-25",
+                             "2027-01-01"
+                         ],
+        "price_note":  "Movie Sites, Jungle Expedition and Ocean Voyage tours $59.95 (kids $39.95). UTV $149.95, horseback $154.95, zipline $184.95, all-day package $164.95.",
+        "age_note":  "Movie Sites, Ocean Voyage and Kualoa Grown tours: all ages. Jungle Expedition and Jurassic Adventure: 3+. UTV: 5+. Zipline, horseback and e-bike: 10+ (height and weight limits).",
+        "verified":  {
+                         "status":  "verified",
+                         "checked":  "2026-12-05",
+                         "checked_on":  "2026-12-05",
+                         "evidence_url":  "https://www.kualoa.com/faq",
+                         "sources":  [
+                                         "https://www.kualoa.com/faq",
+                                         "https://www.kualoa.com/"
+                                     ]
+                     },
         "sid":  466,
         "photos":  [
                        {
@@ -70565,7 +70902,6 @@
         "indoor_outdoor":  "outdoor",
         "price_level":  "$",
         "price_from":  10,
-        "price_note":  "Adult 13-64 $10, senior 65+ $8, child 2-12 $6, under 2 free; Hawaii residents $1 less. Parking $6 per car.",
         "duration_minutes":  45,
         "min_minutes":  30,
         "hours":  {
@@ -70668,11 +71004,6 @@
                      "quick",
                      "garden"
                  ],
-        "verified":  {
-                         "status":  "unverified",
-                         "checked_on":  "2026-11-14",
-                         "evidence_url":  "https://byodo-in.com/"
-                     },
         "weather":  {
                         "wind_sensitive":  false,
                         "snow_friendly":  false,
@@ -70685,6 +71016,17 @@
                           "kids",
                           "teens"
                       ],
+        "price_note":  "Adult 13-64 $10, senior 65+ $8, child 2-12 $6, under 2 free. Hawaii residents and military get a lower rate at the gate. Parking $6 per car.",
+        "verified":  {
+                         "status":  "verified",
+                         "checked":  "2026-12-05",
+                         "checked_on":  "2026-12-05",
+                         "evidence_url":  "https://byodo-in.com/",
+                         "sources":  [
+                                         "https://byodo-in.com/",
+                                         "https://tickets.byodo-in.com/mainstore"
+                                     ]
+                     },
         "sid":  467,
         "photos":  [
                        {
@@ -70716,11 +71058,9 @@
         "indoor_outdoor":  "outdoor",
         "price_level":  "free",
         "price_from":  0,
-        "price_note":  "",
         "duration_minutes":  30,
         "min_minutes":  15,
         "hours":  null,
-        "hours_note":  "Turtles come and go; there may be none on the beach when you visit.",
         "season":  null,
         "booking":  "walk-in",
         "age_note":  "",
@@ -70743,11 +71083,6 @@
                      "photo",
                      "nature"
                  ],
-        "verified":  {
-                         "status":  "unverified",
-                         "checked_on":  "2026-11-14",
-                         "evidence_url":  "https://www.fisheries.noaa.gov/feature-story/turtles-tourism-and-traffic-keeping-hawaii-honu-safe"
-                     },
         "weather":  {
                         "wind_sensitive":  false,
                         "snow_friendly":  false,
@@ -70763,6 +71098,17 @@
                           "kids",
                           "teens"
                       ],
+        "hours_note":  "Turtles come and go; there may be none on the beach when you visit. Volunteer turtle guides are usually there from 10 am to sunset, every day.",
+        "price_note":  "Free",
+        "verified":  {
+                         "status":  "unverified",
+                         "checked":  "2026-12-05",
+                         "checked_on":  "2026-12-05",
+                         "evidence_url":  "https://www.fisheries.noaa.gov/feature-story/turtles-tourism-and-traffic-keeping-hawaii-honu-safe",
+                         "sources":  [
+                                         "https://www.fisheries.noaa.gov/feature-story/turtles-tourism-and-traffic-keeping-hawaii-honu-safe"
+                                     ]
+                     },
         "sid":  468,
         "photos":  [
                        {
@@ -70824,11 +71170,6 @@
                      "seasonal",
                      "animals"
                  ],
-        "verified":  {
-                         "status":  "unverified",
-                         "checked_on":  "2026-11-14",
-                         "evidence_url":  "https://dlnr.hawaii.gov/dar/marine-managed-areas/hawaii-marine-life-conservation-districts/oahu-pupukea/"
-                     },
         "weather":  {
                         "wind_sensitive":  true,
                         "snow_friendly":  false,
@@ -70842,6 +71183,15 @@
         "price_known":  true,
         "price_from_usd":  0,
         "free":  true,
+        "verified":  {
+                         "status":  "unverified",
+                         "checked":  "2026-12-05",
+                         "checked_on":  "2026-12-05",
+                         "evidence_url":  "https://dlnr.hawaii.gov/dar/marine-managed-areas/hawaii-marine-life-conservation-districts/oahu-pupukea/",
+                         "sources":  [
+
+                                     ]
+                     },
         "sid":  469,
         "photos":  [
                        {
@@ -70906,11 +71256,6 @@
                      "free",
                      "classic"
                  ],
-        "verified":  {
-                         "status":  "unverified",
-                         "checked_on":  "2026-11-14",
-                         "evidence_url":  ""
-                     },
         "weather":  {
                         "wind_sensitive":  false,
                         "snow_friendly":  false,
@@ -70927,6 +71272,15 @@
                           "kids",
                           "teens"
                       ],
+        "verified":  {
+                         "status":  "unverified",
+                         "checked":  "2026-12-05",
+                         "checked_on":  "2026-12-05",
+                         "evidence_url":  "",
+                         "sources":  [
+
+                                     ]
+                     },
         "sid":  470,
         "photos":  [
                        {
@@ -70985,11 +71339,6 @@
                      "iconic",
                      "photo"
                  ],
-        "verified":  {
-                         "status":  "unverified",
-                         "checked_on":  "2026-11-14",
-                         "evidence_url":  "https://oceansafety.hawaii.gov/list-of-lifeguarded-beaches/"
-                     },
         "weather":  {
                         "wind_sensitive":  true,
                         "snow_friendly":  false,
@@ -71010,6 +71359,15 @@
                           "kids",
                           "teens"
                       ],
+        "verified":  {
+                         "status":  "unverified",
+                         "checked":  "2026-12-05",
+                         "checked_on":  "2026-12-05",
+                         "evidence_url":  "",
+                         "sources":  [
+
+                                     ]
+                     },
         "sid":  471,
         "photos":  [
                        {
@@ -71059,11 +71417,6 @@
                      "seasonal",
                      "iconic"
                  ],
-        "verified":  {
-                         "status":  "unverified",
-                         "checked_on":  "2026-11-14",
-                         "evidence_url":  "https://oceansafety.hawaii.gov/list-of-lifeguarded-beaches/"
-                     },
         "weather":  {
                         "wind_sensitive":  true,
                         "snow_friendly":  false,
@@ -71085,6 +71438,15 @@
         "price_known":  true,
         "price_from_usd":  0,
         "free":  true,
+        "verified":  {
+                         "status":  "unverified",
+                         "checked":  "2026-12-05",
+                         "checked_on":  "2026-12-05",
+                         "evidence_url":  "",
+                         "sources":  [
+
+                                     ]
+                     },
         "sid":  472,
         "photos":  [
                        {
@@ -71134,11 +71496,6 @@
                      "winter",
                      "seasonal"
                  ],
-        "verified":  {
-                         "status":  "unverified",
-                         "checked_on":  "2026-11-14",
-                         "evidence_url":  "https://oceansafety.hawaii.gov/list-of-lifeguarded-beaches/"
-                     },
         "weather":  {
                         "wind_sensitive":  true,
                         "snow_friendly":  false,
@@ -71165,6 +71522,15 @@
                           "kids",
                           "teens"
                       ],
+        "verified":  {
+                         "status":  "unverified",
+                         "checked":  "2026-12-05",
+                         "checked_on":  "2026-12-05",
+                         "evidence_url":  "",
+                         "sources":  [
+
+                                     ]
+                     },
         "sid":  473,
         "photos":  [
                        {
@@ -71565,11 +71931,6 @@
                      "photo",
                      "views"
                  ],
-        "verified":  {
-                         "status":  "unverified",
-                         "checked_on":  "2026-11-14",
-                         "evidence_url":  "https://www.honolulu.gov/dpr/kailua-parks/"
-                     },
         "weather":  {
                         "wind_sensitive":  true,
                         "snow_friendly":  false,
@@ -71586,6 +71947,15 @@
                           "kids",
                           "teens"
                       ],
+        "verified":  {
+                         "status":  "unverified",
+                         "checked":  "2026-12-05",
+                         "checked_on":  "2026-12-05",
+                         "evidence_url":  "",
+                         "sources":  [
+
+                                     ]
+                     },
         "sid":  477,
         "photos":  [
                        {
@@ -71646,11 +72016,6 @@
                      "relaxing",
                      "kids-ok"
                  ],
-        "verified":  {
-                         "status":  "unverified",
-                         "checked_on":  "2026-11-14",
-                         "evidence_url":  "https://koolina.com/destination/lagoons/"
-                     },
         "weather":  {
                         "wind_sensitive":  false,
                         "snow_friendly":  false,
@@ -71667,6 +72032,15 @@
                           "kids",
                           "teens"
                       ],
+        "verified":  {
+                         "status":  "verified",
+                         "checked":  "2026-12-05",
+                         "checked_on":  "2026-12-05",
+                         "evidence_url":  "https://koolina.com/destination/lagoons/",
+                         "sources":  [
+                                         "https://koolina.com/destination/lagoons/"
+                                     ]
+                     },
         "sid":  478,
         "photos":  [
                        {
@@ -72872,7 +73246,6 @@
         "duration_minutes":  190,
         "min_minutes":  190,
         "hours":  null,
-        "hours_note":  "Evening show: check-in 4:50 pm, farewell 8:00 pm. Afternoon show on select dates: check-in 12:20 pm, farewell 3:30 pm. Show days are on the booking calendar.",
         "show_days":  null,
         "trip_dates_running":  null,
         "season":  null,
@@ -72886,11 +73259,6 @@
         "source_urls":  [
                             "https://www.waimeavalley.net/toaluau"
                         ],
-        "verified":  {
-                         "status":  "unverified",
-                         "checked_on":  "2026-11-14",
-                         "evidence_url":  "https://www.waimeavalley.net/toaluau"
-                     },
         "hook":  "North Shore luau with a kava ceremony and fire knives",
         "description":  "A luau inside lush Waimea Valley on the North Shore, with a kava ceremony, a cooking demonstration and a Polynesian show ending in fire-knife dancing; the ticket includes entry to the valley gardens.",
         "age_note":  "Drink tickets for adults.",
@@ -72910,6 +73278,23 @@
                         "rain_ok":  false
                     },
         "price_known":  false,
+        "date_hours":  {
+                           "2026-12-24":  "unknown",
+                           "2026-12-25":  "unknown",
+                           "2026-12-31":  "unknown",
+                           "2027-01-01":  "unknown"
+                       },
+        "hours_note":  "Evening show: check-in 4:50 pm, farewell 8:00 pm. Afternoon show on select dates: check-in 12:20 pm, farewell 3:30 pm. Show days are on the booking calendar. Waimea Valley is closed Dec 25; holiday shows not confirmed, call first.",
+        "verified":  {
+                         "status":  "unverified",
+                         "checked":  "2026-12-05",
+                         "checked_on":  "2026-12-05",
+                         "evidence_url":  "https://www.waimeavalley.net/toaluau",
+                         "sources":  [
+                                         "https://www.waimeavalley.net/toaluau",
+                                         "https://www.waimeavalley.net/admission"
+                                     ]
+                     },
         "sid":  486,
         "photos":  [
                        {
@@ -73127,19 +73512,8 @@
         "lng":  -157.8289679,
         "indoor_outdoor":  "outdoor",
         "price_level":  "$$$$",
-        "price_note":  "Thanksgiving luau (Nov 26) per person, plus tax and service: adults (13+) $291.50, children (5-12) $159, ages 2-4 seat only $21.20, under 2 free on lap.",
         "duration_minutes":  180,
         "min_minutes":  180,
-        "hours":  null,
-        "hours_note":  "Monday and Thursday evenings.",
-        "date_hours":  {
-                           "2026-11-26":  [
-                                              [
-                                                  "17:00",
-                                                  "20:00"
-                                              ]
-                                          ]
-                       },
         "show_days":  [
                           "mon",
                           "thu"
@@ -73153,16 +73527,10 @@
                          ],
         "booking":  "required",
         "booking_url":  "https://fareharbor.com/embeds/book/ahaainaluau/items/493404/calendar/?flow=821052\u0026full-items=yes",
-        "phone":  "(808) 923-7311",
         "website":  "https://www.royal-hawaiian.com/festive-traditions/detail_2.php",
         "source_urls":  [
                             "https://www.royal-hawaiian.com/festive-traditions/detail_2.php"
                         ],
-        "verified":  {
-                         "status":  "unverified",
-                         "checked_on":  "2026-11-14",
-                         "evidence_url":  "https://www.royal-hawaiian.com/festive-traditions/detail_2.php"
-                     },
         "hook":  "Oceanfront luau on the Royal Hawaiian\u0027s lawn",
         "description":  "A luau on the Royal Hawaiian\u0027s Ocean Lawn in Waikiki, with a multi-course feast and a three-act program telling the story of Helumoa, the land the hotel stands on.",
         "age_note":  "Adult price 13+; child 5-12.",
@@ -73182,13 +73550,50 @@
                         "snow_friendly":  false,
                         "rain_ok":  false
                     },
-        "price_known":  true,
-        "price_from_usd":  291.5,
         "price_unit":  "per adult",
         "kid_bands":  [
                           "kids",
                           "teens"
                       ],
+        "hours":  {
+                      "mon":  [
+                                  [
+                                      "17:00",
+                                      "20:00"
+                                  ]
+                              ],
+                      "thu":  [
+                                  [
+                                      "17:00",
+                                      "20:00"
+                                  ]
+                              ]
+                  },
+        "date_hours":  {
+                           "2026-11-26":  [
+                                              [
+                                                  "17:00",
+                                                  "20:00"
+                                              ]
+                                          ],
+                           "2026-12-24":  "unknown",
+                           "2026-12-31":  "unknown"
+                       },
+        "hours_note":  "Monday and Thursday evenings; check-in from 5 pm. Christmas Eve and New Year\u0027s Eve (both Thursdays) not confirmed; call first.",
+        "phone":  "(808) 921-4600",
+        "price_note":  "Prices are shown on the booking calendar. Valet or self-parking included.",
+        "price_known":  false,
+        "price_from_usd":  null,
+        "verified":  {
+                         "status":  "verified",
+                         "checked":  "2026-12-05",
+                         "checked_on":  "2026-12-05",
+                         "evidence_url":  "https://www.royal-hawaiian.com/dining-overview/ahaaina-luau/",
+                         "sources":  [
+                                         "https://www.royal-hawaiian.com/dining-overview/ahaaina-luau/",
+                                         "https://www.royal-hawaiian.com/festive-traditions/detail_2.php"
+                                     ]
+                     },
         "sid":  489,
         "photos":  [
                        {
@@ -73452,8 +73857,6 @@
         "price_note":  "Adult / child: Pacific Star buffet $128.88 / $76.96; Three Star deluxe $178.95 / $107.55; Nova signature $218.82 / $131.66. Infants free on Pacific Star and Three Star.",
         "duration_minutes":  120,
         "min_minutes":  120,
-        "hours":  null,
-        "hours_note":  "Check-in 4:45 pm; cruise 5:30-7:30 pm.",
         "show_days":  null,
         "trip_dates_running":  null,
         "season":  null,
@@ -73468,14 +73871,8 @@
                             "https://www.starofhonolulu.com/",
                             "https://starofhonolulu.com/cruise-ship-gallery"
                         ],
-        "verified":  {
-                         "status":  "unverified",
-                         "checked_on":  "2026-11-14",
-                         "evidence_url":  "https://www.starofhonolulu.com/"
-                     },
         "hook":  "Lobster dinner and hula at sea at sunset",
         "description":  "A two-hour sunset cruise along the Waikiki coast on a large dinner ship, with a buffet or multi-course lobster-and-steak dinner, a Hawaiian music and dance show and sunset views of Waikiki.",
-        "age_note":  "Infants free on the Pacific Star and Three Star cruises.",
         "good_for":  [
                          "date",
                          "friends"
@@ -73502,6 +73899,25 @@
                           "toddler",
                           "kids"
                       ],
+        "date_hours":  {
+                           "2026-12-24":  "unknown",
+                           "2026-12-25":  "unknown",
+                           "2026-12-31":  "unknown",
+                           "2027-01-01":  "unknown"
+                       },
+        "hours_note":  "Check-in 4:45 pm; cruise 5:30-7:30 pm. Christmas and New Year\u0027s sailings not confirmed; call first. New Year\u0027s Eve party cruise 10:15 pm-12:30 am is a separate ticket.",
+        "age_note":  "Child prices for ages 3-11; 2 and under on a lap free.",
+        "verified":  {
+                         "status":  "verified",
+                         "checked":  "2026-12-05",
+                         "checked_on":  "2026-12-05",
+                         "evidence_url":  "https://starofhonolulu.com/",
+                         "sources":  [
+                                         "https://starofhonolulu.com/",
+                                         "https://starofhonolulu.com/about-us/faqs"
+                                     ]
+                     },
+        "hours":  null,
         "sid":  492,
         "photos":  [
                        {
@@ -73920,11 +74336,6 @@
                             "https://news.outrigger.com/2026/03/09/kani-ka-pila-grille-celebrates-18-years-of-live-hawaiian-music-at-outrigger-reef-waikiki-beach-resort/",
                             "https://event.outrigger.com/outrigger-reef-waikiki-beach-resort/events/honolulu/live-music-every-night-at-kani-ka-pila-grille"
                         ],
-        "verified":  {
-                         "status":  "unverified",
-                         "checked_on":  "2026-11-14",
-                         "evidence_url":  "https://news.outrigger.com/2026/03/09/kani-ka-pila-grille-celebrates-18-years-of-live-hawaiian-music-at-outrigger-reef-waikiki-beach-resort/"
-                     },
         "hook":  "Top Hawaiian musicians poolside, every single night",
         "description":  "A poolside restaurant at the Outrigger Reef that has hosted live Hawaiian music every night for 18 years, with a different award-winning island act each night of the week.",
         "age_note":  "",
@@ -73947,6 +74358,21 @@
                                          ]
                     },
         "price_known":  false,
+        "date_hours":  {
+                           "2026-12-24":  "unknown",
+                           "2026-12-25":  "unknown",
+                           "2026-12-31":  "unknown",
+                           "2027-01-01":  "unknown"
+                       },
+        "verified":  {
+                         "status":  "unverified",
+                         "checked":  "2026-12-05",
+                         "checked_on":  "2026-12-05",
+                         "evidence_url":  "",
+                         "sources":  [
+
+                                     ]
+                     },
         "sid":  495,
         "photos":  [
                        {
@@ -74558,7 +74984,6 @@
                                   ]
                               ]
                   },
-        "hours_note":  "Hours are for the tasting room. The factory tour meets at a separate Kailua location sent with your booking.",
         "show_days":  null,
         "trip_dates_running":  [
                                    "2026-12-11",
@@ -74582,11 +75007,6 @@
                             "https://manoachocolate.com/pages/tours",
                             "https://manoachocolate.com/"
                         ],
-        "verified":  {
-                         "status":  "unverified",
-                         "checked_on":  "2026-11-14",
-                         "evidence_url":  "https://manoachocolate.com/pages/tours"
-                     },
         "hook":  "Chocolate factory tour and tasting in Kailua",
         "description":  "A Kailua chocolate maker with a tasting room and a short guided tour of its factory.",
         "age_note":  "Adult rate 13+; children 5-12; 4 and under free.",
@@ -74614,6 +75034,21 @@
                           "kids",
                           "teens"
                       ],
+        "date_hours":  {
+                           "2026-12-24":  "unknown",
+                           "2026-12-31":  "unknown"
+                       },
+        "hours_note":  "Hours are for the Kailua tasting room. Factory tours run Monday-Friday at a separate Kailua location sent with your booking. Closed Christmas and New Year\u0027s Day.",
+        "verified":  {
+                         "status":  "verified",
+                         "checked":  "2026-12-05",
+                         "checked_on":  "2026-12-05",
+                         "evidence_url":  "https://manoachocolate.com/",
+                         "sources":  [
+                                         "https://manoachocolate.com/",
+                                         "https://manoachocolate.com/pages/tours-tastings"
+                                     ]
+                     },
         "sid":  501,
         "photos":  [
                        {
@@ -74655,7 +75090,6 @@
         "duration_minutes":  90,
         "min_minutes":  90,
         "hours":  null,
-        "hours_note":  "Luau buffet 5:15-7:30 pm; show 7:30-9:00 pm.",
         "show_days":  null,
         "trip_dates_running":  null,
         "season":  null,
@@ -74669,14 +75103,8 @@
         "source_urls":  [
                             "https://www.rockahulahawaii.com/"
                         ],
-        "verified":  {
-                         "status":  "unverified",
-                         "checked_on":  "2026-11-14",
-                         "evidence_url":  "https://www.rockahulahawaii.com/"
-                     },
         "hook":  "Waikiki theater show with a luau buffet first",
         "description":  "An evening stage show in a Waikiki theater, with an optional luau buffet beforehand in the same building.",
-        "age_note":  "",
         "good_for":  [
                          "friends"
                      ],
@@ -74694,6 +75122,31 @@
         "price_known":  true,
         "price_from_usd":  94.55,
         "price_unit":  "per adult",
+        "date_hours":  {
+                           "2026-12-24":  "unknown",
+                           "2026-12-25":  "unknown",
+                           "2026-12-31":  [
+                                              [
+                                                  "21:15",
+                                                  "00:30"
+                                              ]
+                                          ],
+                           "2027-01-01":  "unknown"
+                       },
+        "hours_note":  "Luau buffet 5:15-7:30 pm; show 7:30-9:00 pm. New Year\u0027s Eve midnight show: luau from 9:15 pm, show 10:55 pm-12:05 am. Show nights not posted; call first.",
+        "age_note":  "Child prices for ages 3-11; 2 and under free for the show.",
+        "verified":  {
+                         "status":  "unverified",
+                         "checked":  "2026-12-05",
+                         "checked_on":  "2026-12-05",
+                         "evidence_url":  "https://www.rockahulahawaii.com/",
+                         "sources":  [
+                                         "https://www.rockahulahawaii.com/",
+                                         "https://www.rockahulahawaii.com/faq",
+                                         "https://www.rockahulahawaii.com/hula-show",
+                                         "https://www.rockahulahawaii.com/waikiki-midnight-new-years-eve-fireworks"
+                                     ]
+                     },
         "sid":  502,
         "photos":  [
                        {
@@ -75910,11 +76363,6 @@
                      "free",
                      "walk"
                  ],
-        "verified":  {
-                         "status":  "unverified",
-                         "checked_on":  "2026-11-14",
-                         "evidence_url":  "https://ourkakaako.com/street-art/"
-                     },
         "weather":  {
                         "wind_sensitive":  false,
                         "snow_friendly":  false,
@@ -75927,6 +76375,15 @@
         "price_known":  true,
         "price_from_usd":  0,
         "free":  true,
+        "verified":  {
+                         "status":  "verified",
+                         "checked":  "2026-12-05",
+                         "checked_on":  "2026-12-05",
+                         "evidence_url":  "https://ourkakaako.com/street-art/",
+                         "sources":  [
+                                         "https://ourkakaako.com/street-art/"
+                                     ]
+                     },
         "sid":  512,
         "photos":  [
                        {
@@ -76327,20 +76784,6 @@
         "closed_dates":  [
 
                          ],
-        "date_hours":  {
-                           "2026-12-04":  [
-                                              [
-                                                  "17:00",
-                                                  "21:00"
-                                              ]
-                                          ],
-                           "2027-02-05":  [
-                                              [
-                                                  "17:00",
-                                                  "21:00"
-                                              ]
-                                          ]
-                       },
         "event_dates":  [
                             {
                                 "start":  "2026-12-04",
@@ -76378,11 +76821,6 @@
                      "live-music",
                      "monthly"
                  ],
-        "verified":  {
-                         "status":  "unverified",
-                         "checked_on":  "2026-11-14",
-                         "evidence_url":  "https://www.firstfridayhawaii.com/"
-                     },
         "weather":  {
                         "wind_sensitive":  false,
                         "snow_friendly":  false,
@@ -76395,6 +76833,30 @@
         "price_known":  true,
         "price_from_usd":  0,
         "free":  true,
+        "date_hours":  {
+                           "2026-12-04":  [
+                                              [
+                                                  "17:00",
+                                                  "21:00"
+                                              ]
+                                          ],
+                           "2027-01-01":  "unknown",
+                           "2027-02-05":  [
+                                              [
+                                                  "17:00",
+                                                  "21:00"
+                                              ]
+                                          ]
+                       },
+        "verified":  {
+                         "status":  "verified",
+                         "checked":  "2026-12-05",
+                         "checked_on":  "2026-12-05",
+                         "evidence_url":  "https://www.firstfridayhawaii.com/",
+                         "sources":  [
+                                         "https://www.firstfridayhawaii.com/"
+                                     ]
+                     },
         "sid":  516,
         "photos":  [
                        {
@@ -76583,11 +77045,6 @@
                      "free",
                      "sunset"
                  ],
-        "verified":  {
-                         "status":  "unverified",
-                         "checked_on":  "2026-11-14",
-                         "evidence_url":  ""
-                     },
         "weather":  {
                         "wind_sensitive":  false,
                         "snow_friendly":  false,
@@ -76611,6 +77068,15 @@
                           "kids",
                           "teens"
                       ],
+        "verified":  {
+                         "status":  "unverified",
+                         "checked":  "2026-12-05",
+                         "checked_on":  "2026-12-05",
+                         "evidence_url":  "",
+                         "sources":  [
+
+                                     ]
+                     },
         "sid":  518,
         "photos":  [
 
@@ -78050,16 +78516,26 @@
                          "friends",
                          "date"
                      ],
-        "verified":  {
-                         "status":  "unverified",
-                         "checked_on":  "2026-11-15",
-                         "evidence_url":  "https://www.manifesthawaii.com"
-                     },
         "price_note":  "Prices not posted.",
         "age_note":  "Age rules not posted",
-        "hours_note":  "Kitchen: Tue-Thu 10am-2pm and 4pm-11:30pm; Fri 10am-2pm, 4pm-10pm and 11pm-1am; Sat 5pm-10pm and 11pm-1am. Sunday and Monday hours not posted.",
         "price_known":  false,
         "adults_only":  true,
+        "date_hours":  {
+                           "2026-12-24":  "unknown",
+                           "2026-12-25":  "unknown",
+                           "2026-12-31":  "unknown",
+                           "2027-01-01":  "unknown"
+                       },
+        "hours_note":  "Kitchen: Tue-Thu 10am-2pm and 4pm-11:30pm; Fri 10am-2pm, 4pm-10pm and 11pm-1am; Sat 5pm-10pm and 11pm-1am. Sunday and Monday hours not posted. Holiday hours not posted; check first.",
+        "verified":  {
+                         "status":  "verified",
+                         "checked":  "2026-12-05",
+                         "checked_on":  "2026-12-05",
+                         "evidence_url":  "https://www.manifesthawaii.com",
+                         "sources":  [
+                                         "https://www.manifesthawaii.com"
+                                     ]
+                     },
         "sid":  533,
         "photos":  [
                        {
@@ -78129,16 +78605,26 @@
         "good_for":  [
                          "friends"
                      ],
-        "verified":  {
-                         "status":  "unverified",
-                         "checked_on":  "2026-11-15",
-                         "evidence_url":  "https://www.bar35hawaii.com/"
-                     },
         "price_note":  "Prices not posted.",
         "age_note":  "Age rules not posted",
-        "hours_note":  "Bar hours are listed for Thu-Sat only; other days not posted.",
         "description":  "A Hotel Street bar in Chinatown that opens late three nights a week and stays open until 2am, right across from The Manifest and steps from Nextdoor. A good stop on a Chinatown crawl.",
         "price_known":  false,
+        "date_hours":  {
+                           "2026-12-24":  "unknown",
+                           "2026-12-25":  "unknown",
+                           "2026-12-31":  "unknown",
+                           "2027-01-01":  "unknown"
+                       },
+        "hours_note":  "Open Thu-Fri 4 pm-2 am and Sat 6 pm-2 am; other days not posted. Holiday hours not posted; check first.",
+        "verified":  {
+                         "status":  "verified",
+                         "checked":  "2026-12-05",
+                         "checked_on":  "2026-12-05",
+                         "evidence_url":  "https://www.bar35hawaii.com/",
+                         "sources":  [
+                                         "https://www.bar35hawaii.com/"
+                                     ]
+                     },
         "sid":  534,
         "photos":  [
                        {
@@ -78230,16 +78716,26 @@
         "good_for":  [
                          "friends"
                      ],
-        "verified":  {
-                         "status":  "unverified",
-                         "checked_on":  "2026-11-15",
-                         "evidence_url":  "https://www.hanakoabrewing.com/"
-                     },
         "price_note":  "Beer and food prices not posted.",
         "age_note":  "Age rules not posted",
-        "hours_note":  "Closed Monday. Hours for the other days are not confirmed; check before going.",
         "price_known":  false,
         "adults_only":  true,
+        "date_hours":  {
+                           "2026-12-24":  "unknown",
+                           "2026-12-25":  "unknown",
+                           "2026-12-31":  "unknown",
+                           "2027-01-01":  "unknown"
+                       },
+        "hours_note":  "Closed Monday. Happy hour Tue-Fri 3-6 pm. Holiday hours not posted; call first.",
+        "verified":  {
+                         "status":  "verified",
+                         "checked":  "2026-12-05",
+                         "checked_on":  "2026-12-05",
+                         "evidence_url":  "https://www.hanakoabrewing.com/",
+                         "sources":  [
+                                         "https://www.hanakoabrewing.com/"
+                                     ]
+                     },
         "sid":  535,
         "photos":  [
                        {
@@ -78289,11 +78785,6 @@
                          "friends",
                          "date"
                      ],
-        "verified":  {
-                         "status":  "unverified",
-                         "checked_on":  "2026-11-15",
-                         "evidence_url":  "https://la-mariana-sailing.club/"
-                     },
         "price_note":  "Prices not posted.",
         "age_note":  "Age rules not posted",
         "hours_note":  "Hours not confirmed; listings suggest Tue-Sat 11am-8pm. Call 808-848-2800 before going.",
@@ -78305,6 +78796,15 @@
                        ],
         "price_known":  false,
         "adults_only":  true,
+        "verified":  {
+                         "status":  "unverified",
+                         "checked":  "2026-12-05",
+                         "checked_on":  "2026-12-05",
+                         "evidence_url":  "",
+                         "sources":  [
+
+                                     ]
+                     },
         "sid":  536,
         "photos":  [
 
@@ -78500,14 +79000,6 @@
                          "friends",
                          "family"
                      ],
-        "verified":  {
-                         "status":  "unverified",
-                         "checked_on":  "2026-11-15",
-                         "evidence_url":  "https://dolphinquest.com/oahu-hawaii/"
-                     },
-        "age_note":  "Age rules not posted",
-        "price_note":  "Programs run from $195 to $1,800 depending on the experience.",
-        "hours_note":  "Open 8:30am-5pm daily; programs run at booked times only.",
         "description":  "Licensed dolphin encounter programs in a lagoon at The Kahala resort, east of Waikiki, booked as timed programs in advance. The longest experiences run about four hours.",
         "highlights":  [
                            "Programs from $195 to $1,800",
@@ -78522,6 +79014,24 @@
                           "kids",
                           "teens"
                       ],
+        "date_hours":  {
+                           "2026-12-24":  "unknown",
+                           "2026-12-25":  "unknown",
+                           "2026-12-31":  "unknown",
+                           "2027-01-01":  "unknown"
+                       },
+        "hours_note":  "Open 8:30am-5pm daily; programs run at booked times only. Holiday hours not posted.",
+        "price_note":  "Programs from $195 (Mini Dolphin Moments) up to $1,800 and more (Family Swim), depending on the experience.",
+        "age_note":  "Ages depend on the program (for example, the kids\u0027 program is for ages 5-9; Trainer for a Day is 10 and up).",
+        "verified":  {
+                         "status":  "verified",
+                         "checked":  "2026-12-05",
+                         "checked_on":  "2026-12-05",
+                         "evidence_url":  "https://dolphinquest.com/oahu-hawaii/",
+                         "sources":  [
+                                         "https://dolphinquest.com/oahu-hawaii/"
+                                     ]
+                     },
         "sid":  538,
         "photos":  [
                        {
@@ -78591,10 +79101,6 @@
                   },
         "hours_note":  "Last self-guided entry 30 minutes before closing. Closed Sun-Tue and major holidays (dates not listed).",
         "last_entry_before_close_min":  30,
-        "closed_dates":  [
-                             "2026-11-26",
-                             "2026-12-25"
-                         ],
         "booking":  "walk-in",
         "age_note":  "All ages",
         "phone":  "808-595-3167",
@@ -78607,11 +79113,6 @@
                          "friends",
                          "family"
                      ],
-        "verified":  {
-                         "status":  "unverified",
-                         "checked_on":  "2026-11-15",
-                         "evidence_url":  "https://daughtersofhawaii.org/queen-emma-summer-palace/"
-                     },
         "price_known":  true,
         "price_from_usd":  16,
         "price_unit":  "per adult",
@@ -78619,6 +79120,24 @@
                           "kids",
                           "teens"
                       ],
+        "closed_dates":  [
+                             "2026-11-26",
+                             "2026-12-25",
+                             "2027-01-01"
+                         ],
+        "date_hours":  {
+                           "2026-12-24":  "unknown",
+                           "2026-12-31":  "unknown"
+                       },
+        "verified":  {
+                         "status":  "verified",
+                         "checked":  "2026-12-05",
+                         "checked_on":  "2026-12-05",
+                         "evidence_url":  "https://daughtersofhawaii.org/queen-emma-summer-palace/",
+                         "sources":  [
+                                         "https://daughtersofhawaii.org/queen-emma-summer-palace/"
+                                     ]
+                     },
         "sid":  539,
         "photos":  [
                        {
@@ -79289,22 +79808,18 @@
                      "aiea"
                  ],
         "hook":  "Local-favorite bowling alley known for its comfort food",
-        "address":  "99-115 Aiea Heights Drive, Aiea, HI",
         "neighborhood":  "Aiea",
         "lat":  21.3790651,
         "lng":  -157.9295847,
         "indoor_outdoor":  "indoor",
         "price_level":  "$",
-        "price_from":  null,
         "duration_minutes":  90,
         "min_minutes":  60,
-        "hours":  null,
         "closed_dates":  [
 
                          ],
         "booking":  "recommended",
         "age_note":  "All ages",
-        "phone":  null,
         "website":  "https://www.aieabowl.com/",
         "source_urls":  [
                             "https://www.aieabowl.com/",
@@ -79314,13 +79829,6 @@
                          "friends",
                          "family"
                      ],
-        "verified":  {
-                         "status":  "unverified",
-                         "checked_on":  "2026-11-15",
-                         "evidence_url":  "https://www.aieabowl.com/"
-                     },
-        "price_note":  "Prices not posted online.",
-        "hours_note":  "Hours not posted online; check before going. The parking lot has been unavailable during construction.",
         "description":  "A bowling alley in Aiea that pairs lanes with award-winning local comfort food under one roof. You can reserve a lane online. Parking has been unavailable during construction, so check before going.",
         "highlights":  [
                            "Bowling plus local comfort food",
@@ -79328,11 +79836,78 @@
                            "Parking lot closed for construction: check before going",
                            "Hours and prices not posted online"
                        ],
-        "price_known":  false,
         "kid_bands":  [
                           "kids",
                           "teens"
                       ],
+        "address":  "99-115 Aiea Heights Drive, Aiea, HI 96701",
+        "phone":  "(808) 488-6854",
+        "hours":  {
+                      "sun":  [
+                                  [
+                                      "10:00",
+                                      "24:00"
+                                  ]
+                              ],
+                      "mon":  [
+                                  [
+                                      "10:00",
+                                      "24:00"
+                                  ]
+                              ],
+                      "tue":  [
+                                  [
+                                      "10:00",
+                                      "24:00"
+                                  ]
+                              ],
+                      "wed":  [
+                                  [
+                                      "10:00",
+                                      "24:00"
+                                  ]
+                              ],
+                      "thu":  [
+                                  [
+                                      "10:00",
+                                      "24:00"
+                                  ]
+                              ],
+                      "fri":  [
+                                  [
+                                      "10:00",
+                                      "02:00"
+                                  ]
+                              ],
+                      "sat":  [
+                                  [
+                                      "10:00",
+                                      "02:00"
+                                  ]
+                              ]
+                  },
+        "date_hours":  {
+                           "2026-12-24":  "unknown",
+                           "2026-12-25":  "unknown",
+                           "2026-12-31":  "unknown",
+                           "2027-01-01":  "unknown"
+                       },
+        "hours_note":  "Half-price bowling on Tuesdays. Holiday hours not posted; call first.",
+        "price_note":  "Lanes $35-$60 per hour per lane depending on day and time ($45 after 10 pm on cosmic nights); half off Tuesdays; shoe rental $6.",
+        "price_from":  35,
+        "price_from_usd":  35,
+        "price_known":  true,
+        "verified":  {
+                         "status":  "verified",
+                         "checked":  "2026-12-05",
+                         "checked_on":  "2026-12-05",
+                         "evidence_url":  "https://www.aieabowl.com/contact",
+                         "sources":  [
+                                         "https://www.aieabowl.com/contact",
+                                         "https://www.aieabowl.com/bowling",
+                                         "https://www.aieabowl.com/"
+                                     ]
+                     },
         "sid":  546,
         "photos":  [
                        {
@@ -79456,11 +80031,6 @@
                          "friends",
                          "family"
                      ],
-        "verified":  {
-                         "status":  "unverified",
-                         "checked_on":  "2026-11-15",
-                         "evidence_url":  "https://en.wikipedia.org/wiki/Nuuanu_Pali"
-                     },
         "hours_note":  "Hours not confirmed; check the state parks page before going.",
         "price_note":  "A visitor parking fee may apply; amount not confirmed.",
         "price_known":  false,
@@ -79468,6 +80038,15 @@
                           "kids",
                           "teens"
                       ],
+        "verified":  {
+                         "status":  "unverified",
+                         "checked":  "2026-12-05",
+                         "checked_on":  "2026-12-05",
+                         "evidence_url":  "",
+                         "sources":  [
+
+                                     ]
+                     },
         "sid":  548,
         "photos":  [
                        {
@@ -79529,11 +80108,6 @@
                          "friends",
                          "family"
                      ],
-        "verified":  {
-                         "status":  "unverified",
-                         "checked_on":  "2026-11-15",
-                         "evidence_url":  "https://en.wikipedia.org/wiki/Halona_Blowhole"
-                     },
         "hours_note":  "Roadside lookout; no posted hours.",
         "price_note":  "Roadside lookout; no fee listed.",
         "price_known":  true,
@@ -79543,6 +80117,15 @@
                           "kids",
                           "teens"
                       ],
+        "verified":  {
+                         "status":  "unverified",
+                         "checked":  "2026-12-05",
+                         "checked_on":  "2026-12-05",
+                         "evidence_url":  "",
+                         "sources":  [
+
+                                     ]
+                     },
         "sid":  549,
         "photos":  [
                        {
@@ -79605,11 +80188,6 @@
                          "friends",
                          "family"
                      ],
-        "verified":  {
-                         "status":  "unverified",
-                         "checked_on":  "2026-11-15",
-                         "evidence_url":  "https://en.wikipedia.org/wiki/Kualoa_Regional_Park"
-                     },
         "hours_note":  "Hours reported as daily 7am-8pm, all year; not confirmed.",
         "price_known":  true,
         "price_from_usd":  0,
@@ -79618,6 +80196,15 @@
                           "kids",
                           "teens"
                       ],
+        "verified":  {
+                         "status":  "unverified",
+                         "checked":  "2026-12-05",
+                         "checked_on":  "2026-12-05",
+                         "evidence_url":  "",
+                         "sources":  [
+
+                                     ]
+                     },
         "sid":  550,
         "photos":  [
                        {
@@ -79675,15 +80262,19 @@
                          "date",
                          "friends"
                      ],
-        "verified":  {
-                         "status":  "unverified",
-                         "checked_on":  "2026-11-15",
-                         "evidence_url":  "https://en.wikipedia.org/wiki/Liliuokalani_Botanical_Garden"
-                     },
         "hours_note":  "Hours reported as 7am-5pm, closed Dec 25 and Jan 1; not confirmed.",
         "price_known":  true,
         "price_from_usd":  0,
         "free":  true,
+        "verified":  {
+                         "status":  "unverified",
+                         "checked":  "2026-12-05",
+                         "checked_on":  "2026-12-05",
+                         "evidence_url":  "",
+                         "sources":  [
+
+                                     ]
+                     },
         "sid":  551,
         "photos":  [
                        {
@@ -79765,7 +80356,6 @@
                                   ]
                               ]
                   },
-        "hours_note":  "",
         "show_days":  null,
         "trip_dates_running":  [
                                    "2026-12-11",
@@ -79786,11 +80376,6 @@
         "source_urls":  [
                             "https://www.matsumotoshaveice.com/"
                         ],
-        "verified":  {
-                         "status":  "unverified",
-                         "checked_on":  "2026-11-14",
-                         "evidence_url":  "https://www.matsumotoshaveice.com/"
-                     },
         "hook":  "The North Shore\u0027s famous shave ice since 1951",
         "description":  "A Hale\u0027iwa shave ice shop serving the North Shore since 1951, a classic sweet stop on a North Shore day trip.",
         "good_for":  [
@@ -79820,6 +80405,20 @@
                        "note":  ""
                    },
         "price_known":  false,
+        "date_hours":  {
+                           "2026-12-24":  "unknown",
+                           "2026-12-31":  "unknown"
+                       },
+        "hours_note":  "Closed Thanksgiving, Christmas and New Year\u0027s Day.",
+        "verified":  {
+                         "status":  "verified",
+                         "checked":  "2026-12-05",
+                         "checked_on":  "2026-12-05",
+                         "evidence_url":  "https://matsumotoshaveice.com/",
+                         "sources":  [
+                                         "https://matsumotoshaveice.com/"
+                                     ]
+                     },
         "sid":  552,
         "photos":  [
                        {
@@ -79901,7 +80500,6 @@
                                   ]
                               ]
                   },
-        "hours_note":  "",
         "show_days":  null,
         "trip_dates_running":  [
                                    "2026-12-11",
@@ -79921,11 +80519,6 @@
                             "https://www.leonardshawaii.com/",
                             "https://www.leonardshawaii.com/about/"
                         ],
-        "verified":  {
-                         "status":  "unverified",
-                         "checked_on":  "2026-11-14",
-                         "evidence_url":  "https://www.leonardshawaii.com/"
-                     },
         "hook":  "Malasadas at the bakery that started it in 1952",
         "description":  "The Kapahulu bakery, opened in 1952 by a Portuguese-Hawaiian family, that turned the Shrove Tuesday malasada into a Hawaii favorite.",
         "good_for":  [
@@ -79955,6 +80548,23 @@
                        "note":  ""
                    },
         "price_known":  false,
+        "date_hours":  {
+                           "2026-12-24":  "unknown",
+                           "2026-12-25":  "unknown",
+                           "2026-12-31":  "unknown",
+                           "2027-01-01":  "unknown"
+                       },
+        "hours_note":  "Holiday hours not posted; call first.",
+        "verified":  {
+                         "status":  "verified",
+                         "checked":  "2026-12-05",
+                         "checked_on":  "2026-12-05",
+                         "evidence_url":  "https://leonardshawaii.com/locations/",
+                         "sources":  [
+                                         "https://leonardshawaii.com/locations/",
+                                         "https://leonardshawaii.com/home/"
+                                     ]
+                     },
         "sid":  553,
         "photos":  [
                        {
