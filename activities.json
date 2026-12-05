@@ -86710,11 +86710,6 @@
                          "date",
                          "friends"
                      ],
-        "verified":  {
-                         "status":  "verified",
-                         "checked_on":  "2026-11-22",
-                         "evidence_url":  "https://www.peppermilllasvegas.com/"
-                     },
         "hook":  "Neon retro lounge with a fire pit set in water",
         "tags":  [
                      "date",
@@ -86746,6 +86741,11 @@
                           "kind":  "only",
                           "reason":  "Vintage Strip lounge with a fire pit set in water"
                       },
+        "verified":  {
+                         "status":  "verified",
+                         "checked_on":  "2026-12-05",
+                         "evidence_url":  "https://www.peppermilllasvegas.com/"
+                     },
         "sid":  615,
         "photos":  [
                        {
@@ -87108,11 +87108,6 @@
                          "date",
                          "friends"
                      ],
-        "verified":  {
-                         "status":  "verified",
-                         "checked_on":  "2026-11-22",
-                         "evidence_url":  "https://www.vicslasvegas.com/location/vics/"
-                     },
         "date_hours":  {
                            "2026-11-26":  [
                                               [
@@ -87149,6 +87144,11 @@
         "booking":  "recommended",
         "price_known":  false,
         "area_display":  "Downtown",
+        "verified":  {
+                         "status":  "verified",
+                         "checked_on":  "2026-12-05",
+                         "evidence_url":  "https://www.vicslasvegas.com/location/vics/"
+                     },
         "sid":  618,
         "photos":  [
                        {
@@ -89302,11 +89302,6 @@
                          "friends",
                          "groups"
                      ],
-        "verified":  {
-                         "status":  "verified",
-                         "checked_on":  "2026-11-22",
-                         "evidence_url":  "https://www.area15.com/visit-us"
-                     },
         "weather":  {
                         "wind_sensitive":  false,
                         "snow_friendly":  true,
@@ -89329,6 +89324,11 @@
                           "kind":  "only",
                           "reason":  "Las Vegas\u0027s warehouse of immersive art and attractions"
                       },
+        "verified":  {
+                         "status":  "verified",
+                         "checked_on":  "2026-12-05",
+                         "evidence_url":  "https://www.area15.com/visit-us"
+                     },
         "sid":  635,
         "photos":  [
                        {
@@ -90013,16 +90013,6 @@
         "kind":  "place",
         "category":  "unique-niche",
         "genre":  "shows-nights",
-        "tags":  [
-                     "friends",
-                     "date",
-                     "free",
-                     "outdoor",
-                     "fire",
-                     "night",
-                     "downtown",
-                     "live-music"
-                 ],
         "hook":  "A 40-foot fire-breathing mantis and free live music",
         "description":  "An open-air spot built from shipping containers, with small shops, bars and a stage for free concerts and movies. Out front, a 40-foot mantis shoots flames six stories high after dark.",
         "highlights":  [
@@ -90085,7 +90075,6 @@
                                   ]
                               ]
                   },
-        "hours_note":  "The mantis show runs Wed-Sun evenings; the start moves between sunset and 7:30 pm. Shops close earlier (8 pm, 9 pm Fri-Sat). Bars keep their own hours.",
         "closed_dates":  [
                              "2026-11-26",
                              "2026-12-25"
@@ -90105,11 +90094,6 @@
                          "date",
                          "family"
                      ],
-        "verified":  {
-                         "status":  "verified",
-                         "checked_on":  "2026-11-22",
-                         "evidence_url":  "https://downtowncontainerpark.com/visit-us"
-                     },
         "weather":  {
                         "wind_sensitive":  true,
                         "snow_friendly":  false,
@@ -90126,6 +90110,23 @@
                           "kind":  "only",
                           "reason":  "The fire-breathing Mantis sculpture outside Container Park"
                       },
+        "tags":  [
+                     "friends",
+                     "date",
+                     "free",
+                     "outdoor",
+                     "fire",
+                     "night",
+                     "downtown",
+                     "live-music",
+                     "night-ok"
+                 ],
+        "hours_note":  "The Mantis fire show runs from sunset to 10 pm Wednesday, Thursday and Sunday, and from sunset to 1 am Friday and Saturday. Shops close earlier (8 pm, 9 pm Fri-Sat). Bars keep their own hours.",
+        "verified":  {
+                         "status":  "verified",
+                         "checked_on":  "2026-12-05",
+                         "evidence_url":  "https://downtowncontainerpark.com/"
+                     },
         "sid":  644,
         "photos":  [
                        {
@@ -95543,81 +95544,6 @@
                    ]
     },
     {
-        "id":  "vegas-ov-burlesque-hall-of-fame",
-        "city":  "vegas",
-        "name":  "Burlesque Hall of Fame museum",
-        "kind":  "place",
-        "category":  "art-museum",
-        "genre":  "look-learn",
-        "tags":  [
-                     "date",
-                     "friends",
-                     "arts-district",
-                     "history",
-                     "odd"
-                 ],
-        "neighborhood":  "Arts District",
-        "indoor_outdoor":  "indoor",
-        "price_level":  null,
-        "price_from":  null,
-        "price_note":  "Admission price not posted.",
-        "hours":  null,
-        "closed_dates":  [
-
-                         ],
-        "season":  null,
-        "booking":  "walk-in",
-        "booking_url":  "",
-        "phone":  "(888) 661-6465",
-        "website":  "https://burlesquehall.com/",
-        "source_urls":  [
-                            "https://burlesquehall.com/"
-                        ],
-        "good_for":  [
-                         "date",
-                         "friends"
-                     ],
-        "hours_note":  "Hours not posted; call (888) 661-6465 before going.",
-        "description":  "A small museum in the Arts District run by the nonprofit Burlesque Hall of Fame, which preserves the history of burlesque. It holds costumes, photos and memorabilia from legends such as Gypsy Rose Lee, Lili St. Cyr, Tempest Storm, Sally Rand and Jennie Lee, and has a museum store. It pairs well with an evening of Arts District bars and galleries on Main Street.",
-        "hook":  "Feathers, fans and showgirl history in the Arts District",
-        "highlights":  [
-                           "Nonprofit museum of burlesque history",
-                           "Memorabilia of Gypsy Rose Lee, Lili St. Cyr, Tempest Storm",
-                           "Museum store",
-                           "On S Main St in the Arts District"
-                       ],
-        "age_note":  "Age rules not posted",
-        "duration_minutes":  60,
-        "date_hours":  {
-                           "2026-11-26":  "unknown",
-                           "2026-12-24":  "unknown",
-                           "2026-12-25":  "unknown",
-                           "2026-12-31":  "unknown"
-                       },
-        "min_minutes":  45,
-        "address":  "1027 S Main St #110, Las Vegas, NV 89101",
-        "lat":  36.160208292846,
-        "lng":  -115.153151449832,
-        "price_known":  false,
-        "only_here":  {
-                          "kind":  "only",
-                          "reason":  "Museum of burlesque history and costumes"
-                      },
-        "verified":  {
-                         "status":  "unverified",
-                         "checked":  "2026-11-25",
-                         "checked_on":  "2026-11-25",
-                         "evidence_url":  null,
-                         "sources":  [
-
-                                     ]
-                     },
-        "sid":  687,
-        "photos":  [
-
-                   ]
-    },
-    {
         "id":  "vegas-ov-silverton-aquarium",
         "city":  "vegas",
         "name":  "Silverton Aquarium \u0026 Mermaid Swims",
@@ -98367,9 +98293,6 @@
                        "open_to":  "2026-12-24",
                        "note":  "Tree lighting Nov 25; market Thursdays in December; carriage rides Thu-Sat until Christmas."
                    },
-        "date_hours":  {
-                           "2026-12-24":  "unknown"
-                       },
         "booking":  "walk-in",
         "booking_url":  "https://tivolivillagelv.com/events/tivoli-village-horse-drawn-carriage-rides-2026",
         "phone":  null,
@@ -98385,26 +98308,29 @@
                          "family",
                          "friends"
                      ],
-        "verified":  {
-                         "status":  "verified",
-                         "checked_on":  "2026-11-25",
-                         "evidence_url":  "https://tivolivillagelv.com/events/tivoli-village-nutcracker-night-market-4d150e31-b64c-4e0c-adaa-02390f9f9812"
-                     },
         "hook":  "Thursday-night holiday craft market and $20 horse-drawn carriage rides in Summerlin",
         "description":  "Tivoli Village, the European-style outdoor shopping village in Summerlin, runs a small holiday season in its Piazza: a Nutcracker Night Market with local artisans and live entertainment, horse-drawn carriage rides that raise money for Make-A-Wish Nevada, and a tree lighting with the Sugarplum Fairy and Nutcracker. Make an evening of it with dinner at the village restaurants.",
-        "highlights":  [
-                           "Night market Thursdays in December, 4-8 pm",
-                           "Carriage rides Thu-Sat, 4-8 pm, $20 for up to 5",
-                           "Tree lighting Nov 25, 5-8 pm",
-                           "Free entry; ride money goes to Make-A-Wish",
-                           "Outdoor, in The Piazza"
-                       ],
         "age_note":  "All ages",
         "duration_minutes":  90,
         "min_minutes":  45,
         "address":  "Tivoli Village, 440 S Rampart Blvd, Las Vegas, NV 89145",
         "lat":  36.167490161012,
         "lng":  -115.287349531531,
+        "date_hours":  {
+                           "2026-12-24":  "unknown",
+                           "2026-12-31":  "unknown"
+                       },
+        "highlights":  [
+                           "Night market Thursdays in December, 4-8 pm",
+                           "Carriage rides Thu-Sat, 4-8 pm, $20 for up to 5",
+                           "Free entry; ride money goes to Make-A-Wish",
+                           "Outdoor, in The Piazza"
+                       ],
+        "verified":  {
+                         "status":  "verified",
+                         "checked_on":  "2026-12-05",
+                         "evidence_url":  "https://tivolivillagelv.com/events/tivoli-village-nutcracker-night-market-4d150e31-b64c-4e0c-adaa-02390f9f9812/"
+                     },
         "sid":  708,
         "photos":  [
                        {
