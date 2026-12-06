@@ -104628,5 +104628,3060 @@
         "photos":  [
 
                    ]
+    },
+    {
+        "id":  "oahu-osh-imp-sunset-stories-hula",
+        "city":  "oahu",
+        "name":  "O Na Lani Sunset Stories: free torch lighting and hula show (International Market Place)",
+        "kind":  "place",
+        "category":  "show-comedy-music",
+        "genre":  "shows-nights",
+        "tags":  [
+                     "free",
+                     "hula",
+                     "hawaiian-music",
+                     "torch-lighting",
+                     "outdoor",
+                     "evening",
+                     "date",
+                     "friends"
+                 ],
+        "hook":  "Free sunset torch lighting and hula three nights a week",
+        "description":  "A free Hawaiian and Polynesian song-and-dance show that tells the story of the International Market Place site. It starts at sunset with the lighting of the Lamaku Torch Tower out on Kalakaua Avenue, then the dancers and musicians move to the Queen\u0027s Court stage on Level 1 for the main show. An easy, no-ticket stop in the middle of Waikiki before or after dinner.",
+        "highlights":  [
+                           "Mondays, Wednesdays and Fridays at 6 pm",
+                           "Free, no ticket needed",
+                           "Starts with the torch lighting on Kalakaua Ave",
+                           "Main show on the Level 1 Queen\u0027s Court stage"
+                       ],
+        "address":  "International Market Place, 2330 Kalakaua Ave, Honolulu, HI 96815",
+        "neighborhood":  "Waikiki",
+        "lat":  21.277616410679,
+        "lng":  -157.827175572237,
+        "geo_match":  "2330 KALAKAUA AVE, HONOLULU, HI, 96815",
+        "indoor_outdoor":  "outdoor",
+        "price_level":  "free",
+        "price_from":  0,
+        "price_known":  true,
+        "price_from_usd":  0,
+        "price_unit":  "per person",
+        "price_note":  "Free.",
+        "duration_minutes":  null,
+        "min_minutes":  30,
+        "hours":  null,
+        "hours_note":  "Mondays, Wednesdays and Fridays at 6 pm, starting with the torch lighting at sunset. Listed through Dec 31, 2026. Holiday nights (Dec 24, 25, 31) not confirmed; check first.",
+        "date_hours":  {
+                           "2026-12-24":  "unknown",
+                           "2026-12-25":  "unknown",
+                           "2026-12-31":  "unknown"
+                       },
+        "closed_dates":  [
+
+                         ],
+        "booking":  "walk-in",
+        "age_note":  "All ages",
+        "phone":  "(808) 931-6105",
+        "website":  "https://www.simon.com/mall/international-market-place/stores/management-office/stream/free-o-na-lani-sunset-stories-hula-show-6273266",
+        "source_urls":  [
+                            "https://www.simon.com/mall/international-market-place/stores/management-office/stream/free-o-na-lani-sunset-stories-hula-show-6273266"
+                        ],
+        "good_for":  [
+                         "date",
+                         "friends",
+                         "family"
+                     ],
+        "verified":  {
+                         "status":  "unverified",
+                         "checked_on":  "2026-12-05",
+                         "evidence_url":  "https://www.simon.com/mall/international-market-place/stores/management-office/stream/free-o-na-lani-sunset-stories-hula-show-6273266"
+                     },
+        "weather":  {
+                        "wind_sensitive":  false,
+                        "snow_friendly":  false,
+                        "rain_ok":  false
+                    },
+        "evidence":  [
+                         {
+                             "field":  "hours",
+                             "quote":  "Every Monday, Wednesday and Friday at 6PM",
+                             "url":  "https://www.simon.com/mall/international-market-place/stores/management-office/stream/free-o-na-lani-sunset-stories-hula-show-6273266",
+                             "saved_file":  "data\\raw\\pages\\OSH1\\imp-sunset-stories.html"
+                         },
+                         {
+                             "field":  "price",
+                             "quote":  "The entertainment is free to the public",
+                             "url":  "https://www.simon.com/mall/international-market-place/stores/management-office/stream/free-o-na-lani-sunset-stories-hula-show-6273266",
+                             "saved_file":  "data\\raw\\pages\\OSH1\\imp-sunset-stories.html"
+                         },
+                         {
+                             "field":  "dates",
+                             "quote":  "Jan 22, 2026 - Dec 31, 2026",
+                             "url":  "https://www.simon.com/mall/international-market-place/stores/management-office/stream/free-o-na-lani-sunset-stories-hula-show-6273266",
+                             "saved_file":  "data\\raw\\pages\\OSH1\\imp-sunset-stories.html"
+                         },
+                         {
+                             "field":  "address",
+                             "quote":  "2330 KALAKAUA AVENUE",
+                             "url":  "https://www.simon.com/mall/international-market-place/stores/management-office/stream/free-o-na-lani-sunset-stories-hula-show-6273266",
+                             "saved_file":  "data\\raw\\pages\\OSH1\\imp-sunset-stories.html"
+                         }
+                     ],
+        "sid":  763,
+        "photos":  [
+                       {
+                           "file":  "photos/oahu-osh-imp-sunset-stories-hula-1.jpg",
+                           "credit":  "International Market Place (Simon)",
+                           "page_url":  "https://www.simon.com/mall/international-market-place/stores/management-office/stream/free-o-na-lani-sunset-stories-hula-show-6273266"
+                       }
+                   ]
+    },
+    {
+        "id":  "oahu-osh-royal-grove-sunset-music-hula",
+        "city":  "oahu",
+        "name":  "Free sunset music and hula at the Royal Grove (Royal Hawaiian Center)",
+        "kind":  "place",
+        "category":  "show-comedy-music",
+        "genre":  "shows-nights",
+        "tags":  [
+                     "free",
+                     "hula",
+                     "hawaiian-music",
+                     "steel-guitar",
+                     "outdoor",
+                     "evening",
+                     "date"
+                 ],
+        "hook":  "Free hour of Hawaiian music or hula most evenings",
+        "description":  "The Royal Grove is the open-air garden in the middle of Royal Hawaiian Center, and most evenings it hosts a free one-hour set of live Hawaiian entertainment. Each night has its own act: the Kawika Trask Trio on Tuesdays, the Pu\u0027uhonua Trio on Wednesdays, Hawaiian steel guitar on Fridays and a hula kahiko (ancient-style hula) performance on Saturdays. Grab a seat under the palms on your way to dinner on Kalakaua.",
+        "highlights":  [
+                           "Tue, Wed, Fri, Sat 5:30-6:30 pm",
+                           "Free, outdoors in the Royal Grove",
+                           "Saturday is hula kahiko (ancient-style hula)",
+                           "Friday is Hawaiian steel guitar"
+                       ],
+        "address":  "Royal Hawaiian Center, 2201 Kalakaua Ave, Honolulu, HI 96815",
+        "neighborhood":  "Waikiki",
+        "lat":  21.27998903583,
+        "lng":  -157.829790507517,
+        "geo_match":  "2201 KALAKAUA AVE, HONOLULU, HI, 96815",
+        "indoor_outdoor":  "outdoor",
+        "price_level":  "free",
+        "price_from":  0,
+        "price_known":  true,
+        "price_from_usd":  0,
+        "price_unit":  "per person",
+        "price_note":  "Free.",
+        "duration_minutes":  60,
+        "min_minutes":  20,
+        "hours":  {
+                      "mon":  [
+
+                              ],
+                      "tue":  [
+                                  [
+                                      "17:30",
+                                      "18:30"
+                                  ]
+                              ],
+                      "wed":  [
+                                  [
+                                      "17:30",
+                                      "18:30"
+                                  ]
+                              ],
+                      "thu":  [
+
+                              ],
+                      "fri":  [
+                                  [
+                                      "17:30",
+                                      "18:30"
+                                  ]
+                              ],
+                      "sat":  [
+                                  [
+                                      "17:30",
+                                      "18:30"
+                                  ]
+                              ],
+                      "sun":  [
+
+                              ]
+                  },
+        "hours_note":  "5:30-6:30 pm: Tuesday Kawika Trask Trio, Wednesday Pu\u0027uhonua Trio, Friday steel guitar, Saturday hula kahiko. Thursday sets are not listed for December. Series listed through late December; Jan 1 not posted, check first.",
+        "date_hours":  {
+                           "2027-01-01":  "unknown"
+                       },
+        "closed_dates":  [
+
+                         ],
+        "booking":  "walk-in",
+        "age_note":  "All ages",
+        "phone":  "808-922-2299",
+        "website":  "https://www.royalhawaiiancenter.com/events",
+        "source_urls":  [
+                            "https://www.royalhawaiiancenter.com/events"
+                        ],
+        "good_for":  [
+                         "date",
+                         "friends",
+                         "family"
+                     ],
+        "verified":  {
+                         "status":  "unverified",
+                         "checked_on":  "2026-12-05",
+                         "evidence_url":  "https://www.royalhawaiiancenter.com/events"
+                     },
+        "weather":  {
+                        "wind_sensitive":  false,
+                        "snow_friendly":  false,
+                        "rain_ok":  false
+                    },
+        "evidence":  [
+                         {
+                             "field":  "hours",
+                             "quote":  "TUESDAYS | 5:30 PM - 6:30 PM @ THE ROYAL GROVE",
+                             "url":  "https://www.royalhawaiiancenter.com/events",
+                             "saved_file":  "data\\raw\\pages\\OSH1\\rhc-events.html"
+                         },
+                         {
+                             "field":  "dates",
+                             "quote":  "SATURDAYS | 5:30 PM - 6:30 PM @ THE ROYAL GROVE",
+                             "url":  "https://www.royalhawaiiancenter.com/events",
+                             "saved_file":  "data\\raw\\pages\\OSH1\\rhc-events.html"
+                         },
+                         {
+                             "field":  "price",
+                             "quote":  "Enjoy free live entertainment at The Royal Grove",
+                             "url":  "https://www.royalhawaiiancenter.com/events",
+                             "saved_file":  "data\\raw\\pages\\OSH1\\rhc-events.html"
+                         },
+                         {
+                             "field":  "address",
+                             "quote":  "2201 KALAKAUA AVE",
+                             "url":  "https://www.royalhawaiiancenter.com/events",
+                             "saved_file":  "data\\raw\\pages\\OSH1\\rhc-events.html"
+                         }
+                     ],
+        "sid":  764,
+        "photos":  [
+                       {
+                           "file":  "photos/oahu-osh-royal-grove-sunset-music-hula-1.jpg",
+                           "credit":  "Royal Hawaiian Center",
+                           "page_url":  "https://www.royalhawaiiancenter.com/events"
+                       }
+                   ]
+    },
+    {
+        "id":  "oahu-osh-ala-moana-centerstage-hula",
+        "city":  "oahu",
+        "name":  "Free daily hula show at Ala Moana Center (Centerstage)",
+        "kind":  "place",
+        "category":  "show-comedy-music",
+        "genre":  "shows-nights",
+        "tags":  [
+                     "free",
+                     "hula",
+                     "hawaiian-music",
+                     "afternoon",
+                     "shopping-break"
+                 ],
+        "hook":  "Free 20-minute hula show every afternoon at 3",
+        "description":  "A short, free hula show on the Centerstage of Ala Moana Center, Hawaii\u0027s biggest open-air mall. Each 20-minute performance mixes kahiko (traditional) and \u0027auana (modern) hula, with songs and dances honoring sacred places, chiefs and gods of the islands. Monday to Saturday it is the adult troupe; Sundays feature a keiki (children\u0027s) hula show. Good to pair with a shopping or lunch stop, a short bus ride from Waikiki.",
+        "highlights":  [
+                           "Daily at 3 pm, about 20 minutes",
+                           "Free, on Centerstage",
+                           "Both kahiko and \u0027auana hula",
+                           "Sundays are the keiki (children\u0027s) show"
+                       ],
+        "address":  "Ala Moana Center, 1450 Ala Moana Blvd, Honolulu, HI 96814",
+        "neighborhood":  "Ala Moana",
+        "lat":  21.289750960843,
+        "lng":  -157.843910201152,
+        "geo_match":  "1450 ALA MOANA BLVD, HONOLULU, HI, 96814",
+        "indoor_outdoor":  "outdoor",
+        "price_level":  "free",
+        "price_from":  0,
+        "price_known":  true,
+        "price_from_usd":  0,
+        "price_unit":  "per person",
+        "price_note":  "Free.",
+        "duration_minutes":  20,
+        "min_minutes":  20,
+        "hours":  {
+                      "mon":  [
+                                  [
+                                      "15:00",
+                                      "15:20"
+                                  ]
+                              ],
+                      "tue":  [
+                                  [
+                                      "15:00",
+                                      "15:20"
+                                  ]
+                              ],
+                      "wed":  [
+                                  [
+                                      "15:00",
+                                      "15:20"
+                                  ]
+                              ],
+                      "thu":  [
+                                  [
+                                      "15:00",
+                                      "15:20"
+                                  ]
+                              ],
+                      "fri":  [
+                                  [
+                                      "15:00",
+                                      "15:20"
+                                  ]
+                              ],
+                      "sat":  [
+                                  [
+                                      "15:00",
+                                      "15:20"
+                                  ]
+                              ],
+                      "sun":  [
+                                  [
+                                      "15:00",
+                                      "15:20"
+                                  ]
+                              ]
+                  },
+        "hours_note":  "Daily at 3 pm (20 minutes). Sundays are the keiki hula show. Schedule can change for weather or mall events. Holiday days (Dec 24, 25, 31, Jan 1) not posted; check first.",
+        "date_hours":  {
+                           "2026-12-24":  "unknown",
+                           "2026-12-25":  "unknown",
+                           "2026-12-31":  "unknown",
+                           "2027-01-01":  "unknown"
+                       },
+        "closed_dates":  [
+
+                         ],
+        "booking":  "walk-in",
+        "age_note":  "All ages",
+        "phone":  "(808) 955-9517",
+        "website":  "https://www.alamoanacenter.com/en/events/46997/",
+        "source_urls":  [
+                            "https://www.alamoanacenter.com/en/events/46997/"
+                        ],
+        "good_for":  [
+                         "friends",
+                         "family"
+                     ],
+        "verified":  {
+                         "status":  "unverified",
+                         "checked_on":  "2026-12-05",
+                         "evidence_url":  "https://www.alamoanacenter.com/en/events/46997/"
+                     },
+        "weather":  {
+                        "wind_sensitive":  false,
+                        "snow_friendly":  false,
+                        "rain_ok":  false
+                    },
+        "evidence":  [
+                         {
+                             "field":  "hours",
+                             "quote":  "at 3 p.m. daily on Centerstage",
+                             "url":  "https://www.alamoanacenter.com/en/events/46997/",
+                             "saved_file":  "data\\raw\\pages\\OSH1\\alamoana-hula.html"
+                         },
+                         {
+                             "field":  "price",
+                             "quote":  "free 20-minute performance",
+                             "url":  "https://www.alamoanacenter.com/en/events/46997/",
+                             "saved_file":  "data\\raw\\pages\\OSH1\\alamoana-hula.html"
+                         },
+                         {
+                             "field":  "address",
+                             "quote":  "1450 Ala Moana Boulevard, Honolulu, HI 96814",
+                             "url":  "https://www.alamoanacenter.com/en/events/46997/",
+                             "saved_file":  "data\\raw\\pages\\OSH1\\alamoana-hula.html"
+                         }
+                     ],
+        "sid":  765,
+        "photos":  [
+
+                   ]
+    },
+    {
+        "id":  "oahu-osh-magical-mystery-show",
+        "city":  "oahu",
+        "name":  "The Magical Mystery Show (Hilton Waikiki Beach)",
+        "kind":  "place",
+        "category":  "show-comedy-music",
+        "genre":  "shows-nights",
+        "tags":  [
+                     "magic",
+                     "comedy",
+                     "indoor",
+                     "evening",
+                     "date",
+                     "friends",
+                     "rain-ok"
+                 ],
+        "hook":  "Close-up magic and comedy in a tiny Waikiki theater",
+        "description":  "An intimate magic-and-comedy show in a small Victorian-parlor-style theater inside the Hilton Waikiki Beach, where you sit only a few feet from the performers. The lineup rotates nightly; Shoot Ogawa, a former Magic Castle Close-Up Magician of the Year, headlines most nights, with guest magicians from shows like Penn \u0026 Teller: Fool Us. Shows run about 90-100 minutes with no intermission and end with a meet-and-greet and photos. A complimentary Mai Tai and free valet parking are included, and VIP tickets put you in the front row.",
+        "highlights":  [
+                           "Two shows nightly, 5 pm and 7:30 pm",
+                           "About 90-100 minutes, no intermission",
+                           "From $59; VIP front row from $129",
+                           "Complimentary Mai Tai and free valet parking",
+                           "All ages"
+                       ],
+        "address":  "Hilton Waikiki Beach, 2500 Kuhio Ave, Honolulu, HI 96815",
+        "neighborhood":  "Waikiki",
+        "lat":  21.275483643203,
+        "lng":  -157.822342068036,
+        "geo_match":  "2500 KUHIO AVE, HONOLULU, HI, 96815",
+        "indoor_outdoor":  "indoor",
+        "price_level":  "$$",
+        "price_from":  59,
+        "price_known":  true,
+        "price_from_usd":  59,
+        "price_unit":  "per person",
+        "price_note":  "General admission from $59 per person; VIP Experience (front row, Mai Tai) from $129 per person.",
+        "duration_minutes":  95,
+        "min_minutes":  90,
+        "hours":  {
+                      "mon":  [
+                                  [
+                                      "13:00",
+                                      "22:00"
+                                  ]
+                              ],
+                      "tue":  [
+                                  [
+                                      "13:00",
+                                      "22:00"
+                                  ]
+                              ],
+                      "wed":  [
+                                  [
+                                      "13:00",
+                                      "22:00"
+                                  ]
+                              ],
+                      "thu":  [
+                                  [
+                                      "13:00",
+                                      "22:00"
+                                  ]
+                              ],
+                      "fri":  [
+                                  [
+                                      "13:00",
+                                      "22:00"
+                                  ]
+                              ],
+                      "sat":  [
+                                  [
+                                      "13:00",
+                                      "22:00"
+                                  ]
+                              ],
+                      "sun":  [
+                                  [
+                                      "13:00",
+                                      "22:00"
+                                  ]
+                              ]
+                  },
+        "hours_note":  "Hours shown are the venue\u0027s posted hours (1-10 pm). Shows at 5 pm and 7:30 pm nightly. Holiday shows (Dec 24, 25, 31, Jan 1) not posted; check first.",
+        "date_hours":  {
+                           "2026-12-24":  "unknown",
+                           "2026-12-25":  "unknown",
+                           "2026-12-31":  "unknown",
+                           "2027-01-01":  "unknown"
+                       },
+        "closed_dates":  [
+
+                         ],
+        "booking":  "required",
+        "age_note":  "All ages",
+        "phone":  "+1 (310) 408-9926",
+        "website":  "https://hotel-magic.com/",
+        "source_urls":  [
+                            "https://hotel-magic.com/",
+                            "https://hotel-magic.com/hours-locations/"
+                        ],
+        "good_for":  [
+                         "date",
+                         "friends",
+                         "family"
+                     ],
+        "verified":  {
+                         "status":  "unverified",
+                         "checked_on":  "2026-12-05",
+                         "evidence_url":  "https://hotel-magic.com/"
+                     },
+        "weather":  {
+                        "wind_sensitive":  false,
+                        "snow_friendly":  false,
+                        "rain_ok":  true
+                    },
+        "evidence":  [
+                         {
+                             "field":  "hours",
+                             "quote":  "for the 5 PM or 7:30 PM Show",
+                             "url":  "https://hotel-magic.com/",
+                             "saved_file":  "data\\raw\\pages\\OSH1\\magic-home.html"
+                         },
+                         {
+                             "field":  "price",
+                             "quote":  "FROM $59 90 minutes ALL AGES",
+                             "url":  "https://hotel-magic.com/",
+                             "saved_file":  "data\\raw\\pages\\OSH1\\magic-home.html"
+                         },
+                         {
+                             "field":  "age",
+                             "quote":  "For All Ages Perfect for couples, families, and groups",
+                             "url":  "https://hotel-magic.com/",
+                             "saved_file":  "data\\raw\\pages\\OSH1\\magic-home.html"
+                         },
+                         {
+                             "field":  "address",
+                             "quote":  "Ave., Honolulu, HI 96815",
+                             "url":  "https://hotel-magic.com/hours-locations/",
+                             "saved_file":  "data\\raw\\pages\\OSH1\\magic-hours.html"
+                         }
+                     ],
+        "sid":  766,
+        "photos":  [
+
+                   ]
+    },
+    {
+        "id":  "oahu-osh-shoot-ogawa-after-dark",
+        "city":  "oahu",
+        "name":  "After Dark with Shoot Ogawa: adults-only close-up magic (Hilton Waikiki Beach)",
+        "kind":  "place",
+        "category":  "show-comedy-music",
+        "genre":  "shows-nights",
+        "tags":  [
+                     "magic",
+                     "comedy",
+                     "21-plus",
+                     "late-night",
+                     "indoor",
+                     "date",
+                     "rain-ok"
+                 ],
+        "hook":  "Friday late-night magic with fewer than 20 guests",
+        "description":  "A late-night, adults-only sleight-of-hand show by Shoot Ogawa, the headliner of the Magical Mystery Show, held in the same small theater at the Hilton Waikiki Beach. Fewer than 20 guests sit in just two rows, with the front row\u0027s hands literally on the table while the magic happens inches away. It runs two hours, 9:30-11:30 pm, and is only on Fridays, a few nights a month, so book ahead.",
+        "highlights":  [
+                           "Fridays only, 9:30-11:30 pm",
+                           "Fewer than 20 guests, two rows",
+                           "Second row $150, front row $200 per guest",
+                           "Ages 18+"
+                       ],
+        "address":  "Hilton Waikiki Beach, 2500 Kuhio Ave, Honolulu, HI 96815",
+        "neighborhood":  "Waikiki",
+        "lat":  21.275483643203,
+        "lng":  -157.822342068036,
+        "geo_match":  "2500 KUHIO AVE, HONOLULU, HI, 96815",
+        "indoor_outdoor":  "indoor",
+        "price_level":  "$$$",
+        "price_from":  150,
+        "price_known":  true,
+        "price_from_usd":  150,
+        "price_unit":  "per person",
+        "price_note":  "Second row $150 per guest; front row $200 per guest.",
+        "duration_minutes":  120,
+        "min_minutes":  120,
+        "hours":  {
+                      "mon":  [
+
+                              ],
+                      "tue":  [
+
+                              ],
+                      "wed":  [
+
+                              ],
+                      "thu":  [
+
+                              ],
+                      "fri":  [
+                                  [
+                                      "21:30",
+                                      "23:30"
+                                  ]
+                              ],
+                      "sat":  [
+
+                              ],
+                      "sun":  [
+
+                              ]
+                  },
+        "hours_note":  "Fridays 9:30-11:30 pm, only a few Fridays each month; check the booking calendar for Dec 11. Dec 25 not confirmed.",
+        "date_hours":  {
+                           "2026-12-25":  "unknown",
+                           "2027-01-01":  "unknown"
+                       },
+        "closed_dates":  [
+
+                         ],
+        "booking":  "required",
+        "age_note":  "Ages 18+",
+        "phone":  "+1 (310) 408-9926",
+        "website":  "https://hotel-magic.com/oahu-tickets/up-close-magic-show/",
+        "source_urls":  [
+                            "https://hotel-magic.com/oahu-tickets/up-close-magic-show/",
+                            "https://hotel-magic.com/"
+                        ],
+        "good_for":  [
+                         "date",
+                         "friends"
+                     ],
+        "verified":  {
+                         "status":  "unverified",
+                         "checked_on":  "2026-12-05",
+                         "evidence_url":  "https://hotel-magic.com/oahu-tickets/up-close-magic-show/"
+                     },
+        "weather":  {
+                        "wind_sensitive":  false,
+                        "snow_friendly":  false,
+                        "rain_ok":  true
+                    },
+        "evidence":  [
+                         {
+                             "field":  "hours",
+                             "quote":  "Presented only Fridays at 9:30 PM",
+                             "url":  "https://hotel-magic.com/oahu-tickets/up-close-magic-show/",
+                             "saved_file":  "data\\raw\\pages\\OSH1\\magic-afterdark.html"
+                         },
+                         {
+                             "field":  "price",
+                             "quote":  "Second Row: $150 per guest",
+                             "url":  "https://hotel-magic.com/oahu-tickets/up-close-magic-show/",
+                             "saved_file":  "data\\raw\\pages\\OSH1\\magic-afterdark.html"
+                         },
+                         {
+                             "field":  "age",
+                             "quote":  "Ages 18+ Limited to 20 Guests",
+                             "url":  "https://hotel-magic.com/",
+                             "saved_file":  "data\\raw\\pages\\OSH1\\magic-home.html"
+                         },
+                         {
+                             "field":  "address",
+                             "quote":  "Ave., Honolulu, HI 96815",
+                             "url":  "https://hotel-magic.com/hours-locations/",
+                             "saved_file":  "data\\raw\\pages\\OSH1\\magic-hours.html"
+                         }
+                     ],
+        "sid":  767,
+        "photos":  [
+
+                   ]
+    },
+    {
+        "id":  "oahu-osh-dukes-waikiki-live-music",
+        "city":  "oahu",
+        "name":  "Duke\u0027s Waikiki (live Hawaiian music on the beach)",
+        "kind":  "place",
+        "category":  "show-comedy-music",
+        "genre":  "shows-nights",
+        "tags":  [
+                     "live-music",
+                     "hawaiian-music",
+                     "beachfront",
+                     "sunset",
+                     "date",
+                     "friends"
+                 ],
+        "hook":  "Beachfront bar with live music twice a day",
+        "description":  "The classic beachfront restaurant and Barefoot Bar named for surfer Duke Kahanamoku, right on the sand at the Outrigger Waikiki. Live local music plays every day in two sets, a late-afternoon set and a long evening set that runs until midnight, so you can catch sunset with a mai tai and stay for the band. Known for its Hula Pie dessert.",
+        "highlights":  [
+                           "Live music daily 4-6 pm and 7 pm-midnight",
+                           "On the sand at the Outrigger Waikiki Beach Resort",
+                           "Barefoot Bar for drinks and casual food",
+                           "Restaurant open 7 am-midnight"
+                       ],
+        "address":  "Outrigger Waikiki Beach Resort, 2335 Kalakaua Ave, Suite 116, Honolulu, HI 96815",
+        "neighborhood":  "Waikiki",
+        "lat":  21.277592266226,
+        "lng":  -157.827325855805,
+        "geo_match":  "2335 KALAKAUA AVE, HONOLULU, HI, 96815",
+        "indoor_outdoor":  "both",
+        "price_level":  null,
+        "price_from":  null,
+        "price_known":  false,
+        "price_note":  "",
+        "duration_minutes":  90,
+        "min_minutes":  45,
+        "hours":  {
+                      "mon":  [
+                                  [
+                                      "16:00",
+                                      "18:00"
+                                  ],
+                                  [
+                                      "19:00",
+                                      "00:00"
+                                  ]
+                              ],
+                      "tue":  [
+                                  [
+                                      "16:00",
+                                      "18:00"
+                                  ],
+                                  [
+                                      "19:00",
+                                      "00:00"
+                                  ]
+                              ],
+                      "wed":  [
+                                  [
+                                      "16:00",
+                                      "18:00"
+                                  ],
+                                  [
+                                      "19:00",
+                                      "00:00"
+                                  ]
+                              ],
+                      "thu":  [
+                                  [
+                                      "16:00",
+                                      "18:00"
+                                  ],
+                                  [
+                                      "19:00",
+                                      "00:00"
+                                  ]
+                              ],
+                      "fri":  [
+                                  [
+                                      "16:00",
+                                      "18:00"
+                                  ],
+                                  [
+                                      "19:00",
+                                      "00:00"
+                                  ]
+                              ],
+                      "sat":  [
+                                  [
+                                      "16:00",
+                                      "18:00"
+                                  ],
+                                  [
+                                      "19:00",
+                                      "00:00"
+                                  ]
+                              ],
+                      "sun":  [
+                                  [
+                                      "16:00",
+                                      "18:00"
+                                  ],
+                                  [
+                                      "19:00",
+                                      "00:00"
+                                  ]
+                              ]
+                  },
+        "hours_note":  "Hours shown are the live music sets. Restaurant open 7 am-midnight. Holiday hours (Dec 24, 25, 31, Jan 1) not posted; call first.",
+        "date_hours":  {
+                           "2026-12-24":  "unknown",
+                           "2026-12-25":  "unknown",
+                           "2026-12-31":  "unknown",
+                           "2027-01-01":  "unknown"
+                       },
+        "closed_dates":  [
+
+                         ],
+        "booking":  "recommended",
+        "age_note":  "All ages",
+        "phone":  "808-922-2268",
+        "website":  "https://www.dukeswaikiki.com/",
+        "source_urls":  [
+                            "https://www.dukeswaikiki.com/",
+                            "https://www.dukeswaikiki.com/contact/"
+                        ],
+        "good_for":  [
+                         "date",
+                         "friends",
+                         "family"
+                     ],
+        "verified":  {
+                         "status":  "unverified",
+                         "checked_on":  "2026-12-05",
+                         "evidence_url":  "https://www.dukeswaikiki.com/"
+                     },
+        "weather":  {
+                        "wind_sensitive":  false,
+                        "snow_friendly":  false,
+                        "rain_ok":  true
+                    },
+        "evidence":  [
+                         {
+                             "field":  "hours",
+                             "quote":  "Live Music Hours Monday - Sunday: 4:00pm - 6:00pm",
+                             "url":  "https://www.dukeswaikiki.com/",
+                             "saved_file":  "data\\raw\\pages\\OSH1\\dukes-home.html"
+                         },
+                         {
+                             "field":  "address",
+                             "quote":  "2335 Kalakaua Ave, Suite 116",
+                             "url":  "https://www.dukeswaikiki.com/contact/",
+                             "saved_file":  "data\\raw\\pages\\OSH1\\dukes-contact.html"
+                         }
+                     ],
+        "sid":  768,
+        "photos":  [
+
+                   ]
+    },
+    {
+        "id":  "oahu-osh-tikis-grill-live-music",
+        "city":  "oahu",
+        "name":  "Tiki\u0027s Grill \u0026 Bar (nightly live music and Wednesday hula)",
+        "kind":  "place",
+        "category":  "show-comedy-music",
+        "genre":  "shows-nights",
+        "tags":  [
+                     "live-music",
+                     "hawaiian-music",
+                     "hula",
+                     "ocean-view",
+                     "tiki-bar",
+                     "date",
+                     "friends"
+                 ],
+        "hook":  "Three live music sets a day over Kalakaua",
+        "description":  "A second-floor tiki-style restaurant and bar across from Kuhio Beach with ocean views and live local bands every day. The posted December calendar has three sets daily (1-3 pm, 5:30-7:30 pm and 8-10 pm) with a rotating lineup, and Wednesday evenings bring hula with Malu Productions. Happy hour runs 2-5 pm daily.",
+        "highlights":  [
+                           "Live music daily 1-3 pm, 5:30-7:30 pm and 8-10 pm",
+                           "Hula with Malu Productions on Wednesday evenings",
+                           "Happy hour 2-5 pm",
+                           "Open 11 am-midnight every day"
+                       ],
+        "address":  "2570 Kalakaua Ave, Honolulu, HI 96815",
+        "neighborhood":  "Waikiki",
+        "lat":  21.272105740773,
+        "lng":  -157.82296052338,
+        "geo_match":  "2570 KALAKAUA AVE, HONOLULU, HI, 96815",
+        "indoor_outdoor":  "both",
+        "price_level":  null,
+        "price_from":  null,
+        "price_known":  false,
+        "price_note":  "",
+        "duration_minutes":  90,
+        "min_minutes":  45,
+        "hours":  {
+                      "mon":  [
+                                  [
+                                      "13:00",
+                                      "15:00"
+                                  ],
+                                  [
+                                      "17:30",
+                                      "19:30"
+                                  ],
+                                  [
+                                      "20:00",
+                                      "22:00"
+                                  ]
+                              ],
+                      "tue":  [
+                                  [
+                                      "13:00",
+                                      "15:00"
+                                  ],
+                                  [
+                                      "17:30",
+                                      "19:30"
+                                  ],
+                                  [
+                                      "20:00",
+                                      "22:00"
+                                  ]
+                              ],
+                      "wed":  [
+                                  [
+                                      "13:00",
+                                      "15:00"
+                                  ],
+                                  [
+                                      "17:30",
+                                      "19:30"
+                                  ],
+                                  [
+                                      "20:00",
+                                      "22:00"
+                                  ]
+                              ],
+                      "thu":  [
+                                  [
+                                      "13:00",
+                                      "15:00"
+                                  ],
+                                  [
+                                      "17:30",
+                                      "19:30"
+                                  ],
+                                  [
+                                      "20:00",
+                                      "22:00"
+                                  ]
+                              ],
+                      "fri":  [
+                                  [
+                                      "13:00",
+                                      "15:00"
+                                  ],
+                                  [
+                                      "17:30",
+                                      "19:30"
+                                  ],
+                                  [
+                                      "20:00",
+                                      "22:00"
+                                  ]
+                              ],
+                      "sat":  [
+                                  [
+                                      "13:00",
+                                      "15:00"
+                                  ],
+                                  [
+                                      "17:30",
+                                      "19:30"
+                                  ],
+                                  [
+                                      "20:00",
+                                      "22:00"
+                                  ]
+                              ],
+                      "sun":  [
+                                  [
+                                      "13:00",
+                                      "15:00"
+                                  ],
+                                  [
+                                      "17:30",
+                                      "19:30"
+                                  ],
+                                  [
+                                      "20:00",
+                                      "22:00"
+                                  ]
+                              ]
+                  },
+        "hours_note":  "Hours shown are the live music sets on the December calendar. Restaurant open 11 am-midnight. Holiday hours (Dec 24, 25, 31, Jan 1) not posted; call first.",
+        "date_hours":  {
+                           "2026-12-24":  "unknown",
+                           "2026-12-25":  "unknown",
+                           "2026-12-31":  "unknown",
+                           "2027-01-01":  "unknown"
+                       },
+        "closed_dates":  [
+
+                         ],
+        "booking":  "recommended",
+        "age_note":  "All ages",
+        "phone":  "808-923-8454",
+        "website":  "https://www.tikis.com/music",
+        "source_urls":  [
+                            "https://www.tikis.com/music",
+                            "https://www.tikis.com/"
+                        ],
+        "good_for":  [
+                         "date",
+                         "friends",
+                         "family"
+                     ],
+        "verified":  {
+                         "status":  "unverified",
+                         "checked_on":  "2026-12-05",
+                         "evidence_url":  "https://www.tikis.com/music"
+                     },
+        "weather":  {
+                        "wind_sensitive":  false,
+                        "snow_friendly":  false,
+                        "rain_ok":  true
+                    },
+        "evidence":  [
+                         {
+                             "field":  "hours",
+                             "quote":  "Hula w/ Malu Productions 5:30 - 7:30pm",
+                             "url":  "https://www.tikis.com/music",
+                             "saved_file":  "data\\raw\\pages\\OSH1\\tikis-music.html"
+                         },
+                         {
+                             "field":  "address",
+                             "quote":  "2570 Kalakaua Ave. Honolulu, HI 96815",
+                             "url":  "https://www.tikis.com/",
+                             "saved_file":  "data\\raw\\pages\\OSH1\\tikis-home.html"
+                         }
+                     ],
+        "sid":  769,
+        "photos":  [
+                       {
+                           "file":  "photos/oahu-osh-tikis-grill-live-music-1.jpg",
+                           "credit":  "Tiki\u0027s Grill \u0026 Bar",
+                           "page_url":  "https://www.tikis.com/music"
+                       }
+                   ]
+    },
+    {
+        "id":  "oahu-osh-cuckoo-coconuts",
+        "city":  "oahu",
+        "name":  "Cuckoo Coconuts Waikiki (open-air tiki bar with nightly live music)",
+        "kind":  "place",
+        "category":  "show-comedy-music",
+        "genre":  "shows-nights",
+        "tags":  [
+                     "live-music",
+                     "tiki-bar",
+                     "outdoor",
+                     "evening",
+                     "friends",
+                     "date"
+                 ],
+        "hook":  "Old-school open-air tiki bar with music every night",
+        "description":  "An old-fashioned, no-walls, no-ceiling tiki bar tucked on Royal Hawaiian Avenue between Kalakaua and Kuhio, decorated with huge tiki carvings and tropical plants. Local musicians play live every night from 7 to 10 pm, and the kitchen serves Hawaiian food and tropical cocktails, including a pina colada served in a real pineapple. No reservations and no dancing; kids are welcome.",
+        "highlights":  [
+                           "Live local music nightly 7-10 pm",
+                           "Open 5 pm-midnight, no reservations",
+                           "Pina colada in a real pineapple",
+                           "Kids welcome"
+                       ],
+        "address":  "333 Royal Hawaiian Ave, Honolulu, HI 96815",
+        "neighborhood":  "Waikiki",
+        "lat":  21.280053374149,
+        "lng":  -157.828415237269,
+        "geo_match":  "333 ROYAL HAWAIIAN AVE, HONOLULU, HI, 96815",
+        "indoor_outdoor":  "outdoor",
+        "price_level":  null,
+        "price_from":  null,
+        "price_known":  false,
+        "price_note":  "",
+        "duration_minutes":  90,
+        "min_minutes":  45,
+        "hours":  {
+                      "mon":  [
+                                  [
+                                      "19:00",
+                                      "22:00"
+                                  ]
+                              ],
+                      "tue":  [
+                                  [
+                                      "19:00",
+                                      "22:00"
+                                  ]
+                              ],
+                      "wed":  [
+                                  [
+                                      "19:00",
+                                      "22:00"
+                                  ]
+                              ],
+                      "thu":  [
+                                  [
+                                      "19:00",
+                                      "22:00"
+                                  ]
+                              ],
+                      "fri":  [
+                                  [
+                                      "19:00",
+                                      "22:00"
+                                  ]
+                              ],
+                      "sat":  [
+                                  [
+                                      "19:00",
+                                      "22:00"
+                                  ]
+                              ],
+                      "sun":  [
+                                  [
+                                      "19:00",
+                                      "22:00"
+                                  ]
+                              ]
+                  },
+        "hours_note":  "Hours shown are the live music set (7-10 pm). Bar open until midnight. Holiday days (Dec 24, 25, 31, Jan 1) not posted; call first.",
+        "date_hours":  {
+                           "2026-12-24":  "unknown",
+                           "2026-12-25":  "unknown",
+                           "2026-12-31":  "unknown",
+                           "2027-01-01":  "unknown"
+                       },
+        "closed_dates":  [
+
+                         ],
+        "booking":  "walk-in",
+        "age_note":  "All ages (kids welcome)",
+        "phone":  "808-926-1620",
+        "website":  "https://www.cuckoococonutswaikiki.com/",
+        "source_urls":  [
+                            "https://www.cuckoococonutswaikiki.com/"
+                        ],
+        "good_for":  [
+                         "friends",
+                         "date"
+                     ],
+        "verified":  {
+                         "status":  "unverified",
+                         "checked_on":  "2026-12-05",
+                         "evidence_url":  "https://www.cuckoococonutswaikiki.com/"
+                     },
+        "weather":  {
+                        "wind_sensitive":  false,
+                        "snow_friendly":  false,
+                        "rain_ok":  false
+                    },
+        "evidence":  [
+                         {
+                             "field":  "hours",
+                             "quote":  "Live music will be from 7:00 PM to 10 PM",
+                             "url":  "https://www.cuckoococonutswaikiki.com/",
+                             "saved_file":  "data\\raw\\pages\\OSH1\\cuckoo-home.html"
+                         },
+                         {
+                             "field":  "age",
+                             "quote":  "Kids are welcome!",
+                             "url":  "https://www.cuckoococonutswaikiki.com/",
+                             "saved_file":  "data\\raw\\pages\\OSH1\\cuckoo-home.html"
+                         },
+                         {
+                             "field":  "address",
+                             "quote":  "333 Royal Hawaiian Avenue",
+                             "url":  "https://www.cuckoococonutswaikiki.com/",
+                             "saved_file":  "data\\raw\\pages\\OSH1\\cuckoo-home.html"
+                         }
+                     ],
+        "sid":  770,
+        "photos":  [
+
+                   ]
+    },
+    {
+        "id":  "oahu-osh-wang-chungs-karaoke",
+        "city":  "oahu",
+        "name":  "Wang Chung\u0027s (open-mic karaoke bar, Waikiki)",
+        "kind":  "place",
+        "category":  "food-drink-experience",
+        "genre":  "eat-drink",
+        "tags":  [
+                     "karaoke",
+                     "nightlife",
+                     "lgbtq-friendly",
+                     "21-plus",
+                     "late-night",
+                     "friends"
+                 ],
+        "hook":  "Friendly sing-in-front-of-everyone karaoke bar",
+        "description":  "A small, LGBTQIA+-friendly open-mic karaoke bar inside the Stay Hotel, where you sing for the whole room rather than in a private booth. It is open every night until 2 am, with weekly extras: musical bingo on Wednesdays and trivia on the first and third Mondays of the month. A private Red Room with its own karaoke system can be booked for groups.",
+        "highlights":  [
+                           "Open nightly 7 pm-2 am",
+                           "Open-mic karaoke for the whole bar",
+                           "Musical bingo Wednesdays 7:30, 8 and 8:30 pm",
+                           "Trivia 1st and 3rd Mondays 7:30-9 pm",
+                           "21+"
+                       ],
+        "address":  "Stay Hotel, 2424 Koa Ave, Honolulu, HI 96815",
+        "neighborhood":  "Waikiki",
+        "lat":  21.276009650962,
+        "lng":  -157.824461129769,
+        "geo_match":  "2424 KOA AVE, HONOLULU, HI, 96815",
+        "indoor_outdoor":  "indoor",
+        "price_level":  null,
+        "price_from":  null,
+        "price_known":  false,
+        "price_note":  "",
+        "duration_minutes":  90,
+        "min_minutes":  45,
+        "hours":  {
+                      "mon":  [
+                                  [
+                                      "19:00",
+                                      "02:00"
+                                  ]
+                              ],
+                      "tue":  [
+                                  [
+                                      "19:00",
+                                      "02:00"
+                                  ]
+                              ],
+                      "wed":  [
+                                  [
+                                      "19:00",
+                                      "02:00"
+                                  ]
+                              ],
+                      "thu":  [
+                                  [
+                                      "19:00",
+                                      "02:00"
+                                  ]
+                              ],
+                      "fri":  [
+                                  [
+                                      "19:00",
+                                      "02:00"
+                                  ]
+                              ],
+                      "sat":  [
+                                  [
+                                      "19:00",
+                                      "02:00"
+                                  ]
+                              ],
+                      "sun":  [
+                                  [
+                                      "19:00",
+                                      "02:00"
+                                  ]
+                              ]
+                  },
+        "hours_note":  "Open every day 7 pm-2 am. Holiday hours (Dec 24, 25, 31, Jan 1) not posted; call first.",
+        "date_hours":  {
+                           "2026-12-24":  "unknown",
+                           "2026-12-25":  "unknown",
+                           "2026-12-31":  "unknown",
+                           "2027-01-01":  "unknown"
+                       },
+        "closed_dates":  [
+
+                         ],
+        "booking":  "walk-in",
+        "age_note":  "21+",
+        "phone":  "808-201-6369",
+        "website":  "https://www.wangchungs.com/",
+        "source_urls":  [
+                            "https://www.wangchungs.com/"
+                        ],
+        "good_for":  [
+                         "friends"
+                     ],
+        "verified":  {
+                         "status":  "unverified",
+                         "checked_on":  "2026-12-05",
+                         "evidence_url":  "https://www.wangchungs.com/"
+                     },
+        "weather":  {
+                        "wind_sensitive":  false,
+                        "snow_friendly":  false,
+                        "rain_ok":  true
+                    },
+        "evidence":  [
+                         {
+                             "field":  "hours",
+                             "quote":  "Everyday 7pm-2am",
+                             "url":  "https://www.wangchungs.com/",
+                             "saved_file":  "data\\raw\\pages\\OSH1\\wangchungs-home.html"
+                         },
+                         {
+                             "field":  "age",
+                             "quote":  "21 and over welcome!",
+                             "url":  "https://www.wangchungs.com/",
+                             "saved_file":  "data\\raw\\pages\\OSH1\\wangchungs-home.html"
+                         },
+                         {
+                             "field":  "address",
+                             "quote":  "2424 Koa Avenue",
+                             "url":  "https://www.wangchungs.com/",
+                             "saved_file":  "data\\raw\\pages\\OSH1\\wangchungs-home.html"
+                         }
+                     ],
+        "sid":  771,
+        "photos":  [
+
+                   ]
+    },
+    {
+        "id":  "oahu-osh-scarlet-honolulu-drag",
+        "city":  "oahu",
+        "name":  "Scarlet Honolulu (drag shows on the Pineapple Stage, Chinatown)",
+        "kind":  "place",
+        "category":  "show-comedy-music",
+        "genre":  "shows-nights",
+        "tags":  [
+                     "drag",
+                     "nightlife",
+                     "dance-club",
+                     "lgbtq-friendly",
+                     "21-plus",
+                     "late-night",
+                     "friends"
+                 ],
+        "hook":  "Chinatown drag club with weekend shows",
+        "description":  "A drag and dance club in Chinatown, across from the Hawaii Theatre, that bills itself as home of the Pineapple Stage and Oahu\u0027s drag royalty. It opens Friday and Saturday nights only, with drag performances and dancing until 2 am. There is a cover at the door, and VIP tables can be booked online through the club\u0027s event pages.",
+        "highlights":  [
+                           "Fridays and Saturdays 8 pm-2 am",
+                           "Drag shows on the Pineapple Stage",
+                           "$20 cover at the door; VIP tables online",
+                           "21+"
+                       ],
+        "address":  "80 S Pauahi St, Honolulu, HI 96813",
+        "neighborhood":  "Chinatown",
+        "lat":  21.31059,
+        "lng":  -157.86055,
+        "geo_match":  "Venue map pin for 80 South Pauahi Street, Honolulu 96813 (no Census match)",
+        "indoor_outdoor":  "indoor",
+        "price_level":  "$",
+        "price_from":  20,
+        "price_known":  true,
+        "price_from_usd":  20,
+        "price_unit":  "per person",
+        "price_note":  "Cover at the door $20 per person; VIP tables sold online.",
+        "duration_minutes":  120,
+        "min_minutes":  60,
+        "hours":  {
+                      "mon":  [
+
+                              ],
+                      "tue":  [
+
+                              ],
+                      "wed":  [
+
+                              ],
+                      "thu":  [
+
+                              ],
+                      "fri":  [
+                                  [
+                                      "20:00",
+                                      "02:00"
+                                  ]
+                              ],
+                      "sat":  [
+                                  [
+                                      "20:00",
+                                      "02:00"
+                                  ]
+                              ],
+                      "sun":  [
+
+                              ]
+                  },
+        "hours_note":  "Open Friday and Saturday 8 pm-2 am; closed Sundays. Show times are on each night\u0027s event page. Dec 25 and Dec 31 not posted; check first.",
+        "date_hours":  {
+                           "2026-12-25":  "unknown",
+                           "2027-01-01":  "unknown"
+                       },
+        "closed_dates":  [
+
+                         ],
+        "booking":  "recommended",
+        "age_note":  "21+",
+        "phone":  "",
+        "website":  "https://www.scarlethonolulu.com/",
+        "source_urls":  [
+                            "https://www.scarlethonolulu.com/"
+                        ],
+        "good_for":  [
+                         "friends"
+                     ],
+        "verified":  {
+                         "status":  "unverified",
+                         "checked_on":  "2026-12-05",
+                         "evidence_url":  "https://www.scarlethonolulu.com/"
+                     },
+        "weather":  {
+                        "wind_sensitive":  false,
+                        "snow_friendly":  false,
+                        "rain_ok":  true
+                    },
+        "evidence":  [
+                         {
+                             "field":  "hours",
+                             "quote":  "8:00pm - 2:00am",
+                             "url":  "https://www.scarlethonolulu.com/",
+                             "saved_file":  "data\\raw\\pages\\OSH1\\scarlet-home.html"
+                         },
+                         {
+                             "field":  "price",
+                             "quote":  "Cover available at door- $20",
+                             "url":  "https://www.scarlethonolulu.com/",
+                             "saved_file":  "data\\raw\\pages\\OSH1\\scarlet-home.html"
+                         },
+                         {
+                             "field":  "age",
+                             "quote":  "Cover available at door- $20. 21+ venue.",
+                             "url":  "https://www.scarlethonolulu.com/",
+                             "saved_file":  "data\\raw\\pages\\OSH1\\scarlet-home.html"
+                         },
+                         {
+                             "field":  "address",
+                             "quote":  "80 South Pauahi Street",
+                             "url":  "https://www.scarlethonolulu.com/",
+                             "saved_file":  "data\\raw\\pages\\OSH1\\scarlet-home.html"
+                         }
+                     ],
+        "sid":  772,
+        "photos":  [
+
+                   ]
+    },
+    {
+        "id":  "oahu-osh-kaula-luau-ko-olina",
+        "city":  "oahu",
+        "name":  "Kaula Lu\u0027au at Ko Olina (story-driven luau with fire-knife finale)",
+        "kind":  "place",
+        "category":  "show-comedy-music",
+        "genre":  "shows-nights",
+        "tags":  [
+                     "luau",
+                     "hula",
+                     "fire-knife",
+                     "dinner-show",
+                     "oceanfront",
+                     "date",
+                     "friends"
+                 ],
+        "hook":  "New Native Hawaiian luau told as one story",
+        "description":  "Oahu\u0027s newest big luau, opened in 2026 at Ko Olina beside the marina, created by Native Hawaiians and written by playwright Moses Goods. Instead of separate dance numbers, the show follows one story, a young Hawaiian woman\u0027s journey through Hawaii, Tahiti and Samoa, told with live music, chant, hula, aerial acrobatics and fire-knife dancing. Before the show there are cultural activities (hula, lei making, weaving, instruments, net throwing) and an island buffet from local partners. It is in a brand-new oceanfront venue, not the old Paradise Cove site, and a $30 round-trip shuttle runs from Waikiki.",
+        "highlights":  [
+                           "Check-in 5:30 pm, buffet 6 pm, show 7-8 pm (Sept-May)",
+                           "Standard $169 adult (21+); cocktail and show only $119",
+                           "Round-trip shuttle from Waikiki $30",
+                           "Fire-knife dancing and aerial acrobatics",
+                           "Rain or shine"
+                       ],
+        "address":  "Ocean\u0027s Edge at Ko Olina, 92-100 Waipahe Pl, Kapolei, HI 96707",
+        "neighborhood":  "Ko Olina",
+        "lat":  21.329315820905,
+        "lng":  -158.121251987932,
+        "geo_match":  "92-100 WAIPAHE PL, KAPOLEI, HI, 96707",
+        "indoor_outdoor":  "outdoor",
+        "price_level":  "$$$",
+        "price_from":  119,
+        "price_known":  true,
+        "price_from_usd":  119,
+        "price_unit":  "per person",
+        "price_note":  "Per person: VIP $249 adult (21+), $219 youth (12-20), $139 child (4-11); Standard $169 / $139 / $99; Cocktail and Show Only $119 / $95 / $85. Lap infants 0-3 free. Waikiki shuttle $30 per person round trip.",
+        "duration_minutes":  150,
+        "min_minutes":  150,
+        "hours":  null,
+        "hours_note":  "September to May: check-in from 5:30 pm, buffet opens 6 pm, show 7-8 pm. Waikiki shuttle pickups start about 2:50 pm. Show nights are not posted; check the booking calendar.",
+        "closed_dates":  [
+
+                         ],
+        "booking":  "required",
+        "age_note":  "All ages",
+        "phone":  "808-897-2906",
+        "website":  "https://luaukaula.com/",
+        "source_urls":  [
+                            "https://luaukaula.com/",
+                            "https://luaukaula.com/faq/"
+                        ],
+        "good_for":  [
+                         "date",
+                         "friends",
+                         "family"
+                     ],
+        "verified":  {
+                         "status":  "unverified",
+                         "checked_on":  "2026-12-05",
+                         "evidence_url":  "https://luaukaula.com/"
+                     },
+        "weather":  {
+                        "wind_sensitive":  false,
+                        "snow_friendly":  false,
+                        "rain_ok":  true
+                    },
+        "evidence":  [
+                         {
+                             "field":  "hours",
+                             "quote":  "Main show 7:00 PM",
+                             "url":  "https://luaukaula.com/",
+                             "saved_file":  "data\\raw\\pages\\OSH1\\kaula-home.html"
+                         },
+                         {
+                             "field":  "price",
+                             "quote":  "Adults (21+) $169",
+                             "url":  "https://luaukaula.com/",
+                             "saved_file":  "data\\raw\\pages\\OSH1\\kaula-home.html"
+                         },
+                         {
+                             "field":  "age",
+                             "quote":  "Kaula welcomes guests of all ages",
+                             "url":  "https://luaukaula.com/faq/",
+                             "saved_file":  "data\\raw\\pages\\OSH1\\kaula-faq.html"
+                         },
+                         {
+                             "field":  "address",
+                             "quote":  "92-100 Waipahe Place, Kapolei, HI 96707",
+                             "url":  "https://luaukaula.com/faq/",
+                             "saved_file":  "data\\raw\\pages\\OSH1\\kaula-faq.html"
+                         }
+                     ],
+        "sid":  773,
+        "photos":  [
+                       {
+                           "file":  "photos/oahu-osh-kaula-luau-ko-olina-1.jpg",
+                           "credit":  "Kaula Lu\u0027au",
+                           "page_url":  "https://luaukaula.com/"
+                       }
+                   ]
+    },
+    {
+        "id":  "oahu-osh-mauka-warriors-luau",
+        "city":  "oahu",
+        "name":  "Mauka Warriors Luau (Coral Crater, Kapolei)",
+        "kind":  "place",
+        "category":  "show-comedy-music",
+        "genre":  "shows-nights",
+        "tags":  [
+                     "luau",
+                     "fire-knife",
+                     "dinner-show",
+                     "warrior-history",
+                     "friends",
+                     "date"
+                 ],
+        "hook":  "Luau built around Polynesia\u0027s warrior history",
+        "description":  "An evening luau at Coral Crater Adventure Park in Kapolei that focuses on a less-told side of Polynesian culture: its history of wars and warriors. The evening includes hands-on cultural activities, an all-you-can-eat Hawaiian luau feast and a big show, with views toward Honolulu and Diamond Head. You can pair it with an afternoon zipline or ATV ride at the same park, and showers are available to freshen up before the show.",
+        "highlights":  [
+                           "Dinner and show from $139 adult; show only from $79",
+                           "All-you-can-eat Hawaiian luau feast",
+                           "Pair with zipline or ATVs at Coral Crater (showers on site)",
+                           "Full refund for last-minute cancellations"
+                       ],
+        "address":  "Coral Crater Adventure Park, 91-1780 Midway St, Kapolei, HI 96707",
+        "neighborhood":  "Kapolei",
+        "lat":  21.325017969867,
+        "lng":  -158.064209336134,
+        "geo_match":  "91-1780 MIDWAY ST, KAPOLEI, HI, 96707",
+        "indoor_outdoor":  "outdoor",
+        "price_level":  "$$$",
+        "price_from":  79,
+        "price_known":  true,
+        "price_from_usd":  79,
+        "price_unit":  "per person",
+        "price_note":  "Dinner packages per person: Classic $139 adult / $109 youth (13-20) / $79 child (5-12); Premium $169 / $139 / $109; Royal $199 / $169 / $139. Show only: $79 / $59 / $39 up to $139 / $109 / $79. Under 5 free.",
+        "duration_minutes":  null,
+        "min_minutes":  120,
+        "hours":  null,
+        "hours_note":  "Evening show; show nights and start time are not posted on the park\u0027s luau page. Check the booking calendar.",
+        "closed_dates":  [
+
+                         ],
+        "booking":  "required",
+        "age_note":  "All ages (under 5 free)",
+        "phone":  "(808) 626-5773",
+        "website":  "https://coralcrater.com/luaus/",
+        "source_urls":  [
+                            "https://coralcrater.com/luaus/",
+                            "https://coralcrater.com/location/"
+                        ],
+        "good_for":  [
+                         "friends",
+                         "date",
+                         "family"
+                     ],
+        "verified":  {
+                         "status":  "unverified",
+                         "checked_on":  "2026-12-05",
+                         "evidence_url":  "https://coralcrater.com/luaus/"
+                     },
+        "weather":  {
+                        "wind_sensitive":  false,
+                        "snow_friendly":  false,
+                        "rain_ok":  false
+                    },
+        "evidence":  [
+                         {
+                             "field":  "price",
+                             "quote":  "$139/adult, $109/youth (13-20)",
+                             "url":  "https://coralcrater.com/luaus/",
+                             "saved_file":  "data\\raw\\pages\\OSH1\\coralcrater-luaus.html"
+                         },
+                         {
+                             "field":  "address",
+                             "quote":  "91-1780 Midway Street",
+                             "url":  "https://coralcrater.com/location/",
+                             "saved_file":  "data\\raw\\pages\\OSH1\\coralcrater-location.html"
+                         }
+                     ],
+        "sid":  774,
+        "photos":  [
+                       {
+                           "file":  "photos/oahu-osh-mauka-warriors-luau-1.jpg",
+                           "credit":  "Coral Crater Adventure Park",
+                           "page_url":  "https://coralcrater.com/luaus/"
+                       }
+                   ]
+    },
+    {
+        "id":  "oahu-ev-holly-jolly-waikiki-trolley-2026",
+        "city":  "oahu",
+        "name":  "Holly Jolly Waikiki Trolley (from Prince Waikiki)",
+        "kind":  "event",
+        "category":  "seasonal",
+        "genre":  "shows-nights",
+        "tags":  [
+                     "holiday",
+                     "lights",
+                     "trolley",
+                     "evening",
+                     "date",
+                     "friends",
+                     "limited-time"
+                 ],
+        "hook":  "Round-trip trolley from Waikiki to the City Lights",
+        "description":  "A holiday trolley ride that leaves from the Prince Waikiki hotel and loops round-trip to downtown Honolulu so you can see the Honolulu City Lights trees and decorations at Honolulu Hale and around the city. Tours run every night from December 6 to Christmas Day, with three departures each evening. It is an easy no-car way to see the lights from Waikiki: book a seat, ride over, look around and ride back.",
+        "highlights":  [
+                           "Nightly Dec 6-25, 2026",
+                           "Tours at 6, 7 and 8 pm; on Fridays the last tour is 8:30 pm",
+                           "Leaves from Prince Waikiki, 100 Holomoana St",
+                           "Book ahead on the hotel\u0027s events page"
+                       ],
+        "address":  "Prince Waikiki, 100 Holomoana Street, Honolulu, HI 96815",
+        "neighborhood":  "Waikiki (Ala Moana edge)",
+        "lat":  21.286196288121,
+        "lng":  -157.840514195403,
+        "geo_match":  "100 HOLOMOANA ST, HONOLULU, HI, 96815",
+        "indoor_outdoor":  "outdoor",
+        "price_level":  null,
+        "price_from":  null,
+        "price_known":  false,
+        "price_unit":  null,
+        "price_note":  null,
+        "duration_minutes":  null,
+        "min_minutes":  60,
+        "hours":  null,
+        "event_dates":  [
+                            {
+                                "start":  "2026-12-06T18:00"
+                            },
+                            {
+                                "start":  "2026-12-07T18:00"
+                            },
+                            {
+                                "start":  "2026-12-08T18:00"
+                            },
+                            {
+                                "start":  "2026-12-09T18:00"
+                            },
+                            {
+                                "start":  "2026-12-10T18:00"
+                            },
+                            {
+                                "start":  "2026-12-11T18:00"
+                            },
+                            {
+                                "start":  "2026-12-12T18:00"
+                            },
+                            {
+                                "start":  "2026-12-13T18:00"
+                            },
+                            {
+                                "start":  "2026-12-14T18:00"
+                            },
+                            {
+                                "start":  "2026-12-15T18:00"
+                            },
+                            {
+                                "start":  "2026-12-16T18:00"
+                            },
+                            {
+                                "start":  "2026-12-17T18:00"
+                            },
+                            {
+                                "start":  "2026-12-18T18:00"
+                            },
+                            {
+                                "start":  "2026-12-19T18:00"
+                            },
+                            {
+                                "start":  "2026-12-20T18:00"
+                            },
+                            {
+                                "start":  "2026-12-21T18:00"
+                            },
+                            {
+                                "start":  "2026-12-22T18:00"
+                            },
+                            {
+                                "start":  "2026-12-23T18:00"
+                            },
+                            {
+                                "start":  "2026-12-24T18:00"
+                            },
+                            {
+                                "start":  "2026-12-25T18:00"
+                            }
+                        ],
+        "season":  {
+                       "open_from":  "2026-12-06",
+                       "open_to":  "2026-12-25",
+                       "note":  "Holiday season only: Dec 6-25, 2026."
+                   },
+        "hours_note":  "Tours leave at 6:00, 7:00 and 8:00 pm nightly; on Fridays the last tour is at 8:30 pm instead of 8:00 pm (for the Waikiki fireworks). Ride length is not posted.",
+        "closed_dates":  [
+
+                         ],
+        "booking":  "ticket",
+        "booking_url":  "https://www.princewaikiki.com/experience/activities-events/?experienceId=holly-jolly-waikiki-trolley-1cae4363\u0026previous=/",
+        "age_note":  null,
+        "phone":  "1-855-277-3123",
+        "website":  "https://www.princewaikiki.com/holidays/",
+        "source_urls":  [
+                            "https://www.princewaikiki.com/holidays/"
+                        ],
+        "good_for":  [
+                         "date",
+                         "friends",
+                         "family"
+                     ],
+        "kid_bands":  null,
+        "verified":  {
+                         "status":  "unverified",
+                         "checked_on":  "2026-12-05",
+                         "evidence_url":  "https://www.princewaikiki.com/holidays/"
+                     },
+        "weather":  {
+                        "wind_sensitive":  false,
+                        "snow_friendly":  false,
+                        "rain_ok":  false
+                    },
+        "evidence":  [
+                         {
+                             "field":  "dates",
+                             "quote":  "December 25, 2026 Nightly tours at 6:00 PM",
+                             "url":  "https://www.princewaikiki.com/holidays/",
+                             "saved_file":  "data\\raw\\pages\\OSH2\\prince-holidays.html"
+                         },
+                         {
+                             "field":  "hours",
+                             "quote":  "Nightly tours at 6:00 PM, 7:00 PM and 8:00 PM (last tour on Fridays will be at 8:30pm",
+                             "url":  "https://www.princewaikiki.com/holidays/",
+                             "saved_file":  "data\\raw\\pages\\OSH2\\prince-holidays.html"
+                         },
+                         {
+                             "field":  "address",
+                             "quote":  "100 Holomoana Street, Honolulu, HI 96815",
+                             "url":  "https://www.princewaikiki.com/holidays/",
+                             "saved_file":  "data\\raw\\pages\\OSH2\\prince-holidays.html"
+                         }
+                     ],
+        "sid":  775,
+        "photos":  [
+                       {
+                           "file":  "photos/oahu-ev-holly-jolly-waikiki-trolley-2026-1.jpg",
+                           "credit":  "Prince Waikiki",
+                           "page_url":  "https://www.princewaikiki.com/holidays/"
+                       }
+                   ]
+    },
+    {
+        "id":  "oahu-ev-prince-waikiki-cookie-decorating-2026",
+        "city":  "oahu",
+        "name":  "Holiday cookie decorating at Prince Waikiki",
+        "kind":  "event",
+        "category":  "classes-workshops",
+        "genre":  "make-something",
+        "tags":  [
+                     "holiday",
+                     "cookies",
+                     "workshop",
+                     "date",
+                     "friends",
+                     "limited-time"
+                 ],
+        "hook":  "Decorate your own holiday cookies in the hotel lobby",
+        "description":  "A short holiday activity in the Prince Waikiki lobby where you decorate and personalize your own holiday cookie treat. It runs on two Friday afternoons in December at 3 pm. It pairs well with the hotel\u0027s holiday cocktail pop-up in the same lobby, which runs 3-7 pm on the same Fridays.",
+        "highlights":  [
+                           "Fri Dec 11 and Fri Dec 18, 3 pm",
+                           "In the Prince Waikiki lobby",
+                           "Sign up on the hotel\u0027s events page"
+                       ],
+        "address":  "Prince Waikiki, 100 Holomoana Street, Honolulu, HI 96815",
+        "neighborhood":  "Waikiki (Ala Moana edge)",
+        "lat":  21.286196288121,
+        "lng":  -157.840514195403,
+        "geo_match":  "100 HOLOMOANA ST, HONOLULU, HI, 96815",
+        "indoor_outdoor":  "indoor",
+        "price_level":  null,
+        "price_from":  null,
+        "price_known":  false,
+        "price_unit":  null,
+        "price_note":  null,
+        "duration_minutes":  null,
+        "min_minutes":  30,
+        "hours":  null,
+        "event_dates":  [
+                            {
+                                "start":  "2026-12-11T15:00"
+                            },
+                            {
+                                "start":  "2026-12-18T15:00"
+                            }
+                        ],
+        "hours_note":  "Starts 3:00 pm; end time not posted.",
+        "closed_dates":  [
+
+                         ],
+        "booking":  "ticket",
+        "booking_url":  "https://www.princewaikiki.com/experience/activities-events/?eventId=01a13bcc-43e2-75ba-ba7d-b06cbc27953a\u0026previous=/\u0026preselectedDate=2026-12-11",
+        "age_note":  null,
+        "phone":  "1-855-277-3123",
+        "website":  "https://www.princewaikiki.com/holidays/",
+        "source_urls":  [
+                            "https://www.princewaikiki.com/holidays/"
+                        ],
+        "good_for":  [
+                         "date",
+                         "friends",
+                         "family"
+                     ],
+        "kid_bands":  null,
+        "verified":  {
+                         "status":  "unverified",
+                         "checked_on":  "2026-12-05",
+                         "evidence_url":  "https://www.princewaikiki.com/holidays/"
+                     },
+        "weather":  {
+                        "wind_sensitive":  false,
+                        "snow_friendly":  false,
+                        "rain_ok":  true
+                    },
+        "evidence":  [
+                         {
+                             "field":  "dates",
+                             "quote":  "Personalize your own holiday treat. Lobby December 11 December 18 3:00 PM",
+                             "url":  "https://www.princewaikiki.com/holidays/",
+                             "saved_file":  "data\\raw\\pages\\OSH2\\prince-holidays.html"
+                         },
+                         {
+                             "field":  "address",
+                             "quote":  "100 Holomoana Street, Honolulu, HI 96815",
+                             "url":  "https://www.princewaikiki.com/holidays/",
+                             "saved_file":  "data\\raw\\pages\\OSH2\\prince-holidays.html"
+                         }
+                     ],
+        "sid":  776,
+        "photos":  [
+                       {
+                           "file":  "photos/oahu-ev-prince-waikiki-cookie-decorating-2026-1.jpg",
+                           "credit":  "Prince Waikiki",
+                           "page_url":  "https://www.princewaikiki.com/holidays/"
+                       }
+                   ]
+    },
+    {
+        "id":  "oahu-ev-uh-basketball-home-games-dec-2026",
+        "city":  "oahu",
+        "name":  "UH Rainbow Warriors and Rainbow Wahine basketball home games",
+        "kind":  "event",
+        "category":  "active",
+        "genre":  "shows-nights",
+        "tags":  [
+                     "sports",
+                     "basketball",
+                     "college",
+                     "friends",
+                     "date",
+                     "evening"
+                 ],
+        "hook":  "College hoops with a loud local crowd in Manoa",
+        "description":  "University of Hawaii basketball at Bankoh Arena at Stan Sheriff Center on the Manoa campus. The men\u0027s team (Rainbow Warriors) has four home games in December and the women\u0027s team (Rainbow Wahine) has a Sunday afternoon Holiday Hoops game and a pre-New Year\u0027s game. Gates and the box office open one hour before tip-off, food and drinks are sold inside, and a clear-bag rule applies.",
+        "highlights":  [
+                           "Men: Wed Dec 9 vs Hawaii Hilo 7 pm; Sat Dec 12 vs Southeastern Louisiana 7 pm; Sun Dec 20 vs UC Irvine 5 pm; Tue Dec 22 vs Alabama State 7 pm",
+                           "Women: Sun Dec 13 vs Chaminade 2 pm (Holiday Hoops); Wed Dec 30 vs Nevada 6 pm",
+                           "Gates and box office open 1 hour before the game",
+                           "Clear bags only (up to 12 x 6 x 12 in)",
+                           "Game-day parking $10, card only"
+                       ],
+        "address":  "Bankoh Arena at Stan Sheriff Center, 1355 Lower Campus Rd, Honolulu, HI 96822",
+        "neighborhood":  "Manoa (UH campus)",
+        "lat":  21.295060415644,
+        "lng":  -157.819951291172,
+        "geo_match":  "1355 LOWER CAMPUS RD, HONOLULU, HI, 96822",
+        "indoor_outdoor":  "indoor",
+        "price_level":  null,
+        "price_from":  null,
+        "price_known":  false,
+        "price_unit":  null,
+        "price_note":  "Single-game prices are on the UH athletics ticket pages; parking $10 (card or mobile wallet only).",
+        "duration_minutes":  null,
+        "min_minutes":  120,
+        "hours":  null,
+        "event_dates":  [
+                            {
+                                "start":  "2026-12-09T19:00"
+                            },
+                            {
+                                "start":  "2026-12-12T19:00"
+                            },
+                            {
+                                "start":  "2026-12-13T14:00"
+                            },
+                            {
+                                "start":  "2026-12-20T17:00"
+                            },
+                            {
+                                "start":  "2026-12-22T19:00"
+                            },
+                            {
+                                "start":  "2026-12-30T18:00"
+                            }
+                        ],
+        "hours_note":  "Tip-off times as listed; the Dec 13 and Dec 30 games are the women\u0027s team. Gates open 1 hour before.",
+        "closed_dates":  [
+
+                         ],
+        "booking":  "ticket",
+        "booking_url":  "http://www.etickethawaii.com/sports.html",
+        "age_note":  "All ages",
+        "phone":  "",
+        "website":  "https://hawaiiathletics.com/sports/mens-basketball/schedule",
+        "source_urls":  [
+                            "https://hawaiiathletics.com/sports/mens-basketball/schedule",
+                            "https://hawaiiathletics.com/sports/womens-basketball/schedule",
+                            "https://hawaiiathletics.com/sports/2021/9/23/simplifi-arena-at-stan-sheriff-center-game-day-information.aspx"
+                        ],
+        "good_for":  [
+                         "friends",
+                         "date",
+                         "family"
+                     ],
+        "kid_bands":  [
+                          "kids",
+                          "teens"
+                      ],
+        "verified":  {
+                         "status":  "unverified",
+                         "checked_on":  "2026-12-05",
+                         "evidence_url":  "https://hawaiiathletics.com/sports/mens-basketball/schedule"
+                     },
+        "weather":  {
+                        "wind_sensitive":  false,
+                        "snow_friendly":  false,
+                        "rain_ok":  true
+                    },
+        "evidence":  [
+                         {
+                             "field":  "dates",
+                             "quote":  "Southeastern Louisiana",
+                             "url":  "https://hawaiiathletics.com/sports/mens-basketball/schedule",
+                             "saved_file":  "data\\raw\\pages\\OSH2\\uh-mbb-schedule.html"
+                         },
+                         {
+                             "field":  "dates",
+                             "quote":  "Holiday Hoops",
+                             "url":  "https://hawaiiathletics.com/sports/womens-basketball/schedule",
+                             "saved_file":  "data\\raw\\pages\\OSH2\\uh-wbb-schedule.html"
+                         },
+                         {
+                             "field":  "address",
+                             "quote":  "Bankoh Arena at Stan Sheriff Center",
+                             "url":  "https://hawaiiathletics.com/sports/mens-basketball/schedule",
+                             "saved_file":  "data\\raw\\pages\\OSH2\\uh-mbb-schedule.html"
+                         },
+                         {
+                             "field":  "hours",
+                             "quote":  "Entry gates into Bankoh Arena at Stan Sheriff Center will open one hour prior to the start of the match/game.",
+                             "url":  "https://hawaiiathletics.com/sports/2021/9/23/simplifi-arena-at-stan-sheriff-center-game-day-information.aspx",
+                             "saved_file":  "data\\raw\\pages\\OSH2\\uh-arena-gameday.html"
+                         },
+                         {
+                             "field":  "price",
+                             "quote":  "Parking admission is $10 and paid at the booths",
+                             "url":  "https://hawaiiathletics.com/sports/2021/9/23/simplifi-arena-at-stan-sheriff-center-game-day-information.aspx",
+                             "saved_file":  "data\\raw\\pages\\OSH2\\uh-arena-gameday.html"
+                         }
+                     ],
+        "sid":  777,
+        "photos":  [
+
+                   ]
+    },
+    {
+        "id":  "oahu-ev-grinch-musical-diamond-head-theatre-2026",
+        "city":  "oahu",
+        "name":  "How the Grinch Stole Christmas! The Musical (Diamond Head Theatre)",
+        "kind":  "event",
+        "category":  "show-comedy-music",
+        "genre":  "shows-nights",
+        "tags":  [
+                     "theatre",
+                     "musical",
+                     "holiday",
+                     "family",
+                     "date",
+                     "limited-time"
+                 ],
+        "hook":  "Dr. Seuss holiday musical at Diamond Head Theatre",
+        "description":  "Diamond Head Theatre\u0027s holiday musical tells the Dr. Seuss story of the Grinch plotting to steal Christmas from the Whos of Whoville, with festive songs and colorful characters. DHT is Honolulu\u0027s long-running community theatre (founded 1915), now in a newer theatre building at the foot of Diamond Head. The run ends Sunday, December 13, so it fits a mid-December trip.",
+        "highlights":  [
+                           "Runs through Sun Dec 13, 2026",
+                           "Family-friendly holiday musical",
+                           "Diamond Head Theatre, 520 Makapuu Ave",
+                           "Box office (808) 733-0274"
+                       ],
+        "address":  "Diamond Head Theatre, 520 Makapuu Avenue, Honolulu, HI 96816",
+        "neighborhood":  "Diamond Head / Kaimuki",
+        "lat":  21.270720874075,
+        "lng":  -157.802963448502,
+        "geo_match":  "520 MAKAPUU AVE, HONOLULU, HI, 96816",
+        "indoor_outdoor":  "indoor",
+        "price_level":  null,
+        "price_from":  null,
+        "price_known":  false,
+        "price_unit":  null,
+        "price_note":  null,
+        "duration_minutes":  null,
+        "min_minutes":  null,
+        "hours":  null,
+        "event_dates":  [
+                            {
+                                "start":  "2026-11-19",
+                                "end":  "2026-12-13"
+                            }
+                        ],
+        "season":  {
+                       "open_from":  "2026-11-19",
+                       "open_to":  "2026-12-13",
+                       "note":  "Holiday run Nov 19 - Dec 13, 2026."
+                   },
+        "hours_note":  "Performance days and times are on the ticket page; call the box office to check.",
+        "closed_dates":  [
+
+                         ],
+        "booking":  "ticket",
+        "booking_url":  "https://diamondheadtheatre.my.salesforce-sites.com/ticket/#/",
+        "age_note":  null,
+        "phone":  "(808) 733-0274",
+        "website":  "https://www.diamondheadtheatre.com/",
+        "source_urls":  [
+                            "https://www.diamondheadtheatre.com/"
+                        ],
+        "good_for":  [
+                         "date",
+                         "family",
+                         "friends"
+                     ],
+        "kid_bands":  [
+                          "kids",
+                          "teens"
+                      ],
+        "verified":  {
+                         "status":  "unverified",
+                         "checked_on":  "2026-12-05",
+                         "evidence_url":  "https://www.diamondheadtheatre.com/"
+                     },
+        "weather":  {
+                        "wind_sensitive":  false,
+                        "snow_friendly":  false,
+                        "rain_ok":  true
+                    },
+        "evidence":  [
+                         {
+                             "field":  "dates",
+                             "quote":  "NOVEMBER 19 TO DECEMBER 13",
+                             "url":  "https://www.diamondheadtheatre.com/",
+                             "saved_file":  "data\\raw\\pages\\OSH2\\dht-home.html"
+                         },
+                         {
+                             "field":  "address",
+                             "quote":  "520 Makapuu Avenue",
+                             "url":  "https://www.diamondheadtheatre.com/",
+                             "saved_file":  "data\\raw\\pages\\OSH2\\dht-home.html"
+                         }
+                     ],
+        "sid":  778,
+        "photos":  [
+
+                   ]
+    },
+    {
+        "id":  "oahu-ev-peter-pan-goes-wrong-mvt-2026",
+        "city":  "oahu",
+        "name":  "Peter Pan Goes Wrong (Manoa Valley Theatre)",
+        "kind":  "event",
+        "category":  "show-comedy-music",
+        "genre":  "shows-nights",
+        "tags":  [
+                     "theatre",
+                     "comedy",
+                     "date",
+                     "friends",
+                     "limited-time"
+                 ],
+        "hook":  "Slapstick comedy where everything on stage goes wrong",
+        "description":  "A farce from the makers of The Play That Goes Wrong: the clumsy, accident-prone Cornley Drama Society tries to stage J.M. Barrie\u0027s Peter Pan, and the flying, pyrotechnics and props all go wrong. Manoa Valley Theatre is a small, intimate community theatre in upper Manoa valley. The last weekend has an evening show on Saturday Dec 12 and a matinee on Sunday Dec 13.",
+        "highlights":  [
+                           "Remaining: Sun Dec 6 3 pm; Sat Dec 12 7:30 pm; Sun Dec 13 3 pm (closing)",
+                           "Physical, slapstick comedy",
+                           "Manoa Valley Theatre, 2833 E Manoa Rd",
+                           "Box office 808-988-6131"
+                       ],
+        "address":  "Manoa Valley Theatre, 2833 E Manoa Rd, Honolulu, HI 96822",
+        "neighborhood":  "Manoa",
+        "lat":  21.309016213369,
+        "lng":  -157.81155090338,
+        "geo_match":  "2833 E MANOA RD, HONOLULU, HI, 96822",
+        "indoor_outdoor":  "indoor",
+        "price_level":  null,
+        "price_from":  null,
+        "price_known":  false,
+        "price_unit":  null,
+        "price_note":  null,
+        "duration_minutes":  null,
+        "min_minutes":  null,
+        "hours":  null,
+        "event_dates":  [
+                            {
+                                "start":  "2026-12-06T15:00"
+                            },
+                            {
+                                "start":  "2026-12-12T19:30"
+                            },
+                            {
+                                "start":  "2026-12-13T15:00"
+                            }
+                        ],
+        "hours_note":  "Evening shows 7:30 pm, matinees 3:00 pm.",
+        "closed_dates":  [
+
+                         ],
+        "booking":  "ticket",
+        "booking_url":  "https://www.manoavalleytheatre.com/",
+        "age_note":  null,
+        "phone":  "808-988-6131",
+        "website":  "https://www.manoavalleytheatre.com/",
+        "source_urls":  [
+                            "https://www.manoavalleytheatre.com/"
+                        ],
+        "good_for":  [
+                         "date",
+                         "friends"
+                     ],
+        "kid_bands":  null,
+        "verified":  {
+                         "status":  "unverified",
+                         "checked_on":  "2026-12-05",
+                         "evidence_url":  "https://www.manoavalleytheatre.com/"
+                     },
+        "weather":  {
+                        "wind_sensitive":  false,
+                        "snow_friendly":  false,
+                        "rain_ok":  true
+                    },
+        "evidence":  [
+                         {
+                             "field":  "dates",
+                             "quote":  "DECEMBER 6 AND DECEMBER 13 AT 3 PM",
+                             "url":  "https://www.manoavalleytheatre.com/",
+                             "saved_file":  "data\\raw\\pages\\OSH2\\mvt-home.html"
+                         },
+                         {
+                             "field":  "dates",
+                             "quote":  "DECEMBER 4-5 AND DECEMBER 12 AT 7:30 PM",
+                             "url":  "https://www.manoavalleytheatre.com/",
+                             "saved_file":  "data\\raw\\pages\\OSH2\\mvt-home.html"
+                         },
+                         {
+                             "field":  "address",
+                             "quote":  "2833 E Manoa Rd, Honolulu, HI 96822",
+                             "url":  "https://www.manoavalleytheatre.com/",
+                             "saved_file":  "data\\raw\\pages\\OSH2\\mvt-home.html"
+                         }
+                     ],
+        "sid":  779,
+        "photos":  [
+
+                   ]
+    },
+    {
+        "id":  "oahu-ev-da-christmas-special-mvt-2026",
+        "city":  "oahu",
+        "name":  "Da Christmas Special: local sketch comedy (Manoa Valley Theatre)",
+        "kind":  "event",
+        "category":  "show-comedy-music",
+        "genre":  "shows-nights",
+        "tags":  [
+                     "comedy",
+                     "sketch",
+                     "local",
+                     "holiday",
+                     "date",
+                     "friends",
+                     "limited-time"
+                 ],
+        "hook":  "Only-in-Hawaii holiday sketch comedy, two nights only",
+        "description":  "A holiday sketch comedy show from the creators of Polynesian AF, packed with only-in-Hawaii humor and set like you are sitting in Aunty\u0027s living room for Christmas. It plays two nights only at Manoa Valley Theatre. A fun way to get a local laugh rather than a tourist show.",
+        "highlights":  [
+                           "Fri Dec 18 and Sat Dec 19, 7:30 pm",
+                           "Tickets from $25",
+                           "From the creators of Polynesian AF",
+                           "Tickets were not on sale yet on Dec 5"
+                       ],
+        "address":  "Manoa Valley Theatre, 2833 E Manoa Rd, Honolulu, HI 96822",
+        "neighborhood":  "Manoa",
+        "lat":  21.309016213369,
+        "lng":  -157.81155090338,
+        "geo_match":  "2833 E MANOA RD, HONOLULU, HI, 96822",
+        "indoor_outdoor":  "indoor",
+        "price_level":  "$",
+        "price_from":  25,
+        "price_known":  true,
+        "price_unit":  "per person",
+        "price_note":  "Tickets start at $25 per person.",
+        "duration_minutes":  null,
+        "min_minutes":  null,
+        "hours":  null,
+        "event_dates":  [
+                            {
+                                "start":  "2026-12-18T19:30"
+                            },
+                            {
+                                "start":  "2026-12-19T19:30"
+                            }
+                        ],
+        "hours_note":  "Shows at 7:30 pm.",
+        "closed_dates":  [
+
+                         ],
+        "booking":  "ticket",
+        "booking_url":  "https://www.manoavalleytheatre.com/",
+        "age_note":  null,
+        "phone":  "808-988-6131",
+        "website":  "https://www.manoavalleytheatre.com/",
+        "source_urls":  [
+                            "https://www.manoavalleytheatre.com/"
+                        ],
+        "good_for":  [
+                         "date",
+                         "friends"
+                     ],
+        "kid_bands":  null,
+        "verified":  {
+                         "status":  "unverified",
+                         "checked_on":  "2026-12-05",
+                         "evidence_url":  "https://www.manoavalleytheatre.com/"
+                     },
+        "weather":  {
+                        "wind_sensitive":  false,
+                        "snow_friendly":  false,
+                        "rain_ok":  true
+                    },
+        "evidence":  [
+                         {
+                             "field":  "dates",
+                             "quote":  "DECEMBER 18-19 | 7:30 PM AT MVT",
+                             "url":  "https://www.manoavalleytheatre.com/",
+                             "saved_file":  "data\\raw\\pages\\OSH2\\mvt-home.html"
+                         },
+                         {
+                             "field":  "price",
+                             "quote":  "TICKETS START AT $25",
+                             "url":  "https://www.manoavalleytheatre.com/",
+                             "saved_file":  "data\\raw\\pages\\OSH2\\mvt-home.html"
+                         },
+                         {
+                             "field":  "address",
+                             "quote":  "2833 E Manoa Rd, Honolulu, HI 96822",
+                             "url":  "https://www.manoavalleytheatre.com/",
+                             "saved_file":  "data\\raw\\pages\\OSH2\\mvt-home.html"
+                         }
+                     ],
+        "sid":  780,
+        "photos":  [
+
+                   ]
+    },
+    {
+        "id":  "oahu-ev-john-denver-christmas-hawaii-theatre-2026",
+        "city":  "oahu",
+        "name":  "Rocky Mountain High Experience: A John Denver Christmas (Hawaii Theatre)",
+        "kind":  "event",
+        "category":  "show-comedy-music",
+        "genre":  "shows-nights",
+        "tags":  [
+                     "concert",
+                     "tribute",
+                     "holiday",
+                     "family",
+                     "limited-time"
+                 ],
+        "hook":  "John Denver hits and holiday songs in a 1922 theatre",
+        "description":  "A nostalgic holiday tribute concert led by Rick Schuler, playing John Denver classics like Rocky Mountain High, Take Me Home, Country Roads, Annie\u0027s Song and Sunshine On My Shoulders. The second half nods to Denver\u0027s TV holiday specials with Aspenglow, Silent Night, Joy to the World and Chestnuts Roasting on an Open Fire. One Sunday matinee in the historic Hawaii Theatre downtown; billed as good for all ages.",
+        "highlights":  [
+                           "Sun Dec 27, 2026, 2 pm",
+                           "Led by tribute artist Rick Schuler",
+                           "Denver hits plus holiday songs",
+                           "Historic Hawaii Theatre, 1130 Bethel St"
+                       ],
+        "address":  "Hawaii Theatre, 1130 Bethel Street, Honolulu, HI 96813",
+        "neighborhood":  "Chinatown / Downtown",
+        "lat":  21.310836648513,
+        "lng":  -157.861110651208,
+        "geo_match":  "1130 BETHEL ST, HONOLULU, HI, 96813",
+        "indoor_outdoor":  "indoor",
+        "price_level":  null,
+        "price_from":  null,
+        "price_known":  false,
+        "price_unit":  null,
+        "price_note":  null,
+        "duration_minutes":  null,
+        "min_minutes":  null,
+        "hours":  null,
+        "event_dates":  [
+                            {
+                                "start":  "2026-12-27T14:00"
+                            }
+                        ],
+        "hours_note":  "Show at 2:00 pm.",
+        "closed_dates":  [
+
+                         ],
+        "booking":  "ticket",
+        "booking_url":  "https://hawaiitheatre.my.salesforce-sites.com/ticket/#/events/a0SUl000004OmnaMAC",
+        "age_note":  "All ages",
+        "phone":  "(808) 528-0506",
+        "website":  "https://www.hawaiitheatre.com/events/rocky-mountain-high-experience-a-john-denver-christmas/",
+        "source_urls":  [
+                            "https://www.hawaiitheatre.com/events/rocky-mountain-high-experience-a-john-denver-christmas/",
+                            "https://www.hawaiitheatre.com/upcoming-events/"
+                        ],
+        "good_for":  [
+                         "family",
+                         "date"
+                     ],
+        "kid_bands":  [
+                          "kids",
+                          "teens"
+                      ],
+        "verified":  {
+                         "status":  "unverified",
+                         "checked_on":  "2026-12-05",
+                         "evidence_url":  "https://www.hawaiitheatre.com/events/rocky-mountain-high-experience-a-john-denver-christmas/"
+                     },
+        "weather":  {
+                        "wind_sensitive":  false,
+                        "snow_friendly":  false,
+                        "rain_ok":  true
+                    },
+        "evidence":  [
+                         {
+                             "field":  "dates",
+                             "quote":  "December 27, 2026 ROCKY MOUNTAIN HIGH EXPERIENCE",
+                             "url":  "https://www.hawaiitheatre.com/upcoming-events/",
+                             "saved_file":  "data\\raw\\pages\\OSH2\\ht-events.html"
+                         },
+                         {
+                             "field":  "age",
+                             "quote":  "A true celebration for all ages",
+                             "url":  "https://www.hawaiitheatre.com/events/rocky-mountain-high-experience-a-john-denver-christmas/",
+                             "saved_file":  "data\\raw\\pages\\OSH2\\ht-johndenver.html"
+                         },
+                         {
+                             "field":  "address",
+                             "quote":  "1130 BETHEL STREET, HONOLULU, HI., 96813",
+                             "url":  "https://www.hawaiitheatre.com/events/rocky-mountain-high-experience-a-john-denver-christmas/",
+                             "saved_file":  "data\\raw\\pages\\OSH2\\ht-johndenver.html"
+                         }
+                     ],
+        "sid":  781,
+        "photos":  [
+
+                   ]
+    },
+    {
+        "id":  "oahu-ev-hasan-hates-ronny-hawaii-theatre-2027",
+        "city":  "oahu",
+        "name":  "Hasan Hates Ronny: Hasan Minhaj vs Ronny Chieng (Hawaii Theatre)",
+        "kind":  "event",
+        "category":  "show-comedy-music",
+        "genre":  "shows-nights",
+        "tags":  [
+                     "comedy",
+                     "stand-up",
+                     "new-year",
+                     "date",
+                     "friends",
+                     "limited-time"
+                 ],
+        "hook":  "Two big-name comics in a no-rules comedy debate",
+        "description":  "Comedians Hasan Minhaj and Ronny Chieng share the stage in a mock debate \u0027to the death\u0027, trading insults about America, presidents, the economy, food, dating, family values and each other\u0027s families. Think a presidential town hall with far less decorum. It plays the historic Hawaii Theatre on New Year\u0027s Day and the next night.",
+        "highlights":  [
+                           "Fri Jan 1, 2027 9:30 pm; Sat Jan 2, 2027 7 pm",
+                           "Two shows on Jan 1 plus one on Jan 2",
+                           "Debate-style two-comic show",
+                           "Historic Hawaii Theatre, 1130 Bethel St"
+                       ],
+        "address":  "Hawaii Theatre, 1130 Bethel Street, Honolulu, HI 96813",
+        "neighborhood":  "Chinatown / Downtown",
+        "lat":  21.310836648513,
+        "lng":  -157.861110651208,
+        "geo_match":  "1130 BETHEL ST, HONOLULU, HI, 96813",
+        "indoor_outdoor":  "indoor",
+        "price_level":  null,
+        "price_from":  null,
+        "price_known":  false,
+        "price_unit":  null,
+        "price_note":  null,
+        "duration_minutes":  null,
+        "min_minutes":  null,
+        "hours":  null,
+        "event_dates":  [
+                            {
+                                "start":  "2027-01-01T21:30"
+                            },
+                            {
+                                "start":  "2027-01-02T19:00"
+                            }
+                        ],
+        "hours_note":  "Fri Jan 1 at 7:00 pm and 9:30 pm, Sat Jan 2 at 7:00 pm. The 7 pm Jan 1 show was sold out on Dec 5.",
+        "closed_dates":  [
+
+                         ],
+        "booking":  "ticket",
+        "booking_url":  "https://hawaiitheatre.my.salesforce-sites.com/ticket/#/events/a0SUl00000BATC5MAP",
+        "age_note":  null,
+        "phone":  "(808) 528-0506",
+        "website":  "https://www.hawaiitheatre.com/events/hasan-hates-ronny-ronny-hates-hasan/",
+        "source_urls":  [
+                            "https://www.hawaiitheatre.com/events/hasan-hates-ronny-ronny-hates-hasan/",
+                            "https://www.hawaiitheatre.com/upcoming-events/"
+                        ],
+        "good_for":  [
+                         "date",
+                         "friends"
+                     ],
+        "kid_bands":  null,
+        "verified":  {
+                         "status":  "unverified",
+                         "checked_on":  "2026-12-05",
+                         "evidence_url":  "https://www.hawaiitheatre.com/events/hasan-hates-ronny-ronny-hates-hasan/"
+                     },
+        "weather":  {
+                        "wind_sensitive":  false,
+                        "snow_friendly":  false,
+                        "rain_ok":  true
+                    },
+        "evidence":  [
+                         {
+                             "field":  "dates",
+                             "quote":  "January 1, 2027 TO January 2, 2027 HASAN HATES RONNY",
+                             "url":  "https://www.hawaiitheatre.com/upcoming-events/",
+                             "saved_file":  "data\\raw\\pages\\OSH2\\ht-events.html"
+                         },
+                         {
+                             "field":  "address",
+                             "quote":  "1130 BETHEL STREET, HONOLULU, HI., 96813",
+                             "url":  "https://www.hawaiitheatre.com/events/hasan-hates-ronny-ronny-hates-hasan/",
+                             "saved_file":  "data\\raw\\pages\\OSH2\\ht-hasan.html"
+                         }
+                     ],
+        "sid":  782,
+        "photos":  [
+
+                   ]
+    },
+    {
+        "id":  "oahu-ev-mariah-christmas-tribute-blue-note-2026",
+        "city":  "oahu",
+        "name":  "Mariah Carey Christmas Tribute by Jiayin (Blue Note Hawaii)",
+        "kind":  "event",
+        "category":  "show-comedy-music",
+        "genre":  "shows-nights",
+        "tags":  [
+                     "live-music",
+                     "holiday",
+                     "pop",
+                     "date",
+                     "friends"
+                 ],
+        "hook":  "Mariah\u0027s holiday hits sung live in a Waikiki jazz club",
+        "description":  "Honolulu singer-songwriter Jiayin and friends sing Mariah Carey\u0027s biggest hits and her Christmas songs for a festive Monday night at Blue Note Hawaii, the supper-club jazz room inside the Outrigger Waikiki. Seating is first come, first served by section, with a full bar and dinner menu and a $20 food and drink minimum per person.",
+        "highlights":  [
+                           "Mon Dec 7, 7 pm (doors 5 pm)",
+                           "Tickets $20-$25 plus $20 food/drink minimum",
+                           "Table seating all ages; bar area 21+",
+                           "Validated parking at Outrigger Paradise, $6 for 4 hours"
+                       ],
+        "address":  "Blue Note Hawaii, Outrigger Waikiki Beach Resort, 2335 Kalakaua Ave, Honolulu, HI 96815",
+        "neighborhood":  "Waikiki",
+        "lat":  21.277592266226,
+        "lng":  -157.827325855805,
+        "geo_match":  "2335 KALAKAUA AVE, HONOLULU, HI, 96815",
+        "indoor_outdoor":  "indoor",
+        "price_level":  "$",
+        "price_from":  20,
+        "price_known":  true,
+        "price_unit":  "per person",
+        "price_note":  "Tickets $20-$25, plus a $20 food/drink minimum each.",
+        "duration_minutes":  null,
+        "min_minutes":  null,
+        "hours":  null,
+        "event_dates":  [
+                            {
+                                "start":  "2026-12-07T19:00"
+                            }
+                        ],
+        "hours_note":  "Show 7:00 pm; doors 5:00 pm.",
+        "closed_dates":  [
+
+                         ],
+        "booking":  "ticket",
+        "booking_url":  "https://www.bluenotejazz.com/hawaii/tm-event/mariah-carey-christmas-tribute-by-jiayin/",
+        "age_note":  "Table seating all ages; bar area 21+.",
+        "phone":  "",
+        "website":  "https://www.bluenotejazz.com/hawaii/tm-event/mariah-carey-christmas-tribute-by-jiayin/",
+        "source_urls":  [
+                            "https://www.bluenotejazz.com/hawaii/tm-event/mariah-carey-christmas-tribute-by-jiayin/"
+                        ],
+        "good_for":  [
+                         "date",
+                         "friends"
+                     ],
+        "kid_bands":  null,
+        "verified":  {
+                         "status":  "unverified",
+                         "checked_on":  "2026-12-05",
+                         "evidence_url":  "https://www.bluenotejazz.com/hawaii/tm-event/mariah-carey-christmas-tribute-by-jiayin/"
+                     },
+        "weather":  {
+                        "wind_sensitive":  false,
+                        "snow_friendly":  false,
+                        "rain_ok":  true
+                    },
+        "evidence":  [
+                         {
+                             "field":  "dates",
+                             "quote":  "Mon, Dec 7 7:00 PM (Doors 5:00 PM)",
+                             "url":  "https://www.bluenotejazz.com/hawaii/tm-event/mariah-carey-christmas-tribute-by-jiayin/",
+                             "saved_file":  "data\\raw\\pages\\OSH2\\bn-mariah-carey-christmas-tribute-by-jiayin.html"
+                         },
+                         {
+                             "field":  "price",
+                             "quote":  "Tickets $20-$25",
+                             "url":  "https://www.bluenotejazz.com/hawaii/tm-event/mariah-carey-christmas-tribute-by-jiayin/",
+                             "saved_file":  "data\\raw\\pages\\OSH2\\bn-mariah-carey-christmas-tribute-by-jiayin.html"
+                         },
+                         {
+                             "field":  "age",
+                             "quote":  "Table Seating is All Ages, Bar Area is 21+.",
+                             "url":  "https://www.bluenotejazz.com/hawaii/tm-event/mariah-carey-christmas-tribute-by-jiayin/",
+                             "saved_file":  "data\\raw\\pages\\OSH2\\bn-mariah-carey-christmas-tribute-by-jiayin.html"
+                         },
+                         {
+                             "field":  "address",
+                             "quote":  "2335 Kalakaua Ave.",
+                             "url":  "https://www.bluenotejazz.com/hawaii/tm-event/mariah-carey-christmas-tribute-by-jiayin/",
+                             "saved_file":  "data\\raw\\pages\\OSH2\\bn-mariah-carey-christmas-tribute-by-jiayin.html"
+                         }
+                     ],
+        "sid":  783,
+        "photos":  [
+
+                   ]
+    },
+    {
+        "id":  "oahu-ev-kaia-soul-christmas-blue-note-2026",
+        "city":  "oahu",
+        "name":  "Kaia Soul: A Very Soulful Christmas (Blue Note Hawaii)",
+        "kind":  "event",
+        "category":  "show-comedy-music",
+        "genre":  "shows-nights",
+        "tags":  [
+                     "live-music",
+                     "holiday",
+                     "r-and-b",
+                     "local",
+                     "date",
+                     "friends"
+                 ],
+        "hook":  "Hawaii-raised R\u0026B singer\u0027s holiday homecoming show",
+        "description":  "Hawaii-raised singer-songwriter Kaia Soul, who studied at NYU\u0027s Clive Davis Institute and now works between Hawaii, New York and Los Angeles, comes home for a holiday show with her live band. Expect her own R\u0026B and pop songs mixed with a few Christmas favorites, at Blue Note Hawaii inside the Outrigger Waikiki. First-come seating by section, full bar and dinner menu, $20 food and drink minimum.",
+        "highlights":  [
+                           "Tue Dec 8, 7 pm (doors 5 pm)",
+                           "Tickets $20-$25 plus $20 food/drink minimum",
+                           "Original R\u0026B/pop plus holiday songs, live band",
+                           "Table seating all ages; bar area 21+"
+                       ],
+        "address":  "Blue Note Hawaii, Outrigger Waikiki Beach Resort, 2335 Kalakaua Ave, Honolulu, HI 96815",
+        "neighborhood":  "Waikiki",
+        "lat":  21.277592266226,
+        "lng":  -157.827325855805,
+        "geo_match":  "2335 KALAKAUA AVE, HONOLULU, HI, 96815",
+        "indoor_outdoor":  "indoor",
+        "price_level":  "$",
+        "price_from":  20,
+        "price_known":  true,
+        "price_unit":  "per person",
+        "price_note":  "Tickets $20-$25, plus a $20 food/drink minimum each.",
+        "duration_minutes":  null,
+        "min_minutes":  null,
+        "hours":  null,
+        "event_dates":  [
+                            {
+                                "start":  "2026-12-08T19:00"
+                            }
+                        ],
+        "hours_note":  "Show 7:00 pm; doors 5:00 pm.",
+        "closed_dates":  [
+
+                         ],
+        "booking":  "ticket",
+        "booking_url":  "https://www.bluenotejazz.com/hawaii/tm-event/kaia-soul/",
+        "age_note":  "Table seating all ages; bar area 21+.",
+        "phone":  "",
+        "website":  "https://www.bluenotejazz.com/hawaii/tm-event/kaia-soul/",
+        "source_urls":  [
+                            "https://www.bluenotejazz.com/hawaii/tm-event/kaia-soul/"
+                        ],
+        "good_for":  [
+                         "date",
+                         "friends"
+                     ],
+        "kid_bands":  null,
+        "verified":  {
+                         "status":  "unverified",
+                         "checked_on":  "2026-12-05",
+                         "evidence_url":  "https://www.bluenotejazz.com/hawaii/tm-event/kaia-soul/"
+                     },
+        "weather":  {
+                        "wind_sensitive":  false,
+                        "snow_friendly":  false,
+                        "rain_ok":  true
+                    },
+        "evidence":  [
+                         {
+                             "field":  "dates",
+                             "quote":  "Tue, Dec 8 7:00 PM (Doors 5:00 PM)",
+                             "url":  "https://www.bluenotejazz.com/hawaii/tm-event/kaia-soul/",
+                             "saved_file":  "data\\raw\\pages\\OSH2\\bn-kaia-soul.html"
+                         },
+                         {
+                             "field":  "price",
+                             "quote":  "Tickets $20-$25",
+                             "url":  "https://www.bluenotejazz.com/hawaii/tm-event/kaia-soul/",
+                             "saved_file":  "data\\raw\\pages\\OSH2\\bn-kaia-soul.html"
+                         },
+                         {
+                             "field":  "age",
+                             "quote":  "Table Seating is All Ages, Bar Area is 21+.",
+                             "url":  "https://www.bluenotejazz.com/hawaii/tm-event/kaia-soul/",
+                             "saved_file":  "data\\raw\\pages\\OSH2\\bn-kaia-soul.html"
+                         },
+                         {
+                             "field":  "address",
+                             "quote":  "2335 Kalakaua Ave.",
+                             "url":  "https://www.bluenotejazz.com/hawaii/tm-event/kaia-soul/",
+                             "saved_file":  "data\\raw\\pages\\OSH2\\bn-kaia-soul.html"
+                         }
+                     ],
+        "sid":  784,
+        "photos":  [
+
+                   ]
+    },
+    {
+        "id":  "oahu-ev-liza-treyger-blue-note-2026",
+        "city":  "oahu",
+        "name":  "Liza Treyger stand-up (Blue Note Hawaii)",
+        "kind":  "event",
+        "category":  "show-comedy-music",
+        "genre":  "shows-nights",
+        "tags":  [
+                     "comedy",
+                     "stand-up",
+                     "date",
+                     "friends"
+                 ],
+        "hook":  "Netflix and Comedy Central comic in a Waikiki club",
+        "description":  "Stand-up from Liza Treyger, a Chicago-raised, New York-based comic with Netflix and Comedy Central half-hour specials, seen in The King of Staten Island and on Late Night with Seth Meyers, and host of the podcast Enemies. Part of the Blue Note Comedy Series at Blue Note Hawaii inside the Outrigger Waikiki. First-come seating by section, full bar and dinner menu, $20 food and drink minimum.",
+        "highlights":  [
+                           "Mon Dec 21, 7 pm (doors 5 pm)",
+                           "Tickets $25-$35 plus $20 food/drink minimum",
+                           "Table seating all ages; bar area 21+"
+                       ],
+        "address":  "Blue Note Hawaii, Outrigger Waikiki Beach Resort, 2335 Kalakaua Ave, Honolulu, HI 96815",
+        "neighborhood":  "Waikiki",
+        "lat":  21.277592266226,
+        "lng":  -157.827325855805,
+        "geo_match":  "2335 KALAKAUA AVE, HONOLULU, HI, 96815",
+        "indoor_outdoor":  "indoor",
+        "price_level":  "$$",
+        "price_from":  25,
+        "price_known":  true,
+        "price_unit":  "per person",
+        "price_note":  "Tickets $25-$35, plus a $20 food/drink minimum each.",
+        "duration_minutes":  null,
+        "min_minutes":  null,
+        "hours":  null,
+        "event_dates":  [
+                            {
+                                "start":  "2026-12-21T19:00"
+                            }
+                        ],
+        "hours_note":  "Show 7:00 pm; doors 5:00 pm.",
+        "closed_dates":  [
+
+                         ],
+        "booking":  "ticket",
+        "booking_url":  "https://www.bluenotejazz.com/hawaii/tm-event/liza-treyger/",
+        "age_note":  "Table seating all ages; bar area 21+.",
+        "phone":  "",
+        "website":  "https://www.bluenotejazz.com/hawaii/tm-event/liza-treyger/",
+        "source_urls":  [
+                            "https://www.bluenotejazz.com/hawaii/tm-event/liza-treyger/"
+                        ],
+        "good_for":  [
+                         "date",
+                         "friends"
+                     ],
+        "kid_bands":  null,
+        "verified":  {
+                         "status":  "unverified",
+                         "checked_on":  "2026-12-05",
+                         "evidence_url":  "https://www.bluenotejazz.com/hawaii/tm-event/liza-treyger/"
+                     },
+        "weather":  {
+                        "wind_sensitive":  false,
+                        "snow_friendly":  false,
+                        "rain_ok":  true
+                    },
+        "evidence":  [
+                         {
+                             "field":  "dates",
+                             "quote":  "Mon, Dec 21 7:00 PM (Doors 5:00 PM)",
+                             "url":  "https://www.bluenotejazz.com/hawaii/tm-event/liza-treyger/",
+                             "saved_file":  "data\\raw\\pages\\OSH2\\bn-liza-treyger.html"
+                         },
+                         {
+                             "field":  "price",
+                             "quote":  "Tickets​ $25-$35",
+                             "url":  "https://www.bluenotejazz.com/hawaii/tm-event/liza-treyger/",
+                             "saved_file":  "data\\raw\\pages\\OSH2\\bn-liza-treyger.html"
+                         },
+                         {
+                             "field":  "age",
+                             "quote":  "Table Seating is All Ages, Bar Area is 21+.",
+                             "url":  "https://www.bluenotejazz.com/hawaii/tm-event/liza-treyger/",
+                             "saved_file":  "data\\raw\\pages\\OSH2\\bn-liza-treyger.html"
+                         },
+                         {
+                             "field":  "address",
+                             "quote":  "2335 Kalakaua Ave.",
+                             "url":  "https://www.bluenotejazz.com/hawaii/tm-event/liza-treyger/",
+                             "saved_file":  "data\\raw\\pages\\OSH2\\bn-liza-treyger.html"
+                         }
+                     ],
+        "sid":  785,
+        "photos":  [
+
+                   ]
+    },
+    {
+        "id":  "oahu-ev-magical-mystery-show-blue-note-2026",
+        "city":  "oahu",
+        "name":  "The Magical Mystery Show with Shoot Ogawa (Blue Note Hawaii)",
+        "kind":  "event",
+        "category":  "show-comedy-music",
+        "genre":  "shows-nights",
+        "tags":  [
+                     "magic",
+                     "comedy",
+                     "date",
+                     "friends",
+                     "family"
+                 ],
+        "hook":  "World-champion close-up magic, just feet away",
+        "description":  "An intimate, interactive comedy-magic night starring Shoot Ogawa, a FISM world champion of magic seen on Penn \u0026 Teller: Fool Us and Masters of Illusion. You sit just feet away while objects slowly vanish and reappear and an audience member floats above the crowd in full lighting. Billed as good for both a family outing and a date night, at Blue Note Hawaii inside the Outrigger Waikiki, with a full bar and dinner menu and a $20 food and drink minimum.",
+        "highlights":  [
+                           "Wed Dec 23, 7 pm (doors 5 pm)",
+                           "Tickets $45-$65 plus $20 food/drink minimum",
+                           "FISM world champion; seen on Penn \u0026 Teller: Fool Us",
+                           "Table seating all ages; bar area 21+"
+                       ],
+        "address":  "Blue Note Hawaii, Outrigger Waikiki Beach Resort, 2335 Kalakaua Ave, Honolulu, HI 96815",
+        "neighborhood":  "Waikiki",
+        "lat":  21.277592266226,
+        "lng":  -157.827325855805,
+        "geo_match":  "2335 KALAKAUA AVE, HONOLULU, HI, 96815",
+        "indoor_outdoor":  "indoor",
+        "price_level":  "$$",
+        "price_from":  45,
+        "price_known":  true,
+        "price_unit":  "per person",
+        "price_note":  "Tickets $45-$65, plus a $20 food/drink minimum each.",
+        "duration_minutes":  null,
+        "min_minutes":  null,
+        "hours":  null,
+        "event_dates":  [
+                            {
+                                "start":  "2026-12-23T19:00"
+                            }
+                        ],
+        "hours_note":  "Show 7:00 pm; doors 5:00 pm.",
+        "closed_dates":  [
+
+                         ],
+        "booking":  "ticket",
+        "booking_url":  "https://www.bluenotejazz.com/hawaii/tm-event/the-magical-mystery-show-2/",
+        "age_note":  "Table seating all ages; bar area 21+.",
+        "phone":  "",
+        "website":  "https://www.bluenotejazz.com/hawaii/tm-event/the-magical-mystery-show-2/",
+        "source_urls":  [
+                            "https://www.bluenotejazz.com/hawaii/tm-event/the-magical-mystery-show-2/"
+                        ],
+        "good_for":  [
+                         "date",
+                         "friends",
+                         "family"
+                     ],
+        "kid_bands":  [
+                          "kids",
+                          "teens"
+                      ],
+        "verified":  {
+                         "status":  "unverified",
+                         "checked_on":  "2026-12-05",
+                         "evidence_url":  "https://www.bluenotejazz.com/hawaii/tm-event/the-magical-mystery-show-2/"
+                     },
+        "weather":  {
+                        "wind_sensitive":  false,
+                        "snow_friendly":  false,
+                        "rain_ok":  true
+                    },
+        "evidence":  [
+                         {
+                             "field":  "dates",
+                             "quote":  "Wed, Dec 23 7:00 PM (Doors 5:00 PM)",
+                             "url":  "https://www.bluenotejazz.com/hawaii/tm-event/the-magical-mystery-show-2/",
+                             "saved_file":  "data\\raw\\pages\\OSH2\\bn-the-magical-mystery-show-2.html"
+                         },
+                         {
+                             "field":  "price",
+                             "quote":  "Tickets $45-$65",
+                             "url":  "https://www.bluenotejazz.com/hawaii/tm-event/the-magical-mystery-show-2/",
+                             "saved_file":  "data\\raw\\pages\\OSH2\\bn-the-magical-mystery-show-2.html"
+                         },
+                         {
+                             "field":  "age",
+                             "quote":  "Table Seating is All Ages, Bar Area is 21+.",
+                             "url":  "https://www.bluenotejazz.com/hawaii/tm-event/the-magical-mystery-show-2/",
+                             "saved_file":  "data\\raw\\pages\\OSH2\\bn-the-magical-mystery-show-2.html"
+                         },
+                         {
+                             "field":  "address",
+                             "quote":  "2335 Kalakaua Ave.",
+                             "url":  "https://www.bluenotejazz.com/hawaii/tm-event/the-magical-mystery-show-2/",
+                             "saved_file":  "data\\raw\\pages\\OSH2\\bn-the-magical-mystery-show-2.html"
+                         }
+                     ],
+        "sid":  786,
+        "photos":  [
+
+                   ]
+    },
+    {
+        "id":  "oahu-ev-eric-bellinger-blue-note-2026",
+        "city":  "oahu",
+        "name":  "Eric Bellinger (Blue Note Hawaii)",
+        "kind":  "event",
+        "category":  "show-comedy-music",
+        "genre":  "shows-nights",
+        "tags":  [
+                     "live-music",
+                     "r-and-b",
+                     "date",
+                     "friends"
+                 ],
+        "hook":  "Grammy-winning R\u0026B singer-songwriter, two nights",
+        "description":  "R\u0026B singer and songwriter Eric Bellinger, a Grammy winner for his writing on Chris Brown\u0027s F.A.M.E. who has also written for Usher, Justin Bieber and Brandy, plays two nights after Christmas at Blue Note Hawaii inside the Outrigger Waikiki. His own albums include The Rebirth and the Cuffing Season records. First-come seating by section, full bar and dinner menu, $20 food and drink minimum.",
+        "highlights":  [
+                           "Sat Dec 26, 7 pm (doors 5 pm); Sun Dec 27, 8 pm (doors 6 pm)",
+                           "Tickets $25-$40 plus $20 food/drink minimum",
+                           "Table seating all ages; bar area 21+"
+                       ],
+        "address":  "Blue Note Hawaii, Outrigger Waikiki Beach Resort, 2335 Kalakaua Ave, Honolulu, HI 96815",
+        "neighborhood":  "Waikiki",
+        "lat":  21.277592266226,
+        "lng":  -157.827325855805,
+        "geo_match":  "2335 KALAKAUA AVE, HONOLULU, HI, 96815",
+        "indoor_outdoor":  "indoor",
+        "price_level":  "$$",
+        "price_from":  25,
+        "price_known":  true,
+        "price_unit":  "per person",
+        "price_note":  "Tickets $25-$40, plus a $20 food/drink minimum each.",
+        "duration_minutes":  null,
+        "min_minutes":  null,
+        "hours":  null,
+        "event_dates":  [
+                            {
+                                "start":  "2026-12-26T19:00"
+                            },
+                            {
+                                "start":  "2026-12-27T20:00"
+                            }
+                        ],
+        "hours_note":  "Sat show 7:00 pm (doors 5:00 pm); Sun show 8:00 pm (doors 6:00 pm).",
+        "closed_dates":  [
+
+                         ],
+        "booking":  "ticket",
+        "booking_url":  "https://www.bluenotejazz.com/hawaii/tm-event/eric-bellinger/",
+        "age_note":  "Table seating all ages; bar area 21+.",
+        "phone":  "",
+        "website":  "https://www.bluenotejazz.com/hawaii/tm-event/eric-bellinger/",
+        "source_urls":  [
+                            "https://www.bluenotejazz.com/hawaii/tm-event/eric-bellinger/"
+                        ],
+        "good_for":  [
+                         "date",
+                         "friends"
+                     ],
+        "kid_bands":  null,
+        "verified":  {
+                         "status":  "unverified",
+                         "checked_on":  "2026-12-05",
+                         "evidence_url":  "https://www.bluenotejazz.com/hawaii/tm-event/eric-bellinger/"
+                     },
+        "weather":  {
+                        "wind_sensitive":  false,
+                        "snow_friendly":  false,
+                        "rain_ok":  true
+                    },
+        "evidence":  [
+                         {
+                             "field":  "dates",
+                             "quote":  "Sat, Dec 26 7:00 PM (Doors 5:00 PM)",
+                             "url":  "https://www.bluenotejazz.com/hawaii/tm-event/eric-bellinger/",
+                             "saved_file":  "data\\raw\\pages\\OSH2\\bn-eric-bellinger.html"
+                         },
+                         {
+                             "field":  "price",
+                             "quote":  "Tickets $25-$40",
+                             "url":  "https://www.bluenotejazz.com/hawaii/tm-event/eric-bellinger/",
+                             "saved_file":  "data\\raw\\pages\\OSH2\\bn-eric-bellinger.html"
+                         },
+                         {
+                             "field":  "age",
+                             "quote":  "Table Seating is All Ages, Bar Area is 21+.",
+                             "url":  "https://www.bluenotejazz.com/hawaii/tm-event/eric-bellinger/",
+                             "saved_file":  "data\\raw\\pages\\OSH2\\bn-eric-bellinger.html"
+                         },
+                         {
+                             "field":  "address",
+                             "quote":  "2335 Kalakaua Ave.",
+                             "url":  "https://www.bluenotejazz.com/hawaii/tm-event/eric-bellinger/",
+                             "saved_file":  "data\\raw\\pages\\OSH2\\bn-eric-bellinger.html"
+                         }
+                     ],
+        "sid":  787,
+        "photos":  [
+
+                   ]
+    },
+    {
+        "id":  "oahu-ev-david-yamasaki-christmas-wish-blue-note-2026",
+        "city":  "oahu",
+        "name":  "David Yamasaki \u0026 Friends: A Christmas Wish (Blue Note Hawaii)",
+        "kind":  "event",
+        "category":  "show-comedy-music",
+        "genre":  "shows-nights",
+        "tags":  [
+                     "live-music",
+                     "jazz",
+                     "holiday",
+                     "local",
+                     "date"
+                 ],
+        "hook":  "Mellow three-guitar holiday jazz and bossa nova",
+        "description":  "Honolulu jazz guitarist David Yamasaki brings his three-guitar trio with Robert Shinoda and Shoji Ledward for a warm, unhurried evening of Christmas songs, bossas and standards, built around his 2026 album A Christmas Wish. Vocalists Rachel Gonzales (who sings the album\u0027s title track) and Sandy Tsukiyama join for a few songs each. At Blue Note Hawaii inside the Outrigger Waikiki, with a full bar and dinner menu and a $20 food and drink minimum.",
+        "highlights":  [
+                           "Mon Dec 28, 7 pm (doors 5 pm)",
+                           "Tickets $25-$35 plus $20 food/drink minimum",
+                           "Three jazz guitars plus two guest singers",
+                           "Table seating all ages; bar area 21+"
+                       ],
+        "address":  "Blue Note Hawaii, Outrigger Waikiki Beach Resort, 2335 Kalakaua Ave, Honolulu, HI 96815",
+        "neighborhood":  "Waikiki",
+        "lat":  21.277592266226,
+        "lng":  -157.827325855805,
+        "geo_match":  "2335 KALAKAUA AVE, HONOLULU, HI, 96815",
+        "indoor_outdoor":  "indoor",
+        "price_level":  "$$",
+        "price_from":  25,
+        "price_known":  true,
+        "price_unit":  "per person",
+        "price_note":  "Tickets $25-$35, plus a $20 food/drink minimum each.",
+        "duration_minutes":  null,
+        "min_minutes":  null,
+        "hours":  null,
+        "event_dates":  [
+                            {
+                                "start":  "2026-12-28T19:00"
+                            }
+                        ],
+        "hours_note":  "Show 7:00 pm; doors 5:00 pm.",
+        "closed_dates":  [
+
+                         ],
+        "booking":  "ticket",
+        "booking_url":  "https://www.bluenotejazz.com/hawaii/tm-event/david-yamasaki-friends-a-christmas-wish/",
+        "age_note":  "Table seating all ages; bar area 21+.",
+        "phone":  "",
+        "website":  "https://www.bluenotejazz.com/hawaii/tm-event/david-yamasaki-friends-a-christmas-wish/",
+        "source_urls":  [
+                            "https://www.bluenotejazz.com/hawaii/tm-event/david-yamasaki-friends-a-christmas-wish/"
+                        ],
+        "good_for":  [
+                         "date",
+                         "friends"
+                     ],
+        "kid_bands":  null,
+        "verified":  {
+                         "status":  "unverified",
+                         "checked_on":  "2026-12-05",
+                         "evidence_url":  "https://www.bluenotejazz.com/hawaii/tm-event/david-yamasaki-friends-a-christmas-wish/"
+                     },
+        "weather":  {
+                        "wind_sensitive":  false,
+                        "snow_friendly":  false,
+                        "rain_ok":  true
+                    },
+        "evidence":  [
+                         {
+                             "field":  "dates",
+                             "quote":  "Mon, Dec 28 7:00 PM (Doors 5:00 PM)",
+                             "url":  "https://www.bluenotejazz.com/hawaii/tm-event/david-yamasaki-friends-a-christmas-wish/",
+                             "saved_file":  "data\\raw\\pages\\OSH2\\bn-david-yamasaki-friends-a-christmas-wish.html"
+                         },
+                         {
+                             "field":  "price",
+                             "quote":  "Tickets $25-$35",
+                             "url":  "https://www.bluenotejazz.com/hawaii/tm-event/david-yamasaki-friends-a-christmas-wish/",
+                             "saved_file":  "data\\raw\\pages\\OSH2\\bn-david-yamasaki-friends-a-christmas-wish.html"
+                         },
+                         {
+                             "field":  "age",
+                             "quote":  "Table Seating is All Ages, Bar Area is 21+.",
+                             "url":  "https://www.bluenotejazz.com/hawaii/tm-event/david-yamasaki-friends-a-christmas-wish/",
+                             "saved_file":  "data\\raw\\pages\\OSH2\\bn-david-yamasaki-friends-a-christmas-wish.html"
+                         },
+                         {
+                             "field":  "address",
+                             "quote":  "2335 Kalakaua Ave.",
+                             "url":  "https://www.bluenotejazz.com/hawaii/tm-event/david-yamasaki-friends-a-christmas-wish/",
+                             "saved_file":  "data\\raw\\pages\\OSH2\\bn-david-yamasaki-friends-a-christmas-wish.html"
+                         }
+                     ],
+        "sid":  788,
+        "photos":  [
+
+                   ]
     }
 ]
