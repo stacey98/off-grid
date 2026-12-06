@@ -2366,7 +2366,7 @@ html[data-ts="xl"]{--ts:1.3}
 'use strict';
 
 var APP_NAME = 'Off-Grid';  // THE app name: page title, wordmark, About and the share text all read this one constant. The owner picked "Off-Grid" as the working name (2026-11-13).
-var VERSION = 'v5.44 (2026-12-05)';   // v5.44: 'Other days' / 'Not open now' open by default in every view and time chip; nightlife-tagged places stay out of Home's three and fillers unless Bars & nightlife is on. v5.43: Today list starts at the top after a change, shows tonight's events, folds 'Other days'; kind tiles never a dead-end 0 ('3 later' / '2 tmrw' / 'none yet'); '43 open · 214 in all'; Back after a search restores Home; round Map button at 320 px; self-tests in every language.   // v5.42: nightclubs (tag club / nightclub / dance-club) out of the default picks unless Bars & nightlife is on.   // v5.41-d: picks doable now or soon and from the chosen area first (then nearest), search words (ru / zh / ko, luau = lūʻau), Russian area names, Walk only far = drive time, compact Home. v5.41-c: simpler Home (one-tap time chips Now / Tonight / Tomorrow / This weekend / Pick a date, kind buttons that open the list, Kids / Free / Under $30 chips that stay on in the list and in search with a Clear link), last-entry notes in brackets apply only to the days on their line (Peppermill). v5.41-b: shared trips: pull + merge before every save (two people editing never lose places or plan days), owner can remove a member, party size owner-only, 'You were removed' / 'deleted' notices, malformed-link card, account sheet refresh, 'Shared trip' wording, ru/zh/ko join card, translated area in the detail kicker.   // v5.41-a: 21+ places never in the three unless Bars & nightlife is on + a 21+ badge on cards, rows and the detail; one leave-time line (walk time under 1 mi); 'Later or farther' heading with Opening soon apart from Open; show-status lines that don't contradict; 'near you' with GPS; translated area name in the detail 'from' line.   // v5.40: street mini-map in Getting there (grid + 'Map didn't load' on failure), walk first under 1 mi (same number as the card), translated names on map labels, holiday 'times not posted' row in ru/zh/ko, 'from the start point' + Use my location.   // v5.39: Home's list shows every open place (count = rows, Show all N) + Not open / the whole city; Blend card off Home; one Only-in switch; no preview banner; V537B3-R2 pick order.   // v5.37-b4: translation leftovers (ru / zh / ko: When sheet, banners, status bits, prices, stations, friend profile, username lines), city wording (search examples, About per city and per copy, phone location-blocked line), a Why? line under hours not confirmed / sources disagree / call first, Access line + Step-free chip, text size (Normal / Large / Larger), 44 px tap targets, map fits a city's places. v5.37-b3: picks (no place inside another, start area first, no unsure-end or card-game top pick, ideas follow their own times), walk time first under 1 mi + nearest CTA stop, quick time chips + city time label + 60 days ahead, real prices on every card, deal chips only on the chosen day + residents, counts match lists, past dates never listed. v5.37-b2: filters (Walk about 20 min, travel both ways in Time I have, Free chip + price by amount + $$$$, kids age bands, No 21+ via adults_only, no 0-result chips, Closest first in lists). v5.37-b1: nothing pops up on first open (sign-in at the first save, taste test = Home card only), language button on the first screen, search by whole words / word starts + synonyms + notes, results open-then-closest, one-tap neighborhood start, 320 px suggestions in view.   // v5.36: Las Vegas city (slug vegas, America/Los_Angeles), hidden while the file has 0 Vegas items. v5.35: shared trips with an invite link (#t_<token>, supabase/trips.sql). v5.34: the picked half of a would-you-rather counts as a liked place for "Save all"
+var VERSION = 'v5.45 (2026-12-06)';   // v5.45: holiday_exempt (open-air place, no gate) keeps its weekly hours on major holidays; self-test V537B3-R3 runs at a fixed time. v5.44: 'Other days' / 'Not open now' open by default in every view and time chip; nightlife-tagged places stay out of Home's three and fillers unless Bars & nightlife is on. v5.43: Today list starts at the top after a change, shows tonight's events, folds 'Other days'; kind tiles never a dead-end 0 ('3 later' / '2 tmrw' / 'none yet'); '43 open · 214 in all'; Back after a search restores Home; round Map button at 320 px; self-tests in every language.   // v5.42: nightclubs (tag club / nightclub / dance-club) out of the default picks unless Bars & nightlife is on.   // v5.41-d: picks doable now or soon and from the chosen area first (then nearest), search words (ru / zh / ko, luau = lūʻau), Russian area names, Walk only far = drive time, compact Home. v5.41-c: simpler Home (one-tap time chips Now / Tonight / Tomorrow / This weekend / Pick a date, kind buttons that open the list, Kids / Free / Under $30 chips that stay on in the list and in search with a Clear link), last-entry notes in brackets apply only to the days on their line (Peppermill). v5.41-b: shared trips: pull + merge before every save (two people editing never lose places or plan days), owner can remove a member, party size owner-only, 'You were removed' / 'deleted' notices, malformed-link card, account sheet refresh, 'Shared trip' wording, ru/zh/ko join card, translated area in the detail kicker.   // v5.41-a: 21+ places never in the three unless Bars & nightlife is on + a 21+ badge on cards, rows and the detail; one leave-time line (walk time under 1 mi); 'Later or farther' heading with Opening soon apart from Open; show-status lines that don't contradict; 'near you' with GPS; translated area name in the detail 'from' line.   // v5.40: street mini-map in Getting there (grid + 'Map didn't load' on failure), walk first under 1 mi (same number as the card), translated names on map labels, holiday 'times not posted' row in ru/zh/ko, 'from the start point' + Use my location.   // v5.39: Home's list shows every open place (count = rows, Show all N) + Not open / the whole city; Blend card off Home; one Only-in switch; no preview banner; V537B3-R2 pick order.   // v5.37-b4: translation leftovers (ru / zh / ko: When sheet, banners, status bits, prices, stations, friend profile, username lines), city wording (search examples, About per city and per copy, phone location-blocked line), a Why? line under hours not confirmed / sources disagree / call first, Access line + Step-free chip, text size (Normal / Large / Larger), 44 px tap targets, map fits a city's places. v5.37-b3: picks (no place inside another, start area first, no unsure-end or card-game top pick, ideas follow their own times), walk time first under 1 mi + nearest CTA stop, quick time chips + city time label + 60 days ahead, real prices on every card, deal chips only on the chosen day + residents, counts match lists, past dates never listed. v5.37-b2: filters (Walk about 20 min, travel both ways in Time I have, Free chip + price by amount + $$$$, kids age bands, No 21+ via adults_only, no 0-result chips, Closest first in lists). v5.37-b1: nothing pops up on first open (sign-in at the first save, taste test = Home card only), language button on the first screen, search by whole words / word starts + synonyms + notes, results open-then-closest, one-tap neighborhood start, 320 px suggestions in view.   // v5.36: Las Vegas city (slug vegas, America/Los_Angeles), hidden while the file has 0 Vegas items. v5.35: shared trips with an invite link (#t_<token>, supabase/trips.sql). v5.34: the picked half of a would-you-rather counts as a liked place for "Save all"
 // v5.33:   // v5.33: party sizes 1 / 2 / 3-8 / 9+ (old 3-4 / 5-8 read as 3-8); "Save all" the places liked in the test (Result, taste profile, one-time pop-up for earlier tests)
 // v5.32 history:   // v5.32: Retake fix - the taste deck is built from Chicago's places wherever the app's city is (in Oahu it ran out after 1 card), a slot that can't be filled never ends the deck, and a Retake keeps the previous result until the new 35 answers are in. v5.31: the About panel and the Surprise panel in ru / zh-Hans / ko (A31 string table, unverified). v5.30: the rest of the text in ru / zh-Hans / ko (phrase table for the location sheet, friends, privacy, poll, Group Blend, taste result, pop-ups, toasts), rarer leave-now sentences, photo credit words, ko times from Intl, the trip page redrawn on a language switch, the action row at 320 px, stricter food answers. v5.29: Ask about this place (answers only from the item's data), group size + occasion filters, trip party size. v5.28: the app text in ru / zh-Hans / ko (dates and times via Intl, ~230 new keys, data + guide translation plumbing)
 //   // v5.27: Generate my itinerary on the trip page (day-by-day plan from the shortlist + group picks: home base start/end, area clusters, hours/events/sunset, either/or, didn't fit, editable, saved with the trip on this device). v5.26: trip mode lite (on this phone only: city + dates + optional group, a home base that every distance starts from while trip mode is on, a shortlist with a status per trip day, vote link with places only, og.trips.v1 max 5). v5.25: Group Blend v1 (2-5 friends, on this phone only: poster + group match, picks tagged "4 of 5", vote link with places only, saved groups og.groups.v1). v5.24: multi-city (Chicago + Oʻahu): city picker, per-city data, map bounds, spots, travel and badges; open-now in the item's city time zone. v5.23: the rest ofthe UI words in ru / zh-Hans / ko (unverified), Visiting Chicago from the data field us_cities (< 3 US cities; visit_override). v5.22: Google rating line on place pages (edge function, page memory only), holiday status from fields only, more UI words in ru / zh-Hans / ko, Visiting Chicago without chains. v5.21: languages (ru / zh-Hans / ko, picker, per-field English fallback), Only in Chicago badge, Visiting Chicago filter, tester fixes. v5.20: weather (Open-Meteo chip + sheet, weather-aware re-ranking, idea lines, rain/snow on the map). v5.19: Blend with a friend (match %, both characters, tagged picks, share card), friends' stars + one-line reviews. v5.18: guides as articles, been date month/none, friend profile
@@ -3065,6 +3065,7 @@ function holidayKnown(it, key){ // v2.2 (challenger H-2): does the data say anyt
   if (it.kind === 'event' && explicitDays(it)[key]) return true;
   return false;
 }
+function holExempt(it){ return !!(it && (it.holiday_exempt === true || (typeof it.holiday_exempt === 'string' && it.holiday_exempt.trim()))); }   // v5.45 (her rule 2026-12-06): ungated outdoor place (park, beach, trail, mural, lake path): no "no holiday hours, call first" doubt; never shown as text
 function holidayConfirmed(it, key){ // the checker confirmed the regular hours apply that day: verified.holiday_hours_confirmed = true or ["YYYY-MM-DD", ...]
   var c = it.verified && it.verified.holiday_hours_confirmed;
   return c === true || (Array.isArray(c) && c.indexOf(key) >= 0);
@@ -3139,7 +3140,7 @@ function holidayFlag(it, key){ // null, or {name, closed, noInfo, venue} when th
     for (var i = 0; i < it.__venues.length; i++) { var vf = holidayFlag(it.__venues[i], key); if (vf && !vf.noInfo) return ext(vf, {venue:it.__venues[i].name}); }
     if (!own && it.__venues.some(function(v){ return holidayKnown(v, key); })) return null;    // the venue's data covers this date: the event follows it
   }
-  if (id && MAJOR_HOLIDAYS[id] && !own) return {name:nm, closed:false, noInfo:true};   // v2.1 (tester M-B)
+  if (id && MAJOR_HOLIDAYS[id] && !own && !holExempt(it)) return {name:nm, closed:false, noInfo:true};   // v2.1 (tester M-B); v5.45: open-air places with no gate (holiday_exempt) keep their weekly hours
   return null;
 }
 function holidayGate(it, st, today){ // never "open" on a day the notes say may be closed or different
@@ -17572,7 +17573,7 @@ function runSelfTest0(){
     eq('8 tiles: Limited time + 7 kinds', $('tiles') ? $('tiles').querySelectorAll('.tile').length : -1, 8);
     ok('no chip row on the main screen', !document.getElementById('chips'), 'found #chips');
     ok('Relax glyph and genre colors are defined', !!document.getElementById('g-steam') && getComputedStyle(document.documentElement).getPropertyValue('--g-relax').trim() !== '', 'missing');
-    eq('version', VERSION, 'v5.44 (2026-12-05)');
+    eq('version', VERSION, 'v5.45 (2026-12-06)');
     ok('V542 nightclub with no posted age stays out of default picks', adultPick({item:{id:'t-club', tags:['nightlife','club'], age_note:'Age rules not posted'}}) && !isAdultOnly({id:'t-club', tags:['nightlife','club']}), 'club');
     ok('V542 a dance class is not a nightclub', !isClubNight({id:'t-dance', tags:['dance','salsa','class']}), 'dance');
     eq('previous version', VERSION_PREV, 'v5.31 (2026-11-15)');
@@ -19654,7 +19655,12 @@ function v525SelfTest(ok, eq, info){ // Group Blend v1: design/2026-11-14-groups
   var cityTrio = [mk({key:'a', top:[900, 901, 902, 903]}), mk({key:'b', top:[900, 901, 902, 903]}), mk({key:'c', src:'saves', saves:[900, 901, 902, 903]})];
   eq('G9 fixtures: Oʻahu items give Oʻahu picks only, Chicago items Chicago only', srt(groupPicks(cityTrio, cityItems(mix, 'oahu'), 'd', 's', {idSid:idM})) + '|' + srt(groupPicks(cityTrio, cityItems(mix, 'chicago'), 'd', 's', {idSid:idM})), '902,903|900,901');
 }
-function v537b2SelfTestReal(ok, eq, note){ // v5.37-b2: the new filters on the real list (from the Loop, at the self-test's time), the 0-chip rule and the Limited tile
+function v537b2SelfTestReal(ok, eq, note){ // v5.45: runs at a fixed time (Wed Dec 9 2026, 2 pm Chicago, Now) so R9/R10 don't flip late at night, when 0-count chips rightly hide
+  var kN = UI.nowOverride, kW = S.when, kPk = S.pickAt;
+  try { UI.nowOverride = fromChicago('2026-12-09', 14 * 60); S.when = 'now'; S.pickAt = ''; evalTime(); refresh(); v537b2SelfTestReal0(ok, eq, note); }
+  finally { UI.nowOverride = kN; S.when = kW; S.pickAt = kPk; evalTime(); refresh(); }
+}
+function v537b2SelfTestReal0(ok, eq, note){ // v5.37-b2: the new filters on the real list (from the Loop, at the self-test's time), the 0-chip rule and the Limited tile
   if (!DATA_LOADED || !DATA.length) { note('v5.37-b2 real-data checks skipped: no data'); return; }
   var T = evalTime(), base = ext(ctxNow(), {lat:LOOP.lat, lng:LOOP.lng, budget:'any', day:undefined}), F0 = appDefaultFilters();
   delete base.day;
@@ -19782,7 +19788,17 @@ function v537b3SelfTestReal(ok, eq, note){ // v5.37-b3: the three picks from fou
     if (close && closeIn) ok('V537B3-R2 ' + sp[0] + ': with ' + close + ' places within about ' + PICK_CLOSE_MIN + ' min (' + closeIn + ' in the three), the first pick is one of them', picks[0].__close === 0, picks[0] && picks[0].item.name + ' ' + picks[0].trav.min + ' min');
     else note('V537B3-R2 ' + sp[0] + ': ' + (close ? 'no close place made the three at this hour' : 'no place within about ' + PICK_CLOSE_MIN + ' min is open at this hour') + ', nothing to require');
   });
-  ok('V537B3-R3 Pilsen, Hyde Park and Logan Square do not all get the Loop\'s three', !(tops.Pilsen === tops['The Loop'] && tops['Hyde Park'] === tops['The Loop'] && tops['Logan Square'] === tops['The Loop']), tops['The Loop']);
+  // v5.45: R3 runs at a fixed time (Wed Dec 9 2026, 2 pm Chicago) so it gives the same answer at any hour of the real clock
+  // (late at night only a handful of places are open, and all four starts can rightly get the same three)
+  var tops3 = {}, kN3 = UI.nowOverride, T3 = fromChicago('2026-12-09', 14 * 60), key3 = cparts(T3).key;
+  try {
+    UI.nowOverride = T3;
+    starts.forEach(function(sp){
+      var res3 = runPipeline(DATA, T3, ext(base, {lat:sp[1], lng:sp[2]}), F0), vm3 = buildView(res3, F0, '', '');
+      tops3[sp[0]] = pickThree(threePool(vm3, key3, []), {}, {}).picks.map(function(c){ return c.item.id; }).join(',');
+    });
+  } finally { UI.nowOverride = kN3; }
+  ok('V537B3-R3 (Wed Dec 9, 2 pm Chicago) Pilsen, Hyde Park and Logan Square do not all get the Loop\'s three', !!tops3['The Loop'] && !(tops3.Pilsen === tops3['The Loop'] && tops3['Hyde Park'] === tops3['The Loop'] && tops3['Logan Square'] === tops3['The Loop']), tops3['The Loop'] + ' | Pilsen ' + tops3.Pilsen);
   // counts vs lists, every kind, Drive and Walk + CTA, plus Limited
   var bad = [], ctxL = ext(base, {lat:LOOP.lat, lng:LOOP.lng});
   ['car', 'transit'].forEach(function(md){
@@ -20244,6 +20260,33 @@ function v544SelfTestReal(ok, eq, note){ // v5.44 on the real Oʻahu list: Other
     setCityCore(kCity); S.loc = kLoc; S.when = kWhen; S.pickAt = kPick; S.f = kF; UI.nowOverride = kN; UI.gsel = normSel(kSel); UI.restMore = kRM; UI.openMore = kOM;
     if (UI.view !== kView) showView(kView); else refresh();
   }
+}
+function v545SelfTest(ok, eq){ // v5.45 fixtures (her rule 2026-12-06): holiday_exempt = open-air place with no gate; on Christmas it keeps its weekly hours, never shown as text
+  var kN = UI.nowOverride, kL = LANG;
+  try {
+    LANG = 'en';
+    var CX = {lat:41.88, lng:-87.63, budget:'any', mode:'car'}, H = allDays(['06:00', '23:00']);
+    var mk = function(ex){ var o = {name:'T545 Lakefront Path', category:'nature-outdoors', indoor_outdoor:'outdoor', price_level:'free', hours:H}; if (ex !== undefined) o.holiday_exempt = ex; return fx(o); };
+    var pEx = mk('open-air, no gate'), pNo = mk(), pTrue = mk(true), pBlank = mk('  ');
+    var days = [['2026-12-25', 'Christmas'], ['2026-11-26', 'Thanksgiving'], ['2027-01-01', 'New Year\'s Day']], res = [];
+    days.forEach(function(d){
+      var T = fromChicago(d[0], 12 * 60); UI.nowOverride = T;
+      var a = computeItem(pEx, T, CX).st, b = computeItem(pNo, T, CX).st, t = computeItem(pTrue, T, CX).st, bl = computeItem(pBlank, T, CX).st;
+      res.push(d[1] + ': exempt ' + a.key + (a.open ? '/open' : '') + ', true ' + t.key + ', not exempt ' + b.key + (b.holNoInfo ? '/noInfo' : '') + ', blank ' + bl.key);
+      ok('V545-1 ' + d[1] + ' noon: an open-air place with no gate (holiday_exempt) and weekly hours shows open as usual; the same place without it says "call first"',
+        a.open === true && a.key !== 'maybe' && !a.holiday && t.open === true && b.key === 'maybe' && b.holNoInfo === true && bl.key === 'maybe', res[res.length - 1]);
+    });
+    var T25 = fromChicago('2026-12-25', 12 * 60); UI.nowOverride = T25;
+    eq('V545-2 holidayFlag: none for the exempt place on Dec 25, noInfo for the gated one', [holidayFlag(pEx, '2026-12-25') === null, !!(holidayFlag(pNo, '2026-12-25') || {}).noInfo].join(), 'true,true');
+    var cEx = computeItem(pEx, T25, CX), html = rowHTML(cEx, {}) + cardHTML(cEx) + hoursTableHTML(pEx, cparts(T25));
+    ok('V545-3 the field is never shown: row, card and hours table have no "open-air" / "no gate" text', !/open-air|no gate|holiday_exempt/i.test(html), html.slice(0, 200));
+    eq('V545-4 search does not match the field\'s words', searchItems([pEx], 'gate').length, 0);
+    // on holidays only fields count (v5.22): a posted closure in closed_dates / date_hours still wins over holiday_exempt
+    var pX = mk('open-air, no gate'); pX.closed_dates = ['2026-12-25'];
+    var pY = mk('open-air, no gate'); pY.date_hours = {'2026-12-25':[['08:00', '12:00']]};
+    var sX = computeItem(pX, T25, CX).st, sY = computeItem(pY, fromChicago('2026-12-25', 13 * 60), CX).st;
+    ok('V545-5 the place\'s own holiday fields still win over holiday_exempt: closed_dates Dec 25 = closed; date_hours Dec 25 8-12 = not open at 1 pm', sX.key === 'closed' && !sX.open && !sY.open, sX.key + ' / ' + sY.key);
+  } finally { UI.nowOverride = kN; LANG = kL; }
 }
 function v541cSelfTestReal(ok, eq, note){ // v5.41-c on the real list (runs after the data has loaded)
   var kF = JSON.parse(JSON.stringify(S.f)), kQ = UI.q;
@@ -21768,6 +21811,7 @@ function i18nSelfTestAsync(ok, eq){
       try { v543SelfTestReal(ok, eq, note); } catch (e43r) { ok('v5.43 real-data checks: crashed', false, e43r && e43r.message ? e43r.message : String(e43r)); }
       try { v544SelfTest(ok, eq); } catch (e44s) { ok('v5.44 checks: crashed', false, e44s && e44s.message ? e44s.message : String(e44s)); }
       try { v544SelfTestReal(ok, eq, note); } catch (e44r) { ok('v5.44 real-data checks: crashed', false, e44r && e44r.message ? e44r.message : String(e44r)); }
+      try { v545SelfTest(ok, eq); } catch (e45s) { ok('v5.45 checks: crashed', false, e45s && e45s.message ? e45s.message : String(e45s)); }
     });
   });
 }

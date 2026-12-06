@@ -5030,6 +5030,32 @@
                                 "system":  "CTA",
                                 "walk_min":  2
                             },
+        "date_hours":  {
+                           "2026-12-03":  [
+                                              [
+                                                  "10:00",
+                                                  "19:00"
+                                              ]
+                                          ],
+                           "2026-12-04":  [
+                                              [
+                                                  "10:00",
+                                                  "19:00"
+                                              ]
+                                          ],
+                           "2026-12-05":  [
+                                              [
+                                                  "10:00",
+                                                  "19:00"
+                                              ]
+                                          ],
+                           "2026-12-06":  [
+                                              [
+                                                  "10:00",
+                                                  "17:00"
+                                              ]
+                                          ]
+                       },
         "sid":  29,
         "photos":  [
                        {
@@ -5162,11 +5188,6 @@
                      "vintage",
                      "rainy-day"
                  ],
-        "highlights":  [
-                           "Sat Dec 12, 10:00-19:00; Sun Dec 13, 10:00-17:00",
-                           "Indoor vintage + makers market",
-                           "Plumbers Hall, West Loop"
-                       ],
         "address":  "Plumbers Hall, 1341 W Randolph St, Chicago, IL 60607",
         "neighborhood":  "West Loop",
         "lat":  41.8843962,
@@ -5177,16 +5198,6 @@
         "hours":  null,
         "hours_note":  "",
         "season":  null,
-        "event_dates":  [
-                            {
-                                "start":  "2026-12-12T10:00",
-                                "end":  "2026-12-12T19:00"
-                            },
-                            {
-                                "start":  "2026-12-13T10:00",
-                                "end":  "2026-12-13T17:00"
-                            }
-                        ],
         "booking":  "walk-in",
         "age_note":  "All ages",
         "phone":  "",
@@ -5249,6 +5260,35 @@
                                 "system":  "CTA",
                                 "walk_min":  10
                             },
+        "event_dates":  [
+                            {
+                                "start":  "2026-12-12T10:00",
+                                "end":  "2026-12-12T17:00"
+                            },
+                            {
+                                "start":  "2026-12-13T10:00",
+                                "end":  "2026-12-13T17:00"
+                            }
+                        ],
+        "date_hours":  {
+                           "2026-12-12":  [
+                                              [
+                                                  "10:00",
+                                                  "17:00"
+                                              ]
+                                          ],
+                           "2026-12-13":  [
+                                              [
+                                                  "10:00",
+                                                  "17:00"
+                                              ]
+                                          ]
+                       },
+        "highlights":  [
+                           "Sat Dec 12 and Sun Dec 13, 10:00-17:00",
+                           "Indoor vintage + makers market",
+                           "Plumbers Hall, West Loop"
+                       ],
         "sid":  31,
         "photos":  [
                        {
@@ -6184,28 +6224,9 @@
         "lng":  -87.62388889,
         "indoor_outdoor":  "indoor",
         "price_level":  "$$$",
-        "duration_minutes":  null,
         "hours":  null,
         "hours_note":  "",
         "season":  null,
-        "event_dates":  [
-                            {
-                                "start":  "2026-12-13T18:30",
-                                "end":  null
-                            },
-                            {
-                                "start":  "2026-12-13T20:45",
-                                "end":  null
-                            },
-                            {
-                                "start":  "2026-12-20T18:30",
-                                "end":  null
-                            },
-                            {
-                                "start":  "2026-12-20T20:45",
-                                "end":  null
-                            }
-                        ],
         "booking":  "required",
         "phone":  "",
         "website":  "https://feverup.com/en/chicago/candlelight",
@@ -6283,6 +6304,47 @@
                                 "system":  "CTA",
                                 "walk_min":  3
                             },
+        "event_dates":  [
+                            {
+                                "start":  "2026-12-13T18:30",
+                                "end":  "2026-12-13T19:30"
+                            },
+                            {
+                                "start":  "2026-12-13T20:45",
+                                "end":  "2026-12-13T21:45"
+                            },
+                            {
+                                "start":  "2026-12-20T18:30",
+                                "end":  "2026-12-20T19:30"
+                            },
+                            {
+                                "start":  "2026-12-20T20:45",
+                                "end":  "2026-12-20T21:45"
+                            }
+                        ],
+        "date_hours":  {
+                           "2026-12-13":  [
+                                              [
+                                                  "18:30",
+                                                  "19:30"
+                                              ],
+                                              [
+                                                  "20:45",
+                                                  "21:45"
+                                              ]
+                                          ],
+                           "2026-12-20":  [
+                                              [
+                                                  "18:30",
+                                                  "19:30"
+                                              ],
+                                              [
+                                                  "20:45",
+                                                  "21:45"
+                                              ]
+                                          ]
+                       },
+        "duration_minutes":  60,
         "sid":  39,
         "photos":  [
                        {
@@ -14493,6 +14555,7 @@
                            "2027-01-01":  "unknown"
                        },
         "hours_note":  "Holiday hours not posted.",
+        "photo_none_reason":  "site blocks us",
         "sid":  86,
         "photos":  [
 
@@ -26745,6 +26808,7 @@
                            "2027-01-01":  "unknown"
                        },
         "hours_note":  "Mon-Sun 10 am-7 pm (all three stores). No holiday hours listed. The other stores are in Lakeview (929 W Belmont) and the Loop (33 S Wabash), with the same hours. Christmas and New Year\u0027s holiday hours aren\u0027t posted; call or check before going.",
+        "photo_none_reason":  "no photo on its own page (only a small banner)",
         "sid":  155,
         "photos":  [
 
@@ -31416,6 +31480,7 @@
                            "2027-01-01":  "unknown"
                        },
         "hours_note":  "Ticketed sessions only: 75-minute sauna sessions start about every 90 minutes, usually 8 am to 8 pm (from 2 pm on Mondays, from 7:30 am on Fridays). Book a seat ahead; full sessions don\u0027t show. No bookable sessions Mon Nov 16 or Thanksgiving. Christmas and New Year\u0027s holiday hours aren\u0027t posted; call or check before going.",
+        "photo_none_reason":  "site blocks us; the only press photo shows a different sauna",
         "sid":  187,
         "photos":  [
 
@@ -36956,6 +37021,7 @@
                            "2026-12-31":  "unknown",
                            "2027-01-01":  "unknown"
                        },
+        "photo_none_reason":  "site blocks us",
         "sid":  214,
         "photos":  [
 
@@ -38637,6 +38703,7 @@
         "price_known":  true,
         "price_from_usd":  0,
         "free":  true,
+        "holiday_exempt":  "open-air, no gate",
         "sid":  224,
         "photos":  [
                        {
@@ -38792,6 +38859,7 @@
         "price_from_usd":  0,
         "free":  true,
         "area_display":  "Museum Campus",
+        "holiday_exempt":  "open-air, no gate",
         "sid":  225,
         "photos":  [
                        {
@@ -39422,6 +39490,7 @@
                                 "walk_min":  11
                             },
         "area_display":  "Chinatown",
+        "holiday_exempt":  "open-air, no gate",
         "sid":  229,
         "photos":  [
                        {
@@ -40393,6 +40462,7 @@
                                 "system":  "CTA",
                                 "walk_min":  18
                             },
+        "holiday_exempt":  "open-air, no gate",
         "sid":  235,
         "photos":  [
                        {
@@ -41408,6 +41478,7 @@
                                 "system":  "CTA",
                                 "walk_min":  4
                             },
+        "holiday_exempt":  "open-air, no gate",
         "sid":  241,
         "photos":  [
                        {
@@ -41903,6 +41974,7 @@
                                 "system":  "CTA",
                                 "walk_min":  5
                             },
+        "holiday_exempt":  "open-air, no gate",
         "sid":  244,
         "photos":  [
                        {
@@ -43673,6 +43745,12 @@
         "price_known":  true,
         "price_from_usd":  0,
         "free":  true,
+        "date_hours":  {
+                           "2026-12-24":  "unknown",
+                           "2026-12-25":  "unknown",
+                           "2026-12-31":  "unknown",
+                           "2027-01-01":  "unknown"
+                       },
         "sid":  312,
         "photos":  [
                        {
@@ -43813,6 +43891,7 @@
         "price_known":  true,
         "price_from_usd":  0,
         "free":  true,
+        "holiday_exempt":  "open-air, no gate",
         "sid":  313,
         "photos":  [
                        {
@@ -43948,6 +44027,7 @@
         "price_known":  true,
         "price_from_usd":  25,
         "price_unit":  "per car",
+        "holiday_exempt":  "open-air, no gate",
         "sid":  314,
         "photos":  [
                        {
@@ -44079,6 +44159,12 @@
         "price_known":  true,
         "price_from_usd":  20,
         "price_unit":  "per car",
+        "date_hours":  {
+                           "2026-12-24":  "unknown",
+                           "2026-12-25":  "unknown",
+                           "2026-12-31":  "unknown",
+                           "2027-01-01":  "unknown"
+                       },
         "sid":  315,
         "photos":  [
                        {
@@ -45378,6 +45464,7 @@
                           "toddler",
                           "kids"
                       ],
+        "holiday_exempt":  "open-air, no gate",
         "sid":  325,
         "photos":  [
                        {
@@ -47076,6 +47163,7 @@
                                 "walk_min":  2
                             },
         "area_display":  "The Loop",
+        "photo_none_reason":  "site blocks us",
         "sid":  298,
         "photos":  [
 
@@ -47152,6 +47240,7 @@
                         "rain_ok":  false
                     },
         "price_known":  false,
+        "photo_none_reason":  "site blocks us; first held Dec 19, so no photos of it yet",
         "sid":  299,
         "photos":  [
 
@@ -54903,6 +54992,7 @@
                                 "system":  "CTA",
                                 "walk_min":  17
                             },
+        "holiday_exempt":  "open-air, no gate",
         "sid":  326,
         "photos":  [
                        {
@@ -55042,6 +55132,7 @@
                                 "system":  "CTA",
                                 "walk_min":  21
                             },
+        "holiday_exempt":  "open-air, no gate",
         "sid":  327,
         "photos":  [
                        {
@@ -55332,6 +55423,7 @@
                                 "system":  "CTA",
                                 "walk_min":  11
                             },
+        "holiday_exempt":  "open-air, no gate",
         "sid":  329,
         "photos":  [
                        {
@@ -55482,6 +55574,7 @@
                                 "system":  "CTA",
                                 "walk_min":  5
                             },
+        "holiday_exempt":  "open-air, no gate",
         "sid":  330,
         "photos":  [
                        {
@@ -55625,6 +55718,7 @@
                                 "system":  "CTA",
                                 "walk_min":  20
                             },
+        "holiday_exempt":  "open-air, no gate",
         "sid":  331,
         "photos":  [
                        {
@@ -55754,6 +55848,7 @@
         "price_known":  true,
         "price_from_usd":  0,
         "free":  true,
+        "holiday_exempt":  "open-air, no gate",
         "sid":  332,
         "photos":  [
                        {
@@ -55888,6 +55983,7 @@
                                 "system":  "CTA",
                                 "walk_min":  4
                             },
+        "holiday_exempt":  "open-air, no gate",
         "sid":  333,
         "photos":  [
                        {
@@ -56020,6 +56116,7 @@
                                 "system":  "CTA",
                                 "walk_min":  5
                             },
+        "holiday_exempt":  "open-air, no gate",
         "sid":  334,
         "photos":  [
                        {
@@ -56151,6 +56248,7 @@
         "price_known":  true,
         "price_from_usd":  0,
         "free":  true,
+        "holiday_exempt":  "open-air, no gate",
         "sid":  335,
         "photos":  [
                        {
@@ -56279,6 +56377,7 @@
         "price_known":  true,
         "price_from_usd":  0,
         "free":  true,
+        "holiday_exempt":  "open-air, no gate",
         "sid":  336,
         "photos":  [
                        {
@@ -56411,6 +56510,7 @@
         "price_known":  true,
         "price_from_usd":  0,
         "free":  true,
+        "holiday_exempt":  "open-air, no gate",
         "sid":  337,
         "photos":  [
                        {
@@ -56554,6 +56654,7 @@
                                 "system":  "CTA",
                                 "walk_min":  20
                             },
+        "holiday_exempt":  "open-air, no gate",
         "sid":  338,
         "photos":  [
                        {
@@ -56685,6 +56786,7 @@
                                 "system":  "CTA",
                                 "walk_min":  17
                             },
+        "holiday_exempt":  "open-air, no gate",
         "sid":  339,
         "photos":  [
                        {
@@ -56815,6 +56917,7 @@
                                 "system":  "CTA",
                                 "walk_min":  17
                             },
+        "holiday_exempt":  "open-air, no gate",
         "sid":  340,
         "photos":  [
                        {
@@ -56938,6 +57041,7 @@
         "price_known":  true,
         "price_from_usd":  0,
         "free":  true,
+        "holiday_exempt":  "open-air, no gate",
         "sid":  341,
         "photos":  [
                        {
@@ -57070,6 +57174,7 @@
                                 "system":  "CTA",
                                 "walk_min":  8
                             },
+        "holiday_exempt":  "open-air, no gate",
         "sid":  342,
         "photos":  [
                        {
@@ -57191,6 +57296,7 @@
         "price_known":  true,
         "price_from_usd":  0,
         "free":  true,
+        "holiday_exempt":  "open-air, no gate",
         "sid":  343,
         "photos":  [
                        {
@@ -57329,6 +57435,7 @@
         "price_known":  true,
         "price_from_usd":  0,
         "free":  true,
+        "holiday_exempt":  "open-air, no gate",
         "sid":  344,
         "photos":  [
                        {
@@ -57464,6 +57571,7 @@
         "price_known":  true,
         "price_from_usd":  0,
         "free":  true,
+        "holiday_exempt":  "open-air, no gate",
         "sid":  345,
         "photos":  [
                        {
@@ -57597,6 +57705,7 @@
         "price_known":  true,
         "price_from_usd":  0,
         "free":  true,
+        "holiday_exempt":  "open-air, no gate",
         "sid":  346,
         "photos":  [
                        {
@@ -59293,18 +59402,9 @@
     },
     {
         "id":  "pf-murder-mystery-co-palm-court",
-        "name":  "Murder Mystery Company dinner show: Holiday Party (Palm Court, Arlington Heights)",
         "kind":  "place",
         "category":  "show-comedy-music",
         "genre":  "shows-nights",
-        "hook":  "Old Hollywood murder mystery over a three-course dinner",
-        "description":  "A live murder-mystery dinner at a classic suburban restaurant: in-character actors run the plot through a three-course meal while guests question suspects, gather clues and turn in an accusation at the end. The Palm Court theme is 1930s Old Hollywood, and this date is a holiday-party edition.",
-        "highlights":  [
-                           "Three-course dinner included",
-                           "Guests interrogate suspects and accuse the killer",
-                           "Theme: 1930s Old Hollywood",
-                           "Buy all tickets together to sit as one group"
-                       ],
         "good_to_know":  "Arrive about 30 minutes before showtime. Public shows take groups of any size while seats last; private parties can be priced separately.",
         "address":  "Palm Court Restaurant, 1912 N Arlington Heights Rd, Arlington Heights, IL 60004",
         "neighborhood":  "Arlington Heights (northwest suburbs)",
@@ -59377,9 +59477,48 @@
                                           ],
                            "2027-01-01":  [
 
+                                          ],
+                           "2027-01-15":  [
+                                              [
+                                                  "19:00",
+                                                  "21:30"
+                                              ]
+                                          ],
+                           "2027-02-12":  [
+                                              [
+                                                  "19:00",
+                                                  "21:30"
+                                              ]
+                                          ],
+                           "2027-03-12":  [
+                                              [
+                                                  "19:00",
+                                                  "21:30"
+                                              ]
+                                          ],
+                           "2027-04-16":  [
+                                              [
+                                                  "19:00",
+                                                  "21:30"
+                                              ]
+                                          ],
+                           "2027-05-21":  [
+                                              [
+                                                  "19:00",
+                                                  "21:30"
+                                              ]
                                           ]
                        },
-        "hours_note":  "Public show on set dates only. Arrive 30 minutes early. No public show on Dec 24, Dec 25, Dec 31 or Jan 1.",
+        "name":  "Murder Mystery Company dinner show (Palm Court, Arlington Heights)",
+        "description":  "A live murder-mystery dinner at a classic suburban restaurant: in-character actors run the plot through a three-course meal while guests question suspects, gather clues and turn in an accusation at the end. Each date has its own story: a holiday party in December, then a wedding gone wrong, a 1950s sock hop and a 1920s mafia wedding through spring 2027.",
+        "highlights":  [
+                           "Three-course dinner included",
+                           "Guests interrogate suspects and accuse the killer",
+                           "Dec 18: Holiday Party; Jan 15 and Feb 12: Wedding Gone Wrong; Mar 12 and Apr 16: 1950s Sockhop; May 21: 1920s Mafia Wedding",
+                           "Buy all tickets together to sit as one group"
+                       ],
+        "hook":  "Murder mystery over a three-course dinner",
+        "hours_note":  "Public shows on set Fridays only: Dec 18 at 7:30 pm; Jan 15, Feb 12, Mar 12, Apr 16 and May 21 at 7:00 pm. Arrive 30 minutes early. No public show on Dec 24, Dec 25, Dec 31 or Jan 1.",
         "sid":  351,
         "photos":  [
                        {
@@ -61624,6 +61763,7 @@
                            "2027-01-01":  "unknown"
                        },
         "hours_note":  "Shows every night; times vary. Holiday hours for Dec 24, Dec 25, Dec 31 and Jan 1 aren\u0027t posted; call or check before going.",
+        "photo_none_reason":  "no photo of this club on its own page (only the Hollywood club, a logo and comedian headshots)",
         "sid":  367,
         "photos":  [
 
@@ -62080,6 +62220,7 @@
                                 "system":  "CTA",
                                 "walk_min":  9
                             },
+        "photo_none_reason":  "licensed characters; no photo of the Chicago store",
         "sid":  370,
         "photos":  [
 
@@ -62210,6 +62351,7 @@
                                 "system":  "CTA",
                                 "walk_min":  2
                             },
+        "photo_none_reason":  "its photos are on a host we can\u0027t use",
         "sid":  371,
         "photos":  [
 
@@ -62338,6 +62480,7 @@
                                 "system":  "CTA",
                                 "walk_min":  2
                             },
+        "photo_none_reason":  "only text banners and product shots",
         "sid":  372,
         "photos":  [
 
@@ -65305,6 +65448,7 @@
                              "2027-02-10",
                              "2027-02-11"
                          ],
+        "photo_none_reason":  "kids\u0027 faces in every photo",
         "sid":  393,
         "photos":  [
 
@@ -65737,6 +65881,26 @@
                                 "system":  "CTA",
                                 "walk_min":  19
                             },
+        "date_hours":  {
+                           "2026-12-18":  [
+                                              [
+                                                  "17:00",
+                                                  "20:00"
+                                              ]
+                                          ],
+                           "2026-12-19":  [
+                                              [
+                                                  "11:00",
+                                                  "17:00"
+                                              ]
+                                          ],
+                           "2026-12-20":  [
+                                              [
+                                                  "11:00",
+                                                  "17:00"
+                                              ]
+                                          ]
+                       },
         "sid":  396,
         "photos":  [
                        {
@@ -65938,6 +66102,18 @@
                                 "walk_min":  3
                             },
         "area_display":  "The Loop",
+        "date_hours":  {
+                           "2027-02-14":  [
+                                              [
+                                                  "18:30",
+                                                  "19:30"
+                                              ],
+                                              [
+                                                  "20:45",
+                                                  "21:45"
+                                              ]
+                                          ]
+                       },
         "sid":  398,
         "photos":  [
                        {
@@ -66126,6 +66302,58 @@
                                 "walk_min":  1
                             },
         "area_display":  "The Loop",
+        "date_hours":  {
+                           "2026-12-06":  [
+                                              [
+                                                  "13:00",
+                                                  "14:30"
+                                              ]
+                                          ],
+                           "2026-12-08":  [
+                                              [
+                                                  "19:00",
+                                                  "20:30"
+                                              ]
+                                          ],
+                           "2026-12-09":  [
+                                              [
+                                                  "13:00",
+                                                  "14:30"
+                                              ],
+                                              [
+                                                  "19:00",
+                                                  "20:30"
+                                              ]
+                                          ],
+                           "2026-12-10":  [
+                                              [
+                                                  "19:00",
+                                                  "20:30"
+                                              ]
+                                          ],
+                           "2026-12-11":  [
+                                              [
+                                                  "19:00",
+                                                  "20:30"
+                                              ]
+                                          ],
+                           "2026-12-12":  [
+                                              [
+                                                  "13:00",
+                                                  "14:30"
+                                              ],
+                                              [
+                                                  "19:00",
+                                                  "20:30"
+                                              ]
+                                          ],
+                           "2026-12-13":  [
+                                              [
+                                                  "13:00",
+                                                  "14:30"
+                                              ]
+                                          ]
+                       },
         "sid":  399,
         "photos":  [
                        {
@@ -70992,7 +71220,6 @@
         "price_note":  "Free",
         "duration_minutes":  null,
         "hours":  null,
-        "hours_note":  "",
         "closed_dates":  [
 
                          ],
@@ -71037,6 +71264,8 @@
 
                                      ]
                      },
+        "holiday_exempt":  "open-air, no gate",
+        "hours_note":  "Open trail with no gate and no posted hours. Start early so you finish in daylight.",
         "sid":  454,
         "photos":  [
                        {
@@ -71446,6 +71675,7 @@
 
                                      ]
                      },
+        "holiday_exempt":  "open-air, no gate",
         "sid":  457,
         "photos":  [
                        {
@@ -71588,6 +71818,7 @@
 
                                      ]
                      },
+        "holiday_exempt":  "open-air, no gate",
         "sid":  458,
         "photos":  [
                        {
@@ -71676,6 +71907,7 @@
 
                                      ]
                      },
+        "holiday_exempt":  "open-air, no gate",
         "sid":  459,
         "photos":  [
                        {
@@ -71762,6 +71994,7 @@
 
                                      ]
                      },
+        "holiday_exempt":  "open-air, no gate",
         "sid":  460,
         "photos":  [
                        {
@@ -71848,6 +72081,7 @@
 
                                      ]
                      },
+        "holiday_exempt":  "open-air, no gate",
         "sid":  461,
         "photos":  [
                        {
@@ -71986,6 +72220,7 @@
 
                                      ]
                      },
+        "holiday_exempt":  "open-air, no gate",
         "sid":  462,
         "photos":  [
                        {
@@ -72116,6 +72351,7 @@
 
                                      ]
                      },
+        "holiday_exempt":  "open-air, no gate",
         "sid":  463,
         "photos":  [
                        {
@@ -72820,6 +73056,7 @@
                                          "https://www.fisheries.noaa.gov/feature-story/turtles-tourism-and-traffic-keeping-hawaii-honu-safe"
                                      ]
                      },
+        "holiday_exempt":  "open-air, no gate",
         "sid":  468,
         "photos":  [
                        {
@@ -73085,6 +73322,7 @@
 
                                      ]
                      },
+        "holiday_exempt":  "open-air, no gate",
         "sid":  471,
         "photos":  [
                        {
@@ -73254,6 +73492,7 @@
 
                                      ]
                      },
+        "holiday_exempt":  "open-air, no gate",
         "sid":  473,
         "photos":  [
                        {
@@ -73691,6 +73930,7 @@
 
                                      ]
                      },
+        "holiday_exempt":  "open-air, no gate",
         "sid":  477,
         "photos":  [
                        {
@@ -73899,6 +74139,12 @@
         "price_known":  true,
         "price_from_usd":  0,
         "free":  true,
+        "date_hours":  {
+                           "2026-12-24":  "unknown",
+                           "2026-12-25":  "unknown",
+                           "2026-12-31":  "unknown",
+                           "2027-01-01":  "unknown"
+                       },
         "sid":  479,
         "photos":  [
                        {
@@ -78224,6 +78470,7 @@
                                          "https://ourkakaako.com/street-art/"
                                      ]
                      },
+        "holiday_exempt":  "open-air, no gate",
         "sid":  512,
         "photos":  [
                        {
@@ -79101,6 +79348,7 @@
                           "kids",
                           "teens"
                       ],
+        "photo_none_reason":  "site blocks us",
         "sid":  520,
         "photos":  [
 
@@ -79186,6 +79434,7 @@
                           "kids",
                           "teens"
                       ],
+        "photo_none_reason":  "site blocks us; the show art is a licensed film character",
         "sid":  521,
         "photos":  [
 
@@ -82198,6 +82447,7 @@
 
                                      ]
                      },
+        "holiday_exempt":  "open-air, no gate",
         "sid":  550,
         "photos":  [
                        {
@@ -83168,6 +83418,7 @@
         "price_known":  true,
         "price_from_usd":  25,
         "price_unit":  "per person",
+        "photo_none_reason":  "too small",
         "sid":  561,
         "photos":  [
 
@@ -83466,6 +83717,7 @@
                           "kids",
                           "teens"
                       ],
+        "photo_none_reason":  "kids\u0027 faces likely in every photo; the page only shows the theatre logo",
         "sid":  565,
         "photos":  [
 
@@ -83906,6 +84158,7 @@
                           "kids",
                           "teens"
                       ],
+        "photo_none_reason":  "only a text poster, and the dancer may be a student",
         "sid":  571,
         "photos":  [
 
@@ -84060,6 +84313,7 @@
                           "kids",
                           "teens"
                       ],
+        "photo_none_reason":  "only text flyers",
         "sid":  573,
         "photos":  [
 
@@ -84209,6 +84463,7 @@
         "price_known":  true,
         "price_from_usd":  7,
         "price_unit":  "per person",
+        "photo_none_reason":  "no photo we can use (only a small image on a site we can\u0027t use)",
         "sid":  575,
         "photos":  [
 
@@ -84358,6 +84613,7 @@
                           "kids",
                           "teens"
                       ],
+        "photo_none_reason":  "only an illustrated flyer",
         "sid":  577,
         "photos":  [
 
@@ -84539,6 +84795,7 @@
         "price_known":  true,
         "price_from_usd":  45,
         "price_unit":  "per person",
+        "photo_none_reason":  "only a small logo",
         "sid":  579,
         "photos":  [
 
@@ -84691,6 +84948,7 @@
                         "rain_ok":  true
                     },
         "price_known":  false,
+        "photo_none_reason":  "its photos are on a site we can\u0027t use",
         "sid":  581,
         "photos":  [
 
@@ -84783,6 +85041,7 @@
         "price_known":  true,
         "price_from_usd":  0,
         "free":  true,
+        "photo_none_reason":  "too small, and it shows a hula show, not the market",
         "sid":  582,
         "photos":  [
 
@@ -86718,6 +86977,7 @@
                          "evidence_url":  "https://www.wynnlasvegas.com/entertainment/upcoming-shows/love-actually-in-concert"
                      },
         "price_known":  false,
+        "photo_none_reason":  "we can\u0027t use photos from this resort\u0027s site; film artwork is licensed",
         "sid":  597,
         "photos":  [
 
@@ -86872,6 +87132,7 @@
                          "evidence_url":  "https://www.wynnlasvegas.com/experiences/master-classes"
                      },
         "price_known":  false,
+        "photo_none_reason":  "we can\u0027t use photos from this resort\u0027s site",
         "sid":  599,
         "photos":  [
 
@@ -89358,6 +89619,7 @@
                            "2027-01-01":  "unknown"
                        },
         "hours_note":  "Karaoke nightly from 10 pm until late; The Front Yard bar is open until 2 am. Country karaoke at 10 pm during the rodeo, December 3-12. Holiday hours not posted, call first.",
+        "photo_none_reason":  "site blocks us; other photos too small",
         "sid":  619,
         "photos":  [
 
@@ -89801,6 +90063,7 @@
                            "2027-01-01":  "unknown"
                        },
         "hours_note":  "Closed Monday. Tuesday to Thursday and Sunday 6 pm-2 am (last seat 1 am); Friday and Saturday 6 pm-4 am (last seat 3 am). Holiday hours not posted, call first.",
+        "photo_none_reason":  "its photos are on a host we can\u0027t use",
         "sid":  622,
         "photos":  [
 
@@ -89921,6 +90184,7 @@
                            "2027-01-01":  "unknown"
                        },
         "hours_note":  "Bar 11 am-11 pm Sunday to Thursday, 11 am-1 am Friday and Saturday; the kitchen closes an hour earlier. Dining-room music 6:30-9:30 pm Sunday to Thursday, 6:30-10:30 pm Friday and Saturday. Holiday hours not posted, call first.",
+        "photo_none_reason":  "its photos are on a host we can\u0027t use",
         "sid":  623,
         "photos":  [
 
@@ -98210,6 +98474,7 @@
                            "2027-01-01":  "unknown"
                        },
         "hours_note":  "Flights 7 am-5 pm Sunday, Monday and Thursday-Saturday; Tuesday and Wednesday not listed. Booked by time slot; holiday hours not posted. Call or check before going.",
+        "photo_none_reason":  "site blocks us",
         "sid":  690,
         "photos":  [
 
@@ -98324,6 +98589,7 @@
                            "2027-01-01":  "unknown"
                        },
         "hours_note":  "Daily 10 am-2 am. Holiday hours not posted. Call or check before going.",
+        "photo_none_reason":  "only a logo on its own page",
         "sid":  691,
         "photos":  [
 
@@ -99073,6 +99339,7 @@
                      "evening",
                      "theater"
                  ],
+        "photo_none_reason":  "we can\u0027t use photos from this resort\u0027s site; Michael Jackson likeness",
         "sid":  694,
         "photos":  [
 
@@ -100038,6 +100305,7 @@
         "address":  "Rio Hotel \u0026 Casino, 3700 W Flamingo Rd, Las Vegas, NV 89103",
         "lat":  36.115284403095,
         "lng":  -115.186853754961,
+        "photo_none_reason":  "licensed characters; revealing costumes",
         "sid":  701,
         "photos":  [
 
@@ -100234,6 +100502,7 @@
                            "2027-01-01":  "unknown"
                        },
         "hours_note":  "Shows at 7:30 pm and 10 pm on show nights; pick a night on the Magic Mike Live calendar. About 90 minutes. Holiday hours aren\u0027t posted; call or check before going.",
+        "photo_none_reason":  "revealing poses",
         "sid":  703,
         "photos":  [
 
@@ -100457,6 +100726,7 @@
                                          "https://www.thesphere.com/shows/calendar"
                                      ]
                      },
+        "photo_none_reason":  "licensed characters",
         "sid":  706,
         "photos":  [
 
@@ -101248,6 +101518,7 @@
                            "2027-01-01":  "unknown"
                        },
         "hours_note":  "Booked 2-hour sessions between noon and 11 pm, every day. Noon and 3 pm are the quieter slots. Holiday hours aren\u0027t posted; call or check before going.",
+        "photo_none_reason":  "its photos are on a host we can\u0027t use",
         "sid":  714,
         "photos":  [
 
@@ -101363,6 +101634,7 @@
                            "2027-01-01":  "unknown"
                        },
         "hours_note":  "Hours are the studio\u0027s shop, pick-up and open-studio hours. Classes run at set times: Intro to Wheel on Mon, Thu, Fri, Sat and Sun; Hand Building on Friday nights and Saturday afternoons. Saturday wheel classes are Latin Night. Thanksgiving hours not posted. Call or check before going.",
+        "photo_none_reason":  "its photos are on a host we can\u0027t use",
         "sid":  715,
         "photos":  [
 
@@ -101552,6 +101824,7 @@
                            "2027-01-01":  "unknown"
                        },
         "hours_note":  "Classes at set times shown on the class calendar (e.g. Date Night: Autumn in Italy Nov 27 at 4 pm and 7 pm; Croquembouche Wreath Nov 28 at 9 am; Build-and-Take Buche de Noel Nov 29 at 10 am; Date Night: Classic Steak Frites Nov 29 at 4 pm). Store asks you to call for holiday hours.",
+        "photo_none_reason":  "only chain banners; the store photo is too small",
         "sid":  717,
         "photos":  [
 
@@ -102033,6 +102306,7 @@
                            "2027-01-01":  "unknown"
                        },
         "hours_note":  "Open daily 9 am - midnight. Thanksgiving and Christmas hours not posted. Call or check before going.",
+        "photo_none_reason":  "licensed characters",
         "sid":  721,
         "photos":  [
 
@@ -102267,6 +102541,7 @@
                                          "https://www.coca-colastore.com/retail/las-vegas"
                                      ]
                      },
+        "photo_none_reason":  "mostly logos and mascots; the tasting photo is too small",
         "sid":  723,
         "photos":  [
 
@@ -103366,6 +103641,7 @@
                                          "https://www.livenation.com/event/1Ad0Z_6Gkmx6wSv/viva-la-lisa"
                                      ]
                      },
+        "photo_none_reason":  "we can\u0027t use photos from this resort\u0027s site; a celebrity is the main image",
         "sid":  734,
         "photos":  [
 
@@ -104524,6 +104800,7 @@
                            "2027-01-01":  "unknown"
                        },
         "hours_note":  "Last entry 6:30 pm Fri-Mon and 5:30 pm Tue-Thu. Thanksgiving and Christmas hours not posted. Call or check before going.",
+        "photo_none_reason":  "graphic images; we can\u0027t use photos from this resort\u0027s site",
         "sid":  741,
         "photos":  [
 
@@ -104643,6 +104920,7 @@
                            "2027-01-01":  "unknown"
                        },
         "hours_note":  "Cafe hours. Bow Room afternoon tea is by reservation. Thanksgiving and Christmas hours not posted. Call or check before going.",
+        "photo_none_reason":  "licensed characters",
         "sid":  742,
         "photos":  [
 
@@ -104732,6 +105010,7 @@
                                          "https://rougeroomlv.getbento.com/location/rougeroom/"
                                      ]
                      },
+        "photo_none_reason":  "only text flyers",
         "sid":  743,
         "photos":  [
 
@@ -105439,6 +105718,7 @@
                            "18+ with ID"
                        ],
         "hours_note":  "Mon-Sat 10:30 pm, Sun 7:00 and 9:30 pm. Dec 21-25: 7:00 and 9:30 pm. Dec 31: 8:00 pm only. New Year\u0027s Day (Jan 1) is not listed, so its show time is not confirmed; call 702-262-4400 first. Dates and times subject to change. Box office daily noon-11 pm. Show length not posted.",
+        "photo_none_reason":  "revealing costumes; we can\u0027t use photos from this resort\u0027s site",
         "sid":  748,
         "photos":  [
 
@@ -105753,6 +106033,7 @@
                          }
                      ],
         "hours_note":  "Open Thursday to Sunday, 6-9 pm, through December. Street parking only nearby.",
+        "photo_none_reason":  "kids\u0027 faces in every photo",
         "sid":  750,
         "photos":  [
 
@@ -105855,6 +106136,7 @@
                              "saved_file":  "data\\raw\\pages\\OEV1\\prince-holidays.html"
                          }
                      ],
+        "photo_none_reason":  "only a stock-looking drink image",
         "sid":  751,
         "photos":  [
 
@@ -105962,6 +106244,7 @@
                              "saved_file":  "data\\raw\\pages\\OEV1\\prince-holidays.html"
                          }
                      ],
+        "photo_none_reason":  "kids\u0027 faces in every photo",
         "sid":  752,
         "photos":  [
 
@@ -106197,6 +106480,7 @@
                              "saved_file":  "data\\raw\\pages\\OEV1\\hm-mag-holiday-happenings.html"
                          }
                      ],
+        "photo_none_reason":  "too small",
         "sid":  754,
         "photos":  [
 
@@ -106389,6 +106673,7 @@
                      ],
         "price_from_usd":  25,
         "price_unit":  "per person",
+        "photo_none_reason":  "too small",
         "sid":  756,
         "photos":  [
 
@@ -106597,6 +106882,7 @@
                      ],
         "price_from_usd":  60,
         "price_unit":  "per person",
+        "photo_none_reason":  "only the band\u0027s logo",
         "sid":  758,
         "photos":  [
 
@@ -106898,6 +107184,7 @@
                              "saved_file":  "data\\raw\\pages\\OEV1\\rah-home.html"
                          }
                      ],
+        "photo_none_reason":  "too small (only a logo and a small show photo)",
         "sid":  761,
         "photos":  [
 
@@ -107656,6 +107943,7 @@
                              "saved_file":  "data\\raw\\pages\\OSH1\\magic-hours.html"
                          }
                      ],
+        "photo_none_reason":  "site blocks us",
         "sid":  767,
         "photos":  [
 
@@ -108290,6 +108578,7 @@
                              "saved_file":  "data\\raw\\pages\\OSH1\\wangchungs-home.html"
                          }
                      ],
+        "photo_none_reason":  "its photos are on a site we can\u0027t use",
         "sid":  771,
         "photos":  [
 
@@ -108416,6 +108705,7 @@
                          }
                      ],
         "hours_note":  "Open Friday and Saturday 8 pm-2 am; closed Sundays. Show times are on each night\u0027s event page. Dec 25 and Jan 1 (both Fridays) not posted; check first.",
+        "photo_none_reason":  "the only photo has a photographer\u0027s watermark",
         "sid":  772,
         "photos":  [
 
@@ -109105,6 +109395,7 @@
                              "saved_file":  "data\\raw\\pages\\OSH2\\dht-home.html"
                          }
                      ],
+        "photo_none_reason":  "licensed characters",
         "sid":  778,
         "photos":  [
 
@@ -109204,6 +109495,7 @@
                              "saved_file":  "data\\raw\\pages\\OSH2\\mvt-home.html"
                          }
                      ],
+        "photo_none_reason":  "its photos are on a site we can\u0027t use",
         "sid":  779,
         "photos":  [
 
@@ -109302,6 +109594,7 @@
                              "saved_file":  "data\\raw\\pages\\OSH2\\mvt-home.html"
                          }
                      ],
+        "photo_none_reason":  "its photos are on a site we can\u0027t use",
         "sid":  780,
         "photos":  [
 
@@ -109399,6 +109692,7 @@
                              "saved_file":  "data\\raw\\pages\\OSH2\\ht-johndenver.html"
                          }
                      ],
+        "photo_none_reason":  "only text flyers",
         "sid":  781,
         "photos":  [
 
@@ -109491,6 +109785,7 @@
                              "saved_file":  "data\\raw\\pages\\OSH2\\ht-hasan.html"
                          }
                      ],
+        "photo_none_reason":  "only text flyers",
         "sid":  782,
         "photos":  [
 
@@ -110389,7 +110684,11 @@
                      ],
         "sid":  790,
         "photos":  [
-
+                       {
+                           "file":  "photos/oahu-of1-spa-uilani-alohilani-1.jpg",
+                           "credit":  "\u0027Alohilani Resort (official site)",
+                           "page_url":  "https://www.alohilaniresort.com/hotel/resort-amenities/spa-uilani/"
+                       }
                    ]
     },
     {
@@ -110491,6 +110790,7 @@
                              "saved_file":  "data\\raw\\pages\\OF1\\abhasa-en.html"
                          }
                      ],
+        "photo_none_reason":  "no photo on its own page",
         "sid":  791,
         "photos":  [
 
@@ -110631,7 +110931,11 @@
                      ],
         "sid":  792,
         "photos":  [
-
+                       {
+                           "file":  "photos/oahu-of1-halekulani-afternoon-tea-1.jpg",
+                           "credit":  "Halekulani (official site)",
+                           "page_url":  "https://www.halekulani.com/dining/afternoon-tea/"
+                       }
                    ]
     },
     {
@@ -110725,6 +111029,7 @@
                              "saved_file":  "data\\raw\\pages\\OF1\\tea1024-home.html"
                          }
                      ],
+        "photo_none_reason":  "its photos are on a site we can\u0027t use",
         "sid":  793,
         "photos":  [
 
@@ -110872,6 +111177,7 @@
                              "saved_file":  "data\\raw\\pages\\OF1\\muryangsa-events.html"
                          }
                      ],
+        "photo_none_reason":  "the good photo has another site\u0027s watermark; the rest are too small",
         "sid":  794,
         "photos":  [
 
@@ -111071,6 +111377,7 @@
                              "saved_file":  "data\\raw\\pages\\OF1\\doh-yoga.html"
                          }
                      ],
+        "photo_none_reason":  "no photo of the class on its own page",
         "sid":  796,
         "photos":  [
 
@@ -111218,7 +111525,11 @@
                      ],
         "sid":  797,
         "photos":  [
-
+                       {
+                           "file":  "photos/oahu-of1-downtown-art-center-workshops-1.jpg",
+                           "credit":  "Downtown Art Center (official site)",
+                           "page_url":  "https://www.downtownarthi.org/classes"
+                       }
                    ]
     },
     {
@@ -111312,6 +111623,7 @@
                            "2027-01-01":  "unknown"
                        },
         "hours_note":  "Classes are in the evening; dates vary, see the workshop catalog. Shop hours: Tue-Fri about 10 am-5 pm, Sat-Sun about 10 am-4 pm, Monday by appointment. Holiday hours for Dec 24, Dec 25, Dec 31 and Jan 1 aren\u0027t posted; check before going.",
+        "photo_none_reason":  "its photos are on a site we can\u0027t use",
         "sid":  798,
         "photos":  [
 
@@ -111409,7 +111721,11 @@
         "hours_note":  "Classes run on set dates (for example Dec 18, 5:30-7:30 pm, sold out). See the class page for new dates. Holiday hours for Dec 24, Dec 25, Dec 31 and Jan 1 aren\u0027t posted; check before going.",
         "sid":  799,
         "photos":  [
-
+                       {
+                           "file":  "photos/oahu-of1-hana-kitchens-cooking-classes-1.jpg",
+                           "credit":  "Hana Kitchens (official site)",
+                           "page_url":  "https://www.hanakitchens.com/english-classes-and-events"
+                       }
                    ]
     },
     {
@@ -111509,6 +111825,7 @@
                              "saved_file":  "data\\raw\\pages\\OF1\\doh-headlei.html"
                          }
                      ],
+        "photo_none_reason":  "the only photo may show teenagers",
         "sid":  800,
         "photos":  [
 
@@ -111619,6 +111936,7 @@
                              "saved_file":  "data\\raw\\pages\\OF1\\hhh-parol.html"
                          }
                      ],
+        "photo_none_reason":  "no photo on its own page",
         "sid":  801,
         "photos":  [
 
@@ -111711,7 +112029,11 @@
         "hours_note":  "Workshop dates and times vary; see the Learn page. Holiday hours for Dec 24, Dec 25, Dec 31 and Jan 1 aren\u0027t posted; check before going.",
         "sid":  802,
         "photos":  [
-
+                       {
+                           "file":  "photos/oahu-of1-nendo-studio-ceramics-1.jpg",
+                           "credit":  "Nendo Studio Hawaii (official site)",
+                           "page_url":  "https://www.nendostudiohawaii.com/"
+                       }
                    ]
     },
     {
@@ -112178,6 +112500,7 @@
                              "saved_file":  "data\\raw\\pages\\OF2\\lonohana-visit.html"
                          }
                      ],
+        "photo_none_reason":  "only factory photos, not the Waikiki lounge",
         "sid":  806,
         "photos":  [
 
@@ -112677,6 +113000,7 @@
                            "2027-01-01":  "unknown"
                        },
         "hours_note":  "Check the location page for today\u0027s hours. Holiday hours for Dec 24, Dec 25, Dec 31 and Jan 1 aren\u0027t posted; check before going.",
+        "photo_none_reason":  "only an outside photo of the building",
         "sid":  810,
         "photos":  [
 
@@ -112810,7 +113134,11 @@
                      ],
         "sid":  811,
         "photos":  [
-
+                       {
+                           "file":  "photos/oahu-of2-wave808-karaoke-1.jpg",
+                           "credit":  "Wave808 Karaoke (official site)",
+                           "page_url":  "https://www.wave808.com/"
+                       }
                    ]
     },
     {
@@ -113072,6 +113400,7 @@
                              "saved_file":  "data\\raw\\pages\\OF3\\fever-coldplay.html"
                          }
                      ],
+        "photo_none_reason":  "only branded graphics, no photo of the concert",
         "sid":  813,
         "photos":  [
 
@@ -113181,6 +113510,7 @@
                              "saved_file":  "data\\raw\\pages\\OF3\\fever-mj.html"
                          }
                      ],
+        "photo_none_reason":  "only branded graphics, no photo of the concert",
         "sid":  814,
         "photos":  [
 
@@ -113289,6 +113619,7 @@
                              "saved_file":  "data\\raw\\pages\\OF3\\fever-carols.html"
                          }
                      ],
+        "photo_none_reason":  "only branded graphics, no photo of the concert",
         "sid":  815,
         "photos":  [
 
@@ -113391,6 +113722,7 @@
                          }
                      ],
         "hours_note":  "Saturday Dec 12, 9-11 am. Sold out as of Dec 5; no walk-ins. Next AIA walk (Downtown, not Chinatown) is Jan 9, 2027.",
+        "photo_none_reason":  "only a logo on its own page",
         "sid":  816,
         "photos":  [
 
@@ -113919,6 +114251,7 @@
                              "saved_file":  "data\\raw\\pages\\OF3\\cedar-home.html"
                          }
                      ],
+        "photo_none_reason":  "no photo on its own page",
         "sid":  820,
         "photos":  [
 
@@ -114176,7 +114509,11 @@
         "hours_note":  "Early-morning class; days and start times are in the online booking calendar. Sunset class not offered right now. In heavy rain, call 808-922-0181. Holiday hours for Dec 24, Dec 25, Dec 31 and Jan 1 aren\u0027t posted; check before going.",
         "sid":  822,
         "photos":  [
-
+                       {
+                           "file":  "photos/oahu-of4-yoga-waikiki-beach-yoga-1.jpg",
+                           "credit":  "Yoga Waikiki (official site)",
+                           "page_url":  "https://waikikiyoga.com/class-schedule/"
+                       }
                    ]
     },
     {
@@ -114322,7 +114659,11 @@
                      ],
         "sid":  823,
         "photos":  [
-
+                       {
+                           "file":  "photos/oahu-of4-bodhi-tree-dharma-center-1.jpg",
+                           "credit":  "Bodhi Tree Dharma Center (official site)",
+                           "page_url":  "https://www.bodhitreehawaii.com/classes"
+                       }
                    ]
     },
     {
@@ -114650,6 +114991,7 @@
                              "saved_file":  "data\\raw\\pages\\OE3\\iolani-evening-tours.html"
                          }
                      ],
+        "photo_none_reason":  "too small",
         "sid":  826,
         "photos":  [
 
@@ -114749,7 +115091,11 @@
                      ],
         "sid":  827,
         "photos":  [
-
+                       {
+                           "file":  "photos/oahu-oe4-bishop-sip-and-shop-2026-1.jpg",
+                           "credit":  "Bishop Museum (official site)",
+                           "page_url":  "https://sipandshop.bishopmuseum.org/"
+                       }
                    ]
     },
     {
@@ -114840,6 +115186,7 @@
                              "saved_file":  "data\\raw\\pages\\OE4\\bm-message-in-a-bottleneck-an-ancestral-journey-across-the-pacific.html"
                          }
                      ],
+        "photo_none_reason":  "only a magazine cover graphic",
         "sid":  828,
         "photos":  [
 
@@ -115054,7 +115401,11 @@
                      ],
         "sid":  830,
         "photos":  [
-
+                       {
+                           "file":  "photos/oahu-oe4-bishop-kanikapila-2026-12-12-1.jpg",
+                           "credit":  "Bishop Museum (official site)",
+                           "page_url":  "https://www.bishopmuseum.org/calendar/kanikapila-ma-kaiwi%ca%bbula/"
+                       }
                    ]
     },
     {
@@ -115214,7 +115565,11 @@
                      ],
         "sid":  831,
         "photos":  [
-
+                       {
+                           "file":  "photos/oahu-oe4-epic-tale-of-hiiaka-1.jpg",
+                           "credit":  "The Epic Tale of Hiiaka (official site)",
+                           "page_url":  "https://www.hiiaka.com/"
+                       }
                    ]
     },
     {
@@ -115317,6 +115672,7 @@
                              "saved_file":  "data\\raw\\pages\\OE4\\bamp-john-mulaney-mister-whatever.html"
                          }
                      ],
+        "photo_none_reason":  "only small text flyers",
         "sid":  832,
         "photos":  [
 
@@ -115421,6 +115777,7 @@
                              "saved_file":  "data\\raw\\pages\\OE4\\bamp-a-perfect-circle.html"
                          }
                      ],
+        "photo_none_reason":  "only small text flyers",
         "sid":  833,
         "photos":  [
 
@@ -115526,6 +115883,7 @@
                              "saved_file":  "data\\raw\\pages\\OE4\\bamp-tom-segura-2.html"
                          }
                      ],
+        "photo_none_reason":  "only small text flyers",
         "sid":  834,
         "photos":  [
 
@@ -115826,7 +116184,11 @@
                      ],
         "sid":  836,
         "photos":  [
-
+                       {
+                           "file":  "photos/oahu-oe4-mele-kalikimaka-marketplace-2026-1.jpg",
+                           "credit":  "Mele Kalikimaka Marketplace (official site)",
+                           "page_url":  "https://melekalikimakamarketplace.com/"
+                       }
                    ]
     },
     {
@@ -115909,6 +116271,7 @@
                              "saved_file":  "data\\raw\\pages\\OE4\\hpr-parking.html"
                          }
                      ],
+        "photo_none_reason":  "no photo of this event on its own page",
         "sid":  837,
         "photos":  [
 
@@ -116003,6 +116366,7 @@
                              "saved_file":  "data\\raw\\pages\\OE4\\wardvillage-consolidated.html"
                          }
                      ],
+        "photo_none_reason":  "only a text lineup graphic",
         "sid":  838,
         "photos":  [
 
@@ -116096,6 +116460,7 @@
                              "saved_file":  "data\\raw\\pages\\OE4\\wardvillage-consolidated.html"
                          }
                      ],
+        "photo_none_reason":  "only a text lineup graphic",
         "sid":  839,
         "photos":  [
 
@@ -116222,7 +116587,11 @@
                      ],
         "sid":  840,
         "photos":  [
-
+                       {
+                           "file":  "photos/oahu-oe5-jerry-santos-kaponos-2026-12-12-1.jpg",
+                           "credit":  "Henry Kapono Foundation (event page)",
+                           "page_url":  "https://www.tickettailor.com/events/henrykaponofoundation/2546050"
+                       }
                    ]
     },
     {
@@ -116328,6 +116697,7 @@
                              "saved_file":  "data\\raw\\pages\\OE5\\tt-kapono-2559430.html"
                          }
                      ],
+        "photo_none_reason":  "only text flyers",
         "sid":  841,
         "photos":  [
 
@@ -116453,6 +116823,7 @@
                              "saved_file":  "data\\raw\\pages\\OE5\\tt-kapono-2546047.html"
                          }
                      ],
+        "photo_none_reason":  "only text flyers",
         "sid":  842,
         "photos":  [
 
@@ -116570,7 +116941,11 @@
                      ],
         "sid":  843,
         "photos":  [
-
+                       {
+                           "file":  "photos/oahu-oe5-kaia-soul-velvet-monkey-2026-12-12-1.jpg",
+                           "credit":  "Henry Kapono Foundation (event page)",
+                           "page_url":  "https://www.tickettailor.com/events/henrykaponofoundation/2546054"
+                       }
                    ]
     },
     {
@@ -116677,7 +117052,11 @@
                      ],
         "sid":  844,
         "photos":  [
-
+                       {
+                           "file":  "photos/oahu-oe5-local-classics-holidays-kaponos-2026-12-18-1.jpg",
+                           "credit":  "Henry Kapono Foundation (event page)",
+                           "page_url":  "https://www.tickettailor.com/events/henrykaponofoundation/2546058"
+                       }
                    ]
     },
     {
@@ -116793,7 +117172,11 @@
                      ],
         "sid":  845,
         "photos":  [
-
+                       {
+                           "file":  "photos/oahu-oe5-blue-christmas-johnny-fortuno-2026-12-19-1.jpg",
+                           "credit":  "Henry Kapono Foundation (event page)",
+                           "page_url":  "https://www.tickettailor.com/events/henrykaponofoundation/2559427"
+                       }
                    ]
     },
     {
@@ -116914,6 +117297,341 @@
                            "credit":  "Henry Kapono Foundation / Kapono\u0027s at The Lounge (event image)",
                            "page_url":  "https://www.tickettailor.com/events/henrykaponofoundation/2546064"
                        }
+                   ]
+    },
+    {
+        "id":  "oahu-g-nghtmre-republik-2026-12-11",
+        "city":  "oahu",
+        "name":  "NGHTMRE: Before Xmas (The Republik)",
+        "kind":  "event",
+        "category":  "show-comedy-music",
+        "genre":  "shows-nights",
+        "tags":  [
+                     "music",
+                     "dance",
+                     "nightlife",
+                     "friends",
+                     "late-night"
+                 ],
+        "hook":  "Bass-heavy DJ night with NGHTMRE in Honolulu",
+        "description":  "Electronic DJ and producer NGHTMRE plays a holiday-themed \"Before Xmas\" night at The Republik, a concert club on Kapiolani Blvd, with support from Tisoki. Doors and show are at 9 pm; it is an 18+ dance night, best for friends who like loud bass music.",
+        "highlights":  [
+                           "Fri Dec 11, doors and show 9 pm",
+                           "Tickets $35-$50 plus fees (price rises day of show)",
+                           "18+ only",
+                           "Support: Tisoki"
+                       ],
+        "address":  "The Republik, 1349 Kapiolani Blvd, 3rd floor, Honolulu, HI 96814",
+        "neighborhood":  "Ala Moana",
+        "lat":  21.2935686,
+        "lng":  -157.8453983,
+        "geo_match":  "1349 Kapiolani Blvd (live item oahu-nl-the-district-nightclub)",
+        "indoor_outdoor":  "indoor",
+        "price_level":  "$$",
+        "price_from":  35,
+        "price_known":  true,
+        "price_unit":  "per ticket",
+        "price_note":  "Per ticket: Early Bird $35, Regular II $45, Final $50, plus fees; prices rise on the day of the show. Box office tickets are cash only with a $2 fee.",
+        "duration_minutes":  null,
+        "min_minutes":  null,
+        "hours":  null,
+        "event_dates":  [
+                            {
+                                "start":  "2026-12-11T21:00"
+                            }
+                        ],
+        "hours_note":  "Doors and show at 9:00 pm.",
+        "closed_dates":  [
+
+                         ],
+        "booking":  "ticket",
+        "booking_url":  "https://wl.eventim.us/event/NGHTMRE/704762",
+        "age_note":  "18+ event.",
+        "phone":  "",
+        "website":  "https://bampproject.com/event/nghtmre-2",
+        "source_urls":  [
+                            "https://bampproject.com/event/nghtmre-2",
+                            "https://wl.eventim.us/event/NGHTMRE/704762"
+                        ],
+        "good_for":  [
+                         "friends"
+                     ],
+        "kid_bands":  null,
+        "verified":  {
+                         "status":  "unverified",
+                         "checked_on":  "2026-12-06",
+                         "evidence_url":  "https://bampproject.com/event/nghtmre-2"
+                     },
+        "weather":  {
+                        "wind_sensitive":  false,
+                        "snow_friendly":  false,
+                        "rain_ok":  true
+                    },
+        "photo_none_reason":  "only text flyers",
+        "evidence":  [
+                         {
+                             "field":  "dates",
+                             "quote":  "Fri Dec 11 The Republik 9:00pm 18+ NGHTMRE",
+                             "url":  "https://bampproject.com/event/nghtmre-2",
+                             "saved_file":  "data\\raw\\pages\\OE4\\bamp-nghtmre-2.html"
+                         },
+                         {
+                             "field":  "hours",
+                             "quote":  "Doors: 9:00 pm • Show: 9:00 pm",
+                             "url":  "https://bampproject.com/event/nghtmre-2",
+                             "saved_file":  "data\\raw\\pages\\OE4\\bamp-nghtmre-2.html"
+                         },
+                         {
+                             "field":  "price",
+                             "quote":  "Early Bird- $35.00 • Regular II - $45.00 • Final Remaining - $50.00",
+                             "url":  "https://bampproject.com/event/nghtmre-2",
+                             "saved_file":  "data\\raw\\pages\\OE4\\bamp-nghtmre-2.html"
+                         },
+                         {
+                             "field":  "age",
+                             "quote":  "This is an 18+ event",
+                             "url":  "https://bampproject.com/event/nghtmre-2",
+                             "saved_file":  "data\\raw\\pages\\OE4\\bamp-nghtmre-2.html"
+                         },
+                         {
+                             "field":  "address",
+                             "quote":  "The Republik 1349 Kapiolani Blvd 3rd floor Honolulu, HI, 96814",
+                             "url":  "https://wl.eventim.us/event/NGHTMRE/704762",
+                             "saved_file":  "data\\raw\\pages\\G\\eventim-nghtmre.html"
+                         },
+                         {
+                             "field":  "description",
+                             "quote":  "NGHTMRE Friday, Dec 11, 2026 Show: 9:00PM",
+                             "url":  "https://wl.eventim.us/event/NGHTMRE/704762",
+                             "saved_file":  "data\\raw\\pages\\G\\eventim-nghtmre.html"
+                         }
+                     ],
+        "sid":  847,
+        "photos":  [
+
+                   ]
+    },
+    {
+        "id":  "oahu-g-emo-nite-republik-2026-12-12",
+        "city":  "oahu",
+        "name":  "Emo Nite (The Republik)",
+        "kind":  "event",
+        "category":  "show-comedy-music",
+        "genre":  "shows-nights",
+        "tags":  [
+                     "music",
+                     "dance",
+                     "nightlife",
+                     "friends",
+                     "late-night"
+                 ],
+        "hook":  "Sing-along emo and pop-punk party night",
+        "description":  "Emo Nite, the touring party night that started in Los Angeles, takes over The Republik on Kapiolani Blvd: a club night built around emo and pop-punk songs that the crowd sings along to. Doors open at 9 pm; 18+ only. A cheap, loud night out with friends.",
+        "highlights":  [
+                           "Sat Dec 12, doors 9 pm",
+                           "Tickets $16 plus fees",
+                           "18+ only"
+                       ],
+        "address":  "The Republik, 1349 Kapiolani Blvd, 3rd floor, Honolulu, HI 96814",
+        "neighborhood":  "Ala Moana",
+        "lat":  21.2935686,
+        "lng":  -157.8453983,
+        "geo_match":  "1349 Kapiolani Blvd (live item oahu-nl-the-district-nightclub)",
+        "indoor_outdoor":  "indoor",
+        "price_level":  "$$",
+        "price_from":  16,
+        "price_known":  true,
+        "price_unit":  "per ticket",
+        "price_note":  "Per ticket: $16 plus fees; prices rise on the day of the show. Box office tickets are cash only with a $2 fee.",
+        "duration_minutes":  null,
+        "min_minutes":  null,
+        "hours":  null,
+        "event_dates":  [
+                            {
+                                "start":  "2026-12-12T21:00"
+                            }
+                        ],
+        "hours_note":  "Doors and show at 9:00 pm.",
+        "closed_dates":  [
+
+                         ],
+        "booking":  "ticket",
+        "booking_url":  "https://wl.eventim.us/event/Emo-Nite/710568",
+        "age_note":  "18+ event.",
+        "phone":  "",
+        "website":  "https://bampproject.com/event/emo-nite-31",
+        "source_urls":  [
+                            "https://bampproject.com/event/emo-nite-31",
+                            "https://wl.eventim.us/event/Emo-Nite/710568"
+                        ],
+        "good_for":  [
+                         "friends"
+                     ],
+        "kid_bands":  null,
+        "verified":  {
+                         "status":  "unverified",
+                         "checked_on":  "2026-12-06",
+                         "evidence_url":  "https://bampproject.com/event/emo-nite-31"
+                     },
+        "weather":  {
+                        "wind_sensitive":  false,
+                        "snow_friendly":  false,
+                        "rain_ok":  true
+                    },
+        "photo_none_reason":  "only text flyers",
+        "evidence":  [
+                         {
+                             "field":  "dates",
+                             "quote":  "Sat Dec 12 The Republik 9:00pm 18+ Emo Nite",
+                             "url":  "https://bampproject.com/event/emo-nite-31",
+                             "saved_file":  "data\\raw\\pages\\OE4\\bamp-emo-nite-31.html"
+                         },
+                         {
+                             "field":  "hours",
+                             "quote":  "Doors: 9:00 pm • Show: 9:00 pm",
+                             "url":  "https://bampproject.com/event/emo-nite-31",
+                             "saved_file":  "data\\raw\\pages\\OE4\\bamp-emo-nite-31.html"
+                         },
+                         {
+                             "field":  "price",
+                             "quote":  "Ticket Prices: • $16.00 + fees",
+                             "url":  "https://bampproject.com/event/emo-nite-31",
+                             "saved_file":  "data\\raw\\pages\\OE4\\bamp-emo-nite-31.html"
+                         },
+                         {
+                             "field":  "age",
+                             "quote":  "This is an 18+ event",
+                             "url":  "https://bampproject.com/event/emo-nite-31",
+                             "saved_file":  "data\\raw\\pages\\OE4\\bamp-emo-nite-31.html"
+                         },
+                         {
+                             "field":  "address",
+                             "quote":  "The Republik 1349 Kapiolani Blvd 3rd floor Honolulu, HI, 96814",
+                             "url":  "https://wl.eventim.us/event/Emo-Nite/710568",
+                             "saved_file":  "data\\raw\\pages\\G\\eventim-emo-nite.html"
+                         },
+                         {
+                             "field":  "description",
+                             "quote":  "Get tickets to see Emo Nite LA at the Republik!",
+                             "url":  "https://wl.eventim.us/event/Emo-Nite/710568",
+                             "saved_file":  "data\\raw\\pages\\G\\eventim-emo-nite.html"
+                         }
+                     ],
+        "sid":  848,
+        "photos":  [
+
+                   ]
+    },
+    {
+        "id":  "oahu-g-kayzo-hhunter-republik-2027-01-02",
+        "city":  "oahu",
+        "name":  "KAYZO x HHUNTER: Animal Control (The Republik)",
+        "kind":  "event",
+        "category":  "show-comedy-music",
+        "genre":  "shows-nights",
+        "tags":  [
+                     "music",
+                     "dance",
+                     "nightlife",
+                     "friends",
+                     "late-night"
+                 ],
+        "hook":  "Hard dance and techno night with Kayzo and HHUNTER",
+        "description":  "Kayzo and HHUNTER bring their Animal Control tour to The Republik on Kapiolani Blvd, with special guest Akadia. Expect a high-energy techno and hard dance set; doors at 9 pm, 18+ only.",
+        "highlights":  [
+                           "Sat Jan 2, doors and show 9 pm",
+                           "Tickets $30-$40 plus fees",
+                           "18+ only",
+                           "Special guest: Akadia"
+                       ],
+        "address":  "The Republik, 1349 Kapiolani Blvd, 3rd floor, Honolulu, HI 96814",
+        "neighborhood":  "Ala Moana",
+        "lat":  21.2935686,
+        "lng":  -157.8453983,
+        "geo_match":  "1349 Kapiolani Blvd (live item oahu-nl-the-district-nightclub)",
+        "indoor_outdoor":  "indoor",
+        "price_level":  "$$",
+        "price_from":  30,
+        "price_known":  true,
+        "price_unit":  "per ticket",
+        "price_note":  "Per ticket: $30-$40 plus fees; prices rise on the day of the show. Box office tickets are cash only with a $2 fee.",
+        "duration_minutes":  null,
+        "min_minutes":  null,
+        "hours":  null,
+        "event_dates":  [
+                            {
+                                "start":  "2027-01-02T21:00"
+                            }
+                        ],
+        "hours_note":  "Doors and show at 9:00 pm.",
+        "closed_dates":  [
+
+                         ],
+        "booking":  "ticket",
+        "booking_url":  "https://wl.eventim.us/event/KAYZO-X-HHUNTER-PRESENTS-ANIMAL-CONTROL/709818",
+        "age_note":  "18+ event.",
+        "phone":  "",
+        "website":  "https://bampproject.com/event/kayzo-2",
+        "source_urls":  [
+                            "https://bampproject.com/event/kayzo-2",
+                            "https://wl.eventim.us/event/KAYZO-X-HHUNTER-PRESENTS-ANIMAL-CONTROL/709818"
+                        ],
+        "good_for":  [
+                         "friends"
+                     ],
+        "kid_bands":  null,
+        "verified":  {
+                         "status":  "unverified",
+                         "checked_on":  "2026-12-06",
+                         "evidence_url":  "https://bampproject.com/event/kayzo-2"
+                     },
+        "weather":  {
+                        "wind_sensitive":  false,
+                        "snow_friendly":  false,
+                        "rain_ok":  true
+                    },
+        "photo_none_reason":  "only text flyers",
+        "evidence":  [
+                         {
+                             "field":  "dates",
+                             "quote":  "Sat Jan 02 The Republik 9:00pm 18+",
+                             "url":  "https://bampproject.com/event/kayzo-2",
+                             "saved_file":  "data\\raw\\pages\\OE4\\bamp-kayzo-2.html"
+                         },
+                         {
+                             "field":  "hours",
+                             "quote":  "•Doors: 9:00 pm (18+) •Show: 9:00 pm (18+)",
+                             "url":  "https://bampproject.com/event/kayzo-2",
+                             "saved_file":  "data\\raw\\pages\\OE4\\bamp-kayzo-2.html"
+                         },
+                         {
+                             "field":  "price",
+                             "quote":  "•$30 - $40 + fees",
+                             "url":  "https://bampproject.com/event/kayzo-2",
+                             "saved_file":  "data\\raw\\pages\\OE4\\bamp-kayzo-2.html"
+                         },
+                         {
+                             "field":  "age",
+                             "quote":  "This is an 18+ event",
+                             "url":  "https://bampproject.com/event/kayzo-2",
+                             "saved_file":  "data\\raw\\pages\\OE4\\bamp-kayzo-2.html"
+                         },
+                         {
+                             "field":  "address",
+                             "quote":  "The Republik 1349 Kapiolani Blvd 3rd floor Honolulu, HI, 96814",
+                             "url":  "https://wl.eventim.us/event/KAYZO-X-HHUNTER-PRESENTS-ANIMAL-CONTROL/709818",
+                             "saved_file":  "data\\raw\\pages\\G\\eventim-kayzo.html"
+                         },
+                         {
+                             "field":  "description",
+                             "quote":  "Now leaning firmly into techno and hard dance",
+                             "url":  "https://wl.eventim.us/event/KAYZO-X-HHUNTER-PRESENTS-ANIMAL-CONTROL/709818",
+                             "saved_file":  "data\\raw\\pages\\G\\eventim-kayzo.html"
+                         }
+                     ],
+        "sid":  849,
+        "photos":  [
+
                    ]
     }
 ]
