@@ -2366,7 +2366,7 @@ html[data-ts="xl"]{--ts:1.3}
 'use strict';
 
 var APP_NAME = 'Off-Grid';  // THE app name: page title, wordmark, About and the share text all read this one constant. The owner picked "Off-Grid" as the working name (2026-11-13).
-var VERSION = 'v5.43 (2026-12-05)';   // v5.43: Today list starts at the top after a change, shows tonight's events, folds 'Other days'; kind tiles never a dead-end 0 ('3 later' / '2 tmrw' / 'none yet'); '43 open · 214 in all'; Back after a search restores Home; round Map button at 320 px; self-tests in every language.   // v5.42: nightclubs (tag club / nightclub / dance-club) out of the default picks unless Bars & nightlife is on.   // v5.41-d: picks doable now or soon and from the chosen area first (then nearest), search words (ru / zh / ko, luau = lūʻau), Russian area names, Walk only far = drive time, compact Home. v5.41-c: simpler Home (one-tap time chips Now / Tonight / Tomorrow / This weekend / Pick a date, kind buttons that open the list, Kids / Free / Under $30 chips that stay on in the list and in search with a Clear link), last-entry notes in brackets apply only to the days on their line (Peppermill). v5.41-b: shared trips: pull + merge before every save (two people editing never lose places or plan days), owner can remove a member, party size owner-only, 'You were removed' / 'deleted' notices, malformed-link card, account sheet refresh, 'Shared trip' wording, ru/zh/ko join card, translated area in the detail kicker.   // v5.41-a: 21+ places never in the three unless Bars & nightlife is on + a 21+ badge on cards, rows and the detail; one leave-time line (walk time under 1 mi); 'Later or farther' heading with Opening soon apart from Open; show-status lines that don't contradict; 'near you' with GPS; translated area name in the detail 'from' line.   // v5.40: street mini-map in Getting there (grid + 'Map didn't load' on failure), walk first under 1 mi (same number as the card), translated names on map labels, holiday 'times not posted' row in ru/zh/ko, 'from the start point' + Use my location.   // v5.39: Home's list shows every open place (count = rows, Show all N) + Not open / the whole city; Blend card off Home; one Only-in switch; no preview banner; V537B3-R2 pick order.   // v5.37-b4: translation leftovers (ru / zh / ko: When sheet, banners, status bits, prices, stations, friend profile, username lines), city wording (search examples, About per city and per copy, phone location-blocked line), a Why? line under hours not confirmed / sources disagree / call first, Access line + Step-free chip, text size (Normal / Large / Larger), 44 px tap targets, map fits a city's places. v5.37-b3: picks (no place inside another, start area first, no unsure-end or card-game top pick, ideas follow their own times), walk time first under 1 mi + nearest CTA stop, quick time chips + city time label + 60 days ahead, real prices on every card, deal chips only on the chosen day + residents, counts match lists, past dates never listed. v5.37-b2: filters (Walk about 20 min, travel both ways in Time I have, Free chip + price by amount + $$$$, kids age bands, No 21+ via adults_only, no 0-result chips, Closest first in lists). v5.37-b1: nothing pops up on first open (sign-in at the first save, taste test = Home card only), language button on the first screen, search by whole words / word starts + synonyms + notes, results open-then-closest, one-tap neighborhood start, 320 px suggestions in view.   // v5.36: Las Vegas city (slug vegas, America/Los_Angeles), hidden while the file has 0 Vegas items. v5.35: shared trips with an invite link (#t_<token>, supabase/trips.sql). v5.34: the picked half of a would-you-rather counts as a liked place for "Save all"
+var VERSION = 'v5.44 (2026-12-05)';   // v5.44: 'Other days' / 'Not open now' open by default in every view and time chip; nightlife-tagged places stay out of Home's three and fillers unless Bars & nightlife is on. v5.43: Today list starts at the top after a change, shows tonight's events, folds 'Other days'; kind tiles never a dead-end 0 ('3 later' / '2 tmrw' / 'none yet'); '43 open · 214 in all'; Back after a search restores Home; round Map button at 320 px; self-tests in every language.   // v5.42: nightclubs (tag club / nightclub / dance-club) out of the default picks unless Bars & nightlife is on.   // v5.41-d: picks doable now or soon and from the chosen area first (then nearest), search words (ru / zh / ko, luau = lūʻau), Russian area names, Walk only far = drive time, compact Home. v5.41-c: simpler Home (one-tap time chips Now / Tonight / Tomorrow / This weekend / Pick a date, kind buttons that open the list, Kids / Free / Under $30 chips that stay on in the list and in search with a Clear link), last-entry notes in brackets apply only to the days on their line (Peppermill). v5.41-b: shared trips: pull + merge before every save (two people editing never lose places or plan days), owner can remove a member, party size owner-only, 'You were removed' / 'deleted' notices, malformed-link card, account sheet refresh, 'Shared trip' wording, ru/zh/ko join card, translated area in the detail kicker.   // v5.41-a: 21+ places never in the three unless Bars & nightlife is on + a 21+ badge on cards, rows and the detail; one leave-time line (walk time under 1 mi); 'Later or farther' heading with Opening soon apart from Open; show-status lines that don't contradict; 'near you' with GPS; translated area name in the detail 'from' line.   // v5.40: street mini-map in Getting there (grid + 'Map didn't load' on failure), walk first under 1 mi (same number as the card), translated names on map labels, holiday 'times not posted' row in ru/zh/ko, 'from the start point' + Use my location.   // v5.39: Home's list shows every open place (count = rows, Show all N) + Not open / the whole city; Blend card off Home; one Only-in switch; no preview banner; V537B3-R2 pick order.   // v5.37-b4: translation leftovers (ru / zh / ko: When sheet, banners, status bits, prices, stations, friend profile, username lines), city wording (search examples, About per city and per copy, phone location-blocked line), a Why? line under hours not confirmed / sources disagree / call first, Access line + Step-free chip, text size (Normal / Large / Larger), 44 px tap targets, map fits a city's places. v5.37-b3: picks (no place inside another, start area first, no unsure-end or card-game top pick, ideas follow their own times), walk time first under 1 mi + nearest CTA stop, quick time chips + city time label + 60 days ahead, real prices on every card, deal chips only on the chosen day + residents, counts match lists, past dates never listed. v5.37-b2: filters (Walk about 20 min, travel both ways in Time I have, Free chip + price by amount + $$$$, kids age bands, No 21+ via adults_only, no 0-result chips, Closest first in lists). v5.37-b1: nothing pops up on first open (sign-in at the first save, taste test = Home card only), language button on the first screen, search by whole words / word starts + synonyms + notes, results open-then-closest, one-tap neighborhood start, 320 px suggestions in view.   // v5.36: Las Vegas city (slug vegas, America/Los_Angeles), hidden while the file has 0 Vegas items. v5.35: shared trips with an invite link (#t_<token>, supabase/trips.sql). v5.34: the picked half of a would-you-rather counts as a liked place for "Save all"
 // v5.33:   // v5.33: party sizes 1 / 2 / 3-8 / 9+ (old 3-4 / 5-8 read as 3-8); "Save all" the places liked in the test (Result, taste profile, one-time pop-up for earlier tests)
 // v5.32 history:   // v5.32: Retake fix - the taste deck is built from Chicago's places wherever the app's city is (in Oahu it ran out after 1 card), a slot that can't be filled never ends the deck, and a Retake keeps the previous result until the new 35 answers are in. v5.31: the About panel and the Surprise panel in ru / zh-Hans / ko (A31 string table, unverified). v5.30: the rest of the text in ru / zh-Hans / ko (phrase table for the location sheet, friends, privacy, poll, Group Blend, taste result, pop-ups, toasts), rarer leave-now sentences, photo credit words, ko times from Intl, the trip page redrawn on a language switch, the action row at 320 px, stricter food answers. v5.29: Ask about this place (answers only from the item's data), group size + occasion filters, trip party size. v5.28: the app text in ru / zh-Hans / ko (dates and times via Intl, ~230 new keys, data + guide translation plumbing)
 //   // v5.27: Generate my itinerary on the trip page (day-by-day plan from the shortlist + group picks: home base start/end, area clusters, hours/events/sunset, either/or, didn't fit, editable, saved with the trip on this device). v5.26: trip mode lite (on this phone only: city + dates + optional group, a home base that every distance starts from while trip mode is on, a shortlist with a status per trip day, vote link with places only, og.trips.v1 max 5). v5.25: Group Blend v1 (2-5 friends, on this phone only: poster + group match, picks tagged "4 of 5", vote link with places only, saved groups og.groups.v1). v5.24: multi-city (Chicago + Oʻahu): city picker, per-city data, map bounds, spots, travel and badges; open-now in the item's city time zone. v5.23: the rest ofthe UI words in ru / zh-Hans / ko (unverified), Visiting Chicago from the data field us_cities (< 3 US cities; visit_override). v5.22: Google rating line on place pages (edge function, page memory only), holiday status from fields only, more UI words in ru / zh-Hans / ko, Visiting Chicago without chains. v5.21: languages (ru / zh-Hans / ko, picker, per-field English fallback), Only in Chicago badge, Visiting Chicago filter, tester fixes. v5.20: weather (Open-Meteo chip + sheet, weather-aware re-ranking, idea lines, rain/snow on the map). v5.19: Blend with a friend (match %, both characters, tagged picks, share card), friends' stars + one-line reviews. v5.18: guides as articles, been date month/none, friend profile
@@ -4190,7 +4190,7 @@ function subOf(it, g){ // sub-chip of an item inside its genre (adapted from the
       if (tg(['tea', 'tea-house'])) return 'tea';   // v5.13 (#8): the tea places moved to Eat
       if (/market/i.test(n)) return 'markets';
       if (tg(['chocolate', 'dessert', 'candy', 'bakery', 'sweet'])) return 'treats';
-      if (tg(['cocktails', 'bar', 'wine', '21-plus', 'speakeasy', 'beer', 'whiskey'])) return 'bars';   // v5.13 (#2): `21-plus` (was '21+'), whisky/hidden-bar merged away
+      if (tg(['cocktails', 'bar', 'wine', '21-plus', 'speakeasy', 'beer', 'whiskey', 'nightlife'])) return 'bars';   // v5.13 (#2): `21-plus` (was '21+'), whisky/hidden-bar merged away. v5.44: nightlife-tagged (SKY Waikiki) = Bars, so the Bars chip brings them back
       return 'dinner';
     case 'shows':
       if (tg(['parade', 'fireworks']) || /tree lighting|lights festival|parade|krampus/i.test(n)) return 'parades';   // v5.13 (#6), checked first
@@ -4245,7 +4245,7 @@ var INTEREST_ALIAS = {   // tag -> the interest it counts toward
   'insects':'bugs', 'skyline':'views', 'skyline-views':'views', 'lake-view':'views', 'river-view':'views', 'public-art':'art', 'murals':'art',
   'frank-lloyd-wright':'architecture', 'historic':'history', 'live-music':'music', 'jazz':'music', 'concerts':'music', 'dj':'music', 'listening-room':'music', 'piano-bar':'music', 'singalong':'music',
   'stand-up':'comedy', 'ballet':'theater', 'magic':'theater', 'drag':'theater', 'burlesque':'theater', 'dinner-and-a-movie':'movies',
-  'speakeasy':'cocktails', 'hidden-bar':'cocktails', 'whisky':'whiskey', 'dive-bar':'bar', 'banya':'sauna', 'hydrotherapy':'spa',
+  'speakeasy':'cocktails', 'hidden-bar':'cocktails', 'whisky':'whiskey', 'dive-bar':'bar', 'nightlife':'bar','banya':'sauna', 'hydrotherapy':'spa',
   'virtual-golf':'golf', 'indoor-mini-golf':'mini-golf', 'outdoor-mini-golf':'mini-golf', 'cosmic-bowling':'bowling', 'duckpin':'bowling', 'japanese-arcade':'arcade',
   'bouldering':'climbing', 'lakefront':'lake', 'beach':'lake', 'plants':'garden', 'birds':'animals', 'bird-theme':'animals', 'cats':'animals',
   'chocolate':'sweets', 'dessert':'sweets', 'sweet':'sweets', 'bakery':'sweets', 'candy':'sweets', 'breakfast':'brunch', 'free-tasting':'tasting',
@@ -6139,7 +6139,8 @@ function fromWordsL(loc){ // the place in "12 min walk from X" (detail): null = 
 function adultBadgeHTML(it, cls){ return it && isAdultOnly(it) ? '<span class="b21' + (cls ? ' ' + cls : '') + '" title="' + esc(tx('b21.aria', 'Adults only (21+)')) + '">' + esc(tx('b21.t', '21+')) + '</span>' : ''; }   // v5.41-a: every adults_only / 21+ card, row and detail
 function nightOn(F){ F = F || (S && S.f) || {}; return !!(F.interests && F.interests.bar) || UI.sub === 'bars'; }   // v5.41-a: the user asked for bars / nightlife (interest "Bars & nightlife" or the Bars sub-chip)
 function isClubNight(it){ return !!it && (hasTag(it, 'club') || hasTag(it, 'nightclub') || hasTag(it, 'dance-club')); }   // v5.42 (her call 2026-12-05): nightclubs stay out of the default picks even with no posted age rule (no 21+ badge: that would claim a rule the venue doesn't post)
-function adultPick(c){ return isAdultOnly(c.item) || isClubNight(c.item) || adultsAt(c.item, c.anyT || (c.st && c.st.ms)); }   // 21+ at the chosen time (all_ages_until counts after its hour)
+function isNightlife(it){ return !!it && hasTag(it, 'nightlife'); }   // v5.44 (her call 2026-12-05, SKY Waikiki): nightlife-tagged places stay out of the default picks and fillers like clubs; no 21+ badge; still in lists, search and Bars & nightlife
+function adultPick(c){ return isAdultOnly(c.item) || isClubNight(c.item) || isNightlife(c.item) || adultsAt(c.item, c.anyT || (c.st && c.st.ms)); }   // 21+ at the chosen time (all_ages_until counts after its hour)
 // city names in the picked language (the English name stays the data's)
 // v5.40 (her screenshot: the first screen showed "Chicago / Oʻahu / Las Vegas" and English area chips in Russian): the quick-pick area names in ru / zh-Hans / ko (developer's transliterations, unverified). Display only: the saved label and data-pick stay English.
 var AREA_NAME_L = {'River North':['Ривер-Норт', '河北区', '리버 노스'], 'The Loop':['Луп', '卢普区', '더 루프'], 'West Loop':['Вест-Луп', '西卢普', '웨스트 루프'], 'Wicker Park':['Уикер-Парк', '威克公园', '위커 파크'],
@@ -8801,9 +8802,10 @@ function laterSectionHTML(ol, far, skip){ // v5.41-a: "Later or farther" = Openi
 }
 // v5.43 (her: "Not open today 159" read as a dead end): with Today it is "Other days"; and when there is a real open list above (REST_FOLD_MIN
 // or more rows), the group starts folded: its heading and one "Show N" button, the rows only after the tap.
-var REST_FOLD_MIN = 3;
+// v5.44 (her call 2026-12-05): the group is OPEN by default in every view and time chip: heading, its first OPEN_SHOW rows, then "Show all N" (like Open today).
+var REST_FOLD_MIN = Infinity;
 function restHeadText(){ return UI.today ? tx('hm.otherDays', 'Other days') : LANG === 'en' ? 'Not ' + openWords() : tx('hm.notOpen', 'Not open {w}', {w:openWhenL()}); }
-function restFolded(ol){ return !UI.restMore && (ol.open || []).length >= REST_FOLD_MIN; }
+function restFolded(ol){ return false; }   // v5.44: never folded (kept as a function for the self-tests)
 function restSectionHTML(ol){
   var h = '';
   if (!ol.rest.length) return h;
@@ -8874,7 +8876,7 @@ function kindListHTML(vm, more){
   if (k.restN) {
     var groups = REST_ORDER.filter(function(r){ return k.rest[r].length; });
     var small = groups.map(restShort).join(' · ');
-    var restOpen = UI.foldRest || (!k.fits.length && !k.book.length && !(k.soon && k.soon.length));   // v5.43: a kind with nothing open shows its places and their next opening at once (no dead end)
+    var restOpen = !UI.restShut || UI.foldRest || (!k.fits.length && !k.book.length && !(k.soon && k.soon.length));   // v5.43: a kind with nothing open shows its places and their next opening at once (no dead end)
     h += foldHTML('rest', restOpen, 'rest', 'i-moon', 'Show the rest', k.restN, small.charAt(0).toUpperCase() + small.slice(1));
     if (restOpen) groups.forEach(function(r){
       h += '<h3 class="sec-h"><span>' + esc(restLabel(r, p, k.rest[r])) + '</span><span>' + k.rest[r].length + '</span></h3><ul class="rows">' +
@@ -9750,7 +9752,7 @@ function findComputed(id){ var it = findItem(id); return it ? computeItem(it, ev
 function selectGenre(id, opts){ // v5: a tile tap adds or removes that kind (or Limited); opts.keep = show exactly this (links, "See all", hash)
   opts = opts || {};
   UI.gsel = opts.keep ? normSel(id) : toggleSel(curSel(), id);
-  UI.sub = ''; UI.guide = ''; UI.foldTight = false; UI.foldRest = !!opts.rest || !S.f.openNow; UI.limMore = false; UI.farMore = false; UI.holMore = false; UI.openMore = false; UI.restMore = false; UI.sel = null;
+  UI.sub = ''; UI.guide = ''; UI.foldTight = false; UI.foldRest = !!opts.rest || !S.f.openNow; UI.restShut = false; UI.limMore = false; UI.farMore = false; UI.holMore = false; UI.openMore = false; UI.restMore = false; UI.sel = null;
   if (UI.gsel.lim && !UI.gsel.gs.length && S.when === 'weekend') UI.sub = 'wknd';   // spec 4.3: "This weekend" in the sentence opens Limited time on This weekend
   Platform.store.set('cff.genres.v2', selList(UI.gsel));   // remembered as a list, e.g. ["limited","play"]
   refresh();
@@ -14335,7 +14337,7 @@ function commitFilters(){
   refresh();
 }
 function showLaterSection(){ // v3: the "later" things live in "Show the rest" inside a kind
-  if (curSel().gs.length && !curSel().lim) { UI.foldRest = true; refresh(); if (Sheet.state === 'peek') applySheet('half'); var fd = listRoot.querySelector('[data-fold="rest"]'); if (fd) $('sheetScroll').scrollTop = Math.max(0, fd.offsetTop - 4); return; }
+  if (curSel().gs.length && !curSel().lim) { UI.foldRest = true; UI.restShut = false; refresh(); if (Sheet.state === 'peek') applySheet('half'); var fd = listRoot.querySelector('[data-fold="rest"]'); if (fd) $('sheetScroll').scrollTop = Math.max(0, fd.offsetTop - 4); return; }
   toast('Tap a kind of fun above, then "Show the rest" to see what opens later.');
 }
 function applyF(code){ // single filter change (pSmall panels, the "Make it 2 hrs" buttons, the test hook)
@@ -15923,12 +15925,12 @@ function onListClick(e){
   var fold = t.closest('[data-fold]');
   if (fold) {
     var k = fold.getAttribute('data-fold'), sc = $('sheetScroll'), y = sc.scrollTop;
-    if (k === 'tight') UI.foldTight = !UI.foldTight; else if (k === 'rest') UI.foldRest = !UI.foldRest; else if (k === 'limMore') UI.limMore = !UI.limMore;
+    if (k === 'tight') UI.foldTight = !UI.foldTight; else if (k === 'rest') { UI.restShut = !UI.restShut; UI.foldRest = !UI.restShut; } else if (k === 'limMore') UI.limMore = !UI.limMore;
     refresh(); sc.scrollTop = y; return;
   }
   var srt = t.closest('[data-sort]'); if (srt) { applyF('sort:' + srt.getAttribute('data-sort')); return; }   // v5.37-b2
   var fo = t.closest('[data-fold-open]');
-  if (fo) { UI.foldRest = true; refresh(); var fd = listRoot.querySelector('[data-fold="rest"]'); if (fd) $('sheetScroll').scrollTop = Math.max(0, fd.offsetTop - 4); return; }
+  if (fo) { UI.foldRest = true; UI.restShut = false; refresh(); var fd = listRoot.querySelector('[data-fold="rest"]'); if (fd) $('sheetScroll').scrollTop = Math.max(0, fd.offsetTop - 4); return; }
   var rm = t.closest('[data-rm]');
   if (rm && rm.getAttribute('data-rm') === 'lim') { limOff(); return; }   // v5.3: "All Play open (12)"
   if (rm) { if (rm.getAttribute('data-rm') === 'tb') S.budgetOn = false; S.f = removeFilter(S.f, rm.getAttribute('data-rm')); Platform.store.set('cff.radius.v3', S.f.radius); Platform.store.set('cff.mode.v1', S.f.mode); refresh(); return; }
@@ -17570,7 +17572,7 @@ function runSelfTest0(){
     eq('8 tiles: Limited time + 7 kinds', $('tiles') ? $('tiles').querySelectorAll('.tile').length : -1, 8);
     ok('no chip row on the main screen', !document.getElementById('chips'), 'found #chips');
     ok('Relax glyph and genre colors are defined', !!document.getElementById('g-steam') && getComputedStyle(document.documentElement).getPropertyValue('--g-relax').trim() !== '', 'missing');
-    eq('version', VERSION, 'v5.43 (2026-12-05)');
+    eq('version', VERSION, 'v5.44 (2026-12-05)');
     ok('V542 nightclub with no posted age stays out of default picks', adultPick({item:{id:'t-club', tags:['nightlife','club'], age_note:'Age rules not posted'}}) && !isAdultOnly({id:'t-club', tags:['nightlife','club']}), 'club');
     ok('V542 a dance class is not a nightclub', !isClubNight({id:'t-dance', tags:['dance','salsa','class']}), 'dance');
     eq('previous version', VERSION_PREV, 'v5.31 (2026-11-15)');
@@ -20113,7 +20115,7 @@ function v543SelfTest(ok, eq){ // v5.43 fixtures (no real data): tonight's show 
     S.when = 'today'; evalTime();
     eq('V543-c1 the not-open group is "Other days" with Today, "Not open now" with Now', [restHeadText(), (function(){ S.when = 'now'; evalTime(); var x = restHeadText(); S.when = 'today'; evalTime(); return x; })()].join(' | '), 'Other days | Not open now');
     var fake = {open:[1, 2, 3], rest:[{item:{id:'a'}}]}, fake2 = {open:[1], rest:[]};
-    eq('V543-c2 folded with 3+ open, open with fewer, open after "Show"', [restFolded(fake), restFolded(fake2), (function(){ UI.restMore = true; var x = restFolded(fake); UI.restMore = false; return x; })()].join(), 'true,false,false');
+    eq('V543-c2 (v5.44: never folded) not folded with 3+ open, with fewer, or after "Show"', [restFolded(fake), restFolded(fake2), (function(){ UI.restMore = true; var x = restFolded(fake); UI.restMore = false; return x; })()].join(), 'false,false,false');
     LANG = 'ru'; var ruOD = restHeadText(); LANG = 'en';
     ok('V543-c3 "Other days" in Russian', /[А-Яа-я]/.test(ruOD), ruOD);
     // 1. tile words: open -> number; later today; tomorrow; in all; none in the city
@@ -20153,7 +20155,7 @@ function v543SelfTestReal(ok, eq, note){ // v5.43 on the real Oʻahu list: Today
     var todayKey = cparts(UI.nowOverride).key, badB = ol.rest.filter(function(c){ return c.item.kind === 'event' && eventEntries(c.item).some(function(x){ return x.type === 'session' && x.s >= UI.nowOverride && cparts(x.s).key === todayKey; }); }).map(function(c){ return c.item.name; });
     ok('V543-Rb no event with a start later today is under "Other days" (Mele Kalikimaka, Ei Nei! at 7 pm was)', !badB.length, badB.slice(0, 4).join(' | '));
     // (c) the label and the fold
-    ok('V543-Rc "Other days" is folded (heading + one "Show N" button, no rows) under a real open list', iR < 0 || (hh.indexOf('hm-rest-h folded') >= 0 && hh.indexOf('class="rows hm-rest"') < 0 && hh.indexOf('data-act="restmore"') >= 0 && hh.indexOf(esc(tx('hm.otherDays', 'Other days'))) >= 0), hh.slice(Math.max(0, iR - 20), iR + 160));
+    ok('V543-Rc (v5.44) "Other days" is open under a real open list: its heading, then rows, not folded', iR < 0 || (hh.indexOf('hm-rest-h folded') < 0 && hh.indexOf('class="rows hm-rest"') > iR && hh.indexOf(esc(tx('hm.otherDays', 'Other days'))) >= 0), hh.slice(Math.max(0, iR - 20), iR + 160));
     // (d) each kind tile = its rows in the open list
     var byG = {}; ol.open.forEach(function(c){ byG[c.genre] = (byG[c.genre] || 0) + 1; });
     var mis = vm.tiles.filter(function(t){ return t.id !== 'limited' && t.n !== (byG[t.id] || 0); }).map(function(t){ return t.id + ' tile ' + t.n + ' list ' + (byG[t.id] || 0); });
@@ -20174,6 +20176,72 @@ function v543SelfTestReal(ok, eq, note){ // v5.43 on the real Oʻahu list: Today
   } finally {
     setCityCore(kCity); S.loc = kLoc; S.when = kWhen; S.pickAt = kPick; S.f = kF; UI.nowOverride = kN; UI.gsel = normSel(kSel); UI.restMore = kRM; UI.openMore = kOM; UI.homeSnap = kSnap; UI.searchUsed = kSU;
     UI.q = kQ; if ($('q')) $('q').value = kQ || '';
+    if (UI.view !== kView) showView(kView); else refresh();
+  }
+}
+function v544SelfTest(ok, eq){ // v5.44 fixtures: "Other days" / "Not open now" open by default; nightlife-tagged places out of the default three and fillers
+  var kL = LANG, kW = S.when, kPk = S.pickAt, kN = UI.nowOverride, kRM = UI.restMore, kOM = UI.openMore, kF = S.f, kFR = UI.foldRest, kRS = UI.restShut, kSub = UI.sub, kBO = S.budgetOn;
+  var names = function(l){ return l.map(function(c){ return c.item.name; }); };
+  try {
+    LANG = 'en'; S.budgetOn = false; UI.restMore = false; UI.openMore = false; UI.sub = ''; S.f = ext(appDefaultFilters(), {radius:25, mode:'car'});
+    var T = fromChicago('2026-11-25', 720), its = [];
+    ['A', 'B', 'C', 'D'].forEach(function(x, i){ its.push(fx({name:'T544 Open ' + x, category:'games-arcade', hours:allDays(['10:00', '22:00']), lat:northOf(0.2 + i / 10)})); });
+    its.push(fx({name:'T544 Later', category:'games-arcade', hours:allDays(['20:00', '23:00']), lat:northOf(0.3)}));
+    its.push(fx({name:'T544 Shut', category:'games-arcade', hours:allDays(['06:00', '08:00']), lat:northOf(0.4)}));
+    UI.nowOverride = T;
+    // 1. the group after the open list is open (heading + rows), never folded, with Now and with Today; restFolded is false for every time chip
+    var fold = ['now', 'today', 'tomorrow', 'weekend'].map(function(w){ S.when = w; evalTime(); return restFolded({open:[1, 2, 3, 4, 5, 6], rest:[{item:{id:'a'}}]}); });
+    eq('V544-1a restFolded is false for Now / Today / Tomorrow / This weekend, even with 6 open', fold.join(), 'false,false,false,false');
+    var rows = ['now', 'today'].map(function(w){
+      S.when = w; evalTime();
+      var ctx = {lat:41.88, lng:-87.63, budget:'any', mode:'car'}; if (w === 'today') ctx.day = UI.anyDay;
+      var vm = buildView(runPipeline(its.map(function(o){ return fresh(o); }), T, ctx, S.f), S.f, '', ''), ol = homeOpenParts(vm), h = homeListHTML(vm, {});
+      var iH = h.indexOf('hm-rest-h'), iU = h.indexOf('class="rows hm-rest"');
+      return w + ':' + ol.open.length + '/' + ol.rest.length + ':' + (iH >= 0 && iU > iH && h.indexOf('hm-rest-h folded') < 0 && h.indexOf('data-act="restmore"') < 0 && h.indexOf('T544 Shut') > iH);
+    });
+    eq('V544-1b 4 open + not-open rows: the rest group shows its heading and its rows (no "Show N" fold) with Now and with Today', rows.join(' | ').replace(/:\d+\/\d+:/g, ':'), 'now:true | today:true');
+    // kind view: "Show the rest" is open by default; tapping its heading closes it (restShut)
+    S.when = 'now'; evalTime();
+    var vmK = buildView(runPipeline(its.map(function(o){ return fresh(o); }), T, {lat:41.88, lng:-87.63, budget:'any', mode:'car'}, S.f), S.f, 'play', '');
+    UI.foldRest = false; UI.restShut = false; var hk1 = kindListHTML(vmK, {});
+    UI.restShut = true; var hk2 = kindListHTML(vmK, {}); UI.restShut = false;
+    eq('V544-1c kind list: the rest is open by default (its places show), closed after its heading is tapped', [hk1.indexOf('T544 Shut') >= 0, hk2.indexOf('T544 Shut') >= 0].join(), 'true,false');
+    // 2. nightlife-tagged: out of the default three and fillers, back with Bars & nightlife; no 21+ badge
+    var sky = {id:'t-sky', name:'T544 Rooftop', tags:['date', 'rooftop', 'views', 'nightlife'], age_note:''};
+    eq('V544-2a a nightlife-tagged rooftop bar (no posted age) is kept out of picks, has no 21+ rule (no badge); a plain date spot is not', [adultPick({item:sky}), isAdultOnly(sky), isNightlife(sky), adultPick({item:{id:'t-d', tags:['date', 'rooftop']}})].join(), 'true,false,true,false');
+    var bar = fx({name:'T544 Rooftop', category:'food-drink-experience', tags:['date', 'rooftop', 'nightlife'], hours:allDays(['10:00', '23:30']), lat:northOf(0.1)});
+    var list = [bar].concat(its.slice(0, 3));
+    var pool = function(l){ return names(threePool(buildView(runPipeline(l.map(function(o){ return fresh(o); }), T, {lat:41.88, lng:-87.63, budget:'any', mode:'car'}, S.f), S.f, '', ''), '2026-11-25', [])); };
+    var p0 = pool(list), p1 = pool([bar]);
+    S.f = ext(S.f, {interests:{bar:true}}); var p2 = pool(list); S.f = ext(S.f, {interests:{}});
+    eq('V544-2b the three: the nightlife bar is out by default (also as a filler when it is the only thing), in with Bars & nightlife on', [p0.indexOf('T544 Rooftop') >= 0, p1.length, p2.indexOf('T544 Rooftop') >= 0].join(), 'false,0,true');
+    eq('V544-2c a nightlife-tagged place counts for "Bars & nightlife" and sits under the Bars chip (Eat)', [matchesInterests(bar, {bar:true}), subOf(bar, 'eat')].join(), 'true,bars');
+  } finally { LANG = kL; S.when = kW; S.pickAt = kPk; UI.nowOverride = kN; UI.restMore = kRM; UI.openMore = kOM; S.f = kF; UI.foldRest = kFR; UI.restShut = kRS; UI.sub = kSub; S.budgetOn = kBO; evalTime(); }
+}
+function v544SelfTestReal(ok, eq, note){ // v5.44 on the real Oʻahu list: Other days open in every time chip; SKY Waikiki not in Home's three at 9 pm
+  if (!cityItems(ALL_DATA, 'oahu').length) { note('V544-R no Oʻahu items in this file: skipped'); return; }
+  var kCity = CITY.slug, kLoc = S.loc, kWhen = S.when, kPick = S.pickAt, kF = JSON.parse(JSON.stringify(S.f)), kN = UI.nowOverride, kSel = selCode(curSel()), kRM = UI.restMore, kOM = UI.openMore, kView = UI.view;
+  var at = function(ms, when){ UI.nowOverride = ms; S.when = when; S.pickAt = ''; refresh(); return UI.lastVm; };
+  try {
+    setCityCore('oahu'); S.loc = {lat:21.2793, lng:-157.8292, label:'Waikīkī', src:'pick'}; S.f = appDefaultFilters(); UI.gsel = normSel(''); UI.restMore = false; UI.openMore = false;
+    // 1. 5:30 pm HST Sat Dec 5: the rest group is open in every time chip
+    var res1 = ['now', 'today', 'tomorrow', 'weekend'].map(function(w){
+      var vm = at(Date.UTC(2026, 11, 6, 3, 30), w), ol = homeOpenParts(vm), h = homeListHTML(vm, {}), iH = h.indexOf('hm-rest-h'), iU = h.indexOf('class="rows hm-rest"');
+      return w + ' ' + ol.open.length + '/' + ol.rest.length + ' ' + (!ol.rest.length || (iH >= 0 && iU > iH && h.indexOf('hm-rest-h folded') < 0));
+    });
+    ok('V544-R1 Oʻahu 5:30 pm HST: the group after the open list shows its rows in every time chip (' + res1.join(', ') + ')', res1.every(function(s){ return / true$/.test(s); }), res1.join(' | '));
+    var vT = at(Date.UTC(2026, 11, 6, 3, 30), 'today'), hT = homeListHTML(vT, {});
+    ok('V544-R1b Today: the "Other days" heading is kept, rows follow it', hT.indexOf(esc(tx('hm.otherDays', 'Other days'))) >= 0 && hT.indexOf('class="rows hm-rest"') > hT.indexOf('hm-rest-h'), '');
+    // 2. 9 pm HST Sat: no nightlife-tagged place in the three or its pool; with Bars & nightlife on, nightlife places can be picked
+    var SKY = 'oahu-wk-sky-waikiki', v9 = at(Date.UTC(2026, 11, 6, 7, 0), 'now'), key9 = cparts(UI.nowOverride).key;
+    var pool9 = threePool(v9, key9, []), picks9 = pickThree(pool9, {}).picks, skyC = (v9.all || []).concat(v9.far || []).filter(function(c){ return c.item.id === SKY; })[0];
+    var nlPool = pool9.filter(function(c){ return isNightlife(c.item); }).map(function(c){ return c.item.name; });
+    ok('V544-R2 Oʻahu Home 9 pm HST (Now): SKY Waikiki and every nightlife-tagged place are out of the three and its pool (three: ' + picks9.map(function(c){ return c.item.name; }).join(', ') + ')', !nlPool.length && picks9.every(function(c){ return c.item.id !== SKY; }) && (UI.three || []).indexOf(SKY) < 0, nlPool.join(' | '));
+    ok('V544-R3 SKY Waikiki is still in the list at 9 pm, with no 21+ rule (no badge)', !!skyC && !isAdultOnly(skyC.item), skyC ? 'in list' : 'not in list');
+    S.f = ext(S.f, {interests:{bar:true}}); var v9b = at(Date.UTC(2026, 11, 6, 7, 0), 'now'), nlOn = threePool(v9b, key9, []).filter(function(c){ return isNightlife(c.item); }).length;
+    ok('V544-R4 with Bars & nightlife on, nightlife places come back into the pool (' + nlOn + ')', nlOn > 0, '');
+  } finally {
+    setCityCore(kCity); S.loc = kLoc; S.when = kWhen; S.pickAt = kPick; S.f = kF; UI.nowOverride = kN; UI.gsel = normSel(kSel); UI.restMore = kRM; UI.openMore = kOM;
     if (UI.view !== kView) showView(kView); else refresh();
   }
 }
@@ -21345,9 +21413,9 @@ function v539SelfTest(ok, eq, note){ // v5.39: Home's full list (count = rows, S
     UI.openMore = true; var h2 = homeListHTML(vm, {}), rowsB = secIds(h2, 'hm-open'); UI.openMore = false;
     eq('V539-2 "Show all" expands in place: 25 rows, no duplicates, no button left', [rowsB.length, uniq(rowsB), h2.indexOf('data-act="openmore"') < 0].join(), '25,25,true');
     ok('V539-3 each open row keeps its kind label, and the old "one per kind" header is gone', h.indexOf('one per kind') < 0 && /class="rk"/.test(h), h.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').slice(0, 160));
-    UI.restMore = true; var hR = homeListHTML(vm, {}); UI.restMore = false;   // v5.43: under a real open list the group starts folded; its rows after "Show 24"
+    UI.restMore = true; var hR = homeListHTML(vm, {}); UI.restMore = false;   // v5.44: the group is open: its first 20 rows, then "Show all 24"
     var restIds = secIds(hR, 'hm-rest'), rN = num((/hm-rest-h(?: folded)?"><span>[^<]*<\/span><span>(\d+)/.exec(h) || [])[1]);
-    eq('V539-4 "Not open now" counts the rest (24) and starts folded (0 rows, one "Show 24" button); opened, the one opening later is first', [rN, secIds(h, 'hm-rest').length, restIds.length, (res.all.filter(function(c){ return c.item.id === restIds[0]; })[0] || {item:{}}).item.name, h.indexOf('data-act="restmore"') > 0].join(), '24,0,24,Later,true');
+    eq('V539-4 "Not open now" counts the rest (24) and is open (20 rows, then "Show all 24"); all 24 after the tap, the one opening later first', [rN, secIds(h, 'hm-rest').length, restIds.length, (res.all.filter(function(c){ return c.item.id === restIds[0]; })[0] || {item:{}}).item.name, h.indexOf('data-act="restmore"') > 0 && /Show all 24/.test(h)].join(), '24,20,24,Later,true');
     UI.restMore = true; UI.openMore = true; var h3 = homeListHTML(vm, {}); UI.restMore = false; UI.openMore = false;
     var allShown = secIds(h3, 'hm-open').concat(secIds(h3, 'hm-close'), secIds(h3, 'hm-rest'));
     eq('V539-5 open + not open = every fixture once (49)', [allShown.length, uniq(allShown)].join(), '49,49');
@@ -21698,6 +21766,8 @@ function i18nSelfTestAsync(ok, eq){
       try { v541dSelfTestReal(ok, eq, note); } catch (e41d) { ok('v5.41-d real-data checks: crashed', false, e41d && e41d.message ? e41d.message : String(e41d)); }
       try { v543SelfTest(ok, eq); } catch (e43s) { ok('v5.43 checks: crashed', false, e43s && e43s.message ? e43s.message : String(e43s)); }
       try { v543SelfTestReal(ok, eq, note); } catch (e43r) { ok('v5.43 real-data checks: crashed', false, e43r && e43r.message ? e43r.message : String(e43r)); }
+      try { v544SelfTest(ok, eq); } catch (e44s) { ok('v5.44 checks: crashed', false, e44s && e44s.message ? e44s.message : String(e44s)); }
+      try { v544SelfTestReal(ok, eq, note); } catch (e44r) { ok('v5.44 real-data checks: crashed', false, e44r && e44r.message ? e44r.message : String(e44r)); }
     });
   });
 }
