@@ -339,6 +339,21 @@ svg.i{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-widt
 .rk .seeall{border:0;background:none;padding:6px 0 6px 8px;margin:-6px 0;color:var(--ink-2);font:600 calc(12px*var(--ts,1)) var(--f-body);letter-spacing:.02em;text-transform:none;display:inline-flex;align-items:center;gap:2px;white-space:nowrap}
 .rk .seeall .i{width:13px;height:13px}
 .row-top{display:flex;align-items:baseline;gap:6px 7px;flex-wrap:wrap}
+.rwhat{font:500 calc(13px*var(--ts,1))/1.3 var(--f-body);color:var(--ink-2);margin:1px 0 1px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere}
+.meta.bnote{font-style:italic}
+/* v5.46 photo viewer (her: "every time I press on a picture and it shows a Google thing"): our own full-screen viewer; no long-press menu on photos */
+.dt-slide img,.dt-photo img,.thumb img,.card3>img,.pv img{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none;-webkit-user-drag:none}
+.dt-slide img{cursor:zoom-in}
+.pv{position:fixed;top:0;right:0;bottom:0;left:0;z-index:90;background:#000;display:flex;flex-direction:column;opacity:0;transition:opacity .2s}
+.pv.on{opacity:1}
+.pv-strip{flex:1;min-height:0;display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
+.pv-strip::-webkit-scrollbar{display:none}
+.pv-sl{flex:0 0 100%;height:100%;scroll-snap-align:center;scroll-snap-stop:always;display:flex;align-items:center;justify-content:center}
+.pv-sl img{max-width:100%;max-height:100%;object-fit:contain}
+.pv-top{position:absolute;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:calc(var(--sat,0px) + 8px) 10px 8px 16px;color:#fff;font:600 14px/1 var(--f-body);background:linear-gradient(rgba(0,0,0,.55),transparent);pointer-events:none}
+.pv-x{pointer-events:auto;width:44px;height:44px;border:0;border-radius:22px;background:rgba(255,255,255,.16);color:#fff;font-size:26px;line-height:44px;cursor:pointer}
+.pv-foot{padding:10px 16px calc(var(--sab,0px) + 12px);min-height:44px;display:flex;align-items:center;justify-content:center}
+.pv-cr{color:rgba(255,255,255,.8);font:500 12px/1.3 var(--f-body);text-decoration:underline;padding:10px 6px;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .row h3{font:700 calc(21px*var(--ts,1))/1.03 var(--f-display);margin:0;letter-spacing:.004em;text-wrap:balance;overflow-wrap:anywhere}
 .tag{font:700 calc(9.5px*var(--ts,1))/1 var(--f-body);letter-spacing:.1em;text-transform:uppercase;padding:4px 6px 3px;border-radius:5px;border:1px solid var(--rule-strong);color:var(--ink-2);white-space:nowrap;position:relative;top:-2px}
 .tag.book{border-color:var(--ink);color:var(--ink)}
@@ -471,7 +486,7 @@ svg.i{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-widt
 .dt-gal{position:absolute;top:0;right:0;bottom:0;left:0;display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none;overscroll-behavior-x:contain;outline:none}
 .dt-gal::-webkit-scrollbar{display:none}
 .dt-slide{position:relative;flex:0 0 100%;height:100%;scroll-snap-align:start;scroll-snap-stop:always;overflow:hidden}
-.dt-slide .photo-credit{max-width:calc(100% - 96px)}
+.dt-slide .photo-credit{max-width:calc(100% - 96px);pointer-events:none}
 .dt-dots{position:absolute;right:12px;bottom:40px;display:flex;gap:5px;padding:5px 7px;border-radius:99px;background:rgba(10,12,14,.5);pointer-events:none}
 .dt-dots i{width:6px;height:6px;border-radius:50%;background:rgba(255,255,255,.5);transition:background .2s,transform .2s}
 .dt-dots i.on{background:#FFFFFF;transform:scale(1.25)}
@@ -2306,6 +2321,7 @@ html[data-ts="xl"]{--ts:1.3}
 
   <section id="gart" class="gart" hidden role="dialog" aria-modal="true" aria-labelledby="gaTitle"><div class="ga-scroll" id="gaScroll"></div></section>
   <button class="ga-pill" id="gaPill" type="button" hidden></button>
+  <div id="pPhoto" class="pv" hidden role="dialog" aria-modal="true" aria-label="Photos"><div class="pv-strip" id="pvStrip"></div><div class="pv-top"><span id="pvN" class="p-title" tabindex="-1"></span><button class="pv-x" type="button" data-close="pPhoto" aria-label="Close">&times;</button></div><div class="pv-foot" id="pvFoot"></div></div>
   <section id="detail" class="detail" hidden role="dialog" aria-modal="true" aria-label="Details">
     <div class="dt-scroll" id="dtScroll"></div>
     <div class="dt-top">
@@ -2366,7 +2382,7 @@ html[data-ts="xl"]{--ts:1.3}
 'use strict';
 
 var APP_NAME = 'Off-Grid';  // THE app name: page title, wordmark, About and the share text all read this one constant. The owner picked "Off-Grid" as the working name (2026-11-13).
-var VERSION = 'v5.45 (2026-12-06)';   // v5.45: holiday_exempt (open-air place, no gate) keeps its weekly hours on major holidays; self-test V537B3-R3 runs at a fixed time. v5.44: 'Other days' / 'Not open now' open by default in every view and time chip; nightlife-tagged places stay out of Home's three and fillers unless Bars & nightlife is on. v5.43: Today list starts at the top after a change, shows tonight's events, folds 'Other days'; kind tiles never a dead-end 0 ('3 later' / '2 tmrw' / 'none yet'); '43 open · 214 in all'; Back after a search restores Home; round Map button at 320 px; self-tests in every language.   // v5.42: nightclubs (tag club / nightclub / dance-club) out of the default picks unless Bars & nightlife is on.   // v5.41-d: picks doable now or soon and from the chosen area first (then nearest), search words (ru / zh / ko, luau = lūʻau), Russian area names, Walk only far = drive time, compact Home. v5.41-c: simpler Home (one-tap time chips Now / Tonight / Tomorrow / This weekend / Pick a date, kind buttons that open the list, Kids / Free / Under $30 chips that stay on in the list and in search with a Clear link), last-entry notes in brackets apply only to the days on their line (Peppermill). v5.41-b: shared trips: pull + merge before every save (two people editing never lose places or plan days), owner can remove a member, party size owner-only, 'You were removed' / 'deleted' notices, malformed-link card, account sheet refresh, 'Shared trip' wording, ru/zh/ko join card, translated area in the detail kicker.   // v5.41-a: 21+ places never in the three unless Bars & nightlife is on + a 21+ badge on cards, rows and the detail; one leave-time line (walk time under 1 mi); 'Later or farther' heading with Opening soon apart from Open; show-status lines that don't contradict; 'near you' with GPS; translated area name in the detail 'from' line.   // v5.40: street mini-map in Getting there (grid + 'Map didn't load' on failure), walk first under 1 mi (same number as the card), translated names on map labels, holiday 'times not posted' row in ru/zh/ko, 'from the start point' + Use my location.   // v5.39: Home's list shows every open place (count = rows, Show all N) + Not open / the whole city; Blend card off Home; one Only-in switch; no preview banner; V537B3-R2 pick order.   // v5.37-b4: translation leftovers (ru / zh / ko: When sheet, banners, status bits, prices, stations, friend profile, username lines), city wording (search examples, About per city and per copy, phone location-blocked line), a Why? line under hours not confirmed / sources disagree / call first, Access line + Step-free chip, text size (Normal / Large / Larger), 44 px tap targets, map fits a city's places. v5.37-b3: picks (no place inside another, start area first, no unsure-end or card-game top pick, ideas follow their own times), walk time first under 1 mi + nearest CTA stop, quick time chips + city time label + 60 days ahead, real prices on every card, deal chips only on the chosen day + residents, counts match lists, past dates never listed. v5.37-b2: filters (Walk about 20 min, travel both ways in Time I have, Free chip + price by amount + $$$$, kids age bands, No 21+ via adults_only, no 0-result chips, Closest first in lists). v5.37-b1: nothing pops up on first open (sign-in at the first save, taste test = Home card only), language button on the first screen, search by whole words / word starts + synonyms + notes, results open-then-closest, one-tap neighborhood start, 320 px suggestions in view.   // v5.36: Las Vegas city (slug vegas, America/Los_Angeles), hidden while the file has 0 Vegas items. v5.35: shared trips with an invite link (#t_<token>, supabase/trips.sql). v5.34: the picked half of a would-you-rather counts as a liked place for "Save all"
+var VERSION = 'v5.46 (2026-12-06)';   // v5.46: opens in English unless picked by hand; trip days time mode; kind lists show later today / coming up / check times; a what-it-is line on every row; our own photo viewer. v5.45: holiday_exempt (open-air place, no gate) keeps its weekly hours on major holidays; self-test V537B3-R3 runs at a fixed time. v5.44: 'Other days' / 'Not open now' open by default in every view and time chip; nightlife-tagged places stay out of Home's three and fillers unless Bars & nightlife is on. v5.43: Today list starts at the top after a change, shows tonight's events, folds 'Other days'; kind tiles never a dead-end 0 ('3 later' / '2 tmrw' / 'none yet'); '43 open · 214 in all'; Back after a search restores Home; round Map button at 320 px; self-tests in every language.   // v5.42: nightclubs (tag club / nightclub / dance-club) out of the default picks unless Bars & nightlife is on.   // v5.41-d: picks doable now or soon and from the chosen area first (then nearest), search words (ru / zh / ko, luau = lūʻau), Russian area names, Walk only far = drive time, compact Home. v5.41-c: simpler Home (one-tap time chips Now / Tonight / Tomorrow / This weekend / Pick a date, kind buttons that open the list, Kids / Free / Under $30 chips that stay on in the list and in search with a Clear link), last-entry notes in brackets apply only to the days on their line (Peppermill). v5.41-b: shared trips: pull + merge before every save (two people editing never lose places or plan days), owner can remove a member, party size owner-only, 'You were removed' / 'deleted' notices, malformed-link card, account sheet refresh, 'Shared trip' wording, ru/zh/ko join card, translated area in the detail kicker.   // v5.41-a: 21+ places never in the three unless Bars & nightlife is on + a 21+ badge on cards, rows and the detail; one leave-time line (walk time under 1 mi); 'Later or farther' heading with Opening soon apart from Open; show-status lines that don't contradict; 'near you' with GPS; translated area name in the detail 'from' line.   // v5.40: street mini-map in Getting there (grid + 'Map didn't load' on failure), walk first under 1 mi (same number as the card), translated names on map labels, holiday 'times not posted' row in ru/zh/ko, 'from the start point' + Use my location.   // v5.39: Home's list shows every open place (count = rows, Show all N) + Not open / the whole city; Blend card off Home; one Only-in switch; no preview banner; V537B3-R2 pick order.   // v5.37-b4: translation leftovers (ru / zh / ko: When sheet, banners, status bits, prices, stations, friend profile, username lines), city wording (search examples, About per city and per copy, phone location-blocked line), a Why? line under hours not confirmed / sources disagree / call first, Access line + Step-free chip, text size (Normal / Large / Larger), 44 px tap targets, map fits a city's places. v5.37-b3: picks (no place inside another, start area first, no unsure-end or card-game top pick, ideas follow their own times), walk time first under 1 mi + nearest CTA stop, quick time chips + city time label + 60 days ahead, real prices on every card, deal chips only on the chosen day + residents, counts match lists, past dates never listed. v5.37-b2: filters (Walk about 20 min, travel both ways in Time I have, Free chip + price by amount + $$$$, kids age bands, No 21+ via adults_only, no 0-result chips, Closest first in lists). v5.37-b1: nothing pops up on first open (sign-in at the first save, taste test = Home card only), language button on the first screen, search by whole words / word starts + synonyms + notes, results open-then-closest, one-tap neighborhood start, 320 px suggestions in view.   // v5.36: Las Vegas city (slug vegas, America/Los_Angeles), hidden while the file has 0 Vegas items. v5.35: shared trips with an invite link (#t_<token>, supabase/trips.sql). v5.34: the picked half of a would-you-rather counts as a liked place for "Save all"
 // v5.33:   // v5.33: party sizes 1 / 2 / 3-8 / 9+ (old 3-4 / 5-8 read as 3-8); "Save all" the places liked in the test (Result, taste profile, one-time pop-up for earlier tests)
 // v5.32 history:   // v5.32: Retake fix - the taste deck is built from Chicago's places wherever the app's city is (in Oahu it ran out after 1 card), a slot that can't be filled never ends the deck, and a Retake keeps the previous result until the new 35 answers are in. v5.31: the About panel and the Surprise panel in ru / zh-Hans / ko (A31 string table, unverified). v5.30: the rest of the text in ru / zh-Hans / ko (phrase table for the location sheet, friends, privacy, poll, Group Blend, taste result, pop-ups, toasts), rarer leave-now sentences, photo credit words, ko times from Intl, the trip page redrawn on a language switch, the action row at 320 px, stricter food answers. v5.29: Ask about this place (answers only from the item's data), group size + occasion filters, trip party size. v5.28: the app text in ru / zh-Hans / ko (dates and times via Intl, ~230 new keys, data + guide translation plumbing)
 //   // v5.27: Generate my itinerary on the trip page (day-by-day plan from the shortlist + group picks: home base start/end, area clusters, hours/events/sunset, either/or, didn't fit, editable, saved with the trip on this device). v5.26: trip mode lite (on this phone only: city + dates + optional group, a home base that every distance starts from while trip mode is on, a shortlist with a status per trip day, vote link with places only, og.trips.v1 max 5). v5.25: Group Blend v1 (2-5 friends, on this phone only: poster + group match, picks tagged "4 of 5", vote link with places only, saved groups og.groups.v1). v5.24: multi-city (Chicago + Oʻahu): city picker, per-city data, map bounds, spots, travel and badges; open-now in the item's city time zone. v5.23: the rest ofthe UI words in ru / zh-Hans / ko (unverified), Visiting Chicago from the data field us_cities (< 3 US cities; visit_override). v5.22: Google rating line on place pages (edge function, page memory only), holiday status from fields only, more UI words in ru / zh-Hans / ko, Visiting Chicago without chains. v5.21: languages (ru / zh-Hans / ko, picker, per-field English fallback), Only in Chicago badge, Visiting Chicago filter, tester fixes. v5.20: weather (Open-Meteo chip + sheet, weather-aware re-ranking, idea lines, rain/snow on the map). v5.19: Blend with a friend (match %, both characters, tagged picks, share card), friends' stars + one-line reviews. v5.18: guides as articles, been date month/none, friend profile
@@ -4328,6 +4344,7 @@ function migrateMode(stored, migrated){ // pure: the mode to use at start-up, an
 function appDefaultFilters(){ return ext(defaultFilters(), {radius:APP_RADIUS}); }
 function defaultFilters(){ return {openNow:true, fits:true, radius:5, mode:DEFAULT_MODE, who:{}, party:'', io:'either', price:{}, pmax:'', kids:'', walkin:false, stepFree:false, sale:false, visit:false, ohere:false, kind:'all', social:false, hide21:false, showGone:false, notBeen:false, interests:{}, groups:{}, cats:{}, sort:'best'}; }   // v5.37-b2: pmax = Free / under $15 / $30 / $60, kids = an age band
 function computeItem(it, T, ctx){
+  if (ctx.days && ctx.days.length && !ctx.day) return computeTrip(it, T, ctx);   // v5.46 trip days
   var pcx = planCtx(T);   // v5.3: a picked time never says "now" (the wording is part of the cached row)
   var day = ctx.day && isKey(ctx.day) ? ctx.day : '';   // v5.6: "Any time" on a picked day
   var sig = T + '|' + ctx.lat + ',' + ctx.lng + '|' + ctx.budget + '|' + ctx.mode + '|' + pcx.code + '|' + day;
@@ -4680,6 +4697,7 @@ function runPipeline(items, T, ctx, F){
   out.beyond = [];   // v5.6: fit everything but the radius (for "Worth the drive")
   for (var i = 0; i < items.length; i++) {
     var c = computeItem(items[i], T, ctx);
+    if (c.tripNone) continue;   // v5.46: open on none of the trip days -> drops out (not even "Worth the drive")
     if (!passFilters(c, F)) {
       var pastR = F.radius && c.dist !== null && c.dist > F.radius, pastReach = !reachOk(c, F.mode);   // v5.37-b2: past the walk / CTA reach also goes to Worth the drive
       if ((pastR || pastReach) && passFilters(c, ext(F, {radius:0, reachAll:true}))) { c.group = groupOf(c, F); c.beyond = pastR ? F.radius : false; c.pastReach = pastReach; out.beyond.push(c); }
@@ -5030,6 +5048,7 @@ function nowMs(){ return UI.nowOverride !== null ? UI.nowOverride : Date.now(); 
 function normWhen(v){ return v === 'tonight' ? 'today' : v; }   // v5.9: a remembered or linked 'tonight' is now 'today'
 function evalTime(){ var t = evalTime0(); UI.planAt = UI.planning ? t : null; return t; }
 function planWhen(sent){ // "Mon noon" (headline) / "Mon at noon" (sentence) when a time is picked; "now" / "right now" otherwise
+  if (UI.trip) return sent ? 'on your trip days' : 'on trip days';   // v5.46
   if (!UI.planning || !isNum(UI.planAt)) return sent ? 'right now' : 'now';
   if (UI.anyDay) { var dn = UI.anyDay === cparts(nowMs()).key ? 'today' : DOW_SHORT[wdOfKey(UI.anyDay)]; return sent ? (dn === 'today' ? (UI.today ? 'today' : 'later today') : 'on ' + dn) : dn; }   // v5.6 "Any time": "Wed" / "on Wed"
   var q = cparts(UI.planAt); return DOW_SHORT[q.wd] + (sent ? ' at ' : ' ') + fmtTime(q.min);
@@ -5055,7 +5074,8 @@ function restoredSel(list, legacy){ // v5.3: a new visit keeps the picked kinds 
 }
 function evalTime0(){
   var now = nowMs(), p = cparts(now);
-  UI.planning = false; UI.pickPast = false; UI.anyDay = ''; UI.today = false; UI.tonight = false;
+  UI.planning = false; UI.pickPast = false; UI.anyDay = ''; UI.today = false; UI.tonight = false; UI.trip = null;
+  if (S.when === 'trip') { var td = null; try { td = tripWhenDays(tripCur(), now); } catch (e) {} if (td) { UI.trip = td; return now; } S.when = 'now'; }   // v5.46 trip days (no trip on, or it's over: Now)
   if (S.when === 'evening') { // v5.41-c Home "Tonight": today's Any-time logic from 5 pm (from now once it's evening); after midnight it is Now
     if (p.min < ANY_DAY_START_MIN) { S.when = 'now'; return now; }
     UI.planning = true; UI.anyDay = p.key; UI.tonight = true;
@@ -5088,7 +5108,7 @@ function evalTime0(){
   return now;
 }
 function nowLocalInput(){ var p = cparts(nowMs()); return p.key + 'T' + pad(p.hh) + ':' + pad(p.mm); }
-function ctxNow(){ var c = {lat:S.loc.lat, lng:S.loc.lng, budget:S.budgetOn ? S.budget : 'any', mode:S.f.mode}; if (UI.anyDay) c.day = UI.anyDay; return c; }   // v5.6: day = "Any time" that day
+function ctxNow(){ var c = {lat:S.loc.lat, lng:S.loc.lng, budget:S.budgetOn ? S.budget : 'any', mode:S.f.mode}; if (UI.anyDay) c.day = UI.anyDay; else if (UI.trip) c.days = UI.trip.days.slice(); return c; }   // v5.46: days = trip days   // v5.6: day = "Any time" that day
 function filterCount(F, when){ // v2: the radius has its own chip and is not counted as a "filter" (tester M2)
   var n = 0, k;
   for (k in F.who) if (F.who[k]) n++;
@@ -5117,7 +5137,11 @@ var LANG_IX = {'en':0, 'ru':1, 'zh-Hans':2, 'ko':3}, LANG_KEY = 'offgrid.lang.v1
 var I18N = {cache:{}, hash:null, hashTried:false, state:{}, err:{}};
 function isLang(c){ return typeof c === 'string' && Object.prototype.hasOwnProperty.call(LANG_IX, c); }
 function langFromTag(tag){ var s = String(tag || '').toLowerCase().replace(/_/g, '-'); if (/^ru(-|$)/.test(s)) return 'ru'; if (/^zh(-|$)/.test(s)) return 'zh-Hans'; if (/^ko(-|$)/.test(s)) return 'ko'; return 'en'; }   // any Chinese tag -> Simplified (her decision)
-function detectLang(navLang, saved){ return isLang(saved) ? saved : langFromTag(navLang); }   // pure: a saved pick (English too) beats the browser language
+// v5.46 (her to-do: "start in English"): the browser language no longer chooses. Only a language picked by hand (the picker or a ?lang= link, which also set LANG_PICK_KEY) is used; anything else opens in English.
+var LANG_PICK_KEY = 'offgrid.lang.picked.v1';
+function detectLang(navLang, saved, picked){ return (picked === true || picked === '1') && isLang(saved) ? saved : 'en'; }   // pure: navLang is kept in the signature but ignored
+// v5.46 one-time migration (pure): a saved language without the hand-picked flag -> English. Returns what to store under LANG_KEY, or null for "leave it".
+function langMigrate(saved, picked){ if (picked === true || picked === '1') return null; return saved == null ? null : 'en'; }
 function navLangNow(){ try { return navigator.language || (navigator.languages && navigator.languages[0]) || ''; } catch (e) { return ''; } }
 // STR: key -> [English, Russian, Chinese (Simplified), Korean]. Non-English: unverified, needs native review.
 var STR = {
@@ -6122,6 +6146,16 @@ var STR41C = {
   'hc.far':['Nothing fits within 15 min of {x}. These are {a}–{b} min away.', 'В 15 минутах от: {x} ничего не подходит. Эти — в {a}–{b} мин.', '{x} 15 分钟内没有合适的。这些在 {a}–{b} 分钟外。', '{x}에서 15분 안에는 맞는 곳이 없어요. 이곳들은 {a}–{b}분 거리예요.']
 };
 (function(){ for (var k in STR41C) if (Object.prototype.hasOwnProperty.call(STR41C, k) && !STR[k]) STR[k] = STR41C[k]; })();
+// v5.46 (trip days, kind lists): ru / zh-Hans / ko written by the developer, unverified (no native review)
+var STR546 = {
+  'tw.chip':['Trip: {d}', 'Поездка: {d}', '行程：{d}', '여행: {d}'], 'tw.chipN':['Trip days', 'Дни поездки', '行程日', '여행 날짜'],
+  'tw.only':['{d} only', 'только {d}', '仅{d}', '{d}만'], 'tw.every':['Every trip day', 'Все дни поездки', '行程每天', '여행 내내'],
+  'tw.nOfM':['{n} of {m} trip days', '{n} из {m} дней поездки', '行程中 {n}/{m} 天', '여행 {m}일 중 {n}일'],
+  'tw.head':['Open on your trip days', 'Открыто в дни поездки', '行程期间开放', '여행 기간에 열어요'],
+  'kl.later':['Later today', 'Позже сегодня', '今天稍晚', '오늘 늦게'], 'kl.coming':['Coming up', 'Скоро', '即将到来', '곧 열려요'],
+  'kl.noted':['Check times', 'Уточните время', '请确认时间', '시간 확인']
+};
+(function(){ for (var k in STR546) if (Object.prototype.hasOwnProperty.call(STR546, k) && !STR[k]) STR[k] = STR546[k]; })();
 function isCityWord(n){ // "Las Vegas" / "Chicago" / "Oʻahu" (any language): a GPS reading named only by its city says "near you" instead (v5.41-a)
   n = String(n || ''); if (!n) return false;
   for (var s in CITY_NAME_L) if (Object.prototype.hasOwnProperty.call(CITY_NAME_L, s) && CITY_NAME_L[s].indexOf(n) >= 0) return true;
@@ -6434,7 +6468,7 @@ function setLang(code, keep){ // keep = this visit only (test hooks)
   var l = isLang(code) ? code : 'en';
   LANG = l;
   try { document.documentElement.setAttribute('lang', l); document.documentElement.style.setProperty('--today-w', JSON.stringify(tx('wx.today', 'Today'))); } catch (e) {}   // v5.28: the hours table's Today tag
-  if (!keep) Platform.store.set(LANG_KEY, l);
+  if (!keep) { Platform.store.set(LANG_KEY, l); Platform.store.set(LANG_PICK_KEY, '1'); }   // v5.46: a pick by hand
   i18nLoad(l);
   if (!mapEl) return l;
   UI.homeHTML = null;
@@ -7409,8 +7443,10 @@ function searchIndex(it){
   var gq = Array.isArray(it.good_to_know) ? it.good_to_know.filter(function(x){ return x && /old|cost|price|age|discount|free|hour|open/i.test(String(x.q || '')); }).map(function(x){ return x.a; }).join(' ') : '';
   var acc = it.access && it.access.step_free === true ? 'step free step-free accessible' : '';   // v5.37-b4: "wheelchair" / "step-free" / "accessible" find the access line
   var notes = snorm([it.price_note, it.age_note, it.hours_note, it.season && it.season.note, gq, it.access_note, acc].join(' '));
+  var hkT = ''; if (LANG !== 'en') { try { var hr0 = placeText(it, 'hook'); if (hr0 && hr0.lang !== 'en') hkT = hr0.v; } catch (e) {} }
+  var hook = snorm([it.hook, hkT].join(' ')), desc = snorm(it.description || '');   // v5.46 fix 2: the place's own words (hook, then description at a lower weight)
   it.__sxN = tn + '|' + LANG;
-  it.__sx = {name:name, nameW:name.split(' '), nameT:nameT, nameTW:nameT ? nameT.split(' ') : [], kind:kind, kindW:kind.split(' '), tags:tags, tagW:tags.split(' '), hood:hood, hoodW:hood.split(' '), notes:notes, noteW:notes.split(' ')};
+  it.__sx = {name:name, nameW:name.split(' '), nameT:nameT, nameTW:nameT ? nameT.split(' ') : [], kind:kind, kindW:kind.split(' '), tags:tags, tagW:tags.split(' '), hood:hood, hoodW:hood.split(' '), notes:notes, noteW:notes.split(' '), hook:hook, hookW:hook.split(' '), desc:desc, descW:desc.split(' ')};
   return it.__sx;
 }
 /* v5.37-b1 search words: each row is one meaning (first word = the group's name). A typed word from a row also finds the others.
@@ -7434,7 +7470,7 @@ var SEARCH_SYN_RAW = [
   ['pool', 'pools', 'poolside', 'swimming pool', 'swim', 'swimming', 'бассейн', '泳池', '游泳池', '游泳', '수영장', '수영'],
   ['luau', 'luaus', 'луау', '卢奥', '夏威夷宴会', '루아우'],
   ['hula', 'хула', '草裙舞', '呼啦舞', '훌라'],
-  ['fire show', 'fire knife', 'fire dance', 'fire dancer', 'fire dancers', 'fire dancing', 'огненное шоу', 'огненный', 'огонь', '火舞', '火焰表演', '불쇼', '파이어 쇼'],
+  ['fire show', 'fire', 'fire shows', 'fire knife', 'fire knives', 'fireknife', 'torch lighting', 'torch', 'torches', 'fire dance', 'fire dancer', 'fire dancers', 'fire dancing', 'огненное шоу', 'огненный', 'огонь', '火舞', '火焰表演', '불쇼', '파이어 쇼'],
   ['snorkel', 'snorkeling', 'snorkelling', 'сноркелинг', 'снорклинг', '浮潜', '스노클링', '스노클'],
   ['surf lesson', 'surf lessons', 'surf school', 'surf', 'surfing', 'серфинг', 'сёрфинг', 'серф', '冲浪', '서핑'],
   ['drag', 'drag show', 'drag brunch', 'drag queen', 'drag queens', 'драг', 'драг шоу', '变装', '变装秀', '드래그', '드래그쇼'],
@@ -7451,7 +7487,7 @@ var SEARCH_SYN = null;
 function synMap(){ // normalized word -> its whole row (normalized; row[0] = the group's name)
   if (SEARCH_SYN) return SEARCH_SYN;
   var m = {};
-  SEARCH_SYN_RAW.forEach(function(row){ var r = row.map(snorm).filter(Boolean); r.forEach(function(w){ m[w] = r; }); });
+  SEARCH_SYN_RAW.forEach(function(row){ var r = row.map(snorm).filter(Boolean); r.forEach(function(w){ m[w] = m[w] ? m[w].concat(r.filter(function(x){ return m[w].indexOf(x) < 0; })) : r; }); });   // v5.46: a word in two rows finds both ("fire": fire shows and fireworks)
   return (SEARCH_SYN = m);
 }
 var SEARCH_NONLATIN = /[\u0400-\u04ff\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af]/;
@@ -7473,7 +7509,8 @@ function searchTokens(q){ // the typed words; known two-word phrases stay togeth
   }
   return out;
 }
-function searchAlts(tok){ var r = synMap()[tok]; return r ? [tok].concat(r.filter(function(w){ return w !== tok; })) : [tok]; }
+var SEARCH_ONEWAY = {fire:['fireworks', 'firework']};   // v5.46: "fire" also finds fireworks (not the other way round: "fireworks" never lists fire-knife luaus)
+function searchAlts(tok){ var r = synMap()[tok], a = r ? [tok].concat(r.filter(function(w){ return w !== tok; })) : [tok]; (SEARCH_ONEWAY[tok] || []).forEach(function(w){ if (a.indexOf(w) < 0) a.push(w); }); return a; }
 function editWithin(a, b, max){ // edit distance (a swap of two neighbours counts as 1), or max + 1 when it is more than max
   var la = a.length, lb = b.length; if (Math.abs(la - lb) > max) return max + 1;
   var pp = [], prev = [], cur, i, j;
@@ -7505,6 +7542,8 @@ function altScore(a, sx, known){ var k = known && !SEARCH_NONLATIN.test(a) ? 'kn
   if (fieldHit(a, sx.kindW, sx.kind, k)) return 60;
   if (fieldHit(a, sx.tagW, sx.tags, k)) return 50;
   if (fieldHit(a, sx.hoodW, sx.hood, k)) return 40;
+  if (sx.hookW && sx.hook && fieldHit(a, sx.hookW, sx.hook, true)) return 35;   // v5.46 fix 2: hook, whole words
+  if (sx.descW && sx.desc && fieldHit(a, sx.descW, sx.desc, true)) return NOTE_SCORE + 2;   // v5.46 fix 2: description, whole words, just above notes
   if (sx.noteW && fieldHit(a, sx.noteW, sx.notes, true)) return NOTE_SCORE;   // notes: whole words only ("park" never finds "parking")
   return 0;
 }
@@ -8474,8 +8513,8 @@ function brandHTML(markPx, wordPx, id){ // v5.15 logo lockup (concept 1): the ma
 }
 function brandIcoHTML(){ return '<span class="p-ico" aria-hidden="true"><svg viewBox="0 0 48 48"><use href="#brand-mark"/></svg></span>'; }   // the app icon (Night tile), drawn inline so it also works in the claude.ai copy
 var CHEV = '<svg class="i sm"><use href="#i-chev"/></svg>';
-function whenLabel(){ if (S.when === 'now') return 'Now'; if (S.when === 'evening') return 'Tonight'; if (S.when === 'today' || S.when === 'tonight') return 'Today'; if (S.when === 'weekend') return 'This weekend'; var d = parseDT(S.pickAt); if (d && d.min === null) return (d.key === cparts(nowMs()).key ? 'Today' : DOW_SHORT[wdOfKey(d.key)]) + ' · Any time'; return d ? DOW_SHORT[wdOfKey(d.key)] + ' ' + fmtTime(d.min) : 'Pick a day'; }   // v5.6 "Wed · Any time"
-function whenLabelL(){ if (LANG === 'en') return whenLabel(); var w = whenLabel(); if (w === 'Now') return i18t('when.now'); if (w === 'Today') return i18t('when.today'); if (w === 'Tonight') return i18t('f.tonight'); if (w === 'Pick a day') return i18t('when.pick'); return trStatus(w) === w ? dayWordsL(w) : trStatus(w); }   // v5.23 ("This weekend" via trStatus; "Wed · Any time" via dayWordsL)
+function whenLabel(){ if (S.when === 'trip' && UI.trip) return tripChipLabel(UI.trip); if (S.when === 'now') return 'Now'; if (S.when === 'evening') return 'Tonight'; if (S.when === 'today' || S.when === 'tonight') return 'Today'; if (S.when === 'weekend') return 'This weekend'; var d = parseDT(S.pickAt); if (d && d.min === null) return (d.key === cparts(nowMs()).key ? 'Today' : DOW_SHORT[wdOfKey(d.key)]) + ' · Any time'; return d ? DOW_SHORT[wdOfKey(d.key)] + ' ' + fmtTime(d.min) : 'Pick a day'; }   // v5.6 "Wed · Any time"
+function whenLabelL(){ if (LANG === 'en' || (S.when === 'trip' && UI.trip)) return whenLabel(); var w = whenLabel(); if (w === 'Now') return i18t('when.now'); if (w === 'Today') return i18t('when.today'); if (w === 'Tonight') return i18t('f.tonight'); if (w === 'Pick a day') return i18t('when.pick'); return trStatus(w) === w ? dayWordsL(w) : trStatus(w); }   // v5.23 ("This weekend" via trStatus; "Wed · Any time" via dayWordsL)
 function budgetWords(){ return S.budget === 'night' ? 'the rest of the night' : fmtBudget(S.budget); }
 function doableWords(){ return S.budget === 'night' ? 'doable tonight' : 'doable in ' + fmtBudget(S.budget); }   // v4 plain words for the optional time budget
 function openWords(){ return 'open ' + planWhen(false); }   // v5.3: "open Mon noon" when a time is picked
@@ -8586,11 +8625,11 @@ function firstPhoto(it){ var a = Array.isArray(it.photos) ? it.photos : []; for 
 // v5.38 photo gallery (her rule 2026-11-25: main photo = inside, more photos as a swipeable gallery, never a collage). Pure.
 function itemPhotos(it){ var a = Array.isArray(it && it.photos) ? it.photos : [], seen = {}, out = []; a.forEach(function(p){ if (p && typeof p.file === 'string' && p.file && !/^[a-z]+:/i.test(p.file) && !seen[p.file]) { seen[p.file] = 1; out.push(p); } }); return out; }
 function galleryHTML(it, list){ // one slide per photo (scroll-snap), a credit line on each, dots; arrows for a mouse
-  var n = list.length, nm = nameL(it), h = '<div class="dt-gal" data-gal="1" tabindex="0" role="group" aria-roledescription="carousel" aria-label="' + esc(tx('gal.label', 'Photos of {x}', {x:nm})) + '">';
+  var n = list.length, nm = nameL(it), h = '<div class="dt-gal" data-gal="1" data-pvid="' + esc(it.id) + '" tabindex="0" role="group" aria-roledescription="carousel" aria-label="' + esc(tx('gal.label', 'Photos of {x}', {x:nm})) + '">';
   list.forEach(function(p, i){
     var pu = safeUrl(p.page_url), cr = tx('dt.photo', 'Photo: {x}', {x:esc(creditL(photoCredit(p)))});
-    h += '<div class="dt-slide" role="group" aria-label="' + (i + 1) + ' / ' + n + '"><img src="' + esc(p.file) + '" alt="' + esc(tx('dt.photoN', 'Photo {a} of {b}: {x}', {a:i + 1, b:n, x:nm})) + '"' + (i ? ' loading="lazy"' : '') + ' data-fb="1">' +
-      (pu ? '<a class="photo-credit" href="' + esc(pu) + '" target="_blank" rel="noopener">' + cr + '</a>' : '<span class="photo-credit">' + cr + '</span>') + '</div>';
+    h += '<div class="dt-slide" role="group" aria-label="' + (i + 1) + ' / ' + n + '"><img src="' + esc(p.file) + '" alt="' + esc(n === 1 ? tx('dt.photoOf', 'Photo of {x}', {x:nm}) : tx('dt.photoN', 'Photo {a} of {b}: {x}', {a:i + 1, b:n, x:nm})) + '"' + (i ? ' loading="lazy"' : '') + ' data-fb="1">' +
+      '<span class="photo-credit">' + cr + '</span></div>';   // v5.46: the credit is plain text on the photo (a tap opens our viewer, where the credit links to its page)
   });
   h += '</div><div class="dt-dots" aria-hidden="true">' + list.map(function(p, i){ return '<i' + (i ? '' : ' class="on"') + '></i>'; }).join('') + '</div>';
   h += '<button class="dt-gnav prev" type="button" data-gnav="-1" aria-label="' + esc(tx('gal.prev', 'Previous photo')) + '">&#8249;</button><button class="dt-gnav next" type="button" data-gnav="1" aria-label="' + esc(tx('gal.next', 'Next photo')) + '">&#8250;</button>';
@@ -8609,8 +8648,43 @@ function wireGallery(root){
     var t = null; g.addEventListener('scroll', function(){ if (t) cancelAnimationFrame(t); t = requestAnimationFrame(function(){ galSync(g); }); }, {passive:true});
     g.addEventListener('keydown', function(e){ if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { e.preventDefault(); g.scrollBy({left:(e.key === 'ArrowRight' ? 1 : -1) * g.clientWidth, behavior:'smooth'}); } });
     Array.prototype.forEach.call(g.parentNode.querySelectorAll('[data-gnav]'), function(b){ b.addEventListener('click', function(e){ e.stopPropagation(); g.scrollBy({left:+b.getAttribute('data-gnav') * g.clientWidth, behavior:'smooth'}); }); });
+    g.addEventListener('click', function(e){ var im = e.target && e.target.closest ? e.target.closest('.dt-slide') : null; if (!im) return; e.preventDefault(); e.stopPropagation(); var sl = Array.prototype.slice.call(g.querySelectorAll('.dt-slide')); pvOpen(g.getAttribute('data-pvid'), Math.max(0, sl.indexOf(im)), g); });   // v5.46: a tap opens our own viewer
+    g.addEventListener('contextmenu', function(e){ if (e.target && e.target.tagName === 'IMG') e.preventDefault(); });   // v5.46: no long-press image menu (the "Google thing")
     galSync(g);
   });
+}
+/* v5.46 photo viewer (her: "every time I press on a picture and it shows a Google thing, I quickly redo it again"): a tap on a place photo
+   opens a full-screen viewer of its photos (swipe, X, Esc and the phone's Back close it: it is a panel, so bkPlan closes it first). The
+   credit sits small under the photo with its own tap area and is the only link to the photo's page. pvSlides is pure (self-test). */
+function pvSlides(it, srcs){ // -> [{file, credit, page}] in the order of srcs (the gallery's slides still on screen); unknown files are skipped
+  var ph = itemPhotos(it), by = {}; ph.forEach(function(p){ by[p.file] = p; });
+  return (srcs && srcs.length ? srcs : ph.map(function(p){ return p.file; })).map(function(s){ var p = by[s]; return p ? {file:p.file, credit:creditL(photoCredit(p)), page:safeUrl(p.page_url) || ''} : null; }).filter(Boolean);
+}
+var PV = {list:[], i:0, id:''};
+function pvOpen(id, i, gal){
+  var it = findItem(id); if (!it) return false;
+  var srcs = gal ? Array.prototype.map.call(gal.querySelectorAll('.dt-slide img'), function(x){ return x.getAttribute('src'); }) : null;
+  PV.list = pvSlides(it, srcs); PV.id = id; PV.i = Math.min(Math.max(0, i || 0), Math.max(0, PV.list.length - 1));
+  if (!PV.list.length) return false;
+  var nm = nameL(it), st = $('pvStrip');
+  st.innerHTML = PV.list.map(function(p, k){ return '<div class="pv-sl"><img src="' + esc(p.file) + '" alt="' + esc(tx('dt.photoN', 'Photo {a} of {b}: {x}', {a:k + 1, b:PV.list.length, x:nm})) + '" draggable="false"></div>'; }).join('');
+  $('pPhoto').setAttribute('aria-label', tx('gal.label', 'Photos of {x}', {x:nm}));
+  openPanel('pPhoto');
+  requestAnimationFrame(function(){ st.scrollLeft = PV.i * (st.clientWidth || 1); pvSync(); });
+  return true;
+}
+function pvSync(){
+  var st = $('pvStrip'); if (!st || !PV.list.length) return;
+  var i = Math.min(PV.list.length - 1, Math.max(0, Math.round(st.scrollLeft / (st.clientWidth || 1)))), p = PV.list[i]; PV.i = i;
+  $('pvN').textContent = PV.list.length > 1 ? (i + 1) + ' / ' + PV.list.length : '';
+  var cr = tx('dt.photo', 'Photo: {x}', {x:p.credit});
+  $('pvFoot').innerHTML = p.page ? '<a class="pv-cr" href="' + esc(p.page) + '" target="_blank" rel="noopener">' + esc(cr) + '</a>' : '<span class="pv-cr" style="text-decoration:none">' + esc(cr) + '</span>';
+}
+function pvWire(){
+  var st = $('pvStrip'), pv = $('pPhoto'); if (!st || st.__wired) return; st.__wired = 1; var t = 0;
+  st.addEventListener('scroll', function(){ if (t) cancelAnimationFrame(t); t = requestAnimationFrame(pvSync); }, {passive:true});
+  pv.addEventListener('contextmenu', function(e){ if (e.target && e.target.tagName === 'IMG') e.preventDefault(); });
+  pv.addEventListener('keydown', function(e){ if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { e.preventDefault(); st.scrollBy({left:(e.key === 'ArrowRight' ? 1 : -1) * st.clientWidth, behavior:'smooth'}); } });
 }
 function thumbHTML(c, o){
   o = o || {};
@@ -8660,7 +8734,7 @@ function rowHTML(c, opt){
   tags += ohBadgeHTML(it, 'tag');   // v5.21 Only in Chicago / Rare find / Chicago classic
   tags += dealBadgeHTML(c);   // v5.13
   var lim = c.lim || limitedPhase(c, p);
-  if (!opt.badge && lim === 'now' && !opt.noBadge) tags += badgeHTML(untilBadge(c, p));
+  if (!opt.badge && lim === 'now' && !opt.noBadge) tags += badgeHTML(untilBadge(c, c.tripDays ? tripBadgeP(c) : p));   // v5.46 (fix 2): a trip-days row counts from the first trip day still ahead, so "next" is inside the trip
   var right = '';
   if (opt.badge) right = badgeHTML(opt.badge);
   else if (opt.seeall) right = '<button class="seeall" type="button" data-tile="' + opt.seeall.g + '" aria-label="' + esc(LANG === 'en' ? 'See all ' + opt.seeall.n + ' in ' + genreName(opt.seeall.g) : i18t('sa.aria', {n:opt.seeall.n, g:genreNameL(opt.seeall.g)})) + '">' + esc(LANG === 'en' ? 'See all ' + opt.seeall.n : i18t('sa.all', {n:opt.seeall.n})) + glyphSvg('i-right') + '</button>';
@@ -8681,6 +8755,7 @@ function rowHTML(c, opt){
   if (S.f.mode === 'transit' && !walkFirstText(c)) { var rst = stationLine(it); if (rst) h += '<p class="meta stn">' + esc(trStatus(rst)) + '</p>'; }   // v5.37-b3: with Walk + CTA, the CTA stop on the row (a place under a mile shows its walk instead)
   var wxw = wxWarnFor(c); if (wxw) h += '<p class="wxw">' + esc(trStatus(wxw)) + '</p>';   // v5.20: only a bad weather fit gets a quiet line
   if (it.award_note) h += '<p class="award">' + esc(it.award_note) + '</p>';   // v5.10: "TERPECA 2026 finalist · Best of Morty 2025"
+  var bnt = (c.bookTime || c.tripBook || (st.key === 'unknown' && !c.tripDays)) ? bookNoteL(it) : ''; if (bnt) h += '<p class="meta bnote"' + langAttr(bnt) + '>' + esc(bnt.v) + '</p>';   // v5.46: booking-only times say when (from hours_note: "Show nights are Sunday, Monday...")
   if (opt.book || c.bookTime) { var bl = bookingLink(it) || safeUrl(it.website); if (bl) h += '<div class="bookon" data-stop="1"><a class="mini-btn" href="' + esc(bl) + '" target="_blank" rel="noopener">' + esc(opt.book ? 'Book online' : c.bookTime.btn) + glyphSvg('i-ext') + '</a></div>'; }
   if (opt.note) { var fn = fitNote(c); if (fn && fn.warn) h += '<p class="fit warn">' + esc(fn.t) + '</p>'; }
   var tl = trustLineText(it, p); if (tl) h += '<p class="trustline"><i></i>' + esc(tl) + '</p>';
@@ -8690,8 +8765,15 @@ function rowHTML(c, opt){
   var fws = opt.nofriends ? [] : wlFriendsFor(it.id, opt.fexcept);   // v5.8: "Maya wants this too" = her initial under the bookmark
   if (fws.length) saveBtn = '<div class="rcol">' + saveBtn + avsHTML(fws, 's', wlWantsText(fws)) + '</div>';
   return '<li class="row' + (hollow ? ' quiet' : '') + '" data-id="' + esc(it.id) + '" tabindex="0" style="--c:' + genreColor(g) + '">' + thumbHTML(c, {date:opt.date, hollow:hollow}) +
-    '<div class="row-main">' + kick + '<div class="row-top"><h3>' + esc(nameL(it)) + '</h3>' + tags + '</div>' + h + '</div>' + saveBtn + '</li>';
+    '<div class="row-main">' + kick + '<div class="row-top"><h3>' + esc(nameL(it)) + '</h3>' + tags + '</div>' + rowWhatHTML(it) + h + '</div>' + saveBtn + '</li>';
 }
+/* v5.46 (her: "it says The Dragon Upstairs. I'm like, what the heck is that?"): every list row says what the thing is right under the
+   name: the item's hook ("Luau feast and fire-knife show in Kapolei"), in the picked language when translated; no hook = the kind label
+   (CATS, translated where we have it). The area stays in the meta line below. Two lines at most (CSS clamp), so 320 px stays tidy. */
+var CAT_L = {'games-arcade':['Games & arcade', 'Игры и аркады', '游戏与街机', '게임·오락실'], 'mini-golf':['Mini golf', 'Мини-гольф', '迷你高尔夫', '미니 골프'], 'racing-karting':['Racing & karts', 'Гонки и картинг', '赛车与卡丁车', '레이싱·카트'], 'escape-room':['Escape room', 'Квест-комната', '密室逃脱', '방탈출'], 'active':['Active', 'Активный отдых', '运动', '액티비티'], 'art-museum':['Art & museums', 'Искусство и музеи', '艺术与博物馆', '미술·박물관'], 'immersive-popup':['Immersive pop-up', 'Иммерсивная выставка', '沉浸式快闪', '몰입형 팝업'], 'food-drink-experience':['Food & drink', 'Еда и напитки', '美食与饮品', '음식·음료'], 'nature-outdoors':['Nature & outdoors', 'Природа', '自然与户外', '자연·야외'], 'seasonal':['Seasonal', 'Сезонное', '季节活动', '시즌 행사'], 'show-comedy-music':['Shows & music', 'Шоу и музыка', '演出与音乐', '공연·음악'], 'sports-watch':['Sports to watch', 'Спорт (смотреть)', '观看体育', '스포츠 관람'], 'classes-workshops':['Classes & workshops', 'Мастер-классы', '课程与工作坊', '클래스·워크숍'], 'unique-niche':['Unique & niche', 'Необычное', '小众独特', '이색 체험'], 'social-events':['Social events', 'Встречи', '社交活动', '소셜 이벤트']};
+function catLabelL(it){ var r = CAT_L[it && it.category]; return r ? (r[LANG_IX[LANG] || 0] || r[0]) : catOf(it || {}).label; }
+function rowWhat(it){ var hk = hookL(it); return hk && hk.v ? hk : {v:catLabelL(it), lang:LANG}; }   // pure apart from LANG -> {v, lang}
+function rowWhatHTML(it){ var w = rowWhat(it); return w.v ? '<p class="rwhat"' + langAttr(w) + '>' + esc(w.v) + '</p>' : ''; }
 function actBtn(b){ return '<button class="mini-btn" type="button" ' + b.attr + '>' + esc(b.label) + '</button>'; }
 function noneRowHTML(g, title, body, btns){
   return '<li class="row none" style="--c:' + genreColor(g) + '"><div class="thumb hollow">' + kindSvg(g) + '</div><div class="row-main"><p class="rk"><span>' + esc(genreName(g)) + '</span><span></span></p>' +
@@ -8858,12 +8940,31 @@ function sortToggleHTML(F){
   var near = F && F.sort === 'closest';
   return '<div class="sortsw" role="group" aria-label="Sort"><button class="chip" type="button" data-sort="best" aria-pressed="' + !near + '">' + esc(i18L('f.sortBest', 'Best match')) + '</button><button class="chip" type="button" data-sort="closest" aria-pressed="' + near + '">' + esc(i18L('f.sortNear', 'Closest first')) + '</button></div>';
 }
+function bookNoteCut(s){ // pure: the first sentence of a note (up to 120 characters); longer: cut at a clause end (" (", ";", ":", a dash, ", but"...), never mid-phrase ('' for none). v5.46 fix 2
+  s = String(s || '').replace(/\s+/g, ' ').trim(); if (!s) return '';
+  var m = /^(.+?[.!?])(?=\s|$)/.exec(s); s = m ? m[1] : s;
+  if (s.length <= 120) return s;
+  var cut = -1;
+  [' (', '; ', ': ', ' – ', ' — ', ' - ', ', but ', ', so ', ', which ', ', except ', ', and '].forEach(function(b){ var i = s.lastIndexOf(b, 118); if (i >= 25 && i > cut) cut = i; });
+  if (cut < 0) { cut = s.lastIndexOf(', ', 118); if (cut < 25) cut = s.lastIndexOf(' ', 118); }
+  return s.slice(0, cut).replace(/[\s,;:.–—-]+$/, '') + '…';
+}
+function bookNoteL(it){ var r = null; try { r = placeText(it, 'hours_note'); } catch (e) {} var v = r && typeof r.v === 'string' && r.v.trim() ? r.v : it.hours_note; var s = bookNoteCut(v); return s ? {v:s, lang:r && r.v === v ? r.lang : 'en'} : ''; }   // v5.46: in the picked language when translated
+var KIND_UP_DAYS = 7;   // v5.46: "Coming up" in a kind list = dated things starting within a week
+function kindUpSplit(k, p){ // pure: moves "opens later today" and dated things in the next KIND_UP_DAYS days out of the folded rest -> {later, coming, k (a copy without them)}
+  var rest = {}, n = 0, later = (k.rest.later || []).slice(), coming = [], lim = addDays(p.key, KIND_UP_DAYS);
+  (k.rest.dates || []).forEach(function(c){ var sk = startKeyOf(c); if (sk && sk <= lim) coming.push(c); });
+  coming.sort(function(a, b){ var x = startKeyOf(a), y = startKeyOf(b); return x < y ? -1 : x > y ? 1 : (a.st.opensAt || 9e15) - (b.st.opensAt || 9e15); });
+  var noted = (k.rest.unknown || []).filter(function(c){ return typeof c.item.hours_note === "string" && c.item.hours_note.trim(); });   // hours not listed but the note says when (show nights, check-in times)
+  REST_ORDER.forEach(function(r){ rest[r] = r === 'later' ? [] : r === 'dates' ? (k.rest.dates || []).filter(function(c){ return coming.indexOf(c) < 0; }) : r === "unknown" ? (k.rest.unknown || []).filter(function(c){ return noted.indexOf(c) < 0; }) : (k.rest[r] || []).slice(); n += rest[r].length; });
+  return {later:later, coming:coming, noted:noted, k:ext(k, {rest:rest, restN:n})};
+}
 function kindListHTML(vm, more){
   var k = vm.kind, g = vm.sel, F = S.f, h = '', p = vm.p;
   if (k.escape) return escapeListHTML(k.escape, p);
   var fitsL = sortedForList(k.fits, F);   // v5.37-b2: Closest first / Best match
   if (k.fits.length > 1) h += sortToggleHTML(F);
-  h += '<h3 class="sec-h"><span>Open ' + esc(planWhen(false)) + (S.budgetOn ? ', ' + esc(doableWords()) : '') + '</span><span>' + k.fits.length + '</span></h3>';
+  h += '<h3 class="sec-h"><span>' + (UI.trip ? esc(tx('tw.head', 'Open on your trip days')) : 'Open ' + esc(planWhen(false))) + (S.budgetOn ? ', ' + esc(doableWords()) : '') + '</span><span>' + k.fits.length + '</span></h3>';
   h += k.fits.length ? '<ul class="rows">' + fitsL.map(function(c){ return rowHTML(c, {}); }).join('') + '</ul>' : (k.book.length || k.hol.length ? '' : kindEmptyHTML(vm, g, more));
   h += holSectionHTML(k.hol);   // v5.38 fix: holiday hours not posted, right under what's open (never folded into 'Show the rest')
   if (k.book.length) h += '<h3 class="sec-h"><span>' + (k.book.every(function(c){ return c.bookTime.type === 'show'; }) ? 'Showtimes vary' : 'Book a time') + '</span><span>' + k.book.length + '</span></h3><ul class="rows">' + k.book.map(function(c){ return rowHTML(c, {}); }).join('') + '</ul>';   // v5.10
@@ -8871,6 +8972,14 @@ function kindListHTML(vm, more){
     h += foldHTML('tight', UI.foldTight, '', 'i-clock', 'Cutting it close', k.tight.length, S.budgetOn ? 'A little over ' + budgetWords() + ', or it closes soon' : 'Closes soon after you’d get there');
     if (UI.foldTight) h += '<ul class="rows">' + k.tight.map(function(c){ return rowHTML(c, {note:true}); }).join('') + '</ul>';
   }
+  // v5.46 (her: "I press on [Shows] and there's like 4 options only... where's this fire show?"): a kind list never ends at a handful.
+  // Right after what's open: "Later today" (known hours later the same day) and "Coming up" (dated things in the next 7 days, or the
+  // trip days), unfolded, each row with its time / date. Only hours-not-listed, closed and season stay folded under "Show the rest".
+  var up = kindUpSplit(k, p);
+  if (up.later.length) h += '<h3 class="sec-h"><span>' + esc(tx('kl.later', 'Later today')) + '</span><span>' + up.later.length + '</span></h3><ul class="rows">' + up.later.map(function(c){ return rowHTML(c, {}); }).join('') + '</ul>';
+  if (up.coming.length) h += '<h3 class="sec-h"><span>' + esc(tx('kl.coming', 'Coming up')) + '</span><span>' + up.coming.length + '</span></h3><ul class="rows">' + up.coming.map(function(c){ return rowHTML(c, {date:startKeyOf(c)}); }).join('') + '</ul>';
+  if (up.noted.length) h += '<h3 class="sec-h"><span>' + esc(tx('kl.noted', 'Check times')) + '</span><span>' + up.noted.length + '</span></h3><ul class="rows">' + up.noted.map(function(c){ return rowHTML(c, {call:true}); }).join('') + '</ul>';   // v5.46: times only in the note (Kuhio Beach hula, luaus)
+  k = up.k;
   if ((k.soon && k.soon.length) || (k.far && k.far.length) || k.restN) h += lfHeadHTML();   // v5.41-a: "Later or farther" before what isn't open near you
   h += soonSectionHTML(k.soon);
   h += farSectionHTML(k.far || []);   // v5.6
@@ -9571,6 +9680,7 @@ var HOME_WHEN = ['now', 'tonight', 'tomorrow', 'weekend', 'date'];
 var HOME_CATS = ['shows', 'play', 'look', 'nature', 'eat', 'relax', 'make', 'limited'];
 var HOME_PMAX = 30;   // the Home price chip: "Under $30" (More filters still has Free / $15 / $30 / $60)
 function homeWhenOn(when, pickAt, T){ // pure: which Home time chip is lit
+  if (when === 'trip') return 'trip';   // v5.46
   if (when === 'now') return 'now';
   if (when === 'evening') return 'tonight';
   if (when === 'weekend') return 'weekend';
@@ -9579,6 +9689,7 @@ function homeWhenOn(when, pickAt, T){ // pure: which Home time chip is lit
 }
 function homeWhenState(id, val, T){ // pure: what a Home time chip sets -> {when, pickAt} (pickAt null = unchanged), null = nothing to do
   var k = cparts(T).key;
+  if (id === 'trip') return {when:'trip', pickAt:null};   // v5.46 trip days
   if (id === 'tonight') return {when:'evening', pickAt:null};
   if (id === 'tomorrow') return {when:'pick', pickAt:addDays(k, 1)};
   if (id === 'weekend') return {when:'weekend', pickAt:null};
@@ -9588,6 +9699,7 @@ function homeWhenState(id, val, T){ // pure: what a Home time chip sets -> {when
 function homeWhenSet(id, val){ var s = homeWhenState(id, val, nowMs()); if (!s) return false; S.when = s.when; if (s.pickAt !== null) S.pickAt = s.pickAt; refresh(); return true; }
 function homeWhenLabel(id, on){
   if (id === 'now') return i18t('when.now');
+  if (id === 'trip') return tripChipLabel(tripWhenDays(tripCur(), nowMs())) || tx('tw.chipN', 'Trip days');   // v5.46
   if (id === 'tonight') return i18L('f.tonight', 'Tonight');
   if (id === 'tomorrow') return i18L('w.tomorrow', 'Tomorrow');
   if (id === 'weekend') return tx('hc.wknd', 'This weekend');
@@ -9595,7 +9707,7 @@ function homeWhenLabel(id, on){
 }
 function homeWhenHTML(){
   var T = nowMs(), on = homeWhenOn(S.when, S.pickAt, T), p = cparts(T), d = parseDT(S.pickAt), val = S.when === 'pick' && d ? d.key : '';
-  return '<div class="hm-ctl hm-scroll hm-when" role="group" aria-label="' + esc(tx('hc.whenA', 'When')) + '">' + HOME_WHEN.map(function(id){
+  return '<div class="hm-ctl hm-scroll hm-when" role="group" aria-label="' + esc(tx('hc.whenA', 'When')) + '">' + (tripWhenAvail() ? ['trip'].concat(HOME_WHEN) : HOME_WHEN).map(function(id){   /* v5.46: the trip chip first while a trip is on */
     return '<button class="qchip" type="button" data-hwhen="' + id + '" aria-pressed="' + (on === id) + '">' + esc(homeWhenLabel(id, on === id)) + '</button>';
   }).join('') + '<input class="hm-date" id="hmDate" type="date" tabindex="-1" aria-hidden="true" min="' + p.key + '" max="' + addDays(p.key, WHEN_MAX_DAYS) + '" value="' + esc(val) + '"></div>';
 }
@@ -12160,6 +12272,51 @@ function tripDayStatus(it, key, tz){ // -> {k:'open'|'event'|'closed'|'unknown',
     return {k:'open', a:tripShort(rs[0][0]), b:tripShort(rs[0][1]) + (rs.length > 1 ? '+' : ''), l:'Open ' + rs.map(function(r){ return fmtTime(r[0]) + ' – ' + fmtTime(r[1]); }).join(', ')};
   });
 }
+/* v5.46 (her to-do: "I press on the trip, so that it should show everything that is open during those days... I don't need to press today, now"):
+   "Trip days" time mode (S.when = 'trip'). The list, the map and Home show everything open or happening at some point on ANY trip day still
+   ahead (all hours), each row says which trip days ("Fri – Wed", "Sat only, 9a–1p"), and things open on none drop out. Reuses the v5.6
+   Any-time day logic (computeItem with ctx.day: date_hours, closed_dates, event_dates, seasons, holiday flags) once per trip day. */
+function tripWhenDays(t, now){ // pure-ish: the trip days still ahead (today on, the trip city's clock) -> {from, to, days, all} or null (no trip / trip over)
+  if (!t) return null; var all = tripDays(t); if (!all.length) return null;
+  var tk = cparts(isNum(now) ? now : nowMs()).key, days = all.filter(function(k){ return k >= tk; });
+  return days.length ? {from:t.from, to:t.to, days:days, all:all} : null;
+}
+function tripWhenAvail(){ try { return !!tripWhenDays(tripCur(), nowMs()); } catch (e) { return false; } }
+function tripChipLabel(td){ return td ? tx('tw.chip', 'Trip: {d}', {d:tripRange(td.from, td.to)}) : ''; }
+function tripDaysText(it, on, days, tz){ // pure: which trip days a row is open / on -> "Every trip day" | "Fri – Wed" | "Fri, Sun – Mon" | "Sat only, 9a–1p" | "4 of 9 trip days"
+  if (!on || !on.length) return '';
+  var wd = function(k){ return tripFmt(k, {weekday:'short'}); };
+  if (on.length === 1) {
+    var s = tripDayStatus(it, on[0], tz), hr = (s.k === 'open' || s.k === 'event') && s.a && s.a !== '?' && s.a !== tripT('on') ? s.a + (s.b ? '–' + s.b : '') : '';
+    return days.length === 1 ? (hr ? wd(on[0]) + ', ' + hr : wd(on[0])) : tx('tw.only', '{d} only', {d:wd(on[0])}) + (hr ? ', ' + hr : '');
+  }
+  if (on.length === days.length && days.length > 1) return tx('tw.every', 'Every trip day');
+  var runs = [], cur = null;
+  on.forEach(function(k){ var i = days.indexOf(k); if (cur && i === cur.j + 1) { cur.j = i; cur.b = k; } else { cur = {a:k, b:k, j:i}; runs.push(cur); } });
+  if (runs.length > 3) return tx('tw.nOfM', '{n} of {m} trip days', {n:on.length, m:days.length});
+  return runs.map(function(r){ return r.a === r.b ? wd(r.a) : wd(r.a) + ' – ' + wd(r.b); }).join(', ');
+}
+function tripBadgeP(c){ // v5.46 fix 2: the clock parts a trip-days row's limited-time badge counts from: now while the trip is under way, else the first trip day (start of day)
+  var d0 = c && c.tripAll && c.tripAll[0], now = nowMs(), tk = cparts(now).key;
+  return !d0 || d0 <= tk ? cparts(now) : cparts(fromChicago(d0, 0));
+}
+function computeTrip(it, T, ctx){ // -> the row for trip-days mode: the first trip day it is open (or bookable) + c.tripDays; c.tripNone = open on none (dropped)
+  var days = ctx.days, sig = T + '|' + ctx.lat + ',' + ctx.lng + '|' + ctx.budget + '|' + ctx.mode + '|' + days.join(',') + '|' + LANG;
+  if (it.__ct && it.__ct.sig === sig) return it.__ct.c;
+  var on = [], first = null, firstBook = null, firstAny = null, tz = tzOf(it);
+  for (var i = 0; i < days.length; i++) {
+    var ci = computeItem(it, T, ext(ctx, {days:null, day:days[i]})), g = groupOf(ci, {fits:true});
+    if (!firstAny) firstAny = ci;
+    if (g === 'fits' || g === 'tight' || g === 'over') { on.push(days[i]); if (!first) first = ci; }
+    else if (!firstBook && (ci.bookTime || (ci.st.key === 'unknown' && typeof it.hours_note === 'string' && it.hours_note.trim()))) firstBook = ci;   // booking-only, or times only in the note (Kuhio Beach hula)
+  }
+  var base = first || firstBook || firstAny, c = ext(base, {});
+  c.tripDays = on; c.tripAll = days; c.tripNone = !on.length && !firstBook;
+  if (on.length) { c.d = {text:tripDaysText(it, on, days, tz), tone:'open', sub:''}; c.dayText = true; c.bookTime = null; }
+  else if (firstBook) { c.tripBook = true; }   // booking-only times (luaus, shows with no weekly hours): kept, with the booking note
+  it.__ct = {sig:sig, c:c};
+  return c;
+}
 var TRIP_LOCALE = {en:'en-US', ru:'ru-RU', 'zh-Hans':'zh-Hans-CN', ko:'ko-KR'};
 function tripFmt(key, o){ try { return new Intl.DateTimeFormat(TRIP_LOCALE[LANG] || 'en-US', ext(o, {timeZone:'UTC'})).format(new Date(keyToUTC(key))); } catch (e) { return o && o.weekday ? DOW_SHORT[wdOfKey(key)] : fmtDate(key, key); } }
 function tripRange(from, to){ var f = tripFmt(from, {month:'short', day:'numeric'}); if (from === to) return f; if (LANG === 'en' && from.slice(0, 7) === to.slice(0, 7)) return f + ' – ' + (+to.slice(8)); return f + ' – ' + tripFmt(to, {month:'short', day:'numeric'}); }
@@ -12189,6 +12346,7 @@ function tripActivate(id){
   var t = tripFind(tripStore(), id); if (!t) return null;
   tripKeepNow();
   TRIP.on = t.id; tripStore().set(TRIP_ON_KEY, t.id);
+  S.when = 'trip';   // v5.46: tapping her trip shows its days (no need to pick Now / Today / a date)
   if (CITY.slug !== t.city) setCity(t.city, 'trip');
   if (tripSetLoc(t)) { stopGeoWatch(); UI.firstOpen = false; if (mapEl && !$('pLoc').hidden) closePanel('pLoc'); }   // the home base answers "Where are you right now?"
   else if (S.loc && S.loc.src === 'trip') S.loc = tripKeptLoc();   // the home base was removed
@@ -12199,6 +12357,7 @@ function tripActivate(id){
 function tripOff(quiet){ // trip mode off: back to her own spot and city (the trip stays saved)
   if (!TRIP.on) return false;
   var k = TRIP.keep; TRIP.on = ''; tripStore().set(TRIP_ON_KEY, '');
+  if (S.when === 'trip') S.when = 'now';   // v5.46
   if (k && k.city && k.city !== CITY.slug && CITY_BY[k.city]) setCity(k.city, 'trip');
   if (!S.loc || S.loc.src === 'trip' || S.loc.src === 'default') S.loc = tripKeptLoc();
   TRIP.keep = null; UI.sel = null; UI.viewKey = null;
@@ -12212,7 +12371,7 @@ function tripBoot(){ // a trip left on: its city and home base, before the first
   if (/^#selftest/.test(h) || /(?:^#|&)(city|tripdemo)=/.test(h)) return;
   var id = Platform.store.get(TRIP_ON_KEY, ''), t = tripIdOk(id) ? tripFind(Platform.store, id) : null;
   if (!t) { if (id) Platform.store.set(TRIP_ON_KEY, ''); return; }
-  tripKeepNow(); TRIP.on = t.id;
+  tripKeepNow(); TRIP.on = t.id; S.when = 'trip';   // v5.46: a trip left on opens on its days
   if (CITY.slug !== t.city) { setCityCore(t.city); if (!CITY.transit && S.f.mode === 'transit') S.f.mode = 'car'; }
   if (tripSetLoc(t)) UI.firstOpen = false;
   else if (!S.loc || !inCityBox(S.loc.lat, S.loc.lng)) S.loc = ext(LOOP, {});
@@ -13680,7 +13839,7 @@ function renderDetail(c, keepScroll){
   var ph = firstPhoto(it), h = '<div class="dt-photo">';
   h += '<div class="cover"><svg aria-hidden="true"><use href="#' + genreGlyph(gid) + '"/></svg><svg class="c2" aria-hidden="true"><use href="#star6"/></svg></div>';
   var gal = itemPhotos(it);
-  if (gal.length > 1) h += galleryHTML(it, gal);   // v5.38: all of an item's photos, swipeable (first = the same main photo as before)
+  if (gal.length) h += galleryHTML(it, gal);   // v5.46 fix 2: one photo uses the same slide + viewer markup (no link on the photo, long-press blocked); v5.38: all of an item's photos, swipeable (first = the same main photo as before)
   else if (ph) {
     h += '<img src="' + esc(ph.file) + '" alt="' + esc(tx('dt.photoOf', 'Photo of {x}', {x:nameL(it)})) + '" data-fb="1">';
     var pu = safeUrl(ph.page_url);
@@ -15779,6 +15938,7 @@ function bindUI(){
   listRoot.addEventListener('keydown', function(e){ if ((e.key === 'Enter' || e.key === ' ') && e.target.classList && e.target.classList.contains('row') && e.target.getAttribute('data-id')) { e.preventDefault(); openDetail(e.target.getAttribute('data-id')); } });
   $('pSavedBody').addEventListener('click', onListClick);
   $('dtClose').addEventListener('click', closeDetail);
+  try { pvWire(); } catch (e) {}   // v5.46 photo viewer
   $('dtSave').addEventListener('click', function(){ if (UI.detailId) toggleSave(UI.detailId); });
   // Copy buttons (phone numbers, tips): one handler for the whole page
   document.addEventListener('click', function(e){
@@ -15974,13 +16134,13 @@ function fx(o){ return ext({id:'fx-' + (++uid), name:'Fixture', kind:'place', ca
 function fresh(o, extra){ var c = {}; for (var k in o) if (Object.prototype.hasOwnProperty.call(o, k) && k.slice(0, 2) !== '__') c[k] = o[k]; return ext(c, extra); }   // a copy without cached state
 function northOf(mi){ return 41.88 + mi / (3958.8 * Math.PI / 180); }
 function runSelfTest(){
-  var keepPlanST = UI.planning, keepAtST = UI.planAt, keepAnyST = UI.anyDay; UI.planning = false; UI.planAt = null; UI.anyDay = '';   // v5.3: the checks expect "now" wording even if the app is in planning mode
+  var keepPlanST = UI.planning, keepAtST = UI.planAt, keepAnyST = UI.anyDay, keepTripST = UI.trip; UI.planning = false; UI.planAt = null; UI.anyDay = ''; UI.trip = null;   // v5.46: never trip days in the checks   // v5.3: the checks expect "now" wording even if the app is in planning mode
   TASTE_SUSPEND++; TASTE_REV++;   // v5.12: the checks run with an empty taste profile, whatever is saved on this phone
   WX.testOff++;   // v5.20: and with no weather (the weather block turns it on for its own made-up forecasts)
   GR.testOff++;   // v5.22: and never a live Google rating call (the rating checks use a stand-in fetch)
   var keepLangST = LANG; LANG = 'en';   // v5.21: the checks read English words; the language block passes its language explicitly
   var keepCityST = CITY.slug; if (keepCityST !== 'chicago') setCityCore('chicago');   // v5.24: the checks are written for Chicago (the city block switches on its own)
-  try { return runSelfTest0(); } finally { if (CITY.slug !== keepCityST) setCityCore(keepCityST); UI.planning = keepPlanST; UI.planAt = keepAtST; UI.anyDay = keepAnyST; TASTE_SUSPEND--; TASTE_REV++; WX.testOff--; GR.testOff--; LANG = keepLangST; }
+  try { return runSelfTest0(); } finally { if (CITY.slug !== keepCityST) setCityCore(keepCityST); UI.planning = keepPlanST; UI.planAt = keepAtST; UI.anyDay = keepAnyST; UI.trip = keepTripST; TASTE_SUSPEND--; TASTE_REV++; WX.testOff--; GR.testOff--; LANG = keepLangST; }
 }
 function runSelfTest0(){
   var R = [];
@@ -17573,7 +17733,7 @@ function runSelfTest0(){
     eq('8 tiles: Limited time + 7 kinds', $('tiles') ? $('tiles').querySelectorAll('.tile').length : -1, 8);
     ok('no chip row on the main screen', !document.getElementById('chips'), 'found #chips');
     ok('Relax glyph and genre colors are defined', !!document.getElementById('g-steam') && getComputedStyle(document.documentElement).getPropertyValue('--g-relax').trim() !== '', 'missing');
-    eq('version', VERSION, 'v5.45 (2026-12-06)');
+    eq('version', VERSION, 'v5.46 (2026-12-06)');
     ok('V542 nightclub with no posted age stays out of default picks', adultPick({item:{id:'t-club', tags:['nightlife','club'], age_note:'Age rules not posted'}}) && !isAdultOnly({id:'t-club', tags:['nightlife','club']}), 'club');
     ok('V542 a dance class is not a nightclub', !isClubNight({id:'t-dance', tags:['dance','salsa','class']}), 'dance');
     eq('previous version', VERSION_PREV, 'v5.31 (2026-11-15)');
@@ -19468,16 +19628,14 @@ function tasteRealChecks(R, resMon, ok, eq){ // v5.12 real-data taste checks (sp
    unchanged), Only in Chicago (incl. a missing only_here), Visiting Chicago, the 320 px fit of ru / ko labels, and the tester fixes. */
 function i18nSelfTest(ok, eq, info){
   // auto-detect: the browser's first language, mocked (navigator itself is never changed)
-  eq('L1 auto-detect: ru-RU -> ru', detectLang('ru-RU', null), 'ru');
-  eq('L1 auto-detect: zh-CN -> zh-Hans (Simplified)', detectLang('zh-CN', null), 'zh-Hans');
-  eq('L1 auto-detect: zh-TW -> zh-Hans too (her decision: Simplified)', detectLang('zh-TW', null), 'zh-Hans');
-  eq('L1 auto-detect: ko-KR / ko -> ko', detectLang('ko-KR', null) + ',' + detectLang('ko', null), 'ko,ko');
-  eq('L1 auto-detect: fr-FR -> English', detectLang('fr-FR', null), 'en');
-  eq('L1 auto-detect: en-US -> English; empty -> English; "rus" is not ru', [detectLang('en-US', null), detectLang('', null), detectLang('rus', undefined)].join(), 'en,en,en');
-  // picker override: a saved pick wins over the browser, English included; junk in storage is ignored
-  eq('L2 picker: saved English beats a Russian phone', detectLang('ru-RU', 'en'), 'en');
-  eq('L2 picker: saved Korean beats a French phone', detectLang('fr-FR', 'ko'), 'ko');
-  eq('L2 picker: a bad saved value is ignored', detectLang('ru', 'xx') + ',' + detectLang('zh-CN', 42), 'ru,zh-Hans');
+  // v5.46: the browser language no longer chooses (her to-do "start in English"); langFromTag stays for other uses
+  eq('L1 (v5.46) browser ru-RU / zh-CN / ko-KR with nothing picked -> English', [detectLang('ru-RU', null), detectLang('zh-CN', null), detectLang('ko-KR', null)].join(), 'en,en,en');
+  eq('L1 langFromTag still maps tags (zh-TW -> zh-Hans, rus not ru)', [langFromTag('zh-TW'), langFromTag('ko'), langFromTag('rus')].join(), 'zh-Hans,ko,en');
+  eq('L1 (v5.46) fr-FR / en-US / empty -> English', [detectLang('fr-FR', null), detectLang('en-US', null), detectLang('', null)].join(), 'en,en,en');
+  // picker: a saved pick WITH the hand-picked flag wins, English included; junk in storage is ignored
+  eq('L2 picker: saved English (picked) beats a Russian phone', detectLang('ru-RU', 'en', '1'), 'en');
+  eq('L2 picker: saved Korean (picked) beats a French phone', detectLang('fr-FR', 'ko', '1'), 'ko');
+  eq('L2 picker: a bad saved value is ignored', detectLang('ru', 'xx', '1') + ',' + detectLang('zh-CN', 42, true), 'en,en');
   var keepL = LANG, ph = '';
   try { LANG = 'ko'; ph = langPickerHTML(); } finally { LANG = keepL; }
   var order = (ph.match(/data-lang="([^"]+)"/g) || []).map(function(x){ return x.slice(11, -1); }).join();
@@ -19831,8 +19989,9 @@ function v537b3SelfTestReal(ok, eq, note){ // v5.37-b3: the three picks from fou
 }
 function v537SelfTestReal(ok, eq, note){ // v5.37-b1: real-data search checks + the first-screen UI check. Runs AFTER the B2 Back test (the sheet open/close here upset its timing).
   if (DATA_LOADED && DATA.length) {
-    var spa = searchItems(DATA, 'spa').map(function(r){ return r.it.name; }), run = searchItems(DATA, 'run').map(function(r){ return r.it.name; });
-    ok('real data: "spa" never brings a "Space" place (' + spa.length + ' results)', !spa.some(function(n){ return /space/i.test(n) && !/\bspas?\b/i.test(n); }), spa.slice(0, 5).join(', '));
+    var spaR = searchItems(DATA, 'spa'), spa = spaR.map(function(r){ return r.it.name; }), run = searchItems(DATA, 'run').map(function(r){ return r.it.name; });
+    var spaOwn = function(r){ return /\bspas?\b/i.test([r.it.name, r.it.hook, r.it.description].join(' ')); };   // v5.46 fix 2: search reads hook + description, so a "Space" whose own text says "spa" is a real match
+    ok('real data: "spa" never brings a "Space" place (' + spa.length + ' results)', !spaR.some(function(r){ return /space/i.test(r.it.name) && !spaOwn(r); }), spa.slice(0, 5).join(', ') + ' | space: ' + spaR.filter(function(r){ return /space/i.test(r.it.name); }).map(function(r){ return r.it.name; }).join(', '));
     ok('real data: "run" never brings a brunch place by itself (' + run.length + ' results)', !run.some(function(n){ return /brunch/i.test(n) && !/\brun/i.test(n); }), run.slice(0, 5).join(', '));
     var stu = searchItems(DATA, 'student').length, tod = searchItems(DATA, 'toddler').length, mus = searchItems(DATA, 'музей').length;
     ok('real data: "student" ' + stu + ', "toddler" ' + tod + ', "музей" ' + mus + ' results (none empty)', stu > 0 && tod > 0 && mus > 0, stu + '/' + tod + '/' + mus);
@@ -20286,6 +20445,110 @@ function v545SelfTest(ok, eq){ // v5.45 fixtures (her rule 2026-12-06): holiday_
     var pY = mk('open-air, no gate'); pY.date_hours = {'2026-12-25':[['08:00', '12:00']]};
     var sX = computeItem(pX, T25, CX).st, sY = computeItem(pY, fromChicago('2026-12-25', 13 * 60), CX).st;
     ok('V545-5 the place\'s own holiday fields still win over holiday_exempt: closed_dates Dec 25 = closed; date_hours Dec 25 8-12 = not open at 1 pm', sX.key === 'closed' && !sX.open && !sY.open, sX.key + ' / ' + sY.key);
+  } finally { UI.nowOverride = kN; LANG = kL; }
+}
+function v546SelfTest(ok, eq){ // v5.46: English start, trip days, kind lists that never end at a handful, the what-it-is line, the photo viewer
+  var kN = UI.nowOverride, kL = LANG, kW = S.when, kPk = S.pickAt, kTrip = UI.trip, kOn = TRIP.on;
+  try {
+    LANG = 'en';
+    // 1. language
+    eq('V546-L1 a Russian browser with nothing picked opens in English (saved "ru" without the hand-picked flag too)', [detectLang('ru-RU', null, null), detectLang('ru-RU', 'ru', null), detectLang('zh-CN', 'zh-Hans', undefined)].join(), 'en,en,en');
+    eq('V546-L2 a &lang=ru link is a hand pick: it stays Russian (and later visits too)', [langFromUrl('?city=oahu&lang=ru'), detectLang('en-US', langFromUrl('?x=1&lang=ru'), '1')].join(), 'ru,ru');
+    eq('V546-L3 one-time migration: saved language without the flag -> English; with the flag, or nothing saved -> left alone', [langMigrate('ru', null), langMigrate('ko', ''), langMigrate('ru', '1'), langMigrate(null, null)].join('|'), 'en|en||');
+    ok('V546-L4 the picker (setLang without keep) and ?lang= links set the hand-picked flag', /LANG_PICK_KEY, '1'/.test(String(setLang)) && /LANG_PICK_KEY/.test(String(init)), '');
+    // 2. trip days (Fri Dec 11 - Wed Dec 16 2026), checked on Thu Dec 10 at noon
+    var T = fromChicago('2026-12-10', 12 * 60); UI.nowOverride = T;
+    var DAYS = ['2026-12-11', '2026-12-12', '2026-12-13', '2026-12-14', '2026-12-15', '2026-12-16'];
+    var CX = {lat:41.88, lng:-87.63, budget:'any', mode:'car'}, CT = ext(CX, {days:DAYS});
+    var H = allDays(['10:00', '18:00']);
+    var pAll = fx({name:'T546 every day', hours:H});
+    var pFM = fx({name:'T546 Fri-Mon', hours:{fri:[['10:00', '18:00']], sat:[['10:00', '18:00']], sun:[['10:00', '18:00']], mon:[['10:00', '18:00']], tue:[], wed:[], thu:[]}});
+    var pCl = fx({name:'T546 closed Sun', hours:H, closed_dates:['2026-12-13']});
+    var pNone = fx({name:'T546 Thursdays only', hours:{thu:[['10:00', '18:00']], fri:[], sat:[], sun:[], mon:[], tue:[], wed:[]}});
+    var eOne = fx({name:'T546 one-day market', kind:'event', category:'seasonal', hours:null, event_dates:[{start:'2026-12-12T09:00', end:'2026-12-12T13:00'}]});
+    var cAll = computeItem(pAll, T, CT), cFM = computeItem(pFM, T, CT), cCl = computeItem(pCl, T, CT), cNone = computeItem(pNone, T, CT), cOne = computeItem(eOne, T, CT);
+    eq('V546-T1 open every trip day -> "Every trip day"', [cAll.tripDays.length, cAll.d.text].join(' | '), '6 | Every trip day');
+    eq('V546-T2 per-card days: open Fri-Mon -> "Fri – Mon"', cFM.d.text, 'Fri – Mon');
+    eq('V546-T3 closed_dates inside the trip: Sun Dec 13 drops out of the days', [cCl.tripDays.indexOf('2026-12-13'), cCl.d.text].join(' | '), '-1 | Fri – Sat, Mon – Wed');
+    eq('V546-T4 a one-day event: "Sat only, 9a–1p"', cOne.d.text, 'Sat only, 9a–1p');
+    var res = runPipeline([pAll, pFM, pNone, eOne], T, CT, appDefaultFilters()), ids = res.all.concat(res.beyond).map(function(c){ return c.item.name; });
+    ok('V546-T5 open on none of the trip days -> drops out of the list (and Worth the drive); the others stay', cNone.tripNone === true && ids.indexOf('T546 Thursdays only') < 0 && ids.length === 3, ids.join(', '));
+    var cNow = computeItem(pFM, T, CX);
+    ok('V546-T6 Now / a date still work: without trip days the same place is a normal row (Thu: closed, no trip days)', !cNow.tripDays && cNow.d.text !== 'Fri – Mon', cNow.d.text);
+    eq('V546-T7 the trip chip: Home state, lit chip and label "Trip: Dec 11 – 16"', [homeWhenState('trip', null, T).when, homeWhenOn('trip', '', T), tripChipLabel({from:'2026-12-11', to:'2026-12-16'})].join(' | '), 'trip | trip | Trip: Dec 11 – 16');
+    var tFake = {from:'2026-12-11', to:'2026-12-16'}, w1 = tripWhenDays(tFake, fromChicago('2026-12-14', 9 * 60)), w2 = tripWhenDays(tFake, fromChicago('2026-12-17', 9 * 60));
+    eq('V546-T8 mid-trip only the days still ahead count; after the trip -> none (back to Now)', [w1 && w1.days.join(','), String(w2)].join(' | '), '2026-12-14,2026-12-15,2026-12-16 | null');
+    TRIP.on = ''; S.when = 'trip'; evalTime();
+    eq('V546-T9 "trip" with no trip on falls back to Now', [S.when, !!UI.trip].join(), 'now,false');
+    var ruOne = (function(){ var k = LANG; LANG = 'ru'; try { return tripDaysText(eOne, ['2026-12-12'], DAYS, TZ); } finally { LANG = k; } })();
+    ok('V546-T10 the per-card days in Russian ("только сб", no English "only")', /только/.test(ruOne) && !/only/.test(ruOne), ruOne);
+    // 4. kind lists: "Later today", "Coming up" (7 days), "Check times" are lifted out of the fold
+    var P = cparts(T), mkC = function(nm, st, note){ return {item:{id:nm, name:nm, kind:st.ev ? 'event' : 'place', hours_note:note || ''}, st:st}; };
+    var kFake = {fits:[], tight:[], book:[], hol:[], restN:5, rest:{unknown:[mkC('noted', {key:'unknown'}, 'Show nights are Sunday and Friday.'), mkC('bare', {key:'unknown'})], longer:[], later:[mkC('lt', {key:'later', opensAt:fromChicago(P.key, 17 * 60)})], closed:[], opening:[], dates:[mkC('soon3', {key:'upcoming', opensAt:fromChicago(addDays(P.key, 3), 19 * 60), ev:{}}), mkC('far20', {key:'upcoming', opensAt:fromChicago(addDays(P.key, 20), 19 * 60), ev:{}})], season:[]}};
+    var up = kindUpSplit(kFake, P);
+    eq('V546-K1 kind list split: later today 1, coming up 1 (3 days out), check times 1 (note), the fold keeps 2', [up.later.length, up.coming.map(function(c){ return c.item.id; }).join(), up.noted.map(function(c){ return c.item.id; }).join(), up.k.restN].join(' | '), '1 | soon3 | noted | 2');
+    var luau = fx({name:'T546 Luau', category:'show-comedy-music', tags:['luau', 'fire-knife'], hours:null, booking:'required', booking_url:'https://example.org/book', hook:'Luau feast and fire-knife show', hours_note:'Show nights are Sunday, Monday and Friday. Holiday hours aren\'t posted.'});
+    var torch = fx({name:'T546 Torch lighting', category:'show-comedy-music', tags:['torch-lighting', 'hula'], hours:null, hook:'Free sunset torch lighting'});
+    var cL = computeItem(luau, T, CX), rL = rowHTML(cL, {});
+    ok('V546-K2 a booking-only luau keeps its booking note on the row ("Show nights are Sunday, Monday and Friday.")', !!cL.bookTime && /class="meta bnote"[^>]*>Show nights are Sunday, Monday and Friday\.</.test(rL), rL.slice(0, 160));
+    var cLT = computeItem(luau, T, CT);
+    ok('V546-K3 in trip days a booking-only luau is kept (not dropped) with its note', !cLT.tripNone && cLT.tripBook === true && /bnote/.test(rowHTML(cLT, {})), String(cLT.tripNone));
+    eq('V546-K4 search "fire" / "fire show" / "fire knife" find the luau and the torch lighting', [searchItems([luau, torch], 'fire').length, searchItems([luau, torch], 'fire show').length, searchItems([luau], 'fire knife').length].join(), '2,2,1');
+    // 5. the what-it-is line under the name
+    var plain = fx({name:'T546 The Dragon', category:'show-comedy-music', hook:'', description:''});
+    ok('V546-W1 every row says what it is under the name: the hook, else the kind label', /<\/div><p class="rwhat">Luau feast and fire-knife show<\/p>/.test(rL) && /class="rwhat">Shows &amp; music</.test(rowHTML(computeItem(plain, T, CX), {})), '');
+    var ruW = (function(){ var k = LANG; LANG = 'ru'; try { return rowWhat(plain).v; } finally { LANG = k; } })();
+    eq('V546-W2 the kind label in Russian when there is no hook', ruW, 'Шоу и музыка');
+    // 6. photo viewer
+    var ph2 = fx({name:'T546 photos', photos:[{file:'photos/a.jpg', credit:'Venue website', page_url:'https://example.org/a'}, {file:'photos/b.jpg', credit:'Venue website', page_url:'javascript:alert(1)'}]});
+    var sl = pvSlides(ph2, ['photos/b.jpg', 'photos/zz.jpg', 'photos/a.jpg']);
+    eq('V546-P1 viewer slides follow the gallery order, skip unknown files, only http(s) credit links', sl.map(function(s){ return s.file.slice(7) + ':' + (s.page ? 'link' : 'nolink'); }).join(), 'b.jpg:nolink,a.jpg:link');
+    var gh = galleryHTML(ph2, itemPhotos(ph2));
+    ok('V546-P2 no link sits on the photo itself: the gallery has no <a> (a tap opens our viewer)', !/<a\s/i.test(gh) && /data-pvid=/.test(gh), '');
+    eq('V546-P3 the phone\'s Back closes the viewer first (it is the top layer)', bkPlan({skip:0, pushed:true, stack:['pPhoto'], detail:true}), 'panel:pPhoto');
+    var withPh = DATA.filter(function(x){ return itemPhotos(x).length; })[0], opened = false, nImg = -1, footA = '', stripA = -1;
+    if (withPh && $('pPhoto')) { opened = pvOpen(withPh.id, 0, null); nImg = $('pvStrip').querySelectorAll('img').length; stripA = $('pvStrip').querySelectorAll('a').length; pvSync(); footA = $('pvFoot').innerHTML; closePanel('pPhoto'); }
+    ok('V546-P4 the viewer opens on a real place: all its photos, no links on the photos, the credit small underneath', opened && nImg === itemPhotos(withPh).length && stripA === 0 && /pv-cr/.test(footA), withPh ? withPh.id + ' imgs ' + nImg : 'no place with photos');
+    // fix round 2 (result-check 2026-12-06): one-photo places (most of them) behave exactly like the gallery
+    var one = fx({name:'T546 one photo', photos:[{file:'photos/one.jpg', credit:'Venue website', page_url:'https://example.org/one'}]}), g1 = galleryHTML(one, itemPhotos(one));
+    ok('V546-P5 a one-photo place: the same slide markup, plain-text credit, no link on the photo', /class="dt-slide"/.test(g1) && /class="photo-credit"/.test(g1) && !/<a\s/i.test(g1) && /alt="Photo of T546 one photo"/.test(g1), g1.slice(0, 160));
+    var single = null; try { var cs0 = (UI.lastRes && UI.lastRes.all) || []; for (var si = 0; si < cs0.length; si++) { if (itemPhotos(cs0[si].item).length === 1) { single = cs0[si].item; break; } } } catch (e) {}
+    var p6 = 'no one-photo place on screen', p6ok = false;
+    if (single) {
+      var kDet = UI.detailId; try { openDetail(single.id); var dsc = $('dtScroll'), sl1 = dsc.querySelector('.dt-slide'), aOn = dsc.querySelectorAll('.dt-photo a').length;
+        if (sl1) sl1.dispatchEvent(new MouseEvent('click', {bubbles:true, cancelable:true}));
+        var pvOn = !$('pPhoto').hidden && openStack.indexOf('pPhoto') >= 0;
+        p6 = single.id + ': slide ' + !!sl1 + ', links on photo ' + aOn + ', viewer ' + pvOn; p6ok = !!sl1 && aOn === 0 && pvOn;
+      } finally { closePanel('pPhoto'); if (!kDet && UI.detailId) closeDetail(); }
+    }
+    ok('V546-P6 a real one-photo place page: no link on the photo, and a tap on the photo opens our viewer', p6ok, p6);
+    // the search reads the place's own words
+    var ger = fx({name:'T546 Beach Luau', category:'show-comedy-music', tags:['luau'], hook:'Beachside luau with an imu ceremony', description:'An oceanfront feast that ends with a Samoan fire-knife finale.'});
+    eq('V546-K5 search finds words in the description too ("fire knife", "fire show", "imu")', [searchItems([ger], 'fire knife').length, searchItems([ger], 'fire show').length, searchItems([ger], 'imu').length].join(), '1,1,1');
+    eq('V546-K6 a long note is cut at a clause end, never mid-phrase', bookNoteCut('Show nights Sunday, Monday, Wednesday, Thursday and Friday (some Saturdays at select times during the holidays and in summer, see the calendar).'), 'Show nights Sunday, Monday, Wednesday, Thursday and Friday…');
+    // trip badge counts from the trip, not from today
+    UI.nowOverride = fromChicago('2026-12-06', 12 * 60);
+    var tue = fx({name:'T546 Tuesday concert', kind:'event', category:'show-comedy-music', hours:null, event_dates:[{start:'2026-12-01T16:30', end:'2026-12-01T18:00'}, {start:'2026-12-08T16:30', end:'2026-12-08T18:00'}, {start:'2026-12-15T16:30', end:'2026-12-15T18:00'}, {start:'2026-12-22T16:30', end:'2026-12-22T18:00'}]});
+    var cTue = computeItem(tue, nowMs(), CT), rTue = rowHTML(cTue, {});
+    ok('V546-T11 trip days (Dec 11-16, today Dec 6): the limited badge never names a date before the trip ("Dec 8"); the row says "Tue only"', !/Dec 8\b/.test(rTue) && /Tue only/.test(rTue) && tripBadgeP(cTue).key === '2026-12-11', (rTue.match(/class="badge[^"]*"[^>]*>[^<]*/) || [''])[0] + ' | ' + cTue.d.text);
+  } finally { UI.nowOverride = kN; LANG = kL; S.when = kW; S.pickAt = kPk; TRIP.on = kOn; evalTime(); UI.trip = kTrip; }
+}
+function v546SelfTestReal(ok, eq, note){ // v5.46 on the real Oʻahu list (ALL_DATA), clock pinned to Wed Dec 9 2026, noon Honolulu
+  var kN = UI.nowOverride, kL = LANG;
+  try {
+    LANG = 'en';
+    var by = {}; ALL_DATA.forEach(function(x){ by[x.id] = x; });   // v5.46 fix 2: data-driven (v560 gave Germaine's weekly hours): every Oʻahu luau with no weekly hours
+    var ids = ALL_DATA.filter(function(x){ return cityOf(x) === 'oahu' && x.kind === 'place' && Array.isArray(x.tags) && x.tags.indexOf('luau') >= 0 && !x.hours && typeof x.hours_note === 'string' && x.hours_note.trim(); }).map(function(x){ return x.id; });
+
+    var have = ids.filter(function(id){ return by[id]; });
+    if (!have.length) { note('V546-R real-data checks skipped: the Oʻahu luaus are not in this data file'); return; }
+    var T = Date.UTC(2026, 11, 9, 22, 0); UI.nowOverride = T;
+    var CXW = {lat:21.2794, lng:-157.8286, budget:'any', mode:'car'};   // Waikiki
+    var rows = have.map(function(id){ var c = computeItem(by[id], T, CXW); return id + ':' + (c.bookTime ? 'book' : c.st.key) + (/bnote/.test(rowHTML(c, {})) ? '+note' : ''); });
+    ok('V546-R1 every Oʻahu luau with no weekly hours (' + have.length + ') is a booking-only row with its note ("Showtimes vary"; Toa past 25 mi in Worth the drive)', have.length >= 3 && rows.every(function(r){ return /:book\+note$/.test(r); }), rows.join(' ; '));
+    var oahu = ALL_DATA.filter(function(x){ return cityOf(x) === 'oahu'; }), hit = searchItems(oahu, 'fire').map(function(r){ return r.it.id; });
+    var want = ['oahu-pd-chiefs-luau', 'oahu-pd-waikiki-starlight-luau', 'oahu-pd-germaines-luau', 'oahu-pd-aloha-kai-luau-sea-life-park', 'oahu-pd-rock-a-hula-waikiki', 'oahu-osh-imp-sunset-stories-hula', 'oahu-wk-hilton-friday-fireworks'].filter(function(id){ return by[id]; });   // v5.46 fix 2: + Germaine's, Aloha Kai, Rock-A-Hula
+    ok('V546-R2 search "fire" on Oʻahu finds the fire-knife luaus, the torch lighting and the Friday fireworks', want.every(function(id){ return hit.indexOf(id) >= 0; }), hit.length + ' hits; missing: ' + want.filter(function(id){ return hit.indexOf(id) < 0; }).join(','));
   } finally { UI.nowOverride = kN; LANG = kL; }
 }
 function v541cSelfTestReal(ok, eq, note){ // v5.41-c on the real list (runs after the data has loaded)
@@ -21812,6 +22075,8 @@ function i18nSelfTestAsync(ok, eq){
       try { v544SelfTest(ok, eq); } catch (e44s) { ok('v5.44 checks: crashed', false, e44s && e44s.message ? e44s.message : String(e44s)); }
       try { v544SelfTestReal(ok, eq, note); } catch (e44r) { ok('v5.44 real-data checks: crashed', false, e44r && e44r.message ? e44r.message : String(e44r)); }
       try { v545SelfTest(ok, eq); } catch (e45s) { ok('v5.45 checks: crashed', false, e45s && e45s.message ? e45s.message : String(e45s)); }
+      try { v546SelfTest(ok, eq); } catch (e46s) { ok('v5.46 checks: crashed', false, e46s && e46s.message ? e46s.message : String(e46s)); }
+      try { v546SelfTestReal(ok, eq, note); } catch (e46r) { ok('v5.46 real-data checks: crashed', false, e46r && e46r.message ? e46r.message : String(e46r)); }
     });
   });
 }
@@ -22644,8 +22909,9 @@ function init(){
   var th = Platform.store.get('cff.theme', 'auto'); if (th === 'light' || th === 'dark') document.documentElement.setAttribute('data-theme', th);
   try { setTextSize(Platform.store.get(TSZ_KEY, 'n'), true); } catch (e) {}   // v5.37-b4: her text size (before the first render)
   var ulang = langFromUrl((function(){ try { return location.search; } catch (e) { return ''; } })());   // v5.38: a ?lang=ru link (her request): saved before the first render, beats the device language
-  if (ulang) { Platform.store.set(LANG_KEY, ulang); try { if (window.history && history.replaceState) history.replaceState(history.state, '', langQ(location.href, 'en')); } catch (e) {} }
-  LANG = ulang || detectLang(navLangNow(), Platform.store.get(LANG_KEY, null));
+  if (ulang) { Platform.store.set(LANG_KEY, ulang); Platform.store.set(LANG_PICK_KEY, '1'); try { if (window.history && history.replaceState) history.replaceState(history.state, '', langQ(location.href, 'en')); } catch (e) {} }
+  else { try { var lmg = langMigrate(Platform.store.get(LANG_KEY, null), Platform.store.get(LANG_PICK_KEY, null)); if (lmg) Platform.store.set(LANG_KEY, lmg); } catch (e) {} }   // v5.46: one-time reset of a language saved without the hand-picked flag
+  LANG = ulang || detectLang(navLangNow(), Platform.store.get(LANG_KEY, null), Platform.store.get(LANG_PICK_KEY, null));
   try { document.documentElement.style.setProperty('--today-w', JSON.stringify(tx('wx.today', 'Today'))); } catch (e) {}   // v5.37-b4: the hours table's Today tag in a saved language (it only followed a switch before)   // v5.21: a saved pick, else ru / zh / ko from the browser, else English
   try { document.documentElement.setAttribute('lang', LANG); } catch (e) {}
   if ($('pThemeTitle')) $('pThemeTitle').textContent = i18t('theme.title');
@@ -22709,6 +22975,7 @@ function init(){
 
 window.__cff = {
   version: VERSION, appName: APP_NAME,
+  m546: {ins: function(){ return {DATA:DATA, S:S, UI:UI, CITY:CITY, TRIP:TRIP, loaded:DATA_LOADED, runPipeline:runPipeline, computeItem:computeItem, passFilters:passFilters, reachOk:reachOk, evalTime:evalTime, ctxNow:ctxNow, refresh:refresh, detectLang:detectLang, langMigrate:langMigrate, LANG:LANG, LANG_KEY:LANG_KEY, LANG_PICK_KEY:LANG_PICK_KEY, store:Platform.store, tripActivate:tripActivate, tripOff:tripOff, tripsPut:tripsPut, tripStore:tripStore, tripCur:tripCur, homeWhenSet:homeWhenSet, pvOpen:pvOpen, showView:showView, openDetail:openDetail}; }},   // v5.46 (testing only): read-only handles for the local probes
   home: {when: homeWhenSet, whenOn: homeWhenOn, whenState: homeWhenState, cat: homeOpenCat, filt: homeFiltTap, back: homeBack, clear: clearChips, searchF: searchF, free: function(on){ S.f.pmax = on ? 'free' : ''; refresh(); }, search: function(q){ showView('browse'); var el = $('q'); el.value = q; el.dispatchEvent(new Event('input')); }, parseLastEntry: parseLastEntry},   // v5.41-c test + screenshot hooks
   m532: {deckSource: deckSource, deckFallback: deckFallback, retakeLog: retakeLog, isFarItem: isFarItem, tasteStartDeck: tasteStartDeck, deck: function(){ return TU.D; }, tasteLog: function(){ return TASTE ? TASTE.log.slice() : null; }},   // v5.32 Retake (testing only)
   m531: {a31: a31, A31: A31, planWhenL: planWhenL, renderAbout: renderAbout, renderSurprise: renderSurprise, openSurprise: openSurprise, spinSurprise: spinSurprise, setVeto: function(a){ surpriseVeto = a || []; }, setLang: setLang, loc30: loc30},   // v5.31 (testing only)

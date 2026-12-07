@@ -67324,11 +67324,6 @@
                          "friends",
                          "family"
                      ],
-        "verified":  {
-                         "status":  "verified",
-                         "checked_on":  "2026-11-14",
-                         "evidence_url":  "https://www.royalhawaiiancenter.com/events"
-                     },
         "weather":  {
                         "wind_sensitive":  false,
                         "snow_friendly":  false,
@@ -67357,6 +67352,14 @@
                            "2027-01-01":  "unknown"
                        },
         "hours_note":  "Mon \u0027ukulele (Helumoa Hale, Building B, Level 1); Tue hula (The Royal Grove); Wed lauhala weaving and Fri lei making (Building C, Level 2). No reservations; spots go to the first guests. Lei making runs on Christmas Day, 11:30 am-12:30 pm. January classes aren\u0027t posted yet; check before going.",
+        "verified":  {
+                         "status":  "verified",
+                         "checked_on":  "2026-12-06",
+                         "evidence_url":  "https://www.royalhawaiiancenter.com/events",
+                         "sources":  [
+                                         "https://www.royalhawaiiancenter.com/events"
+                                     ]
+                     },
         "sid":  418,
         "photos":  [
                        {
@@ -74900,11 +74903,6 @@
         "source_urls":  [
                             "https://chiefsluauhawaii.com/"
                         ],
-        "verified":  {
-                         "status":  "verified",
-                         "checked_on":  "2026-11-14",
-                         "evidence_url":  "https://chiefsluauhawaii.com/"
-                     },
         "hook":  "Luau feast and fire-knife show in Kapolei",
         "description":  "A full luau evening with a Hawaiian feast, lei greeting and a Polynesian show led by the Chief\u0027s fire-knife dancing, held on the grounds of Wet\u0027n\u0027Wild Hawaii in Kapolei.",
         "age_note":  "Ages 0-4 free; youth rate 13-20; child rate 5-12. Drinks for adults.",
@@ -74936,7 +74934,17 @@
                            "2026-12-31":  "unknown",
                            "2027-01-01":  "unknown"
                        },
-        "hours_note":  "Show nights are Sunday, Monday, Wednesday, Thursday and Friday. Holiday hours for Dec 24, Dec 25, Dec 31 and Jan 1 aren\u0027t posted; check before going.",
+        "hours_note":  "Show nights Sunday, Monday, Wednesday, Thursday and Friday (some Saturdays at select times of year). Show times aren\u0027t posted; Waikiki coach pickups are 3:55-4:40 pm. Holiday nights (Dec 24, 25, 31, Jan 1) aren\u0027t posted; check before going.",
+        "verified":  {
+                         "status":  "verified",
+                         "checked_on":  "2026-12-06",
+                         "evidence_url":  "https://chiefsluauhawaii.com/",
+                         "sources":  [
+                                         "https://chiefsluauhawaii.com/",
+                                         "https://chiefsluauhawaii.com/location/",
+                                         "https://chiefsluauhawaii.com/about-us/"
+                                     ]
+                     },
         "sid":  483,
         "photos":  [
                        {
@@ -75049,11 +75057,6 @@
                             "https://www.moanaluau.com/reservations",
                             "https://www.alohatower.com/"
                         ],
-        "verified":  {
-                         "status":  "verified",
-                         "checked_on":  "2026-11-14",
-                         "evidence_url":  "https://www.moanaluau.com/"
-                     },
         "hook":  "Harborside luau with fire knives under Aloha Tower",
         "description":  "An evening luau on Honolulu Harbor at Aloha Tower, with hands-on Polynesian crafts before dinner, a local-style buffet, and a show of hula, haka and fire-knife dancing.",
         "age_note":  "Adult 18+, youth 13-17, child 4-12, under 4 free.",
@@ -75088,6 +75091,15 @@
                            "2027-01-01":  "unknown"
                        },
         "hours_note":  "Check-in from 4:45 pm; grounds open 5:00 pm. No same-day cancellations. Holiday hours for Dec 24, Dec 25, Dec 31 and Jan 1 aren\u0027t posted; check before going.",
+        "verified":  {
+                         "status":  "verified",
+                         "checked_on":  "2026-12-06",
+                         "evidence_url":  "https://www.moanaluau.com/reservations",
+                         "sources":  [
+                                         "https://www.moanaluau.com/reservations",
+                                         "https://www.moanaluau.com/"
+                                     ]
+                     },
         "sid":  484,
         "photos":  [
                        {
@@ -75104,14 +75116,6 @@
         "kind":  "place",
         "category":  "show-comedy-music",
         "genre":  "shows-nights",
-        "tags":  [
-                     "luau",
-                     "hula",
-                     "dinner-show",
-                     "ocean-view",
-                     "friends",
-                     "date"
-                 ],
         "highlights":  [
                            "Sun, Mon, Wed, Thu; check-in from 4:30 pm, done by 8:15 pm",
                            "Trip nights it runs: Dec 13, 14, 16",
@@ -75183,17 +75187,6 @@
         "booking":  "required",
         "booking_url":  "https://www.sealifeparkhawaii.com/things-to-do/luau",
         "phone":  "",
-        "website":  "https://www.sealifeparkhawaii.com/things-to-do/luau",
-        "source_urls":  [
-                            "https://www.sealifeparkhawaii.com/things-to-do/luau"
-                        ],
-        "verified":  {
-                         "status":  "verified",
-                         "checked_on":  "2026-11-14",
-                         "evidence_url":  "https://www.sealifeparkhawaii.com/things-to-do/luau"
-                     },
-        "hook":  "Sunset luau on a cliffside meadow over Makapu\u0027u",
-        "description":  "A luau on an open-air meadow above the ocean at Sea Life Park, with lei greeting and cultural activities, an island-style buffet and a Polynesian show; the ticket also gets you into the marine park during the day.",
         "age_note":  "",
         "good_for":  [
                          "friends",
@@ -75219,6 +75212,29 @@
                            "2026-12-31":  "unknown"
                        },
         "hours_note":  "Check-in from 4:30 pm; lei greeting and activities 5:00, buffet 6:00, show 7:00, finished by 8:15 pm. Holiday hours for Dec 24 and Dec 31 aren\u0027t posted; check before going.",
+        "website":  "https://www.sealifeparkhawaii.com/aloha-kai-luau/",
+        "source_urls":  [
+                            "https://www.sealifeparkhawaii.com/aloha-kai-luau/"
+                        ],
+        "verified":  {
+                         "status":  "verified",
+                         "checked_on":  "2026-12-06",
+                         "evidence_url":  "https://www.sealifeparkhawaii.com/aloha-kai-luau/",
+                         "sources":  [
+                                         "https://www.sealifeparkhawaii.com/aloha-kai-luau/"
+                                     ]
+                     },
+        "tags":  [
+                     "luau",
+                     "hula",
+                     "dinner-show",
+                     "ocean-view",
+                     "friends",
+                     "date",
+                     "fire-knife"
+                 ],
+        "hook":  "Oceanfront luau at Makapu\u0027u Meadows with fire-knife dancers",
+        "description":  "An oceanfront luau on Makapu\u0027u Meadows at Sea Life Park, with a lei greeting and cultural activities, an imu ceremony, an island-style buffet and a Polynesian show with fire-knife dancers; the ticket also gets you into the marine park during the day.",
         "sid":  485,
         "photos":  [
                        {
@@ -75302,12 +75318,10 @@
         "hours_note":  "Evening show: check-in 4:50 pm, farewell 8:00 pm. Afternoon show on select dates: check-in 12:20 pm, farewell 3:30 pm. Show days are on the booking calendar. Waimea Valley is closed Dec 25; holiday shows not confirmed, call first.",
         "verified":  {
                          "status":  "unverified",
-                         "checked":  "2026-12-05",
-                         "checked_on":  "2026-12-05",
+                         "checked_on":  "2026-12-06",
                          "evidence_url":  "https://www.waimeavalley.net/toaluau",
                          "sources":  [
-                                         "https://www.waimeavalley.net/toaluau",
-                                         "https://www.waimeavalley.net/admission"
+                                         "https://www.waimeavalley.net/toaluau"
                                      ]
                      },
         "sid":  486,
@@ -75326,13 +75340,6 @@
         "kind":  "place",
         "category":  "show-comedy-music",
         "genre":  "shows-nights",
-        "tags":  [
-                     "luau",
-                     "beach",
-                     "imu",
-                     "dinner-show",
-                     "friends"
-                 ],
         "highlights":  [
                            "Event nights: Sun, Tue, Thu, Fri, Sat; check-in from 5:30 pm",
                            "Trip nights it runs: Dec 11, 12, 13, 15",
@@ -75351,7 +75358,6 @@
         "price_note":  "Makai Luau from $128; The Original Luau from $167; Plumeria Luau from $242 (includes coach from Waikiki). Coach for Makai and Original $35. Parking $5 per vehicle (free with Plumeria).",
         "duration_minutes":  180,
         "min_minutes":  180,
-        "hours":  null,
         "show_days":  [
                           "sun",
                           "tue",
@@ -75376,13 +75382,6 @@
         "source_urls":  [
                             "https://www.germainesluau.com/"
                         ],
-        "verified":  {
-                         "status":  "verified",
-                         "checked_on":  "2026-11-14",
-                         "evidence_url":  "https://www.germainesluau.com/"
-                     },
-        "hook":  "Beachside luau with an imu ceremony on the west side",
-        "description":  "A beachside luau in Kapolei with a lei greeting, the imu (underground oven) ceremony, an all-you-can-eat Hawaiian-American dinner and a Polynesian show.",
         "age_note":  "All ages. Drink tickets 21+ with physical ID.",
         "good_for":  [
                          "friends"
@@ -75401,13 +75400,72 @@
         "price_known":  true,
         "price_from_usd":  128,
         "price_unit":  "per person",
+        "hours":  {
+                      "sun":  [
+                                  [
+                                      "17:30",
+                                      "20:30"
+                                  ]
+                              ],
+                      "mon":  [
+
+                              ],
+                      "tue":  [
+                                  [
+                                      "17:30",
+                                      "20:30"
+                                  ]
+                              ],
+                      "wed":  [
+
+                              ],
+                      "thu":  [
+                                  [
+                                      "17:30",
+                                      "20:30"
+                                  ]
+                              ],
+                      "fri":  [
+                                  [
+                                      "17:30",
+                                      "20:30"
+                                  ]
+                              ],
+                      "sat":  [
+                                  [
+                                      "17:30",
+                                      "20:30"
+                                  ]
+                              ]
+                  },
+        "hours_note":  "Sunday, Tuesday, Thursday, Friday and Saturday (some Mondays too). Gates open 5:15 pm, check-in from 5:30 pm; the luau lasts about 3 hours (the end time isn\u0027t posted, so 8:30 pm is an estimate). Holiday show runs through Dec 25. Closed Jan 1. Dec 24, 25 and 31 times aren\u0027t posted; check before going.",
         "date_hours":  {
                            "2026-12-24":  "unknown",
                            "2026-12-25":  "unknown",
                            "2026-12-31":  "unknown",
-                           "2027-01-01":  "unknown"
+                           "2027-01-01":  [
+
+                                          ]
                        },
-        "hours_note":  "Event nights Sunday, Tuesday, Thursday, Friday and Saturday. Check-in begins at 5:30 pm. Weather permitting. Holiday show runs through Dec 25. Holiday-night times aren\u0027t posted; check before going.",
+        "hook":  "Beachside luau with an imu ceremony and fire-knife finale",
+        "description":  "A beachside luau in Kapolei with a lei greeting, the imu (underground oven) ceremony, a Hawaiian-American buffet and a Polynesian show with a Samoan fire-knife finale.",
+        "verified":  {
+                         "status":  "verified",
+                         "checked_on":  "2026-12-06",
+                         "evidence_url":  "https://www.germainesluau.com/",
+                         "sources":  [
+                                         "https://www.germainesluau.com/",
+                                         "https://www.germainesluau.com/faq/"
+                                     ]
+                     },
+        "tags":  [
+                     "luau",
+                     "beach",
+                     "imu",
+                     "dinner-show",
+                     "friends",
+                     "fire-knife"
+                 ],
         "sid":  487,
         "photos":  [
                        {
@@ -75600,16 +75658,6 @@
         "price_note":  "Prices are shown on the booking calendar. Valet or self-parking included.",
         "price_known":  false,
         "price_from_usd":  null,
-        "verified":  {
-                         "status":  "verified",
-                         "checked":  "2026-12-05",
-                         "checked_on":  "2026-12-05",
-                         "evidence_url":  "https://www.royal-hawaiian.com/dining-overview/ahaaina-luau/",
-                         "sources":  [
-                                         "https://www.royal-hawaiian.com/dining-overview/ahaaina-luau/",
-                                         "https://www.royal-hawaiian.com/festive-traditions/detail_2.php"
-                                     ]
-                     },
         "date_hours":  {
                            "2026-11-26":  [
                                               [
@@ -75627,6 +75675,14 @@
                                           ]
                        },
         "hours_note":  "Monday and Thursday evenings; check-in from 5 pm. Christmas Eve and New Year\u0027s Eve (both Thursdays) not confirmed; call first.",
+        "verified":  {
+                         "status":  "verified",
+                         "checked_on":  "2026-12-06",
+                         "evidence_url":  "https://www.royal-hawaiian.com/dining-overview/ahaaina-luau/",
+                         "sources":  [
+                                         "https://www.royal-hawaiian.com/dining-overview/ahaaina-luau/"
+                                     ]
+                     },
         "sid":  489,
         "photos":  [
                        {
@@ -75940,17 +75996,15 @@
                        },
         "hours_note":  "Check-in 4:45 pm; cruise 5:30-7:30 pm. Christmas and New Year\u0027s sailings not confirmed; call first. New Year\u0027s Eve party cruise 10:15 pm-12:30 am is a separate ticket.",
         "age_note":  "Child prices for ages 3-11; 2 and under on a lap free.",
+        "hours":  null,
         "verified":  {
                          "status":  "verified",
-                         "checked":  "2026-12-05",
-                         "checked_on":  "2026-12-05",
+                         "checked_on":  "2026-12-06",
                          "evidence_url":  "https://starofhonolulu.com/",
                          "sources":  [
-                                         "https://starofhonolulu.com/",
-                                         "https://starofhonolulu.com/about-us/faqs"
+                                         "https://starofhonolulu.com/"
                                      ]
                      },
-        "hours":  null,
         "sid":  492,
         "photos":  [
                        {
@@ -76237,11 +76291,6 @@
         "source_urls":  [
                             "https://www.halekulani.com/dining/house-without-a-key/"
                         ],
-        "verified":  {
-                         "status":  "verified",
-                         "checked_on":  "2026-11-14",
-                         "evidence_url":  "https://www.halekulani.com/dining/house-without-a-key/"
-                     },
         "hook":  "Sunset cocktails with nightly hula on Waikiki Beach",
         "description":  "The Halekulani\u0027s open-air oceanfront restaurant in Waikiki, where Hawaiian musicians play through sunset and a hula dancer performs every night.",
         "age_note":  "",
@@ -76278,6 +76327,14 @@
                            "2027-01-01":  "unknown"
                        },
         "hours_note":  "Hawaiian music 5:30-8:30 pm and hula 6:30-8:30 pm nightly. Last dinner seating 8:30 pm (8:00 pm Sundays). Holiday hours for Dec 24, Dec 25, Dec 31 and Jan 1 aren\u0027t posted; check before going.",
+        "verified":  {
+                         "status":  "verified",
+                         "checked_on":  "2026-12-06",
+                         "evidence_url":  "https://www.halekulani.com/dining/house-without-a-key/",
+                         "sources":  [
+                                         "https://www.halekulani.com/dining/house-without-a-key/"
+                                     ]
+                     },
         "sid":  494,
         "photos":  [
                        {
@@ -77131,14 +77188,6 @@
         "kind":  "place",
         "category":  "show-comedy-music",
         "genre":  "shows-nights",
-        "tags":  [
-                     "show",
-                     "hula",
-                     "tribute",
-                     "luau-buffet",
-                     "waikiki",
-                     "friends"
-                 ],
         "highlights":  [
                            "Luau buffet 5:15-7:30 pm; show 7:30-9:00 pm",
                            "Show only $94.55 adult; luau \u0026 show $137.52 adult",
@@ -77169,8 +77218,6 @@
         "source_urls":  [
                             "https://www.rockahulahawaii.com/"
                         ],
-        "hook":  "Waikiki theater show with a luau buffet first",
-        "description":  "An evening stage show in a Waikiki theater, with an optional luau buffet beforehand in the same building.",
         "good_for":  [
                          "friends"
                      ],
@@ -77201,18 +77248,26 @@
                        },
         "hours_note":  "Luau buffet 5:15-7:30 pm; show 7:30-9:00 pm. New Year\u0027s Eve midnight show: luau from 9:15 pm, show 10:55 pm-12:05 am. Show nights not posted; call first.",
         "age_note":  "Child prices for ages 3-11; 2 and under free for the show.",
+        "hook":  "Waikiki hula and fire-knife show, with a luau first",
+        "description":  "Waikiki\u0027s big Hawaiian show in a theater, with hula, Tahitian and fire-knife dancing, a live band and Elvis and Michael Jackson tributes. An optional luau buffet runs beforehand under an outdoor thatched-roof pavilion.",
         "verified":  {
                          "status":  "unverified",
-                         "checked":  "2026-12-05",
-                         "checked_on":  "2026-12-05",
-                         "evidence_url":  "https://www.rockahulahawaii.com/",
+                         "checked_on":  "2026-12-06",
+                         "evidence_url":  "https://www.rockahulahawaii.com/hula-show",
                          "sources":  [
                                          "https://www.rockahulahawaii.com/",
-                                         "https://www.rockahulahawaii.com/faq",
-                                         "https://www.rockahulahawaii.com/hula-show",
-                                         "https://www.rockahulahawaii.com/waikiki-midnight-new-years-eve-fireworks"
+                                         "https://www.rockahulahawaii.com/hula-show"
                                      ]
                      },
+        "tags":  [
+                     "show",
+                     "hula",
+                     "tribute",
+                     "luau-buffet",
+                     "waikiki",
+                     "friends",
+                     "fire-knife"
+                 ],
         "sid":  502,
         "photos":  [
                        {
@@ -79670,13 +79725,6 @@
                      "chinatown"
                  ],
         "hook":  "Chinatown upstairs lounge for live music, DJs and karaoke",
-        "description":  "An upstairs entertainment lounge on Nuuanu Avenue in Chinatown that calls itself a live music venue, with live music, DJ nights and karaoke nights on rotation. The drinks list leans on local beers, signature cocktails and a \u0027Dragon shot flight\u0027, with early-evening happy hour deals. A good stop on a Chinatown bar crawl with Nextdoor and The Manifest a block away.",
-        "highlights":  [
-                           "Live music, DJ nights and karaoke nights",
-                           "Open daily 10am to 2am",
-                           "Dragon shot flight and signature cocktails",
-                           "Happy hour in the early evening"
-                       ],
         "address":  "1038 Nuuanu Avenue, Honolulu, HI 96817",
         "neighborhood":  "Chinatown",
         "lat":  21.3109861,
@@ -79687,50 +79735,6 @@
         "price_note":  "Cover charge and drink prices not posted.",
         "duration_minutes":  90,
         "min_minutes":  45,
-        "hours":  {
-                      "mon":  [
-                                  [
-                                      "10:00",
-                                      "02:00"
-                                  ]
-                              ],
-                      "tue":  [
-                                  [
-                                      "10:00",
-                                      "02:00"
-                                  ]
-                              ],
-                      "wed":  [
-                                  [
-                                      "10:00",
-                                      "02:00"
-                                  ]
-                              ],
-                      "thu":  [
-                                  [
-                                      "10:00",
-                                      "02:00"
-                                  ]
-                              ],
-                      "fri":  [
-                                  [
-                                      "10:00",
-                                      "02:00"
-                                  ]
-                              ],
-                      "sat":  [
-                                  [
-                                      "10:00",
-                                      "02:00"
-                                  ]
-                              ],
-                      "sun":  [
-                                  [
-                                      "10:00",
-                                      "02:00"
-                                  ]
-                              ]
-                  },
         "closed_dates":  [
 
                          ],
@@ -79744,11 +79748,6 @@
                          "friends",
                          "date"
                      ],
-        "verified":  {
-                         "status":  "verified",
-                         "checked_on":  "2026-11-15",
-                         "evidence_url":  "https://dragonupstairs.com/"
-                     },
         "age_note":  "Age rules not posted",
         "price_known":  false,
         "date_hours":  {
@@ -79757,7 +79756,24 @@
                            "2026-12-31":  "unknown",
                            "2027-01-01":  "unknown"
                        },
-        "hours_note":  "Open daily 10am-2am. Which nights have live music, DJs or karaoke is not listed; check before going. Holiday hours for Dec 24, Dec 25, Dec 31 and Jan 1 aren\u0027t posted; check before going.",
+        "hours":  null,
+        "hours_note":  "The bar lists 10 am-2 am daily, but which nights have live music, DJs or karaoke isn\u0027t posted. Call (808) 466-0864 before going. Holiday hours (Dec 24, 25, 31, Jan 1) aren\u0027t posted.",
+        "description":  "An upstairs lounge on Nuuanu Avenue in Chinatown with live music, DJ nights and karaoke nights on rotation, plus local beers, signature cocktails and a \u0027Dragon shot flight\u0027.",
+        "highlights":  [
+                           "Live music, DJ nights and karaoke nights (schedule not posted)",
+                           "Dragon shot flight and signature cocktails",
+                           "Happy hour in the early evening",
+                           "College specials on Thursdays"
+                       ],
+        "verified":  {
+                         "status":  "unverified",
+                         "checked_on":  "2026-12-06",
+                         "evidence_url":  "https://dragonupstairs.com/",
+                         "sources":  [
+                                         "https://dragonupstairs.com/",
+                                         "https://dragonupstairs.com/live-music"
+                                     ]
+                     },
         "sid":  524,
         "photos":  [
                        {
@@ -84298,11 +84314,6 @@
                          "date",
                          "friends"
                      ],
-        "verified":  {
-                         "status":  "verified",
-                         "checked_on":  "2026-11-22",
-                         "evidence_url":  "https://hawaiitheatre.my.salesforce-sites.com/ticket/#/events/a0SUl00000AgOeVMAV"
-                     },
         "weather":  {
                         "wind_sensitive":  false,
                         "snow_friendly":  false,
@@ -84314,6 +84325,14 @@
                           "teens"
                       ],
         "photo_none_reason":  "only text flyers",
+        "verified":  {
+                         "status":  "verified",
+                         "checked_on":  "2026-12-06",
+                         "evidence_url":  "https://www.hawaiitheatre.com/upcoming-events/",
+                         "sources":  [
+                                         "https://www.hawaiitheatre.com/upcoming-events/"
+                                     ]
+                     },
         "sid":  573,
         "photos":  [
 
@@ -85124,11 +85143,6 @@
                          "date",
                          "family"
                      ],
-        "verified":  {
-                         "status":  "verified",
-                         "checked_on":  "2026-11-22",
-                         "evidence_url":  "https://waikikibeachwalk.com/Events-And-News/Entertainment-Cultural-Activities.htm"
-                     },
         "weather":  {
                         "wind_sensitive":  false,
                         "snow_friendly":  false,
@@ -85141,6 +85155,14 @@
                           "kids",
                           "teens"
                       ],
+        "verified":  {
+                         "status":  "verified",
+                         "checked_on":  "2026-12-06",
+                         "evidence_url":  "https://www.waikikibeachwalk.com/Events-And-News/Entertainment-Cultural-Activities.htm",
+                         "sources":  [
+                                         "https://www.waikikibeachwalk.com/Events-And-News/Entertainment-Cultural-Activities.htm"
+                                     ]
+                     },
         "sid":  583,
         "photos":  [
                        {
@@ -85223,11 +85245,6 @@
                          "date",
                          "family"
                      ],
-        "verified":  {
-                         "status":  "verified",
-                         "checked_on":  "2026-11-22",
-                         "evidence_url":  "https://waikikibeachwalk.com/Events-And-News/Entertainment-Cultural-Activities.htm"
-                     },
         "weather":  {
                         "wind_sensitive":  false,
                         "snow_friendly":  false,
@@ -85240,6 +85257,14 @@
                           "kids",
                           "teens"
                       ],
+        "verified":  {
+                         "status":  "verified",
+                         "checked_on":  "2026-12-06",
+                         "evidence_url":  "https://www.waikikibeachwalk.com/Events-And-News/Entertainment-Cultural-Activities.htm",
+                         "sources":  [
+                                         "https://www.waikikibeachwalk.com/Events-And-News/Entertainment-Cultural-Activities.htm"
+                                     ]
+                     },
         "sid":  584,
         "photos":  [
                        {
@@ -106208,11 +106233,6 @@
                          "friends",
                          "family"
                      ],
-        "verified":  {
-                         "status":  "unverified",
-                         "checked_on":  "2026-12-05",
-                         "evidence_url":  "https://www.princewaikiki.com/holidays/"
-                     },
         "weather":  {
                         "wind_sensitive":  false,
                         "snow_friendly":  false,
@@ -106245,6 +106265,14 @@
                          }
                      ],
         "photo_none_reason":  "kids\u0027 faces in every photo",
+        "verified":  {
+                         "status":  "verified",
+                         "checked_on":  "2026-12-06",
+                         "evidence_url":  "https://www.princewaikiki.com/holidays/",
+                         "sources":  [
+                                         "https://www.princewaikiki.com/holidays/"
+                                     ]
+                     },
         "sid":  752,
         "photos":  [
 
@@ -106444,11 +106472,6 @@
                          "friends",
                          "family"
                      ],
-        "verified":  {
-                         "status":  "unverified",
-                         "checked_on":  "2026-12-05",
-                         "evidence_url":  "https://www.waikikibeachwalk.com/Events-And-News/December2026/Holiday-Mele-2026.htm"
-                     },
         "weather":  {
                         "wind_sensitive":  false,
                         "snow_friendly":  false,
@@ -106481,6 +106504,14 @@
                          }
                      ],
         "photo_none_reason":  "too small",
+        "verified":  {
+                         "status":  "verified",
+                         "checked_on":  "2026-12-06",
+                         "evidence_url":  "https://www.waikikibeachwalk.com/Events-And-News/December2026/Holiday-Mele-2026.htm",
+                         "sources":  [
+                                         "https://www.waikikibeachwalk.com/Events-And-News/December2026/Holiday-Mele-2026.htm"
+                                     ]
+                     },
         "sid":  754,
         "photos":  [
 
@@ -107056,11 +107087,6 @@
                          "date",
                          "friends"
                      ],
-        "verified":  {
-                         "status":  "unverified",
-                         "checked_on":  "2026-12-05",
-                         "evidence_url":  "https://buy.tablelist.com/e/e6b3970f19c4a580"
-                     },
         "weather":  {
                         "wind_sensitive":  false,
                         "snow_friendly":  false,
@@ -107086,6 +107112,15 @@
                              "saved_file":  "data\\raw\\pages\\OEV1\\sky-home.html"
                          }
                      ],
+        "verified":  {
+                         "status":  "verified",
+                         "checked_on":  "2026-12-06",
+                         "evidence_url":  "https://buy.tablelist.com/e/e6b3970f19c4a580",
+                         "sources":  [
+                                         "https://skywaikiki.com/",
+                                         "https://buy.tablelist.com/e/e6b3970f19c4a580"
+                                     ]
+                     },
         "sid":  760,
         "photos":  [
                        {
@@ -107154,11 +107189,6 @@
                          "date",
                          "friends"
                      ],
-        "verified":  {
-                         "status":  "unverified",
-                         "checked_on":  "2026-12-05",
-                         "evidence_url":  "https://www.rockahulahawaii.com/"
-                     },
         "weather":  {
                         "wind_sensitive":  false,
                         "snow_friendly":  false,
@@ -107185,6 +107215,15 @@
                          }
                      ],
         "photo_none_reason":  "too small (only a logo and a small show photo)",
+        "verified":  {
+                         "status":  "verified",
+                         "checked_on":  "2026-12-06",
+                         "evidence_url":  "https://www.rockahulahawaii.com/waikiki-midnight-new-years-eve-fireworks",
+                         "sources":  [
+                                         "https://www.rockahulahawaii.com/waikiki-midnight-new-years-eve-fireworks",
+                                         "https://www.rockahulahawaii.com/"
+                                     ]
+                     },
         "sid":  761,
         "photos":  [
 
@@ -107337,11 +107376,6 @@
                          "friends",
                          "family"
                      ],
-        "verified":  {
-                         "status":  "unverified",
-                         "checked_on":  "2026-12-05",
-                         "evidence_url":  "https://www.simon.com/mall/international-market-place/stores/management-office/stream/free-o-na-lani-sunset-stories-hula-show-6273266"
-                     },
         "weather":  {
                         "wind_sensitive":  false,
                         "snow_friendly":  false,
@@ -107380,6 +107414,14 @@
                            "2027-01-01":  "unknown"
                        },
         "hours_note":  "Mondays, Wednesdays and Fridays at 6 pm, starting with the torch lighting at sunset. Listed through Dec 31, 2026. Holiday nights (Dec 24, 25, 31) not confirmed; check first.",
+        "verified":  {
+                         "status":  "verified",
+                         "checked_on":  "2026-12-06",
+                         "evidence_url":  "https://www.simon.com/mall/international-market-place/stores/management-office/stream/free-o-na-lani-sunset-stories-hula-show-6273266",
+                         "sources":  [
+                                         "https://www.simon.com/mall/international-market-place/stores/management-office/stream/free-o-na-lani-sunset-stories-hula-show-6273266"
+                                     ]
+                     },
         "sid":  763,
         "photos":  [
                        {
@@ -107477,11 +107519,6 @@
                          "friends",
                          "family"
                      ],
-        "verified":  {
-                         "status":  "unverified",
-                         "checked_on":  "2026-12-05",
-                         "evidence_url":  "https://www.royalhawaiiancenter.com/events"
-                     },
         "weather":  {
                         "wind_sensitive":  false,
                         "snow_friendly":  false,
@@ -107523,6 +107560,14 @@
                            "2027-01-01":  "unknown"
                        },
         "hours_note":  "5:30-6:30 pm: Tuesday Kawika Trask Trio, Wednesday Pu\u0027uhonua Trio, Friday steel guitar, Saturday hula kahiko. Thursday sets are not listed for December. Series listed through late December; Jan 1 not posted, check first. Christmas Day: steel guitar 5:30-6:30 pm.",
+        "verified":  {
+                         "status":  "verified",
+                         "checked_on":  "2026-12-06",
+                         "evidence_url":  "https://www.royalhawaiiancenter.com/events",
+                         "sources":  [
+                                         "https://www.royalhawaiiancenter.com/events"
+                                     ]
+                     },
         "sid":  764,
         "photos":  [
                        {
@@ -107633,11 +107678,6 @@
                          "friends",
                          "family"
                      ],
-        "verified":  {
-                         "status":  "unverified",
-                         "checked_on":  "2026-12-05",
-                         "evidence_url":  "https://www.alamoanacenter.com/en/events/46997/"
-                     },
         "weather":  {
                         "wind_sensitive":  false,
                         "snow_friendly":  false,
@@ -107663,6 +107703,14 @@
                              "saved_file":  "data\\raw\\pages\\OSH1\\alamoana-hula.html"
                          }
                      ],
+        "verified":  {
+                         "status":  "verified",
+                         "checked_on":  "2026-12-06",
+                         "evidence_url":  "https://www.alamoanacenter.com/en/events/46997/",
+                         "sources":  [
+                                         "https://www.alamoanacenter.com/en/events/46997/"
+                                     ]
+                     },
         "sid":  765,
         "photos":  [
                        {
@@ -108248,13 +108296,6 @@
                                   ]
                               ]
                   },
-        "hours_note":  "Hours shown are the live music sets on the December calendar. Restaurant open 11 am-midnight. Holiday hours (Dec 24, 25, 31, Jan 1) not posted; call first.",
-        "date_hours":  {
-                           "2026-12-24":  "unknown",
-                           "2026-12-25":  "unknown",
-                           "2026-12-31":  "unknown",
-                           "2027-01-01":  "unknown"
-                       },
         "closed_dates":  [
 
                          ],
@@ -108271,11 +108312,6 @@
                          "friends",
                          "family"
                      ],
-        "verified":  {
-                         "status":  "unverified",
-                         "checked_on":  "2026-12-05",
-                         "evidence_url":  "https://www.tikis.com/music"
-                     },
         "weather":  {
                         "wind_sensitive":  false,
                         "snow_friendly":  false,
@@ -108295,6 +108331,60 @@
                              "saved_file":  "data\\raw\\pages\\OSH1\\tikis-home.html"
                          }
                      ],
+        "hours_note":  "Hours shown are the live music sets on the December calendar. Restaurant open 11 am-midnight. Sets also run on Dec 24, 25 and 31; Jan 1 isn\u0027t posted yet, call first.",
+        "date_hours":  {
+                           "2026-12-24":  [
+                                              [
+                                                  "13:00",
+                                                  "15:00"
+                                              ],
+                                              [
+                                                  "17:30",
+                                                  "19:30"
+                                              ],
+                                              [
+                                                  "20:00",
+                                                  "22:00"
+                                              ]
+                                          ],
+                           "2026-12-25":  [
+                                              [
+                                                  "13:00",
+                                                  "15:00"
+                                              ],
+                                              [
+                                                  "17:30",
+                                                  "19:30"
+                                              ],
+                                              [
+                                                  "20:00",
+                                                  "22:00"
+                                              ]
+                                          ],
+                           "2026-12-31":  [
+                                              [
+                                                  "13:00",
+                                                  "15:00"
+                                              ],
+                                              [
+                                                  "17:30",
+                                                  "19:30"
+                                              ],
+                                              [
+                                                  "20:00",
+                                                  "22:00"
+                                              ]
+                                          ],
+                           "2027-01-01":  "unknown"
+                       },
+        "verified":  {
+                         "status":  "verified",
+                         "checked_on":  "2026-12-06",
+                         "evidence_url":  "https://www.tikis.com/music",
+                         "sources":  [
+                                         "https://www.tikis.com/music"
+                                     ]
+                     },
         "sid":  769,
         "photos":  [
                        {
@@ -108767,11 +108857,6 @@
                          "friends",
                          "family"
                      ],
-        "verified":  {
-                         "status":  "unverified",
-                         "checked_on":  "2026-12-05",
-                         "evidence_url":  "https://luaukaula.com/"
-                     },
         "weather":  {
                         "wind_sensitive":  false,
                         "snow_friendly":  false,
@@ -108810,6 +108895,15 @@
                            "2027-01-01":  "unknown"
                        },
         "hours_note":  "September to May: check-in from 5:30 pm, buffet opens 6 pm, show 7-8 pm. Waikiki shuttle pickups start about 2:50 pm. Show nights are not posted; check the booking calendar. Holiday hours for Dec 24, Dec 25, Dec 31 and Jan 1 aren\u0027t posted; check before going.",
+        "verified":  {
+                         "status":  "unverified",
+                         "checked_on":  "2026-12-06",
+                         "evidence_url":  "https://luaukaula.com/",
+                         "sources":  [
+                                         "https://luaukaula.com/",
+                                         "https://luaukaula.com/faq/"
+                                     ]
+                     },
         "sid":  773,
         "photos":  [
                        {
@@ -108873,11 +108967,6 @@
                          "date",
                          "family"
                      ],
-        "verified":  {
-                         "status":  "unverified",
-                         "checked_on":  "2026-12-05",
-                         "evidence_url":  "https://coralcrater.com/luaus/"
-                     },
         "weather":  {
                         "wind_sensitive":  false,
                         "snow_friendly":  false,
@@ -108904,6 +108993,14 @@
                            "2027-01-01":  "unknown"
                        },
         "hours_note":  "Evening show; show nights and start time are not posted on the park\u0027s luau page. Check the booking calendar. Holiday hours for Dec 24, Dec 25, Dec 31 and Jan 1 aren\u0027t posted; check before going.",
+        "verified":  {
+                         "status":  "unverified",
+                         "checked_on":  "2026-12-06",
+                         "evidence_url":  "https://coralcrater.com/luaus/",
+                         "sources":  [
+                                         "https://coralcrater.com/luaus/"
+                                     ]
+                     },
         "sid":  774,
         "photos":  [
                        {
@@ -118939,7 +119036,6 @@
                      "kakaako"
                  ],
         "hook":  "Drop into a real hula class with a kumu in Kakaako",
-        "description":  "A big mindful-movement studio in Kakaako with Hawaiian culture at its heart, where visitors can drop into hula classes taught by Kumu Malia Helela. The beginner-friendly picks are \"I Love Hula\", which teaches basic steps and hand motions, and Hula Basics, which covers the foundation of ancient-style hula danced to the ipu (gourd drum), some sessions with oli chanting. The same studio runs yoga, tai chi, qigong, aerial yoga and tango classes, plus lomilomi massage. There is a studio parking lot (it is across the street from Whole Foods), and most classes can also be joined online.",
         "highlights":  [
                            "Drop-in class $27; visitor 3-class pack $65 (14 days)",
                            "I Love Hula: Mon and Wed 3-4 pm",
@@ -118961,7 +119057,6 @@
         "price_note":  "Drop-in $27 per in-person class; visitors 3-class pack $65, good for 14 days (not aerial classes).",
         "duration_minutes":  60,
         "min_minutes":  60,
-        "hours":  null,
         "hours_note":  "Class times, not open hours: I Love Hula Mon and Wed 3-4 pm; Hula Basics Tue and Fri 12:15-1:15 pm, Thu 7-8 pm and Sun 3-4 pm. Free winter solstice music night Sun, Dec 20, 7-8 pm. Holiday classes (Dec 24, Dec 25, Dec 31, Jan 1, Jan 18) aren\u0027t listed; call first.",
         "date_hours":  {
                            "2026-12-24":  "unknown",
@@ -118989,11 +119084,6 @@
                          "solo",
                          "date"
                      ],
-        "verified":  {
-                         "status":  "unverified",
-                         "checked_on":  "2026-12-06",
-                         "evidence_url":  "https://stillandmovingcenter.com/hula/"
-                     },
         "weather":  {
                         "wind_sensitive":  false,
                         "snow_friendly":  false,
@@ -119031,6 +119121,57 @@
                              "saved_file":  "data\\raw\\pages\\OF6\\still-location.html"
                          }
                      ],
+        "hours":  {
+                      "mon":  [
+                                  [
+                                      "15:00",
+                                      "16:00"
+                                  ]
+                              ],
+                      "tue":  [
+                                  [
+                                      "12:15",
+                                      "13:15"
+                                  ]
+                              ],
+                      "wed":  [
+                                  [
+                                      "15:00",
+                                      "16:00"
+                                  ]
+                              ],
+                      "thu":  [
+                                  [
+                                      "19:00",
+                                      "20:00"
+                                  ]
+                              ],
+                      "fri":  [
+                                  [
+                                      "12:15",
+                                      "13:15"
+                                  ]
+                              ],
+                      "sat":  [
+
+                              ],
+                      "sun":  [
+                                  [
+                                      "15:00",
+                                      "16:00"
+                                  ]
+                              ]
+                  },
+        "verified":  {
+                         "status":  "unverified",
+                         "checked_on":  "2026-12-06",
+                         "evidence_url":  "https://stillandmovingcenter.com/hula/",
+                         "sources":  [
+                                         "https://stillandmovingcenter.com/hula/",
+                                         "https://stillandmovingcenter.com/information/location/"
+                                     ]
+                     },
+        "description":  "A mindful-movement studio in Kakaako with Hawaiian culture at its heart, where visitors can drop into beginner-friendly hula: I Love Hula teaches the basic steps and hand motions, and Hula Kahiko \u0026 Oli Basics with Kumu Mālia Helelā (Thursdays 7 pm) covers ancient-style hula and chanting.",
         "sid":  859,
         "photos":  [
                        {
