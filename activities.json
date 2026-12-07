@@ -117633,5 +117633,2514 @@
         "photos":  [
 
                    ]
+    },
+    {
+        "id":  "oahu-of5-oahu-civic-orchestra-winter-2026",
+        "city":  "oahu",
+        "name":  "Oahu Civic Orchestra: Winter Concert (McKinley High School)",
+        "kind":  "event",
+        "category":  "show-comedy-music",
+        "genre":  "shows-nights",
+        "tags":  [
+                     "concert",
+                     "orchestra",
+                     "holiday",
+                     "free",
+                     "friends",
+                     "date",
+                     "indoor"
+                 ],
+        "hook":  "Free holiday orchestra concert on a Sunday afternoon",
+        "description":  "Oahu\u0027s volunteer community orchestra plays its free winter concert, an afternoon of live orchestral music and holiday cheer in the McKinley High School auditorium near Ala Moana. The orchestra started in 1971 as the Windward Symphony and now draws players from all over the island, with a repertoire that mixes classical, pop and contemporary pieces. Grant Okamura and Joseph Nakamoto conduct. No tickets to buy, so it is an easy, low-key holiday outing before dinner.",
+        "highlights":  [
+                           "Sun Dec 13, 4 pm",
+                           "Free admission",
+                           "Volunteer community orchestra, founded 1971",
+                           "Conductors Grant Okamura and Joseph Nakamoto"
+                       ],
+        "address":  "McKinley High School Auditorium, 1039 South King Street, Honolulu, HI 96814",
+        "neighborhood":  "Makiki / Ala Moana",
+        "lat":  21.300013510255,
+        "lng":  -157.844744306209,
+        "geo_match":  "1039 S KING ST, HONOLULU, HI, 96814",
+        "indoor_outdoor":  "indoor",
+        "price_level":  "free",
+        "price_from":  0,
+        "price_known":  true,
+        "price_from_usd":  0,
+        "price_unit":  "per person",
+        "price_note":  "Free admission.",
+        "duration_minutes":  null,
+        "min_minutes":  null,
+        "hours":  null,
+        "event_dates":  [
+                            {
+                                "start":  "2026-12-13T16:00"
+                            }
+                        ],
+        "hours_note":  "Sunday, December 13, 2026, 4 pm. End time not posted.",
+        "closed_dates":  [
+
+                         ],
+        "booking":  "walk-in",
+        "age_note":  null,
+        "phone":  "",
+        "website":  "https://www.oahucivicorchestra.org/",
+        "source_urls":  [
+                            "https://www.oahucivicorchestra.org/",
+                            "https://hawaiipublicschools.org/schools/president-william-mckinley-high/"
+                        ],
+        "good_for":  [
+                         "date",
+                         "friends",
+                         "family"
+                     ],
+        "verified":  {
+                         "status":  "unverified",
+                         "checked_on":  "2026-12-06",
+                         "evidence_url":  "https://www.oahucivicorchestra.org/"
+                     },
+        "weather":  {
+                        "wind_sensitive":  false,
+                        "snow_friendly":  false,
+                        "rain_ok":  true
+                    },
+        "photo_none_reason":  "site blocks us (the orchestra\u0027s photos are on a host we never fetch)",
+        "evidence":  [
+                         {
+                             "field":  "dates",
+                             "quote":  "Sunday, December 13, 2026, at 4pm",
+                             "url":  "https://www.oahucivicorchestra.org/",
+                             "saved_file":  "data\\raw\\pages\\OF5\\oco-home.html"
+                         },
+                         {
+                             "field":  "price",
+                             "quote":  "Free Admission",
+                             "url":  "https://www.oahucivicorchestra.org/",
+                             "saved_file":  "data\\raw\\pages\\OF5\\oco-home.html"
+                         },
+                         {
+                             "field":  "address",
+                             "quote":  "McKinley High School Auditorium, Honolulu",
+                             "url":  "https://www.oahucivicorchestra.org/",
+                             "saved_file":  "data\\raw\\pages\\OF5\\oco-home.html"
+                         },
+                         {
+                             "field":  "address",
+                             "quote":  "1039 South King Street, Honolulu, Hawaii 96814",
+                             "url":  "https://hawaiipublicschools.org/schools/president-william-mckinley-high/",
+                             "saved_file":  "data\\raw\\pages\\OF5\\doe-mckinley.html"
+                         }
+                     ],
+        "sid":  850,
+        "photos":  [
+
+                   ]
+    },
+    {
+        "id":  "oahu-of5-malama-makers-market-ala-moana-2026-12-16",
+        "city":  "oahu",
+        "name":  "Malama Hawaii Makers Market (Ala Moana Center, Dec 16)",
+        "kind":  "event",
+        "category":  "seasonal",
+        "genre":  "eat-drink",
+        "tags":  [
+                     "market",
+                     "holiday",
+                     "local-makers",
+                     "shopping",
+                     "evening",
+                     "friends",
+                     "indoor"
+                 ],
+        "hook":  "Local makers\u0027 market inside Ala Moana, after work on a Wednesday",
+        "description":  "A pop-up market of local Hawaii makers and artists set up on the second floor of Ala Moana Center\u0027s Mauka Wing. Expect original artwork, handmade jewelry, home decor and packaged baked goods, which makes it a good place to pick up gifts that were actually made on the islands instead of mall souvenirs. It runs in the late afternoon into the evening, so it pairs well with dinner or a sunset at Ala Moana Beach Park across the street. The mall says dates can change without notice.",
+        "highlights":  [
+                           "Wed Dec 16, 3-7 pm",
+                           "Ala Moana Center, Mall Level 2, Mauka Wing",
+                           "Art, handmade jewelry, home decor, baked goods",
+                           "Dates can change without notice"
+                       ],
+        "address":  "Ala Moana Center, Mall Level 2, Mauka Wing, 1450 Ala Moana Boulevard, Honolulu, HI 96814",
+        "neighborhood":  "Ala Moana",
+        "lat":  21.289750960843,
+        "lng":  -157.843910201152,
+        "geo_match":  "1450 ALA MOANA BLVD, HONOLULU, HI, 96814",
+        "indoor_outdoor":  "indoor",
+        "price_level":  null,
+        "price_from":  null,
+        "price_known":  false,
+        "price_from_usd":  null,
+        "price_unit":  null,
+        "price_note":  "",
+        "duration_minutes":  null,
+        "min_minutes":  null,
+        "hours":  null,
+        "event_dates":  [
+                            {
+                                "start":  "2026-12-16T15:00",
+                                "end":  "2026-12-16T19:00"
+                            }
+                        ],
+        "date_hours":  {
+                           "2026-12-16":  [
+                                              [
+                                                  "15:00",
+                                                  "19:00"
+                                              ]
+                                          ]
+                       },
+        "hours_note":  "Wednesday, December 16, 3-7 pm. Dates can change without notice.",
+        "closed_dates":  [
+
+                         ],
+        "booking":  "walk-in",
+        "age_note":  null,
+        "phone":  "808-955-9517",
+        "website":  "https://www.alamoanacenter.com/en/events/9",
+        "source_urls":  [
+                            "https://www.alamoanacenter.com/en/events/9"
+                        ],
+        "good_for":  [
+                         "friends",
+                         "date"
+                     ],
+        "verified":  {
+                         "status":  "unverified",
+                         "checked_on":  "2026-12-06",
+                         "evidence_url":  "https://www.alamoanacenter.com/en/events/9"
+                     },
+        "weather":  {
+                        "wind_sensitive":  false,
+                        "snow_friendly":  false,
+                        "rain_ok":  true
+                    },
+        "photo_none_reason":  "site blocks us (the event photo is on a host we stopped)",
+        "evidence":  [
+                         {
+                             "field":  "dates",
+                             "quote":  "Wednesday, December 16, 3pm",
+                             "url":  "https://www.alamoanacenter.com/en/events/9",
+                             "saved_file":  "data\\raw\\pages\\OF5\\ala-moana-malama.html"
+                         },
+                         {
+                             "field":  "hours",
+                             "quote":  "Wed, Dec 2 \u0026 Wed, Dec 16",
+                             "url":  "https://www.alamoanacenter.com/en/events/9",
+                             "saved_file":  "data\\raw\\pages\\OF5\\ala-moana-malama.html"
+                         },
+                         {
+                             "field":  "address",
+                             "quote":  "1450 Ala Moana Boulevard, Honolulu, HI",
+                             "url":  "https://www.alamoanacenter.com/en/events/9",
+                             "saved_file":  "data\\raw\\pages\\OF5\\ala-moana-malama.html"
+                         }
+                     ],
+        "sid":  851,
+        "photos":  [
+
+                   ]
+    },
+    {
+        "id":  "oahu-of5-jcch-holiday-craft-fair-2026",
+        "city":  "oahu",
+        "name":  "Holiday Craft \u0026 Collectibles Fair at the Japanese Cultural Center of Hawaii",
+        "kind":  "event",
+        "category":  "seasonal",
+        "genre":  "eat-drink",
+        "tags":  [
+                     "market",
+                     "holiday",
+                     "local-makers",
+                     "japanese-culture",
+                     "morning",
+                     "friends",
+                     "outdoor"
+                 ],
+        "hook":  "Japanese-inspired makers fair plus a free history gallery",
+        "description":  "The Japanese Cultural Center of Hawaii holds its last craft and collectibles fair of the year outdoors in Moiliili, with local artists and makers selling Japanese and Japanese-inspired goods and snacks (the vendor list includes matcha, onigiri, manju, microgreens and popcorn). During the fair the center\u0027s Okage Sama De historical gallery, a self-guided exhibit on the history of Japanese families in Hawaii, is free to enter (donations welcome), and the gift shop and gallery stay open until 3 pm. The gift shop runs a winter sale with 40% off preloved items through December 19, and a trading table lets collectors swap toys and figurines (trades only, no sales). A relaxed Saturday-morning stop that mixes shopping with a bit of local history.",
+        "highlights":  [
+                           "Sat Dec 12, 9 am-1 pm",
+                           "Free entry to the historical gallery during the fair",
+                           "Gift shop and gallery open until 3 pm",
+                           "40% off preloved gift-shop items through Dec 19",
+                           "Collectors\u0027 trading table"
+                       ],
+        "address":  "Japanese Cultural Center of Hawaii, 2454 South Beretania Street, Honolulu, HI 96826",
+        "neighborhood":  "Moiliili",
+        "lat":  21.294182484556,
+        "lng":  -157.824114739925,
+        "geo_match":  "2454 S BERETANIA ST, HONOLULU, HI, 96826",
+        "indoor_outdoor":  "outdoor",
+        "price_level":  null,
+        "price_from":  null,
+        "price_known":  false,
+        "price_from_usd":  null,
+        "price_unit":  null,
+        "price_note":  "Historical gallery entry is free during the fair; donations welcome.",
+        "duration_minutes":  null,
+        "min_minutes":  null,
+        "hours":  null,
+        "event_dates":  [
+                            {
+                                "start":  "2026-12-12T09:00",
+                                "end":  "2026-12-12T13:00"
+                            }
+                        ],
+        "date_hours":  {
+                           "2026-12-12":  [
+                                              [
+                                                  "09:00",
+                                                  "13:00"
+                                              ]
+                                          ]
+                       },
+        "hours_note":  "Saturday, December 12, 2026, 9 am-1 pm. Gift shop and historical gallery open until 3 pm that day.",
+        "closed_dates":  [
+
+                         ],
+        "booking":  "walk-in",
+        "age_note":  "Family-friendly",
+        "phone":  "",
+        "website":  "https://www.jcchawaii.org/events/holiday-2026-ccf",
+        "source_urls":  [
+                            "https://www.jcchawaii.org/events/holiday-2026-ccf",
+                            "https://www.jcchawaii.org/events"
+                        ],
+        "good_for":  [
+                         "friends",
+                         "family",
+                         "date"
+                     ],
+        "verified":  {
+                         "status":  "unverified",
+                         "checked_on":  "2026-12-06",
+                         "evidence_url":  "https://www.jcchawaii.org/events/holiday-2026-ccf"
+                     },
+        "weather":  {
+                        "wind_sensitive":  false,
+                        "snow_friendly":  false,
+                        "rain_ok":  false
+                    },
+        "photo_none_reason":  "only text flyers (one also shows licensed characters)",
+        "evidence":  [
+                         {
+                             "field":  "dates",
+                             "quote":  "December 12, 2026",
+                             "url":  "https://www.jcchawaii.org/events/holiday-2026-ccf",
+                             "saved_file":  "data\\raw\\pages\\OF5\\jcch-holiday-ccf.html"
+                         },
+                         {
+                             "field":  "hours",
+                             "quote":  "9:00 AM - 1:00 PM",
+                             "url":  "https://www.jcchawaii.org/events/holiday-2026-ccf",
+                             "saved_file":  "data\\raw\\pages\\OF5\\jcch-holiday-ccf.html"
+                         },
+                         {
+                             "field":  "address",
+                             "quote":  "2454 South Beretania Street, Honolulu, HI 96826",
+                             "url":  "https://www.jcchawaii.org/events/holiday-2026-ccf",
+                             "saved_file":  "data\\raw\\pages\\OF5\\jcch-holiday-ccf.html"
+                         },
+                         {
+                             "field":  "price",
+                             "quote":  "offers free admission during the craft fair",
+                             "url":  "https://www.jcchawaii.org/events/holiday-2026-ccf",
+                             "saved_file":  "data\\raw\\pages\\OF5\\jcch-holiday-ccf.html"
+                         },
+                         {
+                             "field":  "age",
+                             "quote":  "outdoor family-friendly event",
+                             "url":  "https://www.jcchawaii.org/events/holiday-2026-ccf",
+                             "saved_file":  "data\\raw\\pages\\OF5\\jcch-holiday-ccf.html"
+                         }
+                     ],
+        "sid":  852,
+        "photos":  [
+
+                   ]
+    },
+    {
+        "id":  "oahu-of5-mai-tai-bar-royal-hawaiian",
+        "city":  "oahu",
+        "name":  "Mai Tai Bar at the Royal Hawaiian (nightly live music)",
+        "kind":  "place",
+        "category":  "show-comedy-music",
+        "genre":  "shows-nights",
+        "tags":  [
+                     "live-music",
+                     "hawaiian-music",
+                     "beachfront",
+                     "cocktails",
+                     "sunset",
+                     "date",
+                     "friends",
+                     "waikiki"
+                 ],
+        "hook":  "Live island music under pink umbrellas on Waikiki Beach",
+        "description":  "The oceanfront bar of the Royal Hawaiian, Waikiki\u0027s famous pink hotel, with tables under pink umbrellas a few steps from the sand and a straight view of the surf and the sunset. Live local music plays every night from 6 to 10 pm, and the bar serves lunch and dinner daily. The house drink is the Royal Hawaiian Mai Tai, based on the original 1944 Trader Vic recipe. Dress is casual, and the hotel gives the first 4 hours of parking free with a $25 minimum purchase at its restaurants or bars.",
+        "highlights":  [
+                           "Live music daily 6-10 pm",
+                           "Cocktails 10:30 am-11 pm (last call 10:45 pm)",
+                           "Lunch and dinner 11 am-10 pm",
+                           "Casual dress",
+                           "4 hours free parking with a $25 purchase"
+                       ],
+        "address":  "The Royal Hawaiian, 2259 Kalakaua Avenue, Honolulu, HI 96815",
+        "neighborhood":  "Waikiki",
+        "lat":  21.27898594344,
+        "lng":  -157.828913321998,
+        "geo_match":  "2259 KALAKAUA AVE, HONOLULU, HI, 96815",
+        "indoor_outdoor":  "outdoor",
+        "price_level":  null,
+        "price_from":  null,
+        "price_known":  false,
+        "price_from_usd":  null,
+        "price_unit":  null,
+        "price_note":  "",
+        "duration_minutes":  null,
+        "min_minutes":  null,
+        "hours":  {
+                      "mon":  [
+                                  [
+                                      "10:30",
+                                      "23:00"
+                                  ]
+                              ],
+                      "tue":  [
+                                  [
+                                      "10:30",
+                                      "23:00"
+                                  ]
+                              ],
+                      "wed":  [
+                                  [
+                                      "10:30",
+                                      "23:00"
+                                  ]
+                              ],
+                      "thu":  [
+                                  [
+                                      "10:30",
+                                      "23:00"
+                                  ]
+                              ],
+                      "fri":  [
+                                  [
+                                      "10:30",
+                                      "23:00"
+                                  ]
+                              ],
+                      "sat":  [
+                                  [
+                                      "10:30",
+                                      "23:00"
+                                  ]
+                              ],
+                      "sun":  [
+                                  [
+                                      "10:30",
+                                      "23:00"
+                                  ]
+                              ]
+                  },
+        "hours_note":  "Live music daily 6-10 pm. Cocktails 10:30 am-11 pm (last call 10:45 pm); food 11 am-10 pm (last call 9:45 pm). Holiday hours for Dec 24, Dec 25, Dec 31, Jan 1 and Jan 18 aren\u0027t posted; call first (808-923-7311).",
+        "date_hours":  {
+                           "2026-12-24":  "unknown",
+                           "2026-12-25":  "unknown",
+                           "2026-12-31":  "unknown",
+                           "2027-01-01":  "unknown",
+                           "2027-01-18":  "unknown"
+                       },
+        "closed_dates":  [
+
+                         ],
+        "booking":  null,
+        "age_note":  null,
+        "phone":  "808-923-7311",
+        "website":  "https://www.royal-hawaiian.com/dining-overview/mai-tai-bar/",
+        "source_urls":  [
+                            "https://www.royal-hawaiian.com/dining-overview/mai-tai-bar/"
+                        ],
+        "good_for":  [
+                         "date",
+                         "friends"
+                     ],
+        "verified":  {
+                         "status":  "unverified",
+                         "checked_on":  "2026-12-06",
+                         "evidence_url":  "https://www.royal-hawaiian.com/dining-overview/mai-tai-bar/"
+                     },
+        "weather":  {
+                        "wind_sensitive":  true,
+                        "snow_friendly":  false,
+                        "rain_ok":  false
+                    },
+        "evidence":  [
+                         {
+                             "field":  "hours",
+                             "quote":  "Cocktail 10:30AM-11:00PM",
+                             "url":  "https://www.royal-hawaiian.com/dining-overview/mai-tai-bar/",
+                             "saved_file":  "data\\raw\\pages\\OF5\\maitai.html"
+                         },
+                         {
+                             "field":  "hours",
+                             "quote":  "Mai Tai Bar features daily live music from 6",
+                             "url":  "https://www.royal-hawaiian.com/dining-overview/mai-tai-bar/",
+                             "saved_file":  "data\\raw\\pages\\OF5\\maitai.html"
+                         },
+                         {
+                             "field":  "address",
+                             "quote":  "2259 Kalakaua Avenue",
+                             "url":  "https://www.royal-hawaiian.com/dining-overview/mai-tai-bar/",
+                             "saved_file":  "data\\raw\\pages\\OF5\\maitai.html"
+                         }
+                     ],
+        "sid":  853,
+        "photos":  [
+                       {
+                           "file":  "photos/oahu-of5-mai-tai-bar-royal-hawaiian-1.jpg",
+                           "credit":  "The Royal Hawaiian",
+                           "page_url":  "https://www.royal-hawaiian.com/dining-overview/mai-tai-bar/"
+                       }
+                   ]
+    },
+    {
+        "id":  "oahu-of6-ohana-surf-project-waikiki",
+        "city":  "oahu",
+        "name":  "Ohana Surf Project: surf, SUP and bodyboard lessons (Waikiki)",
+        "kind":  "place",
+        "category":  "classes-workshops",
+        "genre":  "play",
+        "tags":  [
+                     "surf",
+                     "sup",
+                     "bodyboard",
+                     "class",
+                     "beginner",
+                     "outdoor",
+                     "friends",
+                     "date",
+                     "waikiki"
+                 ],
+        "hook":  "Big, safety-first Waikiki surf school with a free shuttle",
+        "highlights":  [
+                           "2-hour lessons daily at 9 am, 12 pm and 3 pm",
+                           "Open group: $99 for 1 hour (3 pm only), $120 for 2 hours",
+                           "Private lessons $145-$205; SUP and bodyboard from $115",
+                           "Free shuttle from 4 Waikiki pickup points",
+                           "10% off 2-hour lessons through Dec 14 with code MAHALO-10",
+                           "Full refund with 48 hours\u0027 notice"
+                       ],
+        "address":  "Ohana Surf Center, Waikiki Beach Marriott, 2552 Kalakaua Ave, Honolulu, HI 96815",
+        "neighborhood":  "Waikiki",
+        "lat":  21.273057158806,
+        "lng":  -157.823470270282,
+        "geo_match":  "2552 KALAKAUA AVE, HONOLULU, HI, 96815",
+        "indoor_outdoor":  "outdoor",
+        "price_level":  "$$",
+        "price_from":  99,
+        "price_known":  true,
+        "price_from_usd":  99,
+        "price_unit":  "per person",
+        "price_note":  "Open group $99 (1 hour, 3 pm only) or $120 (2 hours); semi-private $120/$160; private $145/$205; family lesson $110/$145; SUP and bodyboard lessons from $115. Board rentals from $25 for up to 3 hours.",
+        "duration_minutes":  120,
+        "min_minutes":  60,
+        "hours":  {
+                      "mon":  [
+                                  [
+                                      "08:30",
+                                      "17:30"
+                                  ]
+                              ],
+                      "tue":  [
+                                  [
+                                      "08:30",
+                                      "17:30"
+                                  ]
+                              ],
+                      "wed":  [
+                                  [
+                                      "08:30",
+                                      "17:30"
+                                  ]
+                              ],
+                      "thu":  [
+                                  [
+                                      "08:30",
+                                      "17:30"
+                                  ]
+                              ],
+                      "fri":  [
+                                  [
+                                      "08:30",
+                                      "17:30"
+                                  ]
+                              ],
+                      "sat":  [
+                                  [
+                                      "08:30",
+                                      "17:30"
+                                  ]
+                              ],
+                      "sun":  [
+                                  [
+                                      "08:30",
+                                      "17:30"
+                                  ]
+                              ]
+                  },
+        "hours_note":  "2-hour lessons start daily at 9 am, 12 pm and 3 pm (1-hour lessons only at 3 pm); the shop rents boards 8:30 am-5:30 pm. Open every day of the year, holidays included, but they may close on Honolulu Marathon day (Sunday, Dec 13, 2026), so call first that day.",
+        "date_hours":  {
+                           "2026-12-13":  "unknown",
+                           "2026-12-24":  [
+                                              [
+                                                  "08:30",
+                                                  "17:30"
+                                              ]
+                                          ],
+                           "2026-12-25":  [
+                                              [
+                                                  "08:30",
+                                                  "17:30"
+                                              ]
+                                          ],
+                           "2026-12-31":  [
+                                              [
+                                                  "08:30",
+                                                  "17:30"
+                                              ]
+                                          ],
+                           "2027-01-01":  [
+                                              [
+                                                  "08:30",
+                                                  "17:30"
+                                              ]
+                                          ],
+                           "2027-01-18":  [
+                                              [
+                                                  "08:30",
+                                                  "17:30"
+                                              ]
+                                          ]
+                       },
+        "closed_dates":  [
+
+                         ],
+        "booking":  "required",
+        "booking_url":  "https://ohanasurfproject.com/lessons/surfing-lessons/",
+        "age_note":  "Ages 5 and up; the open group lesson is 13+, private lessons from age 2. Kids under 12 need a guardian at booking.",
+        "phone":  "808-599-7873",
+        "website":  "https://ohanasurfproject.com/",
+        "source_urls":  [
+                            "https://ohanasurfproject.com/",
+                            "https://ohanasurfproject.com/faq/",
+                            "https://ohanasurfproject.com/lessons/surfing-lessons/",
+                            "https://www.honolulumarathon.org/our-events/jal-honolulu-marathon/"
+                        ],
+        "good_for":  [
+                         "friends",
+                         "date",
+                         "family"
+                     ],
+        "verified":  {
+                         "status":  "unverified",
+                         "checked_on":  "2026-12-06",
+                         "evidence_url":  "https://ohanasurfproject.com/faq/"
+                     },
+        "weather":  {
+                        "wind_sensitive":  true,
+                        "snow_friendly":  false,
+                        "rain_ok":  true
+                    },
+        "evidence":  [
+                         {
+                             "field":  "hours",
+                             "quote":  "2-hour lessons are available at 9 am, 12 pm",
+                             "url":  "https://ohanasurfproject.com/faq/",
+                             "saved_file":  "data\\raw\\pages\\OF6\\ohana-faq.html"
+                         },
+                         {
+                             "field":  "hours",
+                             "quote":  "We do not. We are open 365 days a year.",
+                             "url":  "https://ohanasurfproject.com/faq/",
+                             "saved_file":  "data\\raw\\pages\\OF6\\ohana-faq.html"
+                         },
+                         {
+                             "field":  "hours",
+                             "quote":  "These rentals are available for pick-up anytime between 8:30 AM and 5:30 PM",
+                             "url":  "https://ohanasurfproject.com/faq/",
+                             "saved_file":  "data\\raw\\pages\\OF6\\ohana-faq.html"
+                         },
+                         {
+                             "field":  "hours",
+                             "quote":  "The only day of the year that we may be closed is on the day of the Honolulu Marathon",
+                             "url":  "https://ohanasurfproject.com/faq/",
+                             "saved_file":  "data\\raw\\pages\\OF6\\ohana-faq.html"
+                         },
+                         {
+                             "field":  "dates",
+                             "quote":  "The 2026 JAL Honolulu Marathon is on December 13, 2026.",
+                             "url":  "https://www.honolulumarathon.org/our-events/jal-honolulu-marathon/",
+                             "saved_file":  "data\\raw\\pages\\OF6\\honolulu-marathon.html"
+                         },
+                         {
+                             "field":  "price",
+                             "quote":  "Open Group Lessons starting at 1 Hour: $99 / 2 Hours $120",
+                             "url":  "https://ohanasurfproject.com/lessons/surfing-lessons/",
+                             "saved_file":  "data\\raw\\pages\\OF6\\ohana-surfing.html"
+                         },
+                         {
+                             "field":  "age",
+                             "quote":  "We welcome surfers ages 5 and up.",
+                             "url":  "https://ohanasurfproject.com/faq/",
+                             "saved_file":  "data\\raw\\pages\\OF6\\ohana-faq.html"
+                         },
+                         {
+                             "field":  "address",
+                             "quote":  "2552 Kalakaua Avenue",
+                             "url":  "https://ohanasurfproject.com/",
+                             "saved_file":  "data\\raw\\pages\\OF6\\ohana-home.html"
+                         }
+                     ],
+        "description":  "A large Waikiki surf school that teaches surfing, stand-up paddleboarding and bodyboarding in 1- or 2-hour lessons, from total beginners up to pro-level coaching. Open group lessons keep at least one instructor for every four students (up to 20 per session), plus an extra instructor in the water who watches safety and takes photos. A free shuttle picks you up at four Waikiki spots (the Ilikai, the Romer Waikiki at the Ambassador, the Don Ho Lane van depot and the Hyatt Regency), and photo packages are sold before or after the lesson. They surf rain or shine every day of the year; the open group is for ages 13 and up, while private lessons take kids from age 2. Boards can also be rented at their shop inside the Waikiki Beach Marriott. You need to be able to swim in water over your head.",
+        "sid":  854,
+        "photos":  [
+                       {
+                           "file":  "photos/oahu-of6-ohana-surf-project-waikiki-1.jpg",
+                           "credit":  "Ohana Surf Project",
+                           "page_url":  "https://ohanasurfproject.com/lessons/surfing-lessons/"
+                       }
+                   ]
+    },
+    {
+        "id":  "oahu-of6-faith-surf-school-waikiki",
+        "city":  "oahu",
+        "name":  "Faith Surf School: surf lessons and canoe surfing (Waikiki)",
+        "kind":  "place",
+        "category":  "classes-workshops",
+        "genre":  "play",
+        "tags":  [
+                     "surf",
+                     "sup",
+                     "canoe",
+                     "class",
+                     "beginner",
+                     "outdoor",
+                     "friends",
+                     "date",
+                     "waikiki"
+                 ],
+        "hook":  "Family-run Waikiki surf school of pro surfer Tony Moniz",
+        "description":  "A family-owned surf school founded in 2000 by Hawaiian pro surfer Tony Moniz and run with his wife Tammy, teaching right on the sand in front of the Outrigger Waikiki and Duke\u0027s. Surf lessons last 80 minutes and come as a group (4-5 surfers per instructor, ages 13+, same travel party), semi-private or private, with board and leash included. For a quick taste of old Waikiki, the outrigger canoe surfing ride takes you out with a licensed captain and crew to catch two waves in about 15-20 minutes. They also teach stand-up paddleboarding and rent boards by the hour. Bring your own rash guard or a T-shirt, check in 15 minutes early, and a photo CD of your session can be bought afterwards.",
+        "highlights":  [
+                           "Group surf lesson $95 (80 min, ages 13+)",
+                           "Private lesson $190; semi-private $125-$140",
+                           "Outrigger canoe surfing from $35, ages 8+",
+                           "SUP lessons $95 (ages 15+); rentals from $20/hour",
+                           "In front of the Outrigger Waikiki pool"
+                       ],
+        "address":  "On the beach in front of the Outrigger Waikiki Beach Resort, 2335 Kalakaua Ave, Honolulu, HI 96815",
+        "neighborhood":  "Waikiki",
+        "lat":  21.277592266226,
+        "lng":  -157.827325855805,
+        "geo_match":  "2335 KALAKAUA AVE, HONOLULU, HI, 96815",
+        "indoor_outdoor":  "outdoor",
+        "price_level":  "$$",
+        "price_from":  35,
+        "price_known":  true,
+        "price_from_usd":  35,
+        "price_unit":  "per person",
+        "price_note":  "Canoe surfing from $35 per person (about 20 min). Surf lessons per person: group $95, semi-private $125 (3 per instructor) or $140 (2 per instructor), private $190. SUP lesson from $95. Board rentals from $20 an hour.",
+        "duration_minutes":  80,
+        "min_minutes":  20,
+        "hours":  null,
+        "hours_note":  "Lessons and canoe rides run at times you pick when booking online or by phone; daily opening hours and holiday times aren\u0027t listed, so call first for Dec 24, Dec 25, Dec 31, Jan 1 and Jan 18. Check in 15 minutes before your time.",
+        "date_hours":  {
+                           "2026-12-24":  "unknown",
+                           "2026-12-25":  "unknown",
+                           "2026-12-31":  "unknown",
+                           "2027-01-01":  "unknown",
+                           "2027-01-18":  "unknown"
+                       },
+        "closed_dates":  [
+
+                         ],
+        "booking":  "required",
+        "booking_url":  "https://faithsurfschool.com/surf-lessons/",
+        "age_note":  "Surf lessons ages 11+ (group 13+; younger kids call for a semi-private). Canoe surfing ages 8+; SUP lessons ages 15+.",
+        "phone":  "808-931-6262",
+        "website":  "https://faithsurfschool.com/",
+        "source_urls":  [
+                            "https://faithsurfschool.com/",
+                            "https://faithsurfschool.com/surf-lessons/",
+                            "https://faithsurfschool.com/outrigger-canoe-surfing/",
+                            "https://faithsurfschool.com/contact-us/"
+                        ],
+        "good_for":  [
+                         "friends",
+                         "date",
+                         "family"
+                     ],
+        "verified":  {
+                         "status":  "unverified",
+                         "checked_on":  "2026-12-06",
+                         "evidence_url":  "https://faithsurfschool.com/surf-lessons/"
+                     },
+        "weather":  {
+                        "wind_sensitive":  true,
+                        "snow_friendly":  false,
+                        "rain_ok":  true
+                    },
+        "evidence":  [
+                         {
+                             "field":  "price",
+                             "quote":  "Group Lesson 4-5 Surfers Per Instructor | Ages 13+ $ 95",
+                             "url":  "https://faithsurfschool.com/surf-lessons/",
+                             "saved_file":  "data\\raw\\pages\\OF6\\faith-surf.html"
+                         },
+                         {
+                             "field":  "price",
+                             "quote":  "Outrigger Canoe Surfing From $ 35 User Ages 8+",
+                             "url":  "https://faithsurfschool.com/",
+                             "saved_file":  "data\\raw\\pages\\OF6\\faith-home.html"
+                         },
+                         {
+                             "field":  "age",
+                             "quote":  "Group Lessons: 4-5 surfers per instructor (13 yrs and up, and in same traveling group)",
+                             "url":  "https://faithsurfschool.com/surf-lessons/",
+                             "saved_file":  "data\\raw\\pages\\OF6\\faith-surf.html"
+                         },
+                         {
+                             "field":  "address",
+                             "quote":  "On the beach in front of the Outrigger Waikiki Resort pool.",
+                             "url":  "https://faithsurfschool.com/surf-lessons/",
+                             "saved_file":  "data\\raw\\pages\\OF6\\faith-surf.html"
+                         }
+                     ],
+        "sid":  855,
+        "photos":  [
+                       {
+                           "file":  "photos/oahu-of6-faith-surf-school-waikiki-1.jpg",
+                           "credit":  "Faith Surf School",
+                           "page_url":  "https://faithsurfschool.com/surf-lessons/"
+                       },
+                       {
+                           "file":  "photos/oahu-of6-faith-surf-school-waikiki-2.jpg",
+                           "credit":  "Faith Surf School",
+                           "page_url":  "https://faithsurfschool.com/outrigger-canoe-surfing/"
+                       }
+                   ]
+    },
+    {
+        "id":  "oahu-of6-star-beachboys-kuhio-canoe-surf",
+        "city":  "oahu",
+        "name":  "Star Beachboys: outrigger canoe rides and surf lessons (Kuhio Beach)",
+        "kind":  "place",
+        "category":  "classes-workshops",
+        "genre":  "play",
+        "tags":  [
+                     "canoe",
+                     "surf",
+                     "sup",
+                     "class",
+                     "outdoor",
+                     "friends",
+                     "date",
+                     "waikiki",
+                     "hawaiian-culture"
+                 ],
+        "hook":  "Ride Waikiki waves in an outrigger canoe with old-school beachboys",
+        "description":  "Star Beachboys has been on the sand at Waikiki since 1972 and keeps the beachboy tradition of Duke Kahanamoku alive, with native Hawaiian instructors who grew up in these waters. The fun quick option is the outrigger canoe wave ride: you paddle out with the crew and ride waves back in, about 15-20 minutes, for all ages. A canoe needs at least four riders, so smaller parties may wait a bit for the boat to fill. They also teach 75-minute surf lessons (group, semi-private or private) and SUP lessons, with all equipment included.",
+        "highlights":  [
+                           "Canoe wave ride $45 per person, 15-20 min",
+                           "Canoe needs at least 4 riders; all ages",
+                           "Group surf lesson $75 (75 min)",
+                           "Open daily 6:30 am-6:30 pm",
+                           "Running since 1972"
+                       ],
+        "address":  "2450 Koa Ave, Honolulu, HI 96815",
+        "neighborhood":  "Waikiki",
+        "lat":  21.275667799629,
+        "lng":  -157.824139870205,
+        "geo_match":  "2450 KOA AVE, HONOLULU, HI, 96815",
+        "indoor_outdoor":  "outdoor",
+        "price_level":  "$",
+        "price_from":  45,
+        "price_known":  true,
+        "price_from_usd":  45,
+        "price_unit":  "per person",
+        "price_note":  "Outrigger canoe ride $45 per person (minimum 4 riders per canoe). Surf lessons: group $75; semi-private and private lessons $100-$125.",
+        "duration_minutes":  20,
+        "min_minutes":  15,
+        "hours":  {
+                      "mon":  [
+                                  [
+                                      "06:30",
+                                      "18:30"
+                                  ]
+                              ],
+                      "tue":  [
+                                  [
+                                      "06:30",
+                                      "18:30"
+                                  ]
+                              ],
+                      "wed":  [
+                                  [
+                                      "06:30",
+                                      "18:30"
+                                  ]
+                              ],
+                      "thu":  [
+                                  [
+                                      "06:30",
+                                      "18:30"
+                                  ]
+                              ],
+                      "fri":  [
+                                  [
+                                      "06:30",
+                                      "18:30"
+                                  ]
+                              ],
+                      "sat":  [
+                                  [
+                                      "06:30",
+                                      "18:30"
+                                  ]
+                              ],
+                      "sun":  [
+                                  [
+                                      "06:30",
+                                      "18:30"
+                                  ]
+                              ]
+                  },
+        "hours_note":  "Open daily 6:30 am-6:30 pm. Holiday times (Dec 24, Dec 25, Dec 31, Jan 1, Jan 18) aren\u0027t listed; call first.",
+        "date_hours":  {
+                           "2026-12-24":  "unknown",
+                           "2026-12-25":  "unknown",
+                           "2026-12-31":  "unknown",
+                           "2027-01-01":  "unknown",
+                           "2027-01-18":  "unknown"
+                       },
+        "closed_dates":  [
+
+                         ],
+        "booking":  "recommended",
+        "booking_url":  "https://starbeachboys.com/waikiki-outrigger-canoe-rides/",
+        "age_note":  "All ages.",
+        "phone":  "808-699-3750",
+        "website":  "https://starbeachboys.com/",
+        "source_urls":  [
+                            "https://starbeachboys.com/",
+                            "https://starbeachboys.com/waikiki-outrigger-canoe-rides/",
+                            "https://starbeachboys.com/waikiki-surf-lessons/"
+                        ],
+        "good_for":  [
+                         "friends",
+                         "date",
+                         "family"
+                     ],
+        "verified":  {
+                         "status":  "unverified",
+                         "checked_on":  "2026-12-06",
+                         "evidence_url":  "https://starbeachboys.com/waikiki-outrigger-canoe-rides/"
+                     },
+        "weather":  {
+                        "wind_sensitive":  true,
+                        "snow_friendly":  false,
+                        "rain_ok":  true
+                    },
+        "evidence":  [
+                         {
+                             "field":  "price",
+                             "quote":  "Price: $45 per person / min. 4 riders",
+                             "url":  "https://starbeachboys.com/waikiki-outrigger-canoe-rides/",
+                             "saved_file":  "data\\raw\\pages\\OF6\\star-canoe.html"
+                         },
+                         {
+                             "field":  "price",
+                             "quote":  "Group Surf Lessons Price: $75",
+                             "url":  "https://starbeachboys.com/waikiki-surf-lessons/",
+                             "saved_file":  "data\\raw\\pages\\OF6\\star-surf.html"
+                         },
+                         {
+                             "field":  "hours",
+                             "quote":  "Open Daily 6:30 AM",
+                             "url":  "https://starbeachboys.com/",
+                             "saved_file":  "data\\raw\\pages\\OF6\\star-home.html"
+                         },
+                         {
+                             "field":  "age",
+                             "quote":  "a minimum of 4 people is required for the outrigger canoe ride",
+                             "url":  "https://starbeachboys.com/waikiki-outrigger-canoe-rides/",
+                             "saved_file":  "data\\raw\\pages\\OF6\\star-canoe.html"
+                         },
+                         {
+                             "field":  "address",
+                             "quote":  "2450 Koa Avenue",
+                             "url":  "https://starbeachboys.com/waikiki-outrigger-canoe-rides/",
+                             "saved_file":  "data\\raw\\pages\\OF6\\star-canoe.html"
+                         }
+                     ],
+        "sid":  856,
+        "photos":  [
+                       {
+                           "file":  "photos/oahu-of6-star-beachboys-kuhio-canoe-surf-1.jpg",
+                           "credit":  "Star Beachboys",
+                           "page_url":  "https://starbeachboys.com/waikiki-outrigger-canoe-rides/"
+                       },
+                       {
+                           "file":  "photos/oahu-of6-star-beachboys-kuhio-canoe-surf-2.jpg",
+                           "credit":  "Star Beachboys",
+                           "page_url":  "https://starbeachboys.com/waikiki-surf-lessons/"
+                       }
+                   ]
+    },
+    {
+        "id":  "oahu-of6-north-shore-surf-girls-haleiwa",
+        "city":  "oahu",
+        "name":  "North Shore Surf Girls: surf lessons in Haleiwa",
+        "kind":  "place",
+        "category":  "classes-workshops",
+        "genre":  "play",
+        "tags":  [
+                     "surf",
+                     "sup",
+                     "class",
+                     "beginner",
+                     "outdoor",
+                     "friends",
+                     "date",
+                     "north-shore"
+                 ],
+        "hook":  "Learn to surf on the North Shore in a sheltered cove",
+        "description":  "A North Shore surf school started in 2005 by Carol Philips, the first woman to compete at the Banzai Pipeline; lessons are open to everyone, not only women. Lessons happen at Pua\u0027ena Point or Chun\u0027s Reef near Haleiwa, and on big winter swell days they teach in a protected cove with small, safe waves. Group lessons never go over four students per instructor and include the board and rash guard; a group needs three people to book its own time, but solo travelers and pairs can join a scheduled group. Kids under 8 take a private family lesson, shore photos cost $40 per person, and if the surf or weather cancels your lesson you choose a refund, a free reschedule or a gift card.",
+        "highlights":  [
+                           "Group lesson from $65.95 (1 hour) to $89.95 (2 hours)",
+                           "Max 4 students per instructor",
+                           "Group lessons ages 8+; private lessons for little kids",
+                           "Office open daily 6 am-6 pm",
+                           "Free cancel 24 hours ahead"
+                       ],
+        "address":  "66-117 Awai Lane, Haleiwa, HI 96712",
+        "neighborhood":  "Haleiwa",
+        "lat":  21.588175461833,
+        "lng":  -158.110239898303,
+        "geo_match":  "66-117 AWAI LN, HALEIWA, HI, 96712",
+        "indoor_outdoor":  "outdoor",
+        "price_level":  "$$",
+        "price_from":  65.95,
+        "price_known":  true,
+        "price_from_usd":  65.95,
+        "price_unit":  "per person",
+        "price_note":  "Group lessons per person: 1 hour from $65.95, 1.5 hours from $79.95, 2 hours from $89.95. Shore photos $40 per person.",
+        "duration_minutes":  90,
+        "min_minutes":  60,
+        "hours":  {
+                      "mon":  [
+                                  [
+                                      "06:00",
+                                      "18:00"
+                                  ]
+                              ],
+                      "tue":  [
+                                  [
+                                      "06:00",
+                                      "18:00"
+                                  ]
+                              ],
+                      "wed":  [
+                                  [
+                                      "06:00",
+                                      "18:00"
+                                  ]
+                              ],
+                      "thu":  [
+                                  [
+                                      "06:00",
+                                      "18:00"
+                                  ]
+                              ],
+                      "fri":  [
+                                  [
+                                      "06:00",
+                                      "18:00"
+                                  ]
+                              ],
+                      "sat":  [
+                                  [
+                                      "06:00",
+                                      "18:00"
+                                  ]
+                              ],
+                      "sun":  [
+                                  [
+                                      "06:00",
+                                      "18:00"
+                                  ]
+                              ]
+                  },
+        "hours_note":  "Open Monday-Sunday 6 am-6 pm; you pick a lesson time when booking, and they email the meeting spot (Pua\u0027ena Point or Chun\u0027s Reef) for the day. Holiday times (Dec 24, Dec 25, Dec 31, Jan 1, Jan 18) aren\u0027t listed; call first.",
+        "date_hours":  {
+                           "2026-12-24":  "unknown",
+                           "2026-12-25":  "unknown",
+                           "2026-12-31":  "unknown",
+                           "2027-01-01":  "unknown",
+                           "2027-01-18":  "unknown"
+                       },
+        "closed_dates":  [
+
+                         ],
+        "booking":  "required",
+        "booking_url":  "https://northshoresurfgirls.com/group-surf-lessons/",
+        "age_note":  "Group lessons ages 8+; private and family lessons from age 2. Basic swimming comfort needed.",
+        "phone":  "808-637-2977",
+        "website":  "https://northshoresurfgirls.com/",
+        "source_urls":  [
+                            "https://northshoresurfgirls.com/",
+                            "https://northshoresurfgirls.com/group-surf-lessons/",
+                            "https://northshoresurfgirls.com/faqs/"
+                        ],
+        "good_for":  [
+                         "friends",
+                         "date",
+                         "family"
+                     ],
+        "verified":  {
+                         "status":  "unverified",
+                         "checked_on":  "2026-12-06",
+                         "evidence_url":  "https://northshoresurfgirls.com/group-surf-lessons/"
+                     },
+        "weather":  {
+                        "wind_sensitive":  true,
+                        "snow_friendly":  false,
+                        "rain_ok":  true
+                    },
+        "evidence":  [
+                         {
+                             "field":  "price",
+                             "quote":  "1 Hour Group Lesson From $65.95",
+                             "url":  "https://northshoresurfgirls.com/group-surf-lessons/",
+                             "saved_file":  "data\\raw\\pages\\OF6\\nssg-group.html"
+                         },
+                         {
+                             "field":  "hours",
+                             "quote":  "Monday - Sunday 6:00 AM - 6:00 PM",
+                             "url":  "https://northshoresurfgirls.com/",
+                             "saved_file":  "data\\raw\\pages\\OF6\\nssg-home.html"
+                         },
+                         {
+                             "field":  "age",
+                             "quote":  "The minimum age for our group surf lessons is 8 years old.",
+                             "url":  "https://northshoresurfgirls.com/group-surf-lessons/",
+                             "saved_file":  "data\\raw\\pages\\OF6\\nssg-group.html"
+                         },
+                         {
+                             "field":  "address",
+                             "quote":  "66-117 Awai Lane, Haleiwa, Hawaii 96712",
+                             "url":  "https://northshoresurfgirls.com/group-surf-lessons/",
+                             "saved_file":  "data\\raw\\pages\\OF6\\nssg-group.html"
+                         }
+                     ],
+        "sid":  857,
+        "photos":  [
+                       {
+                           "file":  "photos/oahu-of6-north-shore-surf-girls-haleiwa-1.jpg",
+                           "credit":  "North Shore Surf Girls",
+                           "page_url":  "https://northshoresurfgirls.com/group-surf-lessons/"
+                       }
+                   ]
+    },
+    {
+        "id":  "oahu-of6-ty-gurney-surf-school-waikiki",
+        "city":  "oahu",
+        "name":  "Ty Gurney Surf School: private and semi-private surf lessons (Waikiki)",
+        "kind":  "place",
+        "category":  "classes-workshops",
+        "genre":  "play",
+        "tags":  [
+                     "surf",
+                     "sup",
+                     "class",
+                     "beginner",
+                     "outdoor",
+                     "date",
+                     "friends",
+                     "waikiki"
+                 ],
+        "hook":  "Surf lessons at Pops with never more than 2 students per teacher",
+        "description":  "A small Waikiki surf school with a real shop on Lewers Street, 30 seconds from the beach, that only books private (1 student) or semi-private (2 students) lessons. You check in at the shop, leave your things there, get a short land lesson on paddling, standing up and water safety, then paddle out to Pops, a spot with long rolling waves and fewer crowds than most of Waikiki. Surfboard and rash guard are included, all instructors hold ocean lifeguard, CPR and first-aid certificates, and they promise you\u0027ll stand up on your first lesson. Kids 12 and under must take a private lesson, you should be able to tread water, and a surf video from water-based videographers can be added.",
+        "highlights":  [
+                           "Private lesson $135 (1 hour) or $190 (2 hours)",
+                           "Semi-private $110 or $155 per student",
+                           "Max 2 students per instructor",
+                           "Shop open daily 8 am-4 pm",
+                           "Lessons at Pops, Waikiki"
+                       ],
+        "address":  "205 Lewers St, Honolulu, HI 96815",
+        "neighborhood":  "Waikiki",
+        "lat":  21.278830245086,
+        "lng":  -157.831219841426,
+        "geo_match":  "205 LEWERS ST, HONOLULU, HI, 96815",
+        "indoor_outdoor":  "outdoor",
+        "price_level":  "$$$",
+        "price_from":  110,
+        "price_known":  true,
+        "price_from_usd":  110,
+        "price_unit":  "per person",
+        "price_note":  "Semi-private (2 students) $110 per student for 1 hour, $155 for 2 hours; private $135 for 1 hour, $190 for 2 hours.",
+        "duration_minutes":  60,
+        "min_minutes":  60,
+        "hours":  {
+                      "mon":  [
+                                  [
+                                      "08:00",
+                                      "16:00"
+                                  ]
+                              ],
+                      "tue":  [
+                                  [
+                                      "08:00",
+                                      "16:00"
+                                  ]
+                              ],
+                      "wed":  [
+                                  [
+                                      "08:00",
+                                      "16:00"
+                                  ]
+                              ],
+                      "thu":  [
+                                  [
+                                      "08:00",
+                                      "16:00"
+                                  ]
+                              ],
+                      "fri":  [
+                                  [
+                                      "08:00",
+                                      "16:00"
+                                  ]
+                              ],
+                      "sat":  [
+                                  [
+                                      "08:00",
+                                      "16:00"
+                                  ]
+                              ],
+                      "sun":  [
+                                  [
+                                      "08:00",
+                                      "16:00"
+                                  ]
+                              ]
+                  },
+        "hours_note":  "Shop open daily 8 am-4 pm; lesson start times vary by lesson type and season and are picked when booking (call if a time looks full online). Holiday times (Dec 24, Dec 25, Dec 31, Jan 1, Jan 18) aren\u0027t listed; call first.",
+        "date_hours":  {
+                           "2026-12-24":  "unknown",
+                           "2026-12-25":  "unknown",
+                           "2026-12-31":  "unknown",
+                           "2027-01-01":  "unknown",
+                           "2027-01-18":  "unknown"
+                       },
+        "closed_dates":  [
+
+                         ],
+        "booking":  "required",
+        "booking_url":  "https://tygurneysurfschool.com/surf-lessons/",
+        "age_note":  "All ages; children 12 and under take private lessons only. Be able to tread water.",
+        "phone":  "808-271-9557",
+        "website":  "https://tygurneysurfschool.com/",
+        "source_urls":  [
+                            "https://tygurneysurfschool.com/",
+                            "https://tygurneysurfschool.com/surf-lessons/",
+                            "https://tygurneysurfschool.com/faq/",
+                            "https://tygurneysurfschool.com/location/"
+                        ],
+        "good_for":  [
+                         "date",
+                         "friends",
+                         "family"
+                     ],
+        "verified":  {
+                         "status":  "unverified",
+                         "checked_on":  "2026-12-06",
+                         "evidence_url":  "https://tygurneysurfschool.com/faq/"
+                     },
+        "weather":  {
+                        "wind_sensitive":  true,
+                        "snow_friendly":  false,
+                        "rain_ok":  true
+                    },
+        "evidence":  [
+                         {
+                             "field":  "price",
+                             "quote":  "1 Hour: $110 per student",
+                             "url":  "https://tygurneysurfschool.com/surf-lessons/",
+                             "saved_file":  "data\\raw\\pages\\OF6\\ty-surf.html"
+                         },
+                         {
+                             "field":  "price",
+                             "quote":  "1 Hour: $135",
+                             "url":  "https://tygurneysurfschool.com/surf-lessons/",
+                             "saved_file":  "data\\raw\\pages\\OF6\\ty-surf.html"
+                         },
+                         {
+                             "field":  "hours",
+                             "quote":  "Our shop is open from 8am to 4pm HST",
+                             "url":  "https://tygurneysurfschool.com/faq/",
+                             "saved_file":  "data\\raw\\pages\\OF6\\ty-faq.html"
+                         },
+                         {
+                             "field":  "age",
+                             "quote":  "children age 12 and under must take a private lesson",
+                             "url":  "https://tygurneysurfschool.com/faq/",
+                             "saved_file":  "data\\raw\\pages\\OF6\\ty-faq.html"
+                         },
+                         {
+                             "field":  "address",
+                             "quote":  "205 Lewers Street, Honolulu, HI 96815",
+                             "url":  "https://tygurneysurfschool.com/faq/",
+                             "saved_file":  "data\\raw\\pages\\OF6\\ty-faq.html"
+                         }
+                     ],
+        "sid":  858,
+        "photos":  [
+                       {
+                           "file":  "photos/oahu-of6-ty-gurney-surf-school-waikiki-1.jpg",
+                           "credit":  "Ty Gurney Surf School",
+                           "page_url":  "https://tygurneysurfschool.com/surf-lessons/"
+                       },
+                       {
+                           "file":  "photos/oahu-of6-ty-gurney-surf-school-waikiki-2.jpg",
+                           "credit":  "Ty Gurney Surf School",
+                           "page_url":  "https://tygurneysurfschool.com/surf-lessons/"
+                       }
+                   ]
+    },
+    {
+        "id":  "oahu-of6-still-moving-center-hula-dropin",
+        "city":  "oahu",
+        "name":  "Still \u0026 Moving Center: drop-in hula classes (Kakaako)",
+        "kind":  "place",
+        "category":  "classes-workshops",
+        "genre":  "relax",
+        "tags":  [
+                     "hula",
+                     "class",
+                     "drop-in",
+                     "hawaiian-culture",
+                     "indoor",
+                     "friends",
+                     "solo",
+                     "kakaako"
+                 ],
+        "hook":  "Drop into a real hula class with a kumu in Kakaako",
+        "description":  "A big mindful-movement studio in Kakaako with Hawaiian culture at its heart, where visitors can drop into hula classes taught by Kumu Malia Helela. The beginner-friendly picks are \"I Love Hula\", which teaches basic steps and hand motions, and Hula Basics, which covers the foundation of ancient-style hula danced to the ipu (gourd drum), some sessions with oli chanting. The same studio runs yoga, tai chi, qigong, aerial yoga and tango classes, plus lomilomi massage. There is a studio parking lot (it is across the street from Whole Foods), and most classes can also be joined online.",
+        "highlights":  [
+                           "Drop-in class $27; visitor 3-class pack $65 (14 days)",
+                           "I Love Hula: Mon and Wed 3-4 pm",
+                           "Hula Basics: Tue and Fri 12:15-1:15 pm, Thu 7-8 pm, Sun 3-4 pm",
+                           "Free solstice music night Sun Dec 20, 7-8 pm",
+                           "Own parking lot"
+                       ],
+        "address":  "1024 Queen St, Honolulu, HI 96814",
+        "neighborhood":  "Kakaako",
+        "lat":  21.295809170727,
+        "lng":  -157.852737494369,
+        "geo_match":  "1024 QUEEN ST, HONOLULU, HI, 96814",
+        "indoor_outdoor":  "indoor",
+        "price_level":  "$",
+        "price_from":  27,
+        "price_known":  true,
+        "price_from_usd":  27,
+        "price_unit":  "per person",
+        "price_note":  "Drop-in $27 per in-person class; visitors 3-class pack $65, good for 14 days (not aerial classes).",
+        "duration_minutes":  60,
+        "min_minutes":  60,
+        "hours":  null,
+        "hours_note":  "Class times, not open hours: I Love Hula Mon and Wed 3-4 pm; Hula Basics Tue and Fri 12:15-1:15 pm, Thu 7-8 pm and Sun 3-4 pm. Free winter solstice music night Sun, Dec 20, 7-8 pm. Holiday classes (Dec 24, Dec 25, Dec 31, Jan 1, Jan 18) aren\u0027t listed; call first.",
+        "date_hours":  {
+                           "2026-12-24":  "unknown",
+                           "2026-12-25":  "unknown",
+                           "2026-12-31":  "unknown",
+                           "2027-01-01":  "unknown",
+                           "2027-01-18":  "unknown"
+                       },
+        "closed_dates":  [
+
+                         ],
+        "booking":  "recommended",
+        "booking_url":  "https://stillandmovingcenter.com/schedule/",
+        "age_note":  "Adult classes; separate keiki (kids) hula classes exist.",
+        "phone":  "808-397-7678",
+        "website":  "https://stillandmovingcenter.com/",
+        "source_urls":  [
+                            "https://stillandmovingcenter.com/hula/",
+                            "https://stillandmovingcenter.com/prices/",
+                            "https://stillandmovingcenter.com/information/location/",
+                            "https://stillandmovingcenter.com/schedule/"
+                        ],
+        "good_for":  [
+                         "friends",
+                         "solo",
+                         "date"
+                     ],
+        "verified":  {
+                         "status":  "unverified",
+                         "checked_on":  "2026-12-06",
+                         "evidence_url":  "https://stillandmovingcenter.com/hula/"
+                     },
+        "weather":  {
+                        "wind_sensitive":  false,
+                        "snow_friendly":  false,
+                        "rain_ok":  true
+                    },
+        "evidence":  [
+                         {
+                             "field":  "hours",
+                             "quote":  "Mondays, 3:00 - 4:00 pm HST Wednesdays, 3:00 - 4:00 pm HST",
+                             "url":  "https://stillandmovingcenter.com/hula/",
+                             "saved_file":  "data\\raw\\pages\\OF6\\still-hula.html"
+                         },
+                         {
+                             "field":  "hours",
+                             "quote":  "Thursdays, 7:00 - 8:00 pm HST Sundays, 3:00 - 4:00 pm HST",
+                             "url":  "https://stillandmovingcenter.com/hula/",
+                             "saved_file":  "data\\raw\\pages\\OF6\\still-hula.html"
+                         },
+                         {
+                             "field":  "dates",
+                             "quote":  "Sunday, December 20, 2026",
+                             "url":  "https://stillandmovingcenter.com/hula/",
+                             "saved_file":  "data\\raw\\pages\\OF6\\still-hula.html"
+                         },
+                         {
+                             "field":  "price",
+                             "quote":  "Visitors 3-Class Pack $65",
+                             "url":  "https://stillandmovingcenter.com/prices/",
+                             "saved_file":  "data\\raw\\pages\\OF6\\still-prices.html"
+                         },
+                         {
+                             "field":  "address",
+                             "quote":  "at 1024 Queen St, Honolulu, HI 96814",
+                             "url":  "https://stillandmovingcenter.com/information/location/",
+                             "saved_file":  "data\\raw\\pages\\OF6\\still-location.html"
+                         }
+                     ],
+        "sid":  859,
+        "photos":  [
+                       {
+                           "file":  "photos/oahu-of6-still-moving-center-hula-dropin-1.jpg",
+                           "credit":  "Still \u0026 Moving Center",
+                           "page_url":  "https://stillandmovingcenter.com/hula/"
+                       },
+                       {
+                           "file":  "photos/oahu-of6-still-moving-center-hula-dropin-2.jpg",
+                           "credit":  "Still \u0026 Moving Center",
+                           "page_url":  "https://stillandmovingcenter.com/hula/"
+                       }
+                   ]
+    },
+    {
+        "id":  "oahu-of7-gem-studio-waikiki",
+        "city":  "oahu",
+        "name":  "Gem Studio Waikiki: make your own silver ring",
+        "kind":  "place",
+        "category":  "classes-workshops",
+        "genre":  "make-something",
+        "tags":  [
+                     "jewelry",
+                     "silversmithing",
+                     "workshop",
+                     "date",
+                     "friends",
+                     "indoor"
+                 ],
+        "hook":  "Make a sterling silver ring with a silversmith in 2 hours",
+        "description":  "A jewelry studio in the International Market Place courtyard where you make your own piece in real .925 sterling silver. In the silversmithing workshop you pick a stone and a design, then shape the metal at the bench with real tools while a silversmith guides each step, and you walk out wearing a ring, bracelet or pendant you made. No experience is needed, and the session runs about 2 hours. The studio also runs a charm bar (build a necklace, bracelet or earrings from hundreds of charms) and permanent welded-on chains, which are walk-in friendly. It pitches itself for date nights, birthdays and girls\u0027 nights out.",
+        "highlights":  [
+                           "Silversmithing workshop about 2 hours, no experience needed",
+                           "Real .925 sterling silver and semi-precious stones",
+                           "Also a charm bar and permanent jewelry",
+                           "Open daily 10am-8pm; book online",
+                           "Parking validated at the International Market Place garage"
+                       ],
+        "address":  "International Market Place, 2330 Kalakaua Ave, Suite 134, Honolulu, HI 96815",
+        "neighborhood":  "Waikiki",
+        "lat":  21.277616410679,
+        "lng":  -157.827175572237,
+        "geo_match":  "2330 KALAKAUA AVE, HONOLULU, HI, 96815",
+        "indoor_outdoor":  "indoor",
+        "price_level":  "$$",
+        "price_from":  null,
+        "price_known":  false,
+        "price_from_usd":  null,
+        "price_unit":  "per person",
+        "price_note":  "The studio\u0027s workshop page lists silversmithing workshops from $85 per person; the Waikiki price is shown when you book and may differ.",
+        "duration_minutes":  120,
+        "min_minutes":  90,
+        "hours":  {
+                      "mon":  [
+                                  [
+                                      "10:00",
+                                      "20:00"
+                                  ]
+                              ],
+                      "tue":  [
+                                  [
+                                      "10:00",
+                                      "20:00"
+                                  ]
+                              ],
+                      "wed":  [
+                                  [
+                                      "10:00",
+                                      "20:00"
+                                  ]
+                              ],
+                      "thu":  [
+                                  [
+                                      "10:00",
+                                      "20:00"
+                                  ]
+                              ],
+                      "fri":  [
+                                  [
+                                      "10:00",
+                                      "20:00"
+                                  ]
+                              ],
+                      "sat":  [
+                                  [
+                                      "10:00",
+                                      "20:00"
+                                  ]
+                              ],
+                      "sun":  [
+                                  [
+                                      "10:00",
+                                      "20:00"
+                                  ]
+                              ]
+                  },
+        "hours_note":  "Open daily 10am-8pm; book a workshop time online. Holiday hours (Dec 24, Dec 25, Dec 31, Jan 1, MLK Day) are not posted; call first.",
+        "date_hours":  {
+                           "2026-12-24":  "unknown",
+                           "2026-12-25":  "unknown",
+                           "2026-12-31":  "unknown",
+                           "2027-01-01":  "unknown",
+                           "2027-01-18":  "unknown"
+                       },
+        "closed_dates":  [
+
+                         ],
+        "booking":  "recommended",
+        "booking_url":  "https://www.gemstudio.com/pages/studios-waikiki",
+        "age_note":  null,
+        "phone":  "(385) 246-8491",
+        "website":  "https://www.gemstudio.com/pages/studios-waikiki",
+        "source_urls":  [
+                            "https://www.gemstudio.com/pages/studios-waikiki",
+                            "https://www.gemstudio.com/pages/silversmithing-workshop"
+                        ],
+        "good_for":  [
+                         "date",
+                         "friends",
+                         "solo"
+                     ],
+        "kid_bands":  null,
+        "verified":  {
+                         "status":  "unverified",
+                         "checked_on":  "2026-12-06",
+                         "evidence_url":  "https://www.gemstudio.com/pages/studios-waikiki"
+                     },
+        "weather":  {
+                        "wind_sensitive":  false,
+                        "snow_friendly":  false,
+                        "rain_ok":  true
+                    },
+        "evidence":  [
+                         {
+                             "field":  "hours",
+                             "quote":  "7 days a week: 10am-8pm",
+                             "url":  "https://www.gemstudio.com/pages/studios-waikiki",
+                             "saved_file":  "data\\raw\\pages\\OF7\\gem-waikiki.html"
+                         },
+                         {
+                             "field":  "address",
+                             "quote":  "2330 Kalakaua Avenue, Suite 134",
+                             "url":  "https://www.gemstudio.com/pages/studios-waikiki",
+                             "saved_file":  "data\\raw\\pages\\OF7\\gem-waikiki.html"
+                         },
+                         {
+                             "field":  "price",
+                             "quote":  "120 mins From $85",
+                             "url":  "https://www.gemstudio.com/pages/silversmithing-workshop",
+                             "saved_file":  "data\\raw\\pages\\OF7\\gem-silversmithing.html"
+                         }
+                     ],
+        "sid":  860,
+        "photos":  [
+                       {
+                           "file":  "photos/oahu-of7-gem-studio-waikiki-1.jpg",
+                           "credit":  "Gem Studio",
+                           "page_url":  "https://www.gemstudio.com/pages/studios-waikiki"
+                       },
+                       {
+                           "file":  "photos/oahu-of7-gem-studio-waikiki-2.jpg",
+                           "credit":  "Gem Studio",
+                           "page_url":  "https://www.gemstudio.com/pages/studios-waikiki"
+                       }
+                   ]
+    },
+    {
+        "id":  "oahu-of7-rhhj-engraving-experience",
+        "city":  "oahu",
+        "name":  "Hawaiian heirloom jewelry engraving class + factory tour (Royal Hawaiian Heritage Jewelry)",
+        "kind":  "place",
+        "category":  "classes-workshops",
+        "genre":  "make-something",
+        "tags":  [
+                     "jewelry",
+                     "engraving",
+                     "workshop",
+                     "factory-tour",
+                     "hawaiian-culture",
+                     "date",
+                     "friends",
+                     "indoor"
+                 ],
+        "hook":  "Hand-engrave your own sterling pendant at a Hawaiian jewelry factory",
+        "description":  "Royal Hawaiian Heritage Jewelry, which has hand-engraved Hawaiian heirloom jewelry in Honolulu since 1972, runs a workshop at its downtown factory. You tour the factory, learn the history of Hawaiian heirloom jewelry, pick a pendant shape, and a master engraver shows you the engraving and polishing tools. You practice on a test piece first, then engrave and polish your own sterling silver pendant to wear or give. It runs Tuesday and Thursday mornings for ages 12 and up, groups up to 13, and you must reserve ahead.",
+        "highlights":  [
+                           "Tuesdays and Thursdays 10:00am-12:30pm",
+                           "$99 per person (introductory price)",
+                           "Engrave and polish your own sterling silver pendant",
+                           "Includes a downtown factory tour",
+                           "Ages 12+; groups up to 13; reservations required"
+                       ],
+        "address":  "Royal Hawaiian Heritage Jewelry Factory Store, 1130 Bishop St, Honolulu, HI 96813",
+        "neighborhood":  "Downtown Honolulu",
+        "lat":  21.30967942809,
+        "lng":  -157.859972049711,
+        "geo_match":  "1130 BISHOP ST, HONOLULU, HI, 96813",
+        "indoor_outdoor":  "indoor",
+        "price_level":  "$$",
+        "price_from":  99,
+        "price_known":  true,
+        "price_from_usd":  99,
+        "price_unit":  "per person",
+        "price_note":  "$99 introductory price per person.",
+        "duration_minutes":  150,
+        "min_minutes":  150,
+        "hours":  {
+                      "mon":  [
+
+                              ],
+                      "tue":  [
+                                  [
+                                      "10:00",
+                                      "12:30"
+                                  ]
+                              ],
+                      "wed":  [
+
+                              ],
+                      "thu":  [
+                                  [
+                                      "10:00",
+                                      "12:30"
+                                  ]
+                              ],
+                      "fri":  [
+
+                              ],
+                      "sat":  [
+
+                              ],
+                      "sun":  [
+
+                              ]
+                  },
+        "hours_note":  "Workshop runs Tuesdays and Thursdays 10:00am-12:30pm; reservations required. The factory store is closed on days that are both state and federal holidays. Dec 24 and Dec 31 (Thursdays) are not posted; call first.",
+        "date_hours":  {
+                           "2026-12-24":  "unknown",
+                           "2026-12-31":  "unknown"
+                       },
+        "closed_dates":  [
+
+                         ],
+        "booking":  "required",
+        "booking_url":  "https://engravingexperience.com/products/engraving-experience",
+        "age_note":  "Ages 12 and up",
+        "phone":  "808-524-4321",
+        "website":  "https://engravingexperience.com/",
+        "source_urls":  [
+                            "https://engravingexperience.com/",
+                            "https://royalhawaiianheritagejewelry.com/pages/our-stores"
+                        ],
+        "good_for":  [
+                         "date",
+                         "friends",
+                         "solo"
+                     ],
+        "kid_bands":  [
+                          "teens"
+                      ],
+        "verified":  {
+                         "status":  "unverified",
+                         "checked_on":  "2026-12-06",
+                         "evidence_url":  "https://engravingexperience.com/"
+                     },
+        "weather":  {
+                        "wind_sensitive":  false,
+                        "snow_friendly":  false,
+                        "rain_ok":  true
+                    },
+        "evidence":  [
+                         {
+                             "field":  "hours",
+                             "quote":  "Tuesdays \u0026 Thursdays 10:00am - 12:30pm",
+                             "url":  "https://engravingexperience.com/",
+                             "saved_file":  "data\\raw\\pages\\OF7\\engrexp-home.html"
+                         },
+                         {
+                             "field":  "price",
+                             "quote":  "Workshop Pricing $99 introductory special",
+                             "url":  "https://engravingexperience.com/",
+                             "saved_file":  "data\\raw\\pages\\OF7\\engrexp-home.html"
+                         },
+                         {
+                             "field":  "age",
+                             "quote":  "For ages 12 and up",
+                             "url":  "https://engravingexperience.com/",
+                             "saved_file":  "data\\raw\\pages\\OF7\\engrexp-home.html"
+                         },
+                         {
+                             "field":  "address",
+                             "quote":  "1130 Bishop Street, Honolulu, HI 96813",
+                             "url":  "https://royalhawaiianheritagejewelry.com/pages/our-stores",
+                             "saved_file":  "data\\raw\\pages\\OF7\\rhhj-stores.html"
+                         },
+                         {
+                             "field":  "hours",
+                             "quote":  "This location is closed when it is both a State \u0026 Federal Holiday",
+                             "url":  "https://royalhawaiianheritagejewelry.com/pages/our-stores",
+                             "saved_file":  "data\\raw\\pages\\OF7\\rhhj-stores.html"
+                         }
+                     ],
+        "sid":  861,
+        "photos":  [
+                       {
+                           "file":  "photos/oahu-of7-rhhj-engraving-experience-1.jpg",
+                           "credit":  "Royal Hawaiian Heritage Jewelry (Engraving Experience)",
+                           "page_url":  "https://engravingexperience.com/"
+                       },
+                       {
+                           "file":  "photos/oahu-of7-rhhj-engraving-experience-2.jpg",
+                           "credit":  "Royal Hawaiian Heritage Jewelry (Engraving Experience)",
+                           "page_url":  "https://engravingexperience.com/"
+                       }
+                   ]
+    },
+    {
+        "id":  "oahu-of7-mudd-studio-ceramics",
+        "city":  "oahu",
+        "name":  "Mudd Studio one-day pottery workshops (Chinatown)",
+        "kind":  "place",
+        "category":  "classes-workshops",
+        "genre":  "make-something",
+        "tags":  [
+                     "pottery",
+                     "ceramics",
+                     "wheel-throwing",
+                     "handbuilding",
+                     "workshop",
+                     "date",
+                     "friends",
+                     "indoor"
+                 ],
+        "hook":  "Two-hour wheel or hand-building class in a downtown clay studio",
+        "description":  "A community ceramics studio in downtown Honolulu that runs one-day group workshops for beginners. The 2-hour wheel-throwing class starts with wedging the clay, then you throw 2-3 pieces on the wheel (cups, plates, vases or bowls, including matcha bowls) with an instructor demonstrating and helping. The 2.5-hour hand-building class lets you make up to 3 pieces of your own design by slab, coil or pinching, then decorate them with underglaze, stamps or sgraffito. The studio trims, clear-glazes and fires everything, and pieces are ready for pickup about 3-5 weeks later, so it suits locals or longer stays. Longer 3-day and 6-week courses and memberships are also offered.",
+        "highlights":  [
+                           "1-day wheel-throwing class: 2 hours, $115",
+                           "1-day hand-building class: 2.5 hours, $115",
+                           "Make 2-3 pieces; studio glazes and fires them",
+                           "Pickup about 3-5 weeks after class",
+                           "Book online; full refund only with 30 days\u0027 notice (wheel class)"
+                       ],
+        "address":  "1192 Smith St, Honolulu, HI 96817",
+        "neighborhood":  "Chinatown",
+        "lat":  21.312759409817,
+        "lng":  -157.860892390969,
+        "geo_match":  "1192 SMITH ST, HONOLULU, HI, 96817",
+        "indoor_outdoor":  "indoor",
+        "price_level":  "$$",
+        "price_from":  115,
+        "price_known":  true,
+        "price_from_usd":  115,
+        "price_unit":  "per person",
+        "price_note":  "$115 per person for the 1-day wheel-throwing or 1-day hand-building workshop; materials, glazing and firing included.",
+        "duration_minutes":  120,
+        "min_minutes":  120,
+        "hours":  null,
+        "hours_note":  "Workshops run on set dates and times shown when you book on the studio\u0027s workshops page. Holiday schedule (Dec 24, Dec 25, Dec 31, Jan 1, MLK Day) is not posted; call first.",
+        "date_hours":  {
+                           "2026-12-24":  "unknown",
+                           "2026-12-25":  "unknown",
+                           "2026-12-31":  "unknown",
+                           "2027-01-01":  "unknown",
+                           "2027-01-18":  "unknown"
+                       },
+        "closed_dates":  [
+
+                         ],
+        "booking":  "required",
+        "booking_url":  "https://muddstudioceramics.squarespace.com/workshops",
+        "age_note":  null,
+        "phone":  "(808) 859-2203",
+        "website":  "https://muddstudioceramics.squarespace.com/workshops",
+        "source_urls":  [
+                            "https://muddstudioceramics.squarespace.com/workshops",
+                            "https://muddstudioceramics.squarespace.com/",
+                            "https://muddstudioceramics.squarespace.com/contact"
+                        ],
+        "good_for":  [
+                         "date",
+                         "friends",
+                         "solo"
+                     ],
+        "kid_bands":  null,
+        "verified":  {
+                         "status":  "unverified",
+                         "checked_on":  "2026-12-06",
+                         "evidence_url":  "https://muddstudioceramics.squarespace.com/workshops"
+                     },
+        "weather":  {
+                        "wind_sensitive":  false,
+                        "snow_friendly":  false,
+                        "rain_ok":  true
+                    },
+        "evidence":  [
+                         {
+                             "field":  "price",
+                             "quote":  "$115.00 1 Day Hand-building Group Workshop",
+                             "url":  "https://muddstudioceramics.squarespace.com/workshops",
+                             "saved_file":  "data\\raw\\pages\\OF7\\mudd-workshops.html"
+                         },
+                         {
+                             "field":  "hours",
+                             "quote":  "a 2-hour wheel throwing class",
+                             "url":  "https://muddstudioceramics.squarespace.com/workshops",
+                             "saved_file":  "data\\raw\\pages\\OF7\\mudd-workshops.html"
+                         },
+                         {
+                             "field":  "address",
+                             "quote":  "1192 Smith Street",
+                             "url":  "https://muddstudioceramics.squarespace.com/",
+                             "saved_file":  "data\\raw\\pages\\OF7\\mudd-home.html"
+                         }
+                     ],
+        "sid":  862,
+        "photos":  [
+                       {
+                           "file":  "photos/oahu-of7-mudd-studio-ceramics-1.jpg",
+                           "credit":  "Mudd Studio",
+                           "page_url":  "https://muddstudioceramics.squarespace.com/workshops"
+                       },
+                       {
+                           "file":  "photos/oahu-of7-mudd-studio-ceramics-2.jpg",
+                           "credit":  "Mudd Studio",
+                           "page_url":  "https://muddstudioceramics.squarespace.com/workshops"
+                       }
+                   ]
+    },
+    {
+        "id":  "oahu-of8-moana-lani-spa",
+        "city":  "oahu",
+        "name":  "Moana Lani Spa (Moana Surfrider, Waikiki)",
+        "kind":  "place",
+        "category":  "unique-niche",
+        "genre":  "relax",
+        "tags":  [
+                     "spa",
+                     "massage",
+                     "date",
+                     "couples",
+                     "splurge",
+                     "relaxing",
+                     "rainy-day",
+                     "waikiki",
+                     "oceanfront"
+                 ],
+        "hook":  "Waikiki\u0027s only beachfront spa, with ocean-view couples suites",
+        "description":  "The spa inside the historic Moana Surfrider, and the only spa in Waikiki that sits right on the beach. It covers about 18,000 square feet, with treatment rooms that open toward the ocean. The menu has Hawaiian-style massages (Lomi Ho\u0027okipa with long forearm strokes, Pohaku Ola with warm stones), a deep tissue massage, custom facials, a passion fruit scrub under a Vichy rain shower, an aloe and coconut after-sun wrap, and manicures and pedicures. Couples or friends can book a private oceanfront suite with its own whirlpool, bites and bubbly. There are separate men\u0027s and women\u0027s lounges and a steam room, but no restaurant. Appointments are required.",
+        "highlights":  [
+                           "Open daily 9 am-6 pm",
+                           "Right on Waikiki Beach, inside the Moana Surfrider",
+                           "Private oceanfront suite for two with a whirlpool, bites and bubbly",
+                           "Hawaiian massages, facials, scrubs, nails",
+                           "Separate men\u0027s and women\u0027s lounges, steam room",
+                           "Book ahead online"
+                       ],
+        "address":  "Moana Surfrider, 2365 Kalakaua Ave, Honolulu, HI 96815",
+        "neighborhood":  "Waikiki",
+        "lat":  21.27710003343,
+        "lng":  -157.826778113342,
+        "geo_match":  "2365 KALAKAUA AVE, HONOLULU, HI, 96815",
+        "indoor_outdoor":  "indoor",
+        "price_level":  "",
+        "price_from":  null,
+        "price_known":  false,
+        "price_from_usd":  null,
+        "price_unit":  "per person",
+        "price_note":  "Treatment prices are shown when you book online or by phone.",
+        "duration_minutes":  null,
+        "min_minutes":  60,
+        "hours":  {
+                      "mon":  [
+                                  [
+                                      "09:00",
+                                      "18:00"
+                                  ]
+                              ],
+                      "tue":  [
+                                  [
+                                      "09:00",
+                                      "18:00"
+                                  ]
+                              ],
+                      "wed":  [
+                                  [
+                                      "09:00",
+                                      "18:00"
+                                  ]
+                              ],
+                      "thu":  [
+                                  [
+                                      "09:00",
+                                      "18:00"
+                                  ]
+                              ],
+                      "fri":  [
+                                  [
+                                      "09:00",
+                                      "18:00"
+                                  ]
+                              ],
+                      "sat":  [
+                                  [
+                                      "09:00",
+                                      "18:00"
+                                  ]
+                              ],
+                      "sun":  [
+                                  [
+                                      "09:00",
+                                      "18:00"
+                                  ]
+                              ]
+                  },
+        "hours_note":  "Open every day 9 am-6 pm, by appointment. Hours for Dec 24, Dec 25, Dec 31, Jan 1 and MLK Day (Jan 18) are not posted; call first.",
+        "date_hours":  {
+                           "2026-12-24":  "unknown",
+                           "2026-12-25":  "unknown",
+                           "2026-12-31":  "unknown",
+                           "2027-01-01":  "unknown",
+                           "2027-01-18":  "unknown"
+                       },
+        "closed_dates":  [
+
+                         ],
+        "booking":  "required",
+        "age_note":  null,
+        "phone":  "+1 808-922-3111",
+        "website":  "https://www.marriott.com/en-us/hotels/hnlwi-moana-surfrider-a-westin-resort-and-spa-waikiki-beach/spa/",
+        "source_urls":  [
+                            "https://www.marriott.com/en-us/hotels/hnlwi-moana-surfrider-a-westin-resort-and-spa-waikiki-beach/spa/"
+                        ],
+        "good_for":  [
+                         "date",
+                         "friends",
+                         "solo"
+                     ],
+        "verified":  {
+                         "status":  "unverified",
+                         "checked_on":  "2026-12-06",
+                         "evidence_url":  "https://www.marriott.com/en-us/hotels/hnlwi-moana-surfrider-a-westin-resort-and-spa-waikiki-beach/spa/"
+                     },
+        "weather":  {
+                        "wind_sensitive":  false,
+                        "snow_friendly":  false,
+                        "rain_ok":  true
+                    },
+        "evidence":  [
+                         {
+                             "field":  "hours",
+                             "quote":  "Moana Lani Spa is open every day from 9 AM - 6 PM",
+                             "url":  "https://www.marriott.com/en-us/hotels/hnlwi-moana-surfrider-a-westin-resort-and-spa-waikiki-beach/spa/",
+                             "saved_file":  "data\\raw\\pages\\OF8\\moanalani-spa.html"
+                         },
+                         {
+                             "field":  "address",
+                             "quote":  "2365 Kalakaua Avenue, Honolulu, Hawaii, USA, 96815",
+                             "url":  "https://www.marriott.com/en-us/hotels/hnlwi-moana-surfrider-a-westin-resort-and-spa-waikiki-beach/spa/",
+                             "saved_file":  "data\\raw\\pages\\OF8\\moanalani-spa.html"
+                         },
+                         {
+                             "field":  "booking",
+                             "quote":  "An appointment is required at Moana Lani Spa",
+                             "url":  "https://www.marriott.com/en-us/hotels/hnlwi-moana-surfrider-a-westin-resort-and-spa-waikiki-beach/spa/",
+                             "saved_file":  "data\\raw\\pages\\OF8\\moanalani-spa.html"
+                         }
+                     ],
+        "sid":  863,
+        "photos":  [
+                       {
+                           "file":  "photos/oahu-of8-moana-lani-spa-1.jpg",
+                           "credit":  "Moana Surfrider, A Westin Resort \u0026 Spa",
+                           "page_url":  "https://www.marriott.com/en-us/hotels/hnlwi-moana-surfrider-a-westin-resort-and-spa-waikiki-beach/spa/"
+                       },
+                       {
+                           "file":  "photos/oahu-of8-moana-lani-spa-2.jpg",
+                           "credit":  "Moana Surfrider, A Westin Resort \u0026 Spa",
+                           "page_url":  "https://www.marriott.com/en-us/hotels/hnlwi-moana-surfrider-a-westin-resort-and-spa-waikiki-beach/spa/"
+                       },
+                       {
+                           "file":  "photos/oahu-of8-moana-lani-spa-3.jpg",
+                           "credit":  "Moana Surfrider, A Westin Resort \u0026 Spa",
+                           "page_url":  "https://www.marriott.com/en-us/hotels/hnlwi-moana-surfrider-a-westin-resort-and-spa-waikiki-beach/spa/"
+                       }
+                   ]
+    },
+    {
+        "id":  "oahu-of8-mandara-spa-hilton-hawaiian-village",
+        "city":  "oahu",
+        "name":  "Mandara Spa (Hilton Hawaiian Village, Waikiki)",
+        "kind":  "place",
+        "category":  "unique-niche",
+        "genre":  "relax",
+        "tags":  [
+                     "spa",
+                     "massage",
+                     "lomilomi",
+                     "date",
+                     "couples",
+                     "relaxing",
+                     "rainy-day",
+                     "waikiki"
+                 ],
+        "hook":  "Waikiki\u0027s largest spa: lomilomi, Balinese massage and a sweetheart suite",
+        "description":  "The largest spa in Waikiki, on the third and fourth floors of the Kalia Tower at Hilton Hawaiian Village, with 25 treatment rooms. The menu mixes Balinese roots with local ingredients like coconut, chocolate macadamia, papaya, limu (seaweed) and pikake flowers. Popular picks are the traditional Hawaiian lomilomi massage, Balinese and Thai massage, a fire-and-ice hot stone massage, and the Ku\u0027uipo couples massage, where two people get lomilomi side by side in a suite set aside for couples. Spa guests can also use the fitness center, a pool deck with an outdoor whirlpool, and a full salon. December specials include up to 30% off, and from 11 am you save $35-$55 on 60-90 minute services.",
+        "highlights":  [
+                           "Spa and salon open daily 9 am-5 pm",
+                           "Largest spa in Waikiki, 25 treatment rooms",
+                           "Ku\u0027uipo couples lomilomi in a private suite",
+                           "60-min lomilomi from $195; couples from $410 (menu)",
+                           "December: up to 30% off; save $35-$55 from 11 am"
+                       ],
+        "address":  "Kalia Tower, 4th floor, Hilton Hawaiian Village, 2005 Kalia Rd, Honolulu, HI 96815",
+        "neighborhood":  "Waikiki",
+        "lat":  21.284684706687,
+        "lng":  -157.835752624493,
+        "geo_match":  "2005 KALIA RD, HONOLULU, HI, 96815",
+        "indoor_outdoor":  "indoor",
+        "price_level":  "$$$",
+        "price_from":  165,
+        "price_known":  true,
+        "price_from_usd":  165,
+        "price_unit":  "per person",
+        "price_note":  "Spa menu: 60-minute massages from $165 per person (Swedish) and $195 per person (lomilomi, Balinese, Thai, shiatsu); Ku\u0027uipo couples massage $410 total for two for 60 minutes. A 20% service charge is added. December offers: up to 30% off spa services, and from 11 am save $35 on 60-min, $45 on 75-min or $55 on 90-min services.",
+        "duration_minutes":  60,
+        "min_minutes":  60,
+        "hours":  {
+                      "mon":  [
+                                  [
+                                      "09:00",
+                                      "17:00"
+                                  ]
+                              ],
+                      "tue":  [
+                                  [
+                                      "09:00",
+                                      "17:00"
+                                  ]
+                              ],
+                      "wed":  [
+                                  [
+                                      "09:00",
+                                      "17:00"
+                                  ]
+                              ],
+                      "thu":  [
+                                  [
+                                      "09:00",
+                                      "17:00"
+                                  ]
+                              ],
+                      "fri":  [
+                                  [
+                                      "09:00",
+                                      "17:00"
+                                  ]
+                              ],
+                      "sat":  [
+                                  [
+                                      "09:00",
+                                      "17:00"
+                                  ]
+                              ],
+                      "sun":  [
+                                  [
+                                      "09:00",
+                                      "17:00"
+                                  ]
+                              ]
+                  },
+        "hours_note":  "Spa and salon open daily 9 am-5 pm; book a time ahead. Hours for Dec 24, Dec 25, Dec 31, Jan 1 and MLK Day (Jan 18) are not posted; call first.",
+        "date_hours":  {
+                           "2026-12-24":  "unknown",
+                           "2026-12-25":  "unknown",
+                           "2026-12-31":  "unknown",
+                           "2027-01-01":  "unknown",
+                           "2027-01-18":  "unknown"
+                       },
+        "closed_dates":  [
+
+                         ],
+        "booking":  "recommended",
+        "age_note":  null,
+        "phone":  "(808) 945-7721",
+        "website":  "https://www.mandaraspa.com/our-spas/hilton-hawaiian-village-waikiki-beach-resort/",
+        "source_urls":  [
+                            "https://www.mandaraspa.com/our-spas/hilton-hawaiian-village-waikiki-beach-resort/",
+                            "https://www.mandaraspa.com/wp-content/uploads/MandaraSpaHHVDigitalMenu.pdf"
+                        ],
+        "good_for":  [
+                         "date",
+                         "friends",
+                         "solo"
+                     ],
+        "verified":  {
+                         "status":  "unverified",
+                         "checked_on":  "2026-12-06",
+                         "evidence_url":  "https://www.mandaraspa.com/our-spas/hilton-hawaiian-village-waikiki-beach-resort/"
+                     },
+        "weather":  {
+                        "wind_sensitive":  false,
+                        "snow_friendly":  false,
+                        "rain_ok":  true
+                    },
+        "photo_none_reason":  "Only stock photos on the spa\u0027s page, none of this spa",
+        "evidence":  [
+                         {
+                             "field":  "hours",
+                             "quote":  "Spa and Salon: 9 am",
+                             "url":  "https://www.mandaraspa.com/our-spas/hilton-hawaiian-village-waikiki-beach-resort/",
+                             "saved_file":  "data\\raw\\pages\\OF8\\mandara-hhv.html"
+                         },
+                         {
+                             "field":  "address",
+                             "quote":  "4th Floor Kalia Tower, 2005 Kalia Road",
+                             "url":  "https://www.mandaraspa.com/our-spas/hilton-hawaiian-village-waikiki-beach-resort/",
+                             "saved_file":  "data\\raw\\pages\\OF8\\mandara-hhv.html"
+                         },
+                         {
+                             "field":  "offer",
+                             "quote":  "Save $35 on 60-min, $45 on 75-min, or $55 on 90-min services",
+                             "url":  "https://www.mandaraspa.com/our-spas/hilton-hawaiian-village-waikiki-beach-resort/",
+                             "saved_file":  "data\\raw\\pages\\OF8\\mandara-hhv.html"
+                         }
+                     ],
+        "sid":  864,
+        "photos":  [
+
+                   ]
+    },
+    {
+        "id":  "oahu-of8-kahala-spa",
+        "city":  "oahu",
+        "name":  "The Kahala Spa (Kahala Hotel \u0026 Resort)",
+        "kind":  "place",
+        "category":  "unique-niche",
+        "genre":  "relax",
+        "tags":  [
+                     "spa",
+                     "massage",
+                     "lomilomi",
+                     "date",
+                     "couples",
+                     "splurge",
+                     "relaxing",
+                     "rainy-day",
+                     "kahala"
+                 ],
+        "hook":  "Private spa suites with their own soaking tubs, away from Waikiki",
+        "highlights":  [
+                           "Private suites with soaking tub and shower",
+                           "Signature 2-hour lomilomi rituals with warm stones",
+                           "Couples suites for most treatments",
+                           "Book 48 hours ahead by phone or email",
+                           "20% gratuity added; 24-hour cancellation"
+                       ],
+        "address":  "The Kahala Hotel \u0026 Resort, 5000 Kahala Ave, Honolulu, HI 96816",
+        "neighborhood":  "Kahala",
+        "lat":  21.271326044562,
+        "lng":  -157.776656522133,
+        "geo_match":  "5000 KAHALA AVE, HONOLULU, HI, 96816",
+        "indoor_outdoor":  "indoor",
+        "price_level":  "",
+        "price_from":  null,
+        "price_known":  false,
+        "price_from_usd":  null,
+        "price_unit":  "per person",
+        "price_note":  "Treatment prices are given when you book. A 20% gratuity is added to all spa services (you can change the amount). Missed or late-cancelled appointments (under 24 hours) are charged in full.",
+        "duration_minutes":  null,
+        "min_minutes":  60,
+        "hours":  null,
+        "hours_note":  "By appointment only; the spa does not post daily hours. Book by phone (808) 739-8938 or email spa@kahalaresort.com, ideally 48 hours ahead; resort guests get priority. Check in 10 minutes early. Dec 24, Dec 25, Dec 31, Jan 1 and MLK Day (Jan 18): nothing posted; call first.",
+        "date_hours":  {
+                           "2026-12-24":  "unknown",
+                           "2026-12-25":  "unknown",
+                           "2026-12-31":  "unknown",
+                           "2027-01-01":  "unknown",
+                           "2027-01-18":  "unknown"
+                       },
+        "closed_dates":  [
+
+                         ],
+        "booking":  "required",
+        "age_note":  null,
+        "phone":  "(808) 739-8938",
+        "website":  "https://www.kahalaresort.com/experiences/spa-wellness/the-kahala-spa/",
+        "source_urls":  [
+                            "https://www.kahalaresort.com/experiences/spa-wellness/the-kahala-spa/",
+                            "https://www.kahalaresort.com/experiences/spa-wellness/spa-faq/",
+                            "https://www.kahalaresort.com/experiences/spa-wellness/signature-treatments/",
+                            "https://www.kahalaresort.com/experiences/spa-wellness/facials-massages/"
+                        ],
+        "good_for":  [
+                         "date",
+                         "solo"
+                     ],
+        "verified":  {
+                         "status":  "unverified",
+                         "checked_on":  "2026-12-06",
+                         "evidence_url":  "https://www.kahalaresort.com/experiences/spa-wellness/spa-faq/"
+                     },
+        "weather":  {
+                        "wind_sensitive":  false,
+                        "snow_friendly":  false,
+                        "rain_ok":  true
+                    },
+        "evidence":  [
+                         {
+                             "field":  "hours",
+                             "quote":  "It is suggested that bookings are made at least 48 hours in advance to optimize availability",
+                             "url":  "https://www.kahalaresort.com/experiences/spa-wellness/spa-faq/",
+                             "saved_file":  "data\\raw\\pages\\OF8\\kahala-spa-faq.html"
+                         },
+                         {
+                             "field":  "address",
+                             "quote":  "5000 Kahala Avenue Honolulu, Hawaii, 96816",
+                             "url":  "https://www.kahalaresort.com/experiences/spa-wellness/the-kahala-spa/",
+                             "saved_file":  "data\\raw\\pages\\OF8\\kahala-spa.html"
+                         },
+                         {
+                             "field":  "price",
+                             "quote":  "A 20% gratuity will be added to all spa services and packages",
+                             "url":  "https://www.kahalaresort.com/experiences/spa-wellness/spa-faq/",
+                             "saved_file":  "data\\raw\\pages\\OF8\\kahala-spa-faq.html"
+                         },
+                         {
+                             "field":  "booking",
+                             "quote":  "Priority for reservations is given to resort guests",
+                             "url":  "https://www.kahalaresort.com/experiences/spa-wellness/spa-faq/",
+                             "saved_file":  "data\\raw\\pages\\OF8\\kahala-spa-faq.html"
+                         }
+                     ],
+        "description":  "A quiet resort spa at the Kahala, in the Kahala neighborhood past Diamond Head. Every treatment happens in a private suite with its own relaxation area, glass shower, deep soaking tub and changing area, and couples can share a suite for most services. Signature treatments start with a foot soak in Hawaiian sea salt, then go into long rituals such as a two-hour lomilomi with warm stones, a mamaki mud leg wrap and an \u0027awa scalp massage, or a firmer lomilomi using a carved wooden stick. There are also custom 60- or 90-minute massages, facials, nails and a 4-hour \u0027diamond glow\u0027 day. Bookings by phone or email are suggested 48 hours ahead; resort guests get priority, and a 20% gratuity is added.",
+        "sid":  865,
+        "photos":  [
+                       {
+                           "file":  "photos/oahu-of8-kahala-spa-1.jpg",
+                           "credit":  "The Kahala Hotel \u0026 Resort",
+                           "page_url":  "https://www.kahalaresort.com/experiences/spa-wellness/facials-massages/"
+                       }
+                   ]
+    },
+    {
+        "id":  "oahu-of8-nalu-spa-turtle-bay",
+        "city":  "oahu",
+        "name":  "Nalu Spa (Ritz-Carlton O\u0027ahu, Turtle Bay)",
+        "kind":  "place",
+        "category":  "unique-niche",
+        "genre":  "relax",
+        "tags":  [
+                     "spa",
+                     "massage",
+                     "date",
+                     "couples",
+                     "splurge",
+                     "relaxing",
+                     "north-shore",
+                     "oceanfront"
+                 ],
+        "hook":  "Oceanside spa on the North Shore with a seaside healing garden",
+        "description":  "The spa at the Ritz-Carlton on the North Shore, set at pool level right by the ocean. Treatments lean on Hawaiian healing traditions and island botanicals: massages, body scrubs and wraps, facials, couples massages and nails. Longer \u0027immersions\u0027 add extras such as a crystal sound bowl session by the water, a foot soak and a chakra-balancing massage in an oceanside hale. Before or after, you can rest in an outdoor healing garden along the coast, and the men\u0027s and women\u0027s lounges have indoor saunas. Appointments are required. It pairs well with a North Shore day.",
+        "address":  "The Ritz-Carlton O\u0027ahu, Turtle Bay, 57-091 Kamehameha Hwy, Kahuku, HI 96731",
+        "neighborhood":  "North Shore",
+        "lat":  21.696760364898,
+        "lng":  -157.995908179392,
+        "geo_match":  "57-091 KAMEHAMEHA HWY, KAHUKU, HI, 96731",
+        "indoor_outdoor":  "both",
+        "price_level":  "",
+        "price_from":  null,
+        "price_known":  false,
+        "price_from_usd":  null,
+        "price_unit":  "per person",
+        "price_note":  "Treatment prices are shown when you book.",
+        "duration_minutes":  null,
+        "min_minutes":  60,
+        "hours":  {
+                      "mon":  [
+                                  [
+                                      "08:00",
+                                      "18:00"
+                                  ]
+                              ],
+                      "tue":  [
+                                  [
+                                      "08:00",
+                                      "18:00"
+                                  ]
+                              ],
+                      "wed":  [
+                                  [
+                                      "08:00",
+                                      "18:00"
+                                  ]
+                              ],
+                      "thu":  [
+                                  [
+                                      "08:00",
+                                      "18:00"
+                                  ]
+                              ],
+                      "fri":  [
+                                  [
+                                      "08:00",
+                                      "18:00"
+                                  ]
+                              ],
+                      "sat":  [
+                                  [
+                                      "08:00",
+                                      "18:00"
+                                  ]
+                              ],
+                      "sun":  [
+                                  [
+                                      "08:00",
+                                      "18:00"
+                                  ]
+                              ]
+                  },
+        "hours_note":  "Open every day 8 am-6 pm, appointment required. Hours for Dec 24, Dec 25, Dec 31, Jan 1 and MLK Day (Jan 18) are not posted; call first.",
+        "date_hours":  {
+                           "2026-12-24":  "unknown",
+                           "2026-12-25":  "unknown",
+                           "2026-12-31":  "unknown",
+                           "2027-01-01":  "unknown",
+                           "2027-01-18":  "unknown"
+                       },
+        "closed_dates":  [
+
+                         ],
+        "booking":  "required",
+        "age_note":  null,
+        "phone":  "+1 808-447-6868",
+        "website":  "https://www.ritzcarlton.com/en/hotels/hnlkz-the-ritz-carlton-oahu-turtle-bay/spa/",
+        "source_urls":  [
+                            "https://www.ritzcarlton.com/en/hotels/hnlkz-the-ritz-carlton-oahu-turtle-bay/spa/"
+                        ],
+        "good_for":  [
+                         "date",
+                         "solo"
+                     ],
+        "verified":  {
+                         "status":  "unverified",
+                         "checked_on":  "2026-12-06",
+                         "evidence_url":  "https://www.ritzcarlton.com/en/hotels/hnlkz-the-ritz-carlton-oahu-turtle-bay/spa/"
+                     },
+        "weather":  {
+                        "wind_sensitive":  false,
+                        "snow_friendly":  false,
+                        "rain_ok":  true
+                    },
+        "evidence":  [
+                         {
+                             "field":  "hours",
+                             "quote":  "Everyday: 8:00 AM-6:00 PM",
+                             "url":  "https://www.ritzcarlton.com/en/hotels/hnlkz-the-ritz-carlton-oahu-turtle-bay/spa/",
+                             "saved_file":  "data\\raw\\pages\\OF8\\ritz-turtlebay-spa.html"
+                         },
+                         {
+                             "field":  "address",
+                             "quote":  "57-091 Kamehameha Highway, Kahuku, Hawaii, USA, 96731",
+                             "url":  "https://www.ritzcarlton.com/en/hotels/hnlkz-the-ritz-carlton-oahu-turtle-bay/spa/",
+                             "saved_file":  "data\\raw\\pages\\OF8\\ritz-turtlebay-spa.html"
+                         },
+                         {
+                             "field":  "booking",
+                             "quote":  "Appointment required",
+                             "url":  "https://www.ritzcarlton.com/en/hotels/hnlkz-the-ritz-carlton-oahu-turtle-bay/spa/",
+                             "saved_file":  "data\\raw\\pages\\OF8\\ritz-turtlebay-spa.html"
+                         }
+                     ],
+        "highlights":  [
+                           "Open every day 8 am-6 pm, appointment required",
+                           "Oceanside spa with an outdoor healing garden",
+                           "Saunas in the men\u0027s and women\u0027s lounges",
+                           "Sound bowl and massage \u0027immersions\u0027 in an oceanside hale",
+                           "On the North Shore, a long drive from Waikiki"
+                       ],
+        "sid":  866,
+        "photos":  [
+                       {
+                           "file":  "photos/oahu-of8-nalu-spa-turtle-bay-1.jpg",
+                           "credit":  "The Ritz-Carlton O\u0027ahu, Turtle Bay",
+                           "page_url":  "https://www.ritzcarlton.com/en/hotels/hnlkz-the-ritz-carlton-oahu-turtle-bay/spa/"
+                       }
+                   ]
+    },
+    {
+        "id":  "oahu-of8-yoga-floats-sup-yoga",
+        "city":  "oahu",
+        "name":  "Yoga Floats: paddleboard yoga at Magic Island (morning, sunset, glow night)",
+        "kind":  "place",
+        "category":  "unique-niche",
+        "genre":  "relax",
+        "tags":  [
+                     "yoga",
+                     "sup",
+                     "paddleboard",
+                     "date",
+                     "friends",
+                     "beginner",
+                     "sunset",
+                     "night",
+                     "outdoor",
+                     "ala-moana"
+                 ],
+        "hook":  "Yoga on anchored paddleboards, including a night class with underwater lights",
+        "description":  "Stand-up paddleboard yoga in the calm, waist-deep lagoon at Magic Island, a few minutes from Waikiki. Boards are anchored less than 100 feet from a lifeguarded beach, so beginners and non-swimmers can join; if you fall in, you just stand up. Classes are 75 minutes with up to 10 people: a morning class, a sunset class at golden hour, and \u0027Light Up the Night\u0027, where lights under the boards glow in different colors on the dark water. There are also a fireworks glow class, an intro to paddling and private lessons. The board is included; instructors take waterproof photos you can buy for $10. Meet at the south end of the Magic Island parking lot by the Yoga Floats van; arrive 10-15 minutes early, since you can\u0027t join more than 5 minutes late.",
+        "highlights":  [
+                           "75-minute classes, up to 10 people",
+                           "Morning and sunset classes from $40; Light Up the Night from $65",
+                           "Waist-deep water, boards anchored; no swimming skills needed",
+                           "Ages 8 and up",
+                           "Book online at least 1 hour ahead; runs rain or shine unless unsafe",
+                           "Photo package $10 per person"
+                       ],
+        "address":  "South end of the Magic Island parking lot, Ala Moana Beach Park, Honolulu, HI 96814",
+        "neighborhood":  "Ala Moana",
+        "lat":  21.2863464,
+        "lng":  -157.8456316,
+        "geo_match":  "Yoga Floats, Magic Island, Ala Moana Beach Park (venue\u0027s own map pin)",
+        "indoor_outdoor":  "outdoor",
+        "price_level":  "$$",
+        "price_from":  40,
+        "price_known":  true,
+        "price_from_usd":  40,
+        "price_unit":  "per person",
+        "price_note":  "Morning SUP Yoga and Sunset SUP Yoga from $40; Light Up the Night from $65; Fireworks Glow and Flow from $75. Board included; photos $10 per person; gratuity not included.",
+        "duration_minutes":  75,
+        "min_minutes":  90,
+        "hours":  null,
+        "hours_note":  "Class times are on the online booking calendar (morning, sunset and after-dark classes). Book at least 1 hour ahead; if nobody has signed up, booking closes 2 hours before class. Classes run rain or shine but are cancelled in unsafe weather, with notice 30 minutes before. Dec 24, Dec 25, Dec 31, Jan 1 and MLK Day (Jan 18): check the calendar or call first.",
+        "date_hours":  {
+                           "2026-12-24":  "unknown",
+                           "2026-12-25":  "unknown",
+                           "2026-12-31":  "unknown",
+                           "2027-01-01":  "unknown",
+                           "2027-01-18":  "unknown"
+                       },
+        "closed_dates":  [
+
+                         ],
+        "booking":  "required",
+        "age_note":  "Ages 8 and up",
+        "phone":  "808-585-1917",
+        "website":  "https://yogafloats.com/",
+        "source_urls":  [
+                            "https://yogafloats.com/",
+                            "https://yogafloats.com/llm-start-here",
+                            "https://yogafloats.com/product/sup-yoga-oahu",
+                            "https://yogafloats.com/product/sunset-sup-yoga",
+                            "https://yogafloats.com/product/light-up-the-night"
+                        ],
+        "good_for":  [
+                         "date",
+                         "friends",
+                         "solo"
+                     ],
+        "verified":  {
+                         "status":  "unverified",
+                         "checked_on":  "2026-12-06",
+                         "evidence_url":  "https://yogafloats.com/product/light-up-the-night"
+                     },
+        "weather":  {
+                        "wind_sensitive":  true,
+                        "snow_friendly":  false,
+                        "rain_ok":  true
+                    },
+        "evidence":  [
+                         {
+                             "field":  "price",
+                             "quote":  "Price starts at $40",
+                             "url":  "https://yogafloats.com/product/sup-yoga-oahu",
+                             "saved_file":  "data\\raw\\pages\\OF8\\yogafloats-sup-yoga.html"
+                         },
+                         {
+                             "field":  "price",
+                             "quote":  "Price starts at $65",
+                             "url":  "https://yogafloats.com/product/light-up-the-night",
+                             "saved_file":  "data\\raw\\pages\\OF8\\yogafloats-lightup.html"
+                         },
+                         {
+                             "field":  "age",
+                             "quote":  "Suitable for ages 8 and up",
+                             "url":  "https://yogafloats.com/product/sup-yoga-oahu",
+                             "saved_file":  "data\\raw\\pages\\OF8\\yogafloats-sup-yoga.html"
+                         },
+                         {
+                             "field":  "address",
+                             "quote":  "We will meet at the south end of the Magic Island parking lot",
+                             "url":  "https://yogafloats.com/llm-start-here",
+                             "saved_file":  "data\\raw\\pages\\OF8\\yogafloats-llm.html"
+                         },
+                         {
+                             "field":  "hours",
+                             "quote":  "please sign-up online at least 1 hour in advance",
+                             "url":  "https://yogafloats.com/llm-start-here",
+                             "saved_file":  "data\\raw\\pages\\OF8\\yogafloats-llm.html"
+                         },
+                         {
+                             "field":  "duration",
+                             "quote":  "Enjoy a 75-minute yoga session on paddle boards with underwater lights illuminating the ocean",
+                             "url":  "https://yogafloats.com/product/light-up-the-night",
+                             "saved_file":  "data\\raw\\pages\\OF8\\yogafloats-lightup.html"
+                         }
+                     ],
+        "photo_none_reason":  "The photo host blocks us",
+        "sid":  867,
+        "photos":  [
+
+                   ]
     }
 ]
