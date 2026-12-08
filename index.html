@@ -19615,8 +19615,9 @@ function runSelfTestAsync(){ // checks that need promises or the map files
   var badDb = {collection:function(){ return {add:function(){ return Promise.reject({code:'invalid_argument', message:'x'}); }}; }};
   var flaky = 0, flakyDb = {collection:function(){ return {add:function(){ flaky++; return flaky === 1 ? Promise.reject({code:'unavailable'}) : Promise.resolve({id:'t2'}); }}; }};
   var bad = {writable:true};
-  return Promise.all([
-    grSelfTestAsync(ok, eq),   // v5.22: the Google rating line with a stand-in fetch (success, capped, error, nomatch, timeout, events never call); nothing is sent
+  // v5.48: the Google rating checks run first and alone. They hold a fake open page across a short wait, and the i18n checks open a real detail page
+  // (openDetail -> grPageChange), which on the live site landed inside that wait (GR11 failed live only).
+  return grSelfTestAsync(ok, eq).then(function(){ return Promise.all([
     i18nSelfTestAsync(ok, eq),   // v5.21: the real i18n files (website builds only; skipped when they can't be fetched)
     wxSelfTestAsync(ok, eq),   // v5.20: weather fetch failures, malformed JSON, timeout, cache (fake fetch, fake storage; nothing sent)
     Platform.tips.sendWith(goodDb, tip, {writable:true}).then(function(r){
@@ -19627,7 +19628,7 @@ function runSelfTestAsync(){ // checks that need promises or the map files
     Platform.tips.sendWith(null, tip, {writable:true}).then(function(r){ eq('no db (other hosting / signed out): kept on the phone', r.where, 'local'); }),
     Platform.tips.sendWith(badDb, tip, bad).then(function(r){ eq('db refuses the write (view-only): kept on the phone, no more tries this visit', [r.where, r.code, bad.writable].join(), 'local,invalid_argument,false'); }),
     Platform.tips.sendWith(flakyDb, tip, {writable:true}).then(function(r){ eq('db "unavailable" once: retried and saved', [r.where, flaky].join(), 'db,2'); })
-  ]).then(function(){ return waitFor(function(){ return GEO.ready || GEO.failed; }, 6000); }).then(function(){
+  ]); }).then(function(){ return waitFor(function(){ return GEO.ready || GEO.failed; }, 6000); }).then(function(){
     if (!GEO.ready) R.push({ok:true, info:'', name:'map files not loaded here: lake check skipped', note:true});
     else {
       var lk = proj(41.90, -87.55), loop = proj(41.8819, -87.6278), oak = proj(41.885, -87.785);
