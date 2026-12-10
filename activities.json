@@ -5188,27 +5188,26 @@
                      "vintage",
                      "rainy-day"
                  ],
-        "address":  "Plumbers Hall, 1341 W Randolph St, Chicago, IL 60607",
+        "address":  "Plumbers Hall, 1340 W Washington Blvd, Chicago, IL 60607",
         "neighborhood":  "West Loop",
-        "lat":  41.8843962,
-        "lng":  -87.659645,
         "indoor_outdoor":  "indoor",
         "price_level":  "$",
         "duration_minutes":  null,
         "hours":  null,
-        "hours_note":  "",
+        "hours_note":  "Sat Dec 12 and Sun Dec 13, 10 am-5 pm both days. Early buying (separate ticket) starts at 9 am on Saturday.",
         "season":  null,
         "booking":  "walk-in",
         "age_note":  "All ages",
         "phone":  "",
         "website":  "https://www.randolphstreetmarket.com/",
         "source_urls":  [
-                            "https://www.randolphstreetmarket.com/"
+                            "https://randolphstreetmarket.com/event/randolph-street-holiday-market-december-2026/",
+                            "https://randolphstreetmarket.com/"
                         ],
         "verified":  {
                          "status":  "verified",
-                         "checked_on":  "2026-11-12",
-                         "evidence_url":  "https://www.randolphstreetmarket.com/"
+                         "checked_on":  "2026-12-10",
+                         "evidence_url":  "https://randolphstreetmarket.com/event/randolph-street-holiday-market-december-2026/"
                      },
         "closed_dates":  [
 
@@ -5226,22 +5225,27 @@
         "good_to_know":  [
                              {
                                  "q":  "How old do you have to be?",
-                                 "a":  "All ages.",
-                                 "source":  "https://www.randolphstreetmarket.com/"
+                                 "a":  "All ages. Kids under 12 get in free.",
+                                 "source":  "https://randolphstreetmarket.com/event/randolph-street-holiday-market-december-2026/"
                              },
                              {
                                  "q":  "Do I need to book?",
-                                 "a":  "No, you can walk in.",
-                                 "source":  "https://www.randolphstreetmarket.com/"
+                                 "a":  "No. Tickets are sold online and at the door.",
+                                 "source":  "https://randolphstreetmarket.com/event/randolph-street-holiday-market-december-2026/"
                              },
                              {
                                  "q":  "Is it indoors?",
                                  "a":  "Yes, it is indoors.",
-                                 "source":  "https://www.randolphstreetmarket.com/"
+                                 "source":  "https://randolphstreetmarket.com/event/randolph-street-holiday-market-december-2026/"
+                             },
+                             {
+                                 "q":  "Is there parking?",
+                                 "a":  "Yes, free parking in the surface lot on site (entrance at 1340 W Washington Blvd). Overflow garage $7 per hour, entered from Randolph St.",
+                                 "source":  "https://randolphstreetmarket.com/event/randolph-street-holiday-market-december-2026/"
                              }
                          ],
-        "price_note":  "Admission price not posted",
-        "description":  "The second holiday weekend of the Randolph Street Market, indoors at Plumbers Hall in the West Loop, with vintage sellers, antiques and local makers. Good for last-minute gift shopping.",
+        "price_note":  "$14 online or $15 at the door, good for both days. Kids under 12 free. Seniors, teachers, military, first responders and nurses $10, students $5 (ID needed at the door). Early buying on Sat Dec 12 from 9 am: $35 online, $40 at the door, all proceeds to a Boys and Girls Club.",
+        "description":  "The second holiday weekend of the Randolph Street Market, indoors at Plumbers Hall in the West Loop: about 125 small booths of vintage, antiques, modern and handmade goods, plus cocktails, food, a DJ and gift wrapping. Free parking on site (entrance on Washington Blvd). Good for last-minute gift shopping with friends or a date.",
         "energy":  "easy",
         "vibe":  "mixed",
         "taste_checked":  "2026-11-13",
@@ -5250,7 +5254,7 @@
                         "snow_friendly":  false,
                         "rain_ok":  true
                     },
-        "price_known":  false,
+        "price_known":  true,
         "nearest_station":  {
                                 "name":  "Ashland",
                                 "lines":  [
@@ -5286,16 +5290,51 @@
                        },
         "highlights":  [
                            "Sat Dec 12 and Sun Dec 13, 10:00-17:00",
+                           "$14 online, kids under 12 free",
                            "Indoor vintage + makers market",
                            "Plumbers Hall, West Loop"
                        ],
         "sid":  31,
+        "geo_match":  "1340 W WASHINGTON BLVD, CHICAGO, IL, 60607",
+        "price_from_usd":  14,
+        "price_unit":  "per person",
+        "evidence":  [
+                         {
+                             "field":  "address",
+                             "quote":  "Indoors Only! 1340 W Washington, Chicago",
+                             "url":  "https://randolphstreetmarket.com/event/randolph-street-holiday-market-december-2026/",
+                             "saved_file":  "data\\raw\\pages\\DF1\\randolph-dec-event.html"
+                         },
+                         {
+                             "field":  "dates",
+                             "quote":  "DEC 12+13, 2026 10am to 5pm both days",
+                             "url":  "https://randolphstreetmarket.com/event/randolph-street-holiday-market-december-2026/",
+                             "saved_file":  "data\\raw\\pages\\DF1\\randolph-dec-event.html"
+                         },
+                         {
+                             "field":  "hours",
+                             "quote":  "1340 W Washington, Chicago 10am-5pm each day",
+                             "url":  "https://randolphstreetmarket.com/event/randolph-street-holiday-market-december-2026/",
+                             "saved_file":  "data\\raw\\pages\\DF1\\randolph-dec-event.html"
+                         },
+                         {
+                             "field":  "price",
+                             "quote":  "General Admission December 12+13, 2026 ($15 at gate)",
+                             "url":  "https://randolphstreetmarket.com/event/randolph-street-holiday-market-december-2026/",
+                             "saved_file":  "data\\raw\\pages\\DF1\\randolph-dec-event.html"
+                         },
+                         {
+                             "field":  "age",
+                             "quote":  "Kids under 12 always FREE!",
+                             "url":  "https://randolphstreetmarket.com/event/randolph-street-holiday-market-december-2026/",
+                             "saved_file":  "data\\raw\\pages\\DF1\\randolph-dec-event.html"
+                         }
+                     ],
+        "photo_none_reason":  "kids\u0027 faces",
+        "lat":  41.88297568262,
+        "lng":  -87.660981708049,
         "photos":  [
-                       {
-                           "file":  "photos/ev-randolph-street-holiday-market-december-1.jpg",
-                           "credit":  "Randolph Street Market",
-                           "page_url":  "https://www.randolphstreetmarket.com/"
-                       }
+
                    ]
     },
     {
@@ -78893,7 +78932,7 @@
                            "No time limit on the marathon",
                            "Online entry closed; late entry at the Expo"
                        ],
-        "hours_note":  "Marathon and 10K start 5:00 on Dec 13. Merrie Mile 7:00 on Dec 12. Expo Dec 10 10:00-18:00, Dec 11 9:00-19:00, Dec 12 9:00-17:00. Race morning Sun Dec 13: roads close in stages from 12:30 am and reopen as runners pass (until about 5 pm). In Waikiki, Kalakaua Ave is detoured onto Kuhio Ave from 3:30 am; Kalakaua mauka side between Monsarrat Ave and Poni Moi Rd, plus Monsarrat and Paki Aves, close from 4:30 am; Kapahulu Ave toward the ocean closes at Kuhio from 1:30 am. Tow-away zones midnight to 5 pm. Some bus routes are detoured.",
+        "hours_note":  "Marathon and 10K start 5:00 on Dec 13. Merrie Mile 7:00 on Dec 12. Expo Dec 10 10:00-18:00, Dec 11 9:00-19:00, Dec 12 9:00-17:00. Race morning Sun Dec 13: roads close in stages from 12:30 am and reopen as runners pass (until about 5 pm). In Waikiki, Kalakaua Ave is detoured onto Kuhio Ave from 3:30 am; Kalakaua mauka side between Monsarrat Ave and Poni Moi Rd, plus Monsarrat and Paki Aves, close from 4:30 am; Kapahulu Ave toward the ocean closes at Kuhio from 1:30 am. Diamond Head Rd, Kahala Ave and Kealaolu Ave are police-controlled until the runners thin out; Diamond Head Crater access is restricted. Kilauea Ave eastbound closes from 4 am (delays until about 11 am). Kalanianaole Hwy is closed to through traffic between Hawaii Kai Dr and Keahole St from 3:30 am until runners clear, and its ocean-side lanes from Ainakoa St to Hawaii Kai Dr are restricted until about 8:30 am, so plan East Honolulu and Hawaii Kai trips for later in the day. Tow-away zones midnight to 5 pm. Some bus routes are detoured. Race-day traffic line 808-994-8549.",
         "sid":  515,
         "photos":  [
                        {
@@ -117449,7 +117488,7 @@
                      "late-night"
                  ],
         "hook":  "Sing-along emo and pop-punk party night",
-        "description":  "Emo Nite, the touring party night that started in Los Angeles, takes over The Republik on Kapiolani Blvd: a club night built around emo and pop-punk songs that the crowd sings along to. Doors open at 9 pm; 18+ only. A cheap, loud night out with friends.",
+        "description":  "Emo Nite, the touring party night, takes over The Republik on Kapiolani Blvd: a club night built around emo and pop-punk songs that the crowd sings along to. Doors open at 9 pm; 18+ only. A cheap, loud night out with friends.",
         "highlights":  [
                            "Sat Dec 12, doors 9 pm",
                            "Tickets $16 plus fees",
@@ -117493,7 +117532,7 @@
         "kid_bands":  null,
         "verified":  {
                          "status":  "unverified",
-                         "checked_on":  "2026-12-06",
+                         "checked_on":  "2026-12-10",
                          "evidence_url":  "https://bampproject.com/event/emo-nite-31"
                      },
         "weather":  {
@@ -117507,25 +117546,25 @@
                              "field":  "dates",
                              "quote":  "Sat Dec 12 The Republik 9:00pm 18+ Emo Nite",
                              "url":  "https://bampproject.com/event/emo-nite-31",
-                             "saved_file":  "data\\raw\\pages\\OE4\\bamp-emo-nite-31.html"
+                             "saved_file":  "data\\raw\\pages\\DF2\\bamp-emo-nite-31-2026-12-10.html"
                          },
                          {
                              "field":  "hours",
                              "quote":  "Doors: 9:00 pm • Show: 9:00 pm",
                              "url":  "https://bampproject.com/event/emo-nite-31",
-                             "saved_file":  "data\\raw\\pages\\OE4\\bamp-emo-nite-31.html"
+                             "saved_file":  "data\\raw\\pages\\DF2\\bamp-emo-nite-31-2026-12-10.html"
                          },
                          {
                              "field":  "price",
                              "quote":  "Ticket Prices: • $16.00 + fees",
                              "url":  "https://bampproject.com/event/emo-nite-31",
-                             "saved_file":  "data\\raw\\pages\\OE4\\bamp-emo-nite-31.html"
+                             "saved_file":  "data\\raw\\pages\\DF2\\bamp-emo-nite-31-2026-12-10.html"
                          },
                          {
                              "field":  "age",
                              "quote":  "This is an 18+ event",
                              "url":  "https://bampproject.com/event/emo-nite-31",
-                             "saved_file":  "data\\raw\\pages\\OE4\\bamp-emo-nite-31.html"
+                             "saved_file":  "data\\raw\\pages\\DF2\\bamp-emo-nite-31-2026-12-10.html"
                          },
                          {
                              "field":  "address",
@@ -117535,7 +117574,7 @@
                          },
                          {
                              "field":  "description",
-                             "quote":  "Get tickets to see Emo Nite LA at the Republik!",
+                             "quote":  "throw regular events in dozens of markets across the country",
                              "url":  "https://wl.eventim.us/event/Emo-Nite/710568",
                              "saved_file":  "data\\raw\\pages\\G\\eventim-emo-nite.html"
                          }
@@ -118965,7 +119004,8 @@
         "highlights":  [
                            "Drop-in class $27; visitor 3-class pack $65 (14 days)",
                            "I Love Hula: Mon and Wed 3-4 pm",
-                           "Hula Basics: Tue and Fri 12:15-1:15 pm, Thu 7-8 pm, Sun 3-4 pm",
+                           "Aloha Hula Basics: Tue and Fri 12:15-1:15 pm",
+                           "Hula Kahiko Basics with chant: Thu 7-8 pm, Sun 3-4 pm",
                            "Free solstice music night Sun Dec 20, 7-8 pm",
                            "Own parking lot"
                        ],
@@ -118983,7 +119023,7 @@
         "price_note":  "Drop-in $27 per in-person class; visitors 3-class pack $65, good for 14 days (not aerial classes).",
         "duration_minutes":  60,
         "min_minutes":  60,
-        "hours_note":  "Class times, not open hours: I Love Hula Mon and Wed 3-4 pm; Hula Basics Tue and Fri 12:15-1:15 pm, Thu 7-8 pm and Sun 3-4 pm. Free winter solstice music night Sun, Dec 20, 7-8 pm. Holiday classes (Dec 24, Dec 25, Dec 31, Jan 1, Jan 18) aren\u0027t listed; call first.",
+        "hours_note":  "Class times, not open hours: I Love Hula Mon and Wed 3-4 pm; Aloha Hula Basics Tue and Fri 12:15-1:15 pm; Hula Kahiko Basics with oli chanting Thu 7-8 pm and Sun 3-4 pm. Free winter solstice music night Sun, Dec 20, 7-8 pm. Holiday classes (Dec 24, Dec 25, Dec 31, Jan 1, Jan 18) aren\u0027t listed; call first.",
         "date_hours":  {
                            "2026-12-24":  "unknown",
                            "2026-12-25":  "unknown",
@@ -119020,19 +119060,31 @@
                              "field":  "hours",
                              "quote":  "Mondays, 3:00 - 4:00 pm HST Wednesdays, 3:00 - 4:00 pm HST",
                              "url":  "https://stillandmovingcenter.com/hula/",
-                             "saved_file":  "data\\raw\\pages\\OF6\\still-hula.html"
+                             "saved_file":  "data\\raw\\pages\\DF2\\still-hula-2026-12-10.html"
                          },
                          {
                              "field":  "hours",
-                             "quote":  "Thursdays, 7:00 - 8:00 pm HST Sundays, 3:00 - 4:00 pm HST",
+                             "quote":  "Friday Afternoons 12:15 - 1:15 pm HST",
                              "url":  "https://stillandmovingcenter.com/hula/",
-                             "saved_file":  "data\\raw\\pages\\OF6\\still-hula.html"
+                             "saved_file":  "data\\raw\\pages\\DF2\\still-hula-2026-12-10.html"
+                         },
+                         {
+                             "field":  "hours",
+                             "quote":  "With Oli chanting: Thursdays, 7:00 - 8:00 pm HST Sundays, 3:00 - 4:00 pm HST",
+                             "url":  "https://stillandmovingcenter.com/hula/",
+                             "saved_file":  "data\\raw\\pages\\DF2\\still-hula-2026-12-10.html"
+                         },
+                         {
+                             "field":  "description",
+                             "quote":  "This class focuses on hula basics of the ancient form of hula, working with the beat of the ipu (gourd drum).",
+                             "url":  "https://stillandmovingcenter.com/hula/",
+                             "saved_file":  "data\\raw\\pages\\DF2\\still-hula-2026-12-10.html"
                          },
                          {
                              "field":  "dates",
                              "quote":  "Sunday, December 20, 2026",
                              "url":  "https://stillandmovingcenter.com/hula/",
-                             "saved_file":  "data\\raw\\pages\\OF6\\still-hula.html"
+                             "saved_file":  "data\\raw\\pages\\DF2\\still-hula-2026-12-10.html"
                          },
                          {
                              "field":  "price",
@@ -119090,14 +119142,14 @@
                   },
         "verified":  {
                          "status":  "unverified",
-                         "checked_on":  "2026-12-06",
+                         "checked_on":  "2026-12-10",
                          "evidence_url":  "https://stillandmovingcenter.com/hula/",
                          "sources":  [
                                          "https://stillandmovingcenter.com/hula/",
                                          "https://stillandmovingcenter.com/information/location/"
                                      ]
                      },
-        "description":  "A mindful-movement studio in Kakaako with Hawaiian culture at its heart, where visitors can drop into beginner-friendly hula: I Love Hula teaches the basic steps and hand motions, and Hula Kahiko \u0026 Oli Basics with Kumu Mālia Helelā (Thursdays 7 pm) covers ancient-style hula and chanting.",
+        "description":  "A mindful-movement studio in Kakaako with Hawaiian culture at its heart, where visitors can drop into beginner-friendly hula: I Love Hula teaches the basic steps and hand motions, and Hula Kahiko Basics with Kumu Hula Mālia Helelā (with oli chanting, Thursdays 7-8 pm and Sundays 3-4 pm) teaches the ancient form of hula to the beat of the ipu (gourd drum).",
         "sid":  859,
         "photos":  [
                        {
@@ -120208,6 +120260,185 @@
         "sid":  867,
         "photos":  [
 
+                   ]
+    },
+    {
+        "id":  "oahu-tw-kailua-beach-adventures-kayak-rentals",
+        "city":  "oahu",
+        "name":  "Kailua Beach Adventures Kayak Rentals (self-guided)",
+        "kind":  "place",
+        "category":  "outdoors",
+        "genre":  "active",
+        "tags":  [
+                     "date",
+                     "friends",
+                     "kayak",
+                     "ocean",
+                     "beach",
+                     "outdoor",
+                     "self-guided"
+                 ],
+        "hook":  "Rent a kayak and paddle yourself to the Mokes",
+        "description":  "Rent a sit-on-top kayak across the street from Kailua Beach, roll it to the sand on a cart and paddle out on your own to Flat Island, Lanikai Beach or the twin Mokulua Islands. A free-form ocean day at your own pace, with no guide and no group to keep up with.",
+        "highlights":  [
+                           "Single, double and triple sit-on-top kayaks",
+                           "Walk the kayak to Kailua Beach on a free cart (about 10 minutes)",
+                           "Island landing permits sold Monday to Saturday only",
+                           "No landings on the Mokes or Flat Island on Sundays",
+                           "Max 8 people per group",
+                           "Self-guided package includes snorkel gear, permits and bikes"
+                       ],
+        "address":  "130 Kailua Rd, Suite 101B, Kailua, HI 96734",
+        "neighborhood":  "Kailua",
+        "lat":  21.396490324959,
+        "lng":  -157.731073834279,
+        "geo_match":  "130 KAILUA RD, KAILUA, HI, 96734",
+        "indoor_outdoor":  "outdoor",
+        "price_level":  "$$",
+        "price_from":  74,
+        "price_note":  "Single kayak $74 half day (4 hours), $94 full day. Double $89 half day, $109 full day. Triple $99 half day, $119 full day. Island landing permit $3 per person. Self-guided kayak package $99 adults (13+), $89 ages 3-12. Waikiki round-trip shuttle $30 per person for the 9:15 am self-guided package.",
+        "duration_minutes":  240,
+        "min_minutes":  180,
+        "hours":  {
+                      "mon":  [
+                                  [
+                                      "08:00",
+                                      "17:00"
+                                  ]
+                              ],
+                      "tue":  [
+                                  [
+                                      "08:00",
+                                      "17:00"
+                                  ]
+                              ],
+                      "wed":  [
+                                  [
+                                      "08:00",
+                                      "17:00"
+                                  ]
+                              ],
+                      "thu":  [
+                                  [
+                                      "08:00",
+                                      "17:00"
+                                  ]
+                              ],
+                      "fri":  [
+                                  [
+                                      "08:00",
+                                      "17:00"
+                                  ]
+                              ],
+                      "sat":  [
+                                  [
+                                      "08:00",
+                                      "17:00"
+                                  ]
+                              ],
+                      "sun":  [
+                                  [
+                                      "08:00",
+                                      "17:00"
+                                  ]
+                              ]
+                  },
+        "hours_note":  "Open every day of the year. Start before 1 pm; most trips take 3-5 hours. On Sundays there are no island landing permits, no carts (you need a car to carry the kayak) and Kaneohe Bay trips must leave before noon.",
+        "date_hours":  {
+                           "2026-12-24":  [
+                                              [
+                                                  "08:00",
+                                                  "17:00"
+                                              ]
+                                          ],
+                           "2026-12-25":  [
+                                              [
+                                                  "08:00",
+                                                  "17:00"
+                                              ]
+                                          ],
+                           "2026-12-31":  [
+                                              [
+                                                  "08:00",
+                                                  "17:00"
+                                              ]
+                                          ],
+                           "2027-01-01":  [
+                                              [
+                                                  "08:00",
+                                                  "17:00"
+                                              ]
+                                          ]
+                       },
+        "closed_dates":  [
+
+                         ],
+        "booking":  "reserve",
+        "age_note":  "All ages who can swim and weigh at least 30 lbs. Children 16 and under should ride with an adult. Life vests worn at all times.",
+        "phone":  "808-262-2555",
+        "website":  "https://www.kailuabeachadventures.com/kailua-lanikai-kayak-rentals",
+        "source_urls":  [
+                            "https://www.kailuabeachadventures.com/kailua-lanikai-kayak-rentals",
+                            "https://www.kailuabeachadventures.com/contact-us",
+                            "https://www.kailuabeachadventures.com/faq-policy-restrictions",
+                            "https://www.kailuabeachadventures.com/sunday-funday",
+                            "https://www.kailuabeachadventures.com/self-guided-kayaking-tour"
+                        ],
+        "good_for":  [
+                         "date",
+                         "friends",
+                         "family"
+                     ],
+        "verified":  {
+                         "status":  "unverified",
+                         "checked_on":  "2026-12-10",
+                         "evidence_url":  "https://www.kailuabeachadventures.com/kailua-lanikai-kayak-rentals"
+                     },
+        "weather":  {
+                        "wind_sensitive":  true,
+                        "snow_friendly":  false,
+                        "rain_ok":  false
+                    },
+        "price_known":  true,
+        "price_from_usd":  74,
+        "price_unit":  "per kayak (half day, single)",
+        "kid_bands":  [
+                          "kids",
+                          "teens"
+                      ],
+        "evidence":  [
+                         {
+                             "field":  "hours",
+                             "quote":  "OPEN EVERY DAY OF THE YEAR! 365 days hours 8am-5pm",
+                             "url":  "https://www.kailuabeachadventures.com/contact-us",
+                             "saved_file":  "data\\raw\\pages\\FR1\\kba-contact-us.html"
+                         },
+                         {
+                             "field":  "price",
+                             "quote":  "1/2 Day (4 hrs) $74 full day $94",
+                             "url":  "https://www.kailuabeachadventures.com/kailua-lanikai-kayak-rentals",
+                             "saved_file":  "data\\raw\\pages\\FR1\\kba-kailua-lanikai-kayak-rentals.html"
+                         },
+                         {
+                             "field":  "address",
+                             "quote":  "130 Kailua Rd. Suite 101b Kailua, Hawaii, 96734",
+                             "url":  "https://www.kailuabeachadventures.com/contact-us",
+                             "saved_file":  "data\\raw\\pages\\FR1\\kba-contact-us.html"
+                         },
+                         {
+                             "field":  "age",
+                             "quote":  "All ages are welcome as long as they can swim and weigh at least 30 lbs.",
+                             "url":  "https://www.kailuabeachadventures.com/kailua-lanikai-kayak-rentals",
+                             "saved_file":  "data\\raw\\pages\\FR1\\kba-kailua-lanikai-kayak-rentals.html"
+                         }
+                     ],
+        "sid":  868,
+        "photos":  [
+                       {
+                           "file":  "photos/oahu-tw-kailua-beach-adventures-kayak-rentals-1.jpg",
+                           "credit":  "Kailua Beach Adventures",
+                           "page_url":  "https://www.kailuabeachadventures.com/kailua-lanikai-kayak-rentals"
+                       }
                    ]
     }
 ]
