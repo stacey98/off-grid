@@ -427,6 +427,16 @@ svg.i{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-widt
 .save[aria-pressed="true"] svg{fill:currentColor}
 .row.quiet h3{color:var(--ink-2)}
 .row.none{grid-template-columns:52px minmax(0,1fr);padding-right:16px;cursor:default}
+/* v5.50 (sim #7): a row with a photo gets a bigger square photo (fixed size, so nothing jumps when it loads); rows without one keep the 52 px kind tile */
+.row.has-ph{--thw:clamp(64px,21vw,88px);grid-template-columns:var(--thw) minmax(0,1fr) 34px}
+.row.has-ph>.thumb{width:var(--thw);height:var(--thw);border-radius:14px}
+.thumb .th-n{position:absolute;right:4px;bottom:4px;z-index:2;min-width:18px;height:18px;padding:0 5px;border-radius:9px;background:rgba(0,0,0,.62);color:#fff;font:700 10px/18px var(--f-body);text-align:center;pointer-events:none}
+.today-card{margin:8px 0 4px;padding:10px 12px 8px;border-radius:16px;background:var(--paper-2);border:1px solid var(--rule)}.today-card .tc-h{display:flex;align-items:center;justify-content:space-between;gap:8px}.today-card .tc-h b{font:700 14px/1.2 var(--f-body)}.today-card .tc-x{width:36px;height:36px;border:0;background:transparent;color:inherit;display:grid;place-items:center;cursor:pointer}.today-card .tc-x svg{width:16px;height:16px}.today-card ul{list-style:none;margin:2px 0 0;padding:0}.today-card li button{width:100%;min-height:44px;display:flex;justify-content:space-between;align-items:center;gap:10px;border:0;border-top:1px solid var(--rule);background:transparent;color:inherit;text-align:left;font:600 14px/1.25 var(--f-body);cursor:pointer;padding:6px 0}.today-card .tc-n{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.today-card .tc-s{flex:none;font-weight:500;font-size:12.5px;opacity:.85}
+.gv .gv-link{width:100%;box-sizing:border-box;margin:8px 0;padding:10px;border-radius:10px;border:1px solid var(--rule-strong);background:var(--paper-2);color:inherit;font:13px/1.3 var(--f-body)}.gv textarea{width:100%;box-sizing:border-box;min-height:70px;padding:10px;border-radius:10px;border:1px solid var(--rule-strong);background:var(--paper-2);color:inherit;font:14px/1.35 var(--f-body)}.gv .gv-lab{display:block;margin:14px 0 6px;font-weight:700}.gv-list{list-style:none;margin:10px 0;padding:0}.gv-list li{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 0;border-top:1px solid var(--rule)}.gv-list .gv-n{min-width:0;flex:1;font-weight:600}.gv-list .gv-n small{display:block;font-weight:400;opacity:.75;margin-top:2px}.gv-list .gv-t{flex:none;font-size:13px}.gv-v .pl-ph{position:relative;flex:none;width:44px;height:44px;border-radius:10px;overflow:hidden;background:var(--c);display:grid;place-items:center}.gv-v .pl-ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.gv-v .pl-ph svg{width:22px;height:22px;fill:none;stroke:#fff;stroke-width:2}.gv-yn{display:flex;gap:6px;flex:none}.gv-yn button{min-width:52px;min-height:40px;border-radius:20px;border:1px solid var(--rule-strong);background:transparent;color:inherit;font:600 13px/1 var(--f-body);cursor:pointer}.gv-yn button[aria-pressed="true"]{background:var(--accent);color:var(--on-accent,#111);border-color:var(--accent)}.gv-yn button[data-gv="n"][aria-pressed="true"]{background:rgba(127,127,127,.32);color:inherit;border-color:currentColor}@media (max-width:360px){.gv-v .pl-ph{display:none}.gv-yn{gap:4px}.gv-yn button{min-width:46px}}.gv-ask{margin:6px 16px 12px}
+.row .sess{display:flex;gap:5px;align-items:center;min-width:0}.row .sess svg{width:13px;height:13px;flex:none;fill:none;stroke:currentColor;stroke-width:2}.row .sess span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
+.row .ldeal b,.tag.newwk{color:var(--accent)}.row .ldeal{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.tag.newwk{border-color:var(--accent)}
+.dt-ldeal small{color:var(--ink-3,inherit);opacity:.8}
 .row.none:hover{background:none}
 .row.none h3{font:600 calc(15px*var(--ts,1))/1.3 var(--f-body);color:var(--ink);text-wrap:pretty}
 .mini-btn{margin-top:9px;min-height:36px;padding:0 12px;border-radius:9px;border:1px solid var(--rule-strong);background:var(--paper);font:600 calc(13px*var(--ts,1)) var(--f-body);display:inline-flex;align-items:center;gap:6px;color:var(--ink);text-decoration:none}
@@ -1912,6 +1922,8 @@ svg.gi{width:20px;height:20px;flex:none}
 .gp-acts .i{width:18px;height:18px;flex:none}
 .gp-save{border:1px solid var(--rule-strong);background:none;color:var(--ink);cursor:pointer}
 .gp-save.on .i{fill:currentColor}
+.gp-acts.tp-acts{flex-wrap:wrap;gap:8px}   /* v5.50 visual check: the trip page has up to 4 actions; 2 per row, labels may wrap (never clipped) */
+.gp-acts.tp-acts > button{flex:1 1 calc(50% - 4px);height:auto;min-height:44px;white-space:normal;line-height:1.2;text-align:center;padding:6px 12px}
 .gp-h{padding:24px 0 2px}
 .gp-cards{margin-top:10px}
 .gp-tag{position:absolute;right:12px;bottom:12px;z-index:4;display:inline-flex;align-items:center;gap:7px;height:28px;padding:0 10px;border-radius:14px;background:rgba(11,10,16,.72);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);color:#fff;font:700 calc(13px*var(--ts,1))/1 var(--f-body);white-space:nowrap}
@@ -1936,7 +1948,7 @@ svg.gi{width:20px;height:20px;flex:none}
 .gp-ren input{font:var(--display-wt) calc(22px*var(--ts,1))/1.2 var(--f-display)}
 .bl-grp{display:block;margin:10px auto 0;font-weight:600;font-size:calc(14px*var(--ts,1));color:var(--accent-text)}
 @media (min-width:900px){ .gp-poster{height:240px} }
-@media (max-width:359px){ .gp-poster{height:200px} .gp-acts{flex-direction:column} .gp-acts > button{flex:none;width:100%} }
+@media (max-width:359px){ .gp-poster{height:200px} .gp-acts{flex-direction:column} .gp-acts > button, .gp-acts.tp-acts > button{flex:none;width:100%} }
 @media (max-width:399px){ .gp.page #gpClose{display:none} }   /* phone: the page header is Back · title · More (spec 0.5.2); Back, the scrim or the phone's Back closes */
 @media (prefers-reduced-motion:reduce){ .gp-poster.anim .gp-band,.gp-poster.anim .gp-ch,.gp-poster.anim .gp-ini,.gp-row.shake{animation:none} .gp-ck{transition:none} }
 /* v5.26 trip mode (lite, this phone only): poster with the city and dates, home base card, shortlist with a status per trip day */
@@ -2156,6 +2168,7 @@ svg.gi{width:20px;height:20px;flex:none}
 #pLoc.typing #citySeg,#pLoc.typing #locNote,#pLoc.typing #gpsBtn,#pLoc.typing #addrBox,#pLoc.typing #quickPicks,#pLoc.typing .hint{display:none}   /* v5.37-b1: suggestions never hide under "Start at ..." */
 @media (max-width:359px){ .lang-btn.loc-lang{display:grid} }   /* v5.37-b1: the first screen always shows the language button, even at 320 px */
 .lang-seg button{min-width:0;padding:0 2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lang-seg{flex-wrap:wrap;height:auto;row-gap:4px}.lang-seg button{flex:1 1 0}.lang-seg:has(> button:nth-child(5)) button{flex:1 1 30%}   /* v5.50 visual check: 4 languages (ja hidden) stay on one row; v5.50: five languages wrap to two rows at 320 px instead of cutting "简体中文" */
 :lang(ko){word-break:keep-all;overflow-wrap:break-word}   /* v5.22 (tester L3): Korean wraps between words ("과학 박물관"), never inside one */
 .dt-gr{margin-top:10px;min-height:20px}
 .dt-gr-l{margin:0;font:500 calc(14px*var(--ts,1))/1.35 var(--f-body);color:var(--ink-2)}
@@ -2382,7 +2395,8 @@ html[data-ts="xl"]{--ts:1.3}
 'use strict';
 
 var APP_NAME = 'Off-Grid';  // THE app name: page title, wordmark, About and the share text all read this one constant. The owner picked "Off-Grid" as the working name (2026-11-13).
-var VERSION = 'v5.49 (2026-12-10)';   // v5.49: search 'fire' lists fire-knife luaus, fire shows and torch lighting first (fireworks after them; 'fire' in a description or note no longer counts); 'surf lesson' lists lessons first, plain surf spots (beaches, the Eddie) after them. v5.48: city kit - every city lives in cities/<slug>.json (built into CITIES by tools/build-site.ps1), no per-city branches in the code, About / search / taste deck words per city. v5.47: a first visit with nothing remembered starts in the city of the phone's time zone (Hawaii time -> Oʻahu), no location permission needed. v5.46: opens in English unless picked by hand; trip days time mode; kind lists show later today / coming up / check times; a what-it-is line on every row; our own photo viewer. v5.45: holiday_exempt (open-air place, no gate) keeps its weekly hours on major holidays; self-test V537B3-R3 runs at a fixed time. v5.44: 'Other days' / 'Not open now' open by default in every view and time chip; nightlife-tagged places stay out of Home's three and fillers unless Bars & nightlife is on. v5.43: Today list starts at the top after a change, shows tonight's events, folds 'Other days'; kind tiles never a dead-end 0 ('3 later' / '2 tmrw' / 'none yet'); '43 open · 214 in all'; Back after a search restores Home; round Map button at 320 px; self-tests in every language.   // v5.42: nightclubs (tag club / nightclub / dance-club) out of the default picks unless Bars & nightlife is on.   // v5.41-d: picks doable now or soon and from the chosen area first (then nearest), search words (ru / zh / ko, luau = lūʻau), Russian area names, Walk only far = drive time, compact Home. v5.41-c: simpler Home (one-tap time chips Now / Tonight / Tomorrow / This weekend / Pick a date, kind buttons that open the list, Kids / Free / Under $30 chips that stay on in the list and in search with a Clear link), last-entry notes in brackets apply only to the days on their line (Peppermill). v5.41-b: shared trips: pull + merge before every save (two people editing never lose places or plan days), owner can remove a member, party size owner-only, 'You were removed' / 'deleted' notices, malformed-link card, account sheet refresh, 'Shared trip' wording, ru/zh/ko join card, translated area in the detail kicker.   // v5.41-a: 21+ places never in the three unless Bars & nightlife is on + a 21+ badge on cards, rows and the detail; one leave-time line (walk time under 1 mi); 'Later or farther' heading with Opening soon apart from Open; show-status lines that don't contradict; 'near you' with GPS; translated area name in the detail 'from' line.   // v5.40: street mini-map in Getting there (grid + 'Map didn't load' on failure), walk first under 1 mi (same number as the card), translated names on map labels, holiday 'times not posted' row in ru/zh/ko, 'from the start point' + Use my location.   // v5.39: Home's list shows every open place (count = rows, Show all N) + Not open / the whole city; Blend card off Home; one Only-in switch; no preview banner; V537B3-R2 pick order.   // v5.37-b4: translation leftovers (ru / zh / ko: When sheet, banners, status bits, prices, stations, friend profile, username lines), city wording (search examples, About per city and per copy, phone location-blocked line), a Why? line under hours not confirmed / sources disagree / call first, Access line + Step-free chip, text size (Normal / Large / Larger), 44 px tap targets, map fits a city's places. v5.37-b3: picks (no place inside another, start area first, no unsure-end or card-game top pick, ideas follow their own times), walk time first under 1 mi + nearest CTA stop, quick time chips + city time label + 60 days ahead, real prices on every card, deal chips only on the chosen day + residents, counts match lists, past dates never listed. v5.37-b2: filters (Walk about 20 min, travel both ways in Time I have, Free chip + price by amount + $$$$, kids age bands, No 21+ via adults_only, no 0-result chips, Closest first in lists). v5.37-b1: nothing pops up on first open (sign-in at the first save, taste test = Home card only), language button on the first screen, search by whole words / word starts + synonyms + notes, results open-then-closest, one-tap neighborhood start, 320 px suggestions in view.   // v5.36: Las Vegas city (slug vegas, America/Los_Angeles), hidden while the file has 0 Vegas items. v5.35: shared trips with an invite link (#t_<token>, supabase/trips.sql). v5.34: the picked half of a would-you-rather counts as a liked place for "Save all"
+var VERSION = 'v5.50 (2026-12-18)';   // v5.50: sim fixes 9 (massage / spa / sauna -> spas first, concerts by date), 7 (bigger row photos), 5 (sessions + Book), 8 (New this week, Locals deal), 2 (Remind me .ics, whole trip .ics, Today card), 3 (serverless Ask the group), 6 (Japanese)
+var VERSION_549 = 'v5.49 (2026-12-10)';   // v5.49: search 'fire' lists fire-knife luaus, fire shows and torch lighting first (fireworks after them; 'fire' in a description or note no longer counts); 'surf lesson' lists lessons first, plain surf spots (beaches, the Eddie) after them. v5.48: city kit - every city lives in cities/<slug>.json (built into CITIES by tools/build-site.ps1), no per-city branches in the code, About / search / taste deck words per city. v5.47: a first visit with nothing remembered starts in the city of the phone's time zone (Hawaii time -> Oʻahu), no location permission needed. v5.46: opens in English unless picked by hand; trip days time mode; kind lists show later today / coming up / check times; a what-it-is line on every row; our own photo viewer. v5.45: holiday_exempt (open-air place, no gate) keeps its weekly hours on major holidays; self-test V537B3-R3 runs at a fixed time. v5.44: 'Other days' / 'Not open now' open by default in every view and time chip; nightlife-tagged places stay out of Home's three and fillers unless Bars & nightlife is on. v5.43: Today list starts at the top after a change, shows tonight's events, folds 'Other days'; kind tiles never a dead-end 0 ('3 later' / '2 tmrw' / 'none yet'); '43 open · 214 in all'; Back after a search restores Home; round Map button at 320 px; self-tests in every language.   // v5.42: nightclubs (tag club / nightclub / dance-club) out of the default picks unless Bars & nightlife is on.   // v5.41-d: picks doable now or soon and from the chosen area first (then nearest), search words (ru / zh / ko, luau = lūʻau), Russian area names, Walk only far = drive time, compact Home. v5.41-c: simpler Home (one-tap time chips Now / Tonight / Tomorrow / This weekend / Pick a date, kind buttons that open the list, Kids / Free / Under $30 chips that stay on in the list and in search with a Clear link), last-entry notes in brackets apply only to the days on their line (Peppermill). v5.41-b: shared trips: pull + merge before every save (two people editing never lose places or plan days), owner can remove a member, party size owner-only, 'You were removed' / 'deleted' notices, malformed-link card, account sheet refresh, 'Shared trip' wording, ru/zh/ko join card, translated area in the detail kicker.   // v5.41-a: 21+ places never in the three unless Bars & nightlife is on + a 21+ badge on cards, rows and the detail; one leave-time line (walk time under 1 mi); 'Later or farther' heading with Opening soon apart from Open; show-status lines that don't contradict; 'near you' with GPS; translated area name in the detail 'from' line.   // v5.40: street mini-map in Getting there (grid + 'Map didn't load' on failure), walk first under 1 mi (same number as the card), translated names on map labels, holiday 'times not posted' row in ru/zh/ko, 'from the start point' + Use my location.   // v5.39: Home's list shows every open place (count = rows, Show all N) + Not open / the whole city; Blend card off Home; one Only-in switch; no preview banner; V537B3-R2 pick order.   // v5.37-b4: translation leftovers (ru / zh / ko: When sheet, banners, status bits, prices, stations, friend profile, username lines), city wording (search examples, About per city and per copy, phone location-blocked line), a Why? line under hours not confirmed / sources disagree / call first, Access line + Step-free chip, text size (Normal / Large / Larger), 44 px tap targets, map fits a city's places. v5.37-b3: picks (no place inside another, start area first, no unsure-end or card-game top pick, ideas follow their own times), walk time first under 1 mi + nearest CTA stop, quick time chips + city time label + 60 days ahead, real prices on every card, deal chips only on the chosen day + residents, counts match lists, past dates never listed. v5.37-b2: filters (Walk about 20 min, travel both ways in Time I have, Free chip + price by amount + $$$$, kids age bands, No 21+ via adults_only, no 0-result chips, Closest first in lists). v5.37-b1: nothing pops up on first open (sign-in at the first save, taste test = Home card only), language button on the first screen, search by whole words / word starts + synonyms + notes, results open-then-closest, one-tap neighborhood start, 320 px suggestions in view.   // v5.36: Las Vegas city (slug vegas, America/Los_Angeles), hidden while the file has 0 Vegas items. v5.35: shared trips with an invite link (#t_<token>, supabase/trips.sql). v5.34: the picked half of a would-you-rather counts as a liked place for "Save all"
 // v5.33:   // v5.33: party sizes 1 / 2 / 3-8 / 9+ (old 3-4 / 5-8 read as 3-8); "Save all" the places liked in the test (Result, taste profile, one-time pop-up for earlier tests)
 // v5.32 history:   // v5.32: Retake fix - the taste deck is built from Chicago's places wherever the app's city is (in Oahu it ran out after 1 card), a slot that can't be filled never ends the deck, and a Retake keeps the previous result until the new 35 answers are in. v5.31: the About panel and the Surprise panel in ru / zh-Hans / ko (A31 string table, unverified). v5.30: the rest of the text in ru / zh-Hans / ko (phrase table for the location sheet, friends, privacy, poll, Group Blend, taste result, pop-ups, toasts), rarer leave-now sentences, photo credit words, ko times from Intl, the trip page redrawn on a language switch, the action row at 320 px, stricter food answers. v5.29: Ask about this place (answers only from the item's data), group size + occasion filters, trip party size. v5.28: the app text in ru / zh-Hans / ko (dates and times via Intl, ~230 new keys, data + guide translation plumbing)
 //   // v5.27: Generate my itinerary on the trip page (day-by-day plan from the shortlist + group picks: home base start/end, area clusters, hours/events/sunset, either/or, didn't fit, editable, saved with the trip on this device). v5.26: trip mode lite (on this phone only: city + dates + optional group, a home base that every distance starts from while trip mode is on, a shortlist with a status per trip day, vote link with places only, og.trips.v1 max 5). v5.25: Group Blend v1 (2-5 friends, on this phone only: poster + group match, picks tagged "4 of 5", vote link with places only, saved groups og.groups.v1). v5.24: multi-city (Chicago + Oʻahu): city picker, per-city data, map bounds, spots, travel and badges; open-now in the item's city time zone. v5.23: the rest ofthe UI words in ru / zh-Hans / ko (unverified), Visiting Chicago from the data field us_cities (< 3 US cities; visit_override). v5.22: Google rating line on place pages (edge function, page memory only), holiday status from fields only, more UI words in ru / zh-Hans / ko, Visiting Chicago without chains. v5.21: languages (ru / zh-Hans / ko, picker, per-field English fallback), Only in Chicago badge, Visiting Chicago filter, tester fixes. v5.20: weather (Open-Meteo chip + sheet, weather-aware re-ranking, idea lines, rain/snow on the map). v5.19: Blend with a friend (match %, both characters, tagged picks, share card), friends' stars + one-line reviews. v5.18: guides as articles, been date month/none, friend profile
@@ -3166,7 +3180,7 @@ function sunTimes(key, cc){ // sunrise equation at the current city's center (v5
 // v5.28: dates and times in the picked language with Intl.DateTimeFormat (ru-RU, zh-Hans-CN, ko-KR). English output is unchanged
 // (the self-tests read it). Date keys and minutes-of-day are already in the city clock (cparts / withTZ use the city time zone),
 // so they are formatted as wall time in UTC: no second time-zone shift, and DST can't move a day.
-var LOCALE_OF = {ru:'ru-RU', 'zh-Hans':'zh-Hans-CN', ko:'ko-KR'}, DTF_C = {};
+var LOCALE_OF = {ru:'ru-RU', 'zh-Hans':'zh-Hans-CN', ko:'ko-KR', ja:'ja-JP'}, DTF_C = {};
 function locOn(lang){ var l = isLang(lang) ? lang : LANG; return l !== 'en' && !!LOCALE_OF[l]; }
 function dtfL(opts, lang){ var l = isLang(lang) ? lang : LANG, k = l + '|' + JSON.stringify(opts); if (!Object.prototype.hasOwnProperty.call(DTF_C, k)) { var o = {timeZone:'UTC'}; for (var x in opts) o[x] = opts[x]; try { DTF_C[k] = new Intl.DateTimeFormat(LOCALE_OF[l] || 'en-US', o); } catch (e) { DTF_C[k] = null; } } return DTF_C[k]; }
 function keyDateL(key, opts, lang){ var a = String(key).split('-'), f = dtfL(opts, lang); try { return f ? f.format(new Date(Date.UTC(+a[0], +a[1] - 1, +a[2] || 1, 12))) : ''; } catch (e) { return ''; } }
@@ -4730,7 +4744,7 @@ function migrateMode(stored, migrated){ // pure: the mode to use at start-up, an
   return {mode:stored, migrated:true};                                               // anything she picks after this is kept
 }
 function appDefaultFilters(){ return ext(defaultFilters(), {radius:APP_RADIUS}); }
-function defaultFilters(){ return {openNow:true, fits:true, radius:5, mode:DEFAULT_MODE, who:{}, party:'', io:'either', price:{}, pmax:'', kids:'', walkin:false, stepFree:false, sale:false, visit:false, ohere:false, kind:'all', social:false, hide21:false, showGone:false, notBeen:false, interests:{}, groups:{}, cats:{}, sort:'best'}; }   // v5.37-b2: pmax = Free / under $15 / $30 / $60, kids = an age band
+function defaultFilters(){ return {openNow:true, fits:true, radius:5, mode:DEFAULT_MODE, who:{}, party:'', io:'either', price:{}, pmax:'', kids:'', walkin:false, stepFree:false, sale:false, visit:false, ohere:false, kind:'all', social:false, hide21:false, showGone:false, notBeen:false, newwk:false, interests:{}, groups:{}, cats:{}, sort:'best'}; }   // v5.37-b2: pmax = Free / under $15 / $30 / $60, kids = an age band
 function computeItem(it, T, ctx){
   if (ctx.days && ctx.days.length && !ctx.day) return computeTrip(it, T, ctx);   // v5.46 trip days
   var pcx = planCtx(T);   // v5.3: a picked time never says "now" (the wording is part of the cached row)
@@ -4904,7 +4918,8 @@ function passFilters(c, F){
   if (F.sale && !(c.deal && c.deal.on)) return false;   // v5.13: "On sale"; v5.37-b3: only deals on the chosen day, so the list matches the chips it shows
   if (F.hide21 && adultsAt(it, Tc)) return false;   // v5.37-b2: adults_only (incl. bars with no posted age rule, her call 2026-11-25), 21+ notes, and all_ages_until at the chosen time
   if (!F.noTaste && tasteHides(it)) return false;   // v5.41-c: search (searchF) keeps its old behaviour here   // v5.12: the taste "hard no's" (Budget, No 21+, Skip bar-centered stuff) are the ONLY taste settings that hide anything
-  if (F.notBeen && checkinOf(it.id)) return false;   // v4: "Only places I haven't been"
+  if (F.notBeen && checkinOf(it.id)) return false;
+  if (F.newwk && !isNewThisWeek(it, cparts(nowMs()).key)) return false;   // v5.50 (sim #8): New this week (exact added dates only)   // v4: "Only places I haven't been"
   if (anyKey(F.who)) {
     var okw = OCCASIONS.some(function(k){ return F.who[k] && occasionOk(it, k); }) || (F.who.kids && kidsOk(it));   // v5.29: occasions (Date, Friends, Solo, Birthday, Group), any of the picked ones
     if (!okw) return false;
@@ -5405,6 +5420,7 @@ function appliedFilters(F){ // removable chips under the result line (Baymard pa
   if (F.ohere || F.visit) a.push({code:'ohere', label:i18t('f.ohere')});   // v5.39: one chip (an old visit:true shows as this one)
   if (F.hide21) a.push({code:'hide21', label:'No 21+'});
   if (F.notBeen) a.push({code:'notBeen', label:'Not been yet'});
+  if (F.newwk) a.push({code:'newwk', label:tx('v50.newWeek', 'New this week')});   // v5.50
   for (k in F.interests) if (F.interests[k]) a.push({code:'int:' + k, label:interestLabel(k)});
   if (!F.openNow) a.push({code:'openNow', label:'Incl. closed'});
   return a;
@@ -5420,7 +5436,7 @@ function removeFilter(F, code){ // returns a new filter object without that one 
   else if (k === 'mode') G.mode = DEFAULT_MODE;
   else if (k === 'radius') G.radius = APP_RADIUS;
   else if (k === 'openNow' || k === 'fits') G[k] = true;
-  else if (k === 'walkin' || k === 'stepFree' || k === 'hide21' || k === 'notBeen' || k === 'sale') G[k] = false;
+  else if (k === 'walkin' || k === 'stepFree' || k === 'hide21' || k === 'notBeen' || k === 'sale' || k === 'newwk') G[k] = false;
   else if (k === 'visit' || k === 'ohere') { G.visit = false; G.ohere = false; }   // v5.39: one switch
   return G;
 }
@@ -5510,7 +5526,7 @@ function filterCount(F, when){ // v2: the radius has its own chip and is not cou
   for (k in F.cats) if (F.cats[k]) n++;
   if (F.party) n++;   // v5.29
   if (F.pmax) n++; if (F.kids) n++;   // v5.37-b2
-  if (F.io !== 'either') n++; if (F.walkin) n++; if (F.stepFree) n++; if (F.sale) n++; if (F.ohere || F.visit) n++; if (F.kind !== 'all') n++; if (F.hide21) n++; if (F.social) n++; if (F.showGone) n++; if (F.notBeen) n++;
+  if (F.io !== 'either') n++; if (F.walkin) n++; if (F.stepFree) n++; if (F.sale) n++; if (F.ohere || F.visit) n++; if (F.kind !== 'all') n++; if (F.hide21) n++; if (F.social) n++; if (F.showGone) n++; if (F.notBeen) n++; if (F.newwk) n++;
   if (F.mode !== DEFAULT_MODE) n++; if (when && when !== 'now') n++;
   return n;
 }
@@ -5524,14 +5540,19 @@ function activeFilterCount(){ return filterCount(S.f, S.when); }
    i18n/en-hash.json (tools/build-site.ps1 writes it by diffing the frozen source text against today's data: "HASH" when nothing
    changed, "HASH~hd" when the hook / description / highlights changed), (3) that field's letter is not marked changed, and (4) every
    number in the English is also in the translation. Anything else: that one field in English. No hash file = English everywhere. */
-var LANGS = [{code:'en', name:'English', short:'EN'}, {code:'ru', name:'Русский', short:'RU'}, {code:'zh-Hans', name:'简体中文', short:'中文'}, {code:'ko', name:'한국어', short:'한국어'}];
-var LANG_IX = {'en':0, 'ru':1, 'zh-Hans':2, 'ko':3}, LANG_KEY = 'offgrid.lang.v1', LANG = 'en';
+// v5.50 (main session decision 2026-12-18): Japanese ships in v5.51. While JA_READY is false, ja is hidden from the picker and a ?lang=ja link,
+// a stored ja and setLang('ja') all fall back to English. All ja code and strings stay; flip this one constant to turn Japanese on.
+var JA_READY = false;
+var LANGS_ALL = [{code:'en', name:'English', short:'EN'}, {code:'ru', name:'Русский', short:'RU'}, {code:'zh-Hans', name:'简体中文', short:'中文'}, {code:'ko', name:'한국어', short:'한국어'}, {code:'ja', name:'日本語', short:'日本'}];   // v5.50: + Japanese
+var LANGS = LANGS_ALL.filter(function(l){ return JA_READY || l.code !== 'ja'; });
+var LANG_IX = {'en':0, 'ru':1, 'zh-Hans':2, 'ko':3, 'ja':4}, LANG_KEY = 'offgrid.lang.v1', LANG = 'en';
 var I18N = {cache:{}, hash:null, hashTried:false, state:{}, err:{}};
 function isLang(c){ return typeof c === 'string' && Object.prototype.hasOwnProperty.call(LANG_IX, c); }
-function langFromTag(tag){ var s = String(tag || '').toLowerCase().replace(/_/g, '-'); if (/^ru(-|$)/.test(s)) return 'ru'; if (/^zh(-|$)/.test(s)) return 'zh-Hans'; if (/^ko(-|$)/.test(s)) return 'ko'; return 'en'; }   // any Chinese tag -> Simplified (her decision)
+function langOn(c){ return isLang(c) && (JA_READY || c !== 'ja'); }   // v5.50: a language the user may switch to in this release
+function langFromTag(tag){ var s = String(tag || '').toLowerCase().replace(/_/g, '-'); if (/^ru(-|$)/.test(s)) return 'ru'; if (/^zh(-|$)/.test(s)) return 'zh-Hans'; if (/^ko(-|$)/.test(s)) return 'ko'; if (/^ja(-|$)/.test(s)) return 'ja'; return 'en'; }   // any Chinese tag -> Simplified (her decision)
 // v5.46 (her to-do: "start in English"): the browser language no longer chooses. Only a language picked by hand (the picker or a ?lang= link, which also set LANG_PICK_KEY) is used; anything else opens in English.
 var LANG_PICK_KEY = 'offgrid.lang.picked.v1';
-function detectLang(navLang, saved, picked){ return (picked === true || picked === '1') && isLang(saved) ? saved : 'en'; }   // pure: navLang is kept in the signature but ignored
+function detectLang(navLang, saved, picked){ return (picked === true || picked === '1') && langOn(saved) ? saved : 'en'; }   // pure: navLang is kept in the signature but ignored
 // v5.46 one-time migration (pure): a saved language without the hand-picked flag -> English. Returns what to store under LANG_KEY, or null for "leave it".
 function langMigrate(saved, picked){ if (picked === true || picked === '1') return null; return saved == null ? null : 'en'; }
 function navLangNow(){ try { return navigator.language || (navigator.languages && navigator.languages[0]) || ''; } catch (e) { return ''; } }
@@ -6095,7 +6116,7 @@ function p30Index(){ // English phrase -> [en, ru, zh, ko]: STR30 first, then th
 }
 function tr30(s, lang){ // pure: one text (a toast, a label, a text node) in the language; anything unknown stays as it is
   var l = isLang(lang) ? lang : LANG; s = s === null || s === undefined ? '' : String(s);
-  if (l === 'en' || !s) return s;
+  if (l === 'en' || l === 'ja' || !s) return s;   /* v5.50: the phrase table has no Japanese yet (English stays) */
   var m = /^(\s*)([\s\S]*?)(\s*)$/.exec(s), t = m[2]; if (!t || !/[A-Za-z]{2}/.test(t)) return s;
   var ix = LANG_IX[l], P = p30Index(), r = Object.prototype.hasOwnProperty.call(P, t) ? P[t] : null, out = null;
   if (r && r[ix]) out = r[ix];
@@ -6399,7 +6420,7 @@ var HOL_BY_NAME = {}; (function(){ for (var k in HOLIDAY_NAMES) if (Object.proto
 function holNameL(id, lang){ var l = isLang(lang) ? lang : LANG; return l === 'en' || !STR['hol.' + id] ? HOLIDAY_NAMES[id] : i18t('hol.' + id, null, l); }
 function fmtDurL(min, lang){ // fmtDur in the language ("2 h 30 m" / "2 ч 30 мин" / "2 小时 30 分钟" / "2시간 30분")
   var l = isLang(lang) ? lang : LANG; if (l === 'en') return fmtDur(min);
-  min = Math.round(min); var U = {ru:[' мин', ' ч'], 'zh-Hans':[' 分钟', ' 小时'], ko:['분', '시간']}[l], h = Math.floor(min / 60), m = min % 60;
+  min = Math.round(min); var U = {ru:[' мин', ' ч'], 'zh-Hans':[' 分钟', ' 小时'], ko:['분', '시간'], ja:['分', '時間']}[l], h = Math.floor(min / 60), m = min % 60;
   return min < 60 ? min + U[0] : h + U[1] + (m ? ' ' + m + U[0] : '');
 }
 function fmtBudgetL(b, lang){ var l = isLang(lang) ? lang : LANG; if (l === 'en' || b === 'night' || b % 60) return fmtBudget(b); var h = b / 60; return h === 1 ? i18t('f.hr1', null, l) : i18t('f.hrs', {n:h}, l); }
@@ -6536,6 +6557,68 @@ var STR546 = {
   'kl.noted':['Check times', 'Уточните время', '请确认时间', '시간 확인']
 };
 (function(){ for (var k in STR546) if (Object.prototype.hasOwnProperty.call(STR546, k) && !STR[k]) STR[k] = STR546[k]; })();
+// v5.50 new UI strings: [en, ru, zh-Hans, ko, ja]. ru / zh / ko / ja written by the developer, not checked by native speakers (reports\2026-12-18-new-ui-strings.md)
+var STR550 = {
+  'v50.book':['Book', 'Забронировать', '预订', '예약', '予約'],
+  'v50.sessH':['Class and session times', 'Время занятий и сеансов', '课程和场次时间', '수업 및 회차 시간', 'クラス・回の時間'],
+  'v50.asOf':['As of {d}', 'Данные на {d}', '截至 {d}', '{d} 기준', '{d}時点'],
+  'v50.asOfNo':['Date not recorded', 'Дата не записана', '日期未记录', '날짜 기록 없음', '日付の記録なし'],
+  'v50.localDeal':['Locals deal', 'Скидка для местных', '本地居民优惠', '현지인 할인', '地元割引'],
+  'v50.localH':['Deals for locals', 'Скидки для местных', '本地居民优惠', '현지인 할인', '地元向け割引'],
+  'v50.newWeek':['New this week', 'Новое за неделю', '本周新增', '이번 주 신규', '今週の新着'],
+  'v50.newBadge':['New', 'Новое', '新', '신규', '新着'],
+  'v50.newNone':['Nothing new this week yet.', 'На этой неделе пока ничего нового.', '本周暂无新增。', '이번 주에는 아직 새로운 곳이 없어요.', '今週の新着はまだありません。'],
+  'v50.remind':['Remind me', 'Напомнить', '提醒我', '알림 받기', 'リマインド'],
+  'v50.remindNote':['Adds it to your calendar with alerts 2 hours before and at 9 am that day.', 'Добавит в календарь с напоминаниями за 2 часа и в 9 утра в тот день.', '加入日历，提前 2 小时和当天上午 9 点提醒。', '캘린더에 추가하고 2시간 전과 당일 오전 9시에 알려 줘요.', 'カレンダーに追加し、2時間前と当日の朝9時に通知します。'],
+  'v50.tripIcs':['Whole trip to calendar', 'Вся поездка в календарь', '整个行程加入日历', '여행 전체를 캘린더에', '旅行全体をカレンダーへ'],
+  'v50.todayH':['Today from your saved', 'Сегодня из сохранённого', '今天：你收藏的', '오늘: 저장한 곳', '今日：保存したもの'],
+  'v50.todayTrip':['Today on your trip', 'Сегодня в поездке', '今天的行程', '오늘의 여행', '今日の旅行'],
+  'v50.todayHide':['Hide for today', 'Скрыть на сегодня', '今天不再显示', '오늘은 숨기기', '今日は非表示'],
+  'v50.ask':['Ask the group', 'Спросить группу', '问问大家', '그룹에 물어보기', 'グループに聞く'],
+  'v50.askNote':['Friends tap yes or no, no sign-in. Their votes come back to you as a link.', 'Друзья нажимают «да» или «нет», без входа. Их голоса вернутся к вам ссылкой.', '朋友点“是”或“否”，无需登录。投票会以链接发回给你。', '친구는 로그인 없이 예/아니요만 누르면 돼요. 투표는 링크로 돌아와요.', '友だちは「はい」「いいえ」を押すだけ。ログイン不要。投票はリンクで返ってきます。'],
+  'v50.voteH':['Vote on these picks', 'Голосуйте за варианты', '为这些选项投票', '이 후보에 투표하세요', 'この候補に投票'],
+  'v50.yes':['Yes', 'Да', '是', '예', 'はい'],
+  'v50.no':['No', 'Нет', '否', '아니요', 'いいえ'],
+  'v50.send':['Send my votes', 'Отправить мои голоса', '发送我的投票', '내 투표 보내기', '投票を送る'],
+  'v50.addVotes':['Add votes', 'Добавить голоса', '添加投票', '투표 추가', '投票を追加'],
+  'v50.pasteHint':['Paste the links or messages friends sent back.', 'Вставьте ссылки или сообщения, которые прислали друзья.', '粘贴朋友发回的链接或消息。', '친구가 보낸 링크나 메시지를 붙여 넣으세요.', '友だちから届いたリンクやメッセージを貼り付けてください。'],
+  'v50.tally':['{y} yes · {n} no', '{y} за · {n} против', '{y} 赞成 · {n} 反对', '찬성 {y} · 반대 {n}', 'はい {y} · いいえ {n}'],
+  'v50.voteAdded':['{n} new votes added.', 'Добавлено новых голосов: {n}.', '已添加 {n} 票。', '새 투표 {n}개를 추가했어요.', '新しい投票を {n} 件追加しました。'],
+  'v50.voteNone':['No new votes found in that text.', 'В этом тексте нет новых голосов.', '这段文字里没有新的投票。', '이 텍스트에서 새 투표를 찾지 못했어요.', 'このテキストに新しい投票はありません。'],
+  'v50.voteLocal':['Votes are kept on this device only.', 'Голоса хранятся только на этом устройстве.', '投票只保存在这台设备上。', '투표는 이 기기에만 저장돼요.', '投票はこの端末にのみ保存されます。'],
+  'v50.voteThanks':['Thanks! Send this link back to the person who asked.', 'Спасибо! Отправьте эту ссылку тому, кто спросил.', '谢谢！把这个链接发回给提问的人。', '고마워요! 이 링크를 물어본 사람에게 보내 주세요.', 'ありがとう！このリンクを聞いた人に送り返してください。'],
+  'v50.copied':['Copied', 'Скопировано', '已复制', '복사됨', 'コピーしました'],
+  'v50.copyLink':['Copy link', 'Скопировать ссылку', '复制链接', '링크 복사', 'リンクをコピー']
+};
+(function(){ for (var k in STR550) if (Object.prototype.hasOwnProperty.call(STR550, k) && !STR[k]) STR[k] = STR550[k]; })();
+// v5.50 (sim #6): Japanese. ja = index 4 of each string row; rows without it show English (i18t falls back to e[0]). The developer's wording, unverified (no native review).
+var I18N_SCRIPT = {ja:/[\u3040-\u30ff\u4e00-\u9fff]/};   // same rule as tools\validate-i18n.ps1: kana or kanji ("無料" is kanji only)
+var STR_JA = {
+  'lang.title':'言語', 'lang.note':'翻訳は新しく、ネイティブのチェックはまだです。場所の名前は英語のままです。', 'theme.title':'テーマと言語',
+  'who.date':'デート', 'who.friends':'友だち', 'who.solo':'ひとり',
+  'home.now':'今すぐの3つ', 'home.today':'今日の3つ', 'home.near':'{x}の近く', 'home.browse':'すべて見る', 'home.more3':'あと3つ',
+  'dt.special':'特別な日（通常の営業時間の代わり）', 'dt.what':'何ができる？', 'dt.dates':'日程', 'dt.practical':'基本情報', 'dt.hours':'営業時間', 'dt.getting':'行き方', 'dt.gtk':'知っておきたいこと', 'dt.been':'行ったことがある', 'dt.cal':'カレンダーに追加',
+  'f.visit':'観光で来ている', 'f.price':'料金', 'f.far':'距離', 'f.io':'屋内・屋外', 'f.booking':'予約', 'f.time':'使える時間', 'f.into':'興味', 'f.free':'無料', 'f.sale':'セール中', 'f.any':'指定なし',
+  'f.drive':'車', 'f.walk':'徒歩', 'f.either':'どちらでも', 'f.inside':'屋内', 'f.outside':'屋外', 'f.walkin':'予約なしでOK', 'f.no21':'21歳以上限定を除く', 'f.under':'${n}以下', 'f.kids':'子ども連れ', 'f.sortBest':'おすすめ順', 'f.sortNear':'近い順',
+  'bk.required':'予約が必要です。行く前にオンラインで時間を選んでください。', 'bk.recommended':'予約がおすすめです。', 'bk.walkin':'予約なしで入れます。', 'bk.none':'予約：記載なし。',
+  'dt.directions':'行き方を見る', 'dt.share':'共有', 'dt.go':'行く', 'dt.call':'電話', 'dt.callFirst':'まず電話', 'dt.web':'公式サイトを確認',
+  'f.more':'その他の絞り込み', 'f.reset':'リセット', 'f.show':'{n}件を表示', 'f.show1':'1件を表示', 'f.none':'該当なし · 条件をゆるめてください', 'f.done':'完了', 'f.hr1':'1時間', 'f.hrs':'{n}時間', 'f.tonight':'今夜', 'f.most':'いちばん絞っている条件',
+  'dt.limitedTime':'期間限定', 'dt.ages':'年齢：{x}', 'dt.noPhone':'電話番号の記載なし。{w}を確認してください。', 'dt.theirWeb':'公式サイト',
+  'sa.all':'{n}件すべて', 'sa.aria':'{g}の{n}件をすべて見る', 'f.nOn':'{n}件オン', 'a.save':'保存：{x}', 'a.saved':'保存済み：{x}', 'a.share':'{x}を共有', 'more.n':'さらに{n}件', 'dt.photo':'写真：{x}',
+  'dt.crowB':'直線距離で{d}', 'dt.fromPinX':'ピン（{x}）から。', 'dt.fromPin0':'ピンから。', 'dt.travelL':'約{t}。', 'dt.rough':'おおよその目安で、ルートではありません。',
+  'dt.website':'ウェブサイト', 'dt.copy':'コピー', 'dt.pin':'あなたのピン', 'dt.hrsUnk':'特別営業、時間は未掲載：まず電話を', 'dt.fromArea':'出発地点「{x}」から。', 'dt.useMine':'現在地を使う', 'dt.or':' または ',
+  'dt.mmFail':'地図を読み込めませんでした。', 'dt.finding':'現在地を探しています...', 'dt.hoursChecked':'営業時間を{d}に確認', 'dt.checked':'{d}に確認', 'dt.onSrc':'（{s}）。', 'dt.source':'出典：', 'dt.srcLink':'出典',
+  'dt.season':'シーズン：{a} – {b}', 'dt.sStart0':'開始日の記載なし', 'dt.sEnd0':'終了日の記載なし', 'dt.notListed':'記載なし', 'dt.open24':'24時間営業', 'dt.noWeekly':'決まった週の営業時間はありません。下の日程とメモを見てください。', 'dt.hoursNC':'営業時間は未確認です。',
+  'dt.validTo':'この営業時間は{d}までのみ確認済みです。', 'dt.free':'無料。', 'dt.plevel':'価格帯 {x}。正確な料金は未掲載。', 'dt.noPrice':'公式サイトに料金の記載なし。', 'dt.disagree':'情報源によって営業時間が違います · まず電話を', 'dt.notConf':'まだ確認できていません。', 'dt.callFirstS':' まず電話を。',
+  'dt.photoOf':'{x}の写真', 'dt.tickets':'チケット', 'dt.reserve':'予約'
+};
+(function(){ for (var k in STR_JA) if (Object.prototype.hasOwnProperty.call(STR_JA, k) && STR[k] && STR[k].length === 4) STR[k] = STR[k].concat([STR_JA[k]]); })();function newFieldsDetailHTML(it, todayKey){ // v5.50 (sim #5, #8): the detail page's session times and locals deals; '' when absent
+  var h = '', en = LANG !== 'en' ? ' lang="en"' : '', ses = sessionsOf(it), ld = localDealsOf(it);
+  var asOf = function(o){ return esc(o.asOf ? tx('v50.asOf', 'As of {d}', {d:fmtDate(o.asOf, todayKey)}) : tx('v50.asOfNo', 'Date not recorded')) + (o.src ? ' · <a href="' + esc(o.src) + '" target="_blank" rel="noopener">' + esc(domainOf(o.src)) + '</a>' : ''); };
+  if (ses) h += '<section class="dt-sec dt-sess"><h2>' + esc(tx('v50.sessH', 'Class and session times')) + '</h2><p' + en + '>' + esc(ses.text) + '</p><p class="small">' + asOf(ses) + '</p></section>';
+  if (ld.length) h += '<section class="dt-sec dt-ldeal"><h2>' + esc(tx('v50.localH', 'Deals for locals')) + '</h2><ul class="hl">' + ld.map(function(x){ return '<li>' + glyphSvg('g-ticket') + '<span><b' + en + '>' + esc(x.who) + '</b>: <span' + en + '>' + esc(x.deal) + '</span><br><small>' + asOf(x) + '</small></span></li>'; }).join('') + '</ul></section>';
+  return h;
+}
 function isCityWord(n){ // "Las Vegas" / "Chicago" / "Oʻahu" (any language): a GPS reading named only by its city says "near you" instead (v5.41-a)
   n = String(n || ''); if (!n) return false;
   for (var s in CITY_NAME_L) if (Object.prototype.hasOwnProperty.call(CITY_NAME_L, s) && CITY_NAME_L[s].indexOf(n) >= 0) return true;
@@ -6721,7 +6804,7 @@ var STATUS_WORDS = {ru:{Mon:'пн', Tue:'вт', Wed:'ср', Thu:'чт', Fri:'п�
 function trStatus(s, lang){ // pure: status / travel / price words in the language; unknown parts stay English
   var l = isLang(lang) ? lang : LANG; s = String(s === null || s === undefined ? '' : s);
   if (l === 'en' || !s) return s;
-  var ix = LANG_IX[l] - 1, W = STATUS_WORDS[l];
+  var ix = LANG_IX[l] - 1, W = STATUS_WORDS[l]; if (!W) return s;   // v5.50: Japanese status phrases are not written yet: the English stays (never 'undefined')
   return s.split(' · ').map(function(part){
     var hcf = /^Closed for (.+)$/.exec(part); if (hcf && HOL_BY_NAME[hcf[1]]) return i18t('closed.for', {x:holNameL(HOL_BY_NAME[hcf[1]], l)}, l);   // v5.22 (tester L1): "Closed for Thanksgiving"
     var s37 = trStatus37(part, ix); if (s37 !== null) return s37;   // v5.37-b4: prices with a unit, residents
@@ -6772,6 +6855,7 @@ function i18nFresh(tr, cur, field){ // pure: tr = the translation entry, cur = t
 }
 function placeTextWith(it, field, lang, trMap, hashMap){ // pure -> {v, lang}: the field in `lang` when it is safe to show, else the English
   var en = fieldEnOf(it, field), out = {v:en, lang:'en'};
+  var sc = I18N_SCRIPT[lang], scOk = function(s){ return !sc || sc.test(String(s)); };   // v5.50: a Japanese field must contain kana or kanji (else English)
   if (!it || !isLang(lang) || lang === 'en' || !I18N_FIELD_LETTER[field]) return out;
   var tr = trMap && Object.prototype.hasOwnProperty.call(trMap, it.id) ? trMap[it.id] : null;
   if (!tr || !i18nFresh(tr, hashMap ? hashMap[it.id] : undefined, field)) return out;
@@ -6779,16 +6863,16 @@ function placeTextWith(it, field, lang, trMap, hashMap){ // pure -> {v, lang}: t
   if (field === 'good_to_know') { // v5.28: the same Q&As in the same order, every number kept; the source links stay the English ones
     var eg = Array.isArray(en) ? en.filter(function(q){ return q && q.q && q.a; }) : [];
     if (!eg.length || !Array.isArray(x) || x.length !== eg.length) return out;
-    for (var j = 0; j < x.length; j++) if (!x[j] || typeof x[j].q !== 'string' || typeof x[j].a !== 'string' || !x[j].q.trim() || !x[j].a.trim() || !numsKept(eg[j].q, x[j].q) || !numsKept(eg[j].a, x[j].a)) return out;
+    for (var j = 0; j < x.length; j++) if (!x[j] || typeof x[j].q !== 'string' || typeof x[j].a !== 'string' || !x[j].q.trim() || !x[j].a.trim() || !numsKept(eg[j].q, x[j].q) || !numsKept(eg[j].a, x[j].a) || !scOk(x[j].a)) return out;
     return {v:x.map(function(q, k){ return {q:q.q, a:q.a, source:eg[k].source}; }), lang:lang};
   }
   if (field === 'highlights') {
     var ea = Array.isArray(en) ? en.filter(Boolean).map(String) : [];
     if (!ea.length || !Array.isArray(x) || x.length !== ea.length) return out;
-    for (var i = 0; i < x.length; i++) if (typeof x[i] !== 'string' || !x[i].trim() || !numsKept(ea[i], x[i])) return out;
+    for (var i = 0; i < x.length; i++) if (typeof x[i] !== 'string' || !x[i].trim() || !numsKept(ea[i], x[i]) || !scOk(x[i])) return out;
     return {v:x.slice(), lang:lang};
   }
-  if (typeof x !== 'string' || !x.trim() || typeof en !== 'string' || !en.trim() || !numsKept(en, x)) return out;
+  if (typeof x !== 'string' || !x.trim() || typeof en !== 'string' || !en.trim() || !numsKept(en, x) || !scOk(x)) return out;
   return {v:x, lang:lang};
 }
 function placeText(it, field){ var c = I18N.cache[LANG]; return placeTextWith(it, field, LANG, c ? c.places : null, I18N.hash); }
@@ -6837,11 +6921,11 @@ function staticLang(){ // v5.22 (tester M1): words that live in the page's own H
   } catch (e) {}
 }
 // v5.38: ?lang= links. langFromUrl: pure, '?lang=ru' / 'zh' / 'zh-Hans' / 'ko' / 'en' -> the code, else null. langQ: the url with ?lang=xx for a non-English language (any old lang= dropped; the #part kept).
-var LANG_PARAM = {'en':'en', 'ru':'ru', 'zh-Hans':'zh', 'ko':'ko'};
-function langFromUrl(search){ var m = /[?&]lang=([^&#]*)/i.exec(String(search || '')); if (!m) return null; var v = ''; try { v = decodeURIComponent(m[1]).toLowerCase().replace(/_/g, '-'); } catch (e) { return null; } return v === 'ru' ? 'ru' : /^zh(-hans|-cn|-sg)?$/.test(v) || v === 'cn' ? 'zh-Hans' : v === 'ko' || v === 'kr' ? 'ko' : v === 'en' ? 'en' : null; }
+var LANG_PARAM = {'en':'en', 'ru':'ru', 'zh-Hans':'zh', 'ko':'ko', 'ja':'ja'};
+function langFromUrl(search){ var m = /[?&]lang=([^&#]*)/i.exec(String(search || '')); if (!m) return null; var v = ''; try { v = decodeURIComponent(m[1]).toLowerCase().replace(/_/g, '-'); } catch (e) { return null; } return v === 'ru' ? 'ru' : /^zh(-hans|-cn|-sg)?$/.test(v) || v === 'cn' ? 'zh-Hans' : v === 'ko' || v === 'kr' ? 'ko' : v === 'ja' || v === 'jp' ? (JA_READY ? 'ja' : null) : v === 'en' ? 'en' : null; }
 function langQ(u, lang){ var l = isLang(lang) ? lang : LANG, h = '', i; u = String(u || ''); i = u.indexOf('#'); if (i >= 0) { h = u.slice(i); u = u.slice(0, i); } u = u.replace(/([?&])lang=[^&]*(&|$)/i, function(m, a, b){ return b ? a : ''; }); if (l !== 'en') u += (u.indexOf('?') < 0 ? '?' : '&') + 'lang=' + LANG_PARAM[l]; return u + h; }
 function setLang(code, keep){ // keep = this visit only (test hooks)
-  var l = isLang(code) ? code : 'en';
+  var l = langOn(code) ? code : 'en';
   LANG = l;
   try { document.documentElement.setAttribute('lang', l); document.documentElement.style.setProperty('--today-w', JSON.stringify(tx('wx.today', 'Today'))); } catch (e) {}   // v5.28: the hours table's Today tag
   if (!keep) { Platform.store.set(LANG_KEY, l); Platform.store.set(LANG_PICK_KEY, '1'); }   // v5.46: a pick by hand
@@ -7831,7 +7915,12 @@ var SEARCH_SYN_RAW = [
   ['beach', 'beaches', 'пляж', 'пляжи', '海滩', '沙滩', '해변', '비치', '해수욕장'],
   ['museum', 'museums', '\u043c\u0443\u0437\u0435\u0439', '\u043c\u0443\u0437\u0435\u0438', '\u535a\u7269\u9986', '\u7f8e\u672f\u9986', '\ubc15\ubb3c\uad00', '\ubbf8\uc220\uad00'],
   ['free', '\u0431\u0435\u0441\u043f\u043b\u0430\u0442\u043d\u043e', '\u0431\u0435\u0441\u043f\u043b\u0430\u0442\u043d\u044b\u0439', '\u0431\u0435\u0441\u043f\u043b\u0430\u0442\u043d\u0430\u044f', '\u514d\u8d39', '\ubb34\ub8cc'],
-  ['park', 'parks', '\u043f\u0430\u0440\u043a', '\u043f\u0430\u0440\u043a\u0438', '\u516c\u56ed', '\uacf5\uc6d0']
+  ['park', 'parks', '\u043f\u0430\u0440\u043a', '\u043f\u0430\u0440\u043a\u0438', '\u516c\u56ed', '\uacf5\uc6d0'],
+  // v5.50 (sim #9): massage / spa / sauna / concerts. Each word in ONE row only (lesson V541D-3); the links between them are one-way (SEARCH_ONEWAY_G). ru / zh / ko / ja unverified (no native review)
+  ['massage', 'massages', 'lomilomi', '\u043c\u0430\u0441\u0441\u0430\u0436', '\u043c\u0430\u0441\u0441\u0430\u0436\u0438', '\u6309\u6469', '\ub9c8\uc0ac\uc9c0', '\u30de\u30c3\u30b5\u30fc\u30b8'],
+  ['spa', 'spas', 'day spa', '\u0441\u043f\u0430', '\u6c34\u7597', '\uc2a4\ud30c', '\u30b9\u30d1'],
+  ['sauna', 'saunas', 'banya', 'bathhouse', '\u0441\u0430\u0443\u043d\u0430', '\u0441\u0430\u0443\u043d\u044b', '\u0431\u0430\u043d\u044f', '\u6851\u62ff', '\uc0ac\uc6b0\ub098', '\u30b5\u30a6\u30ca'],
+  ['concert', 'concerts', '\u043a\u043e\u043d\u0446\u0435\u0440\u0442', '\u043a\u043e\u043d\u0446\u0435\u0440\u0442\u044b', '\u97f3\u4e50\u4f1a', '\u6f14\u5531\u4f1a', '\ucf58\uc11c\ud2b8', '\u30b3\u30f3\u30b5\u30fc\u30c8']
 ];
 var SEARCH_SYN = null;
 function synMap(){ // normalized word -> its whole row (normalized; row[0] = the group's name)
@@ -7860,7 +7949,14 @@ function searchTokens(q){ // the typed words; known two-word phrases stay togeth
   return out;
 }
 var SEARCH_ONEWAY = {fire:['fireworks', 'firework']};   // v5.46: "fire" also finds fireworks (not the other way round: "fireworks" never lists fire-knife luaus)
-var SEARCH_ONEWAY_G = {'surf lesson':['surf', 'surfing']};   // v5.49: any word of the "surf lesson" row also finds plain surf places (beaches, the Eddie), listed after the lessons
+var SEARCH_ONEWAY_G = {'surf lesson':['surf', 'surfing'], massage:['spa', 'spas'], sauna:['spa', 'spas'], concert:['symphony', 'orchestra']};   // v5.49: any word of the "surf lesson" row also finds plain surf places (beaches, the Eddie), listed after the lessons. v5.50: "massage" / "sauna" also find spas, "concert" an orchestra (one way only)
+var SEARCH_SPA_G = {massage:1, spa:1, sauna:1};   // v5.50 (sim #9): a search for one of these rows lists spa places first (searchSort)
+var SEARCH_BYDATE_G = {concert:1};   // v5.50 (sim #9): "concert(s)" lists by the next date (soonest first)
+function isSpaItem(it){ // v5.50: a spa, sauna, bathhouse or massage place (tags / name); pure
+  var t = (Array.isArray(it && it.tags) ? it.tags : []).join(' ').toLowerCase();
+  return /(^|[\s-])(spa|sauna|massage|banya|bathhouse|lomilomi|hydrotherapy)($|[\s-])/.test(t) || /\b(spa|sauna|bath ?house|banya)\b/i.test(String(it && it.name || ''));
+}
+function searchGroups(q){ var m = synMap(), g = {}; searchTokens(q).forEach(function(t){ var r = m[t]; if (r) g[r[0]] = 1; }); return g; }   // v5.50: the search-word rows (by their first word) the typed words belong to
 var SEARCH_PAIR = {'surf lesson':[['surf', 'surfing'], ['lesson', 'lessons', 'school', 'schools', 'class', 'classes', 'instructor', 'instructors']]};   // v5.49: a surf word plus a lesson word in the place's own fields (not the notes) = a lesson ("Ohana Surf Project", kind Classes, "lessons")
 var SEARCH_STRONG_ONLY = {fire:1, fires:1, torch:1, torches:1};   // v5.49: these bare words count in the name, kind, tags and hook only, never in the description or notes ("a fire-and-ice hot stone massage", "fires everything", "Roasting on an Open Fire")
 function searchAlts(tok){ var r = synMap()[tok]; return r ? [tok].concat(r.filter(function(w){ return w !== tok; })) : [tok]; }
@@ -7935,14 +8031,14 @@ function fuzzyScore(tok, sx){
 }
 function searchItems(items, q){ // [{it, score, fuzzy, weak, top}] best first (by how well it matches; the list on screen re-sorts with searchSort)
   var toks = searchTokens(q); if (!toks.length) return [];
-  var out = [], exact = false, whole = snorm(q);
+  var out = [], exact = false, whole = snorm(q), grp = searchGroups(q), spaQ = Object.keys(grp).some(function(g){ return SEARCH_SPA_G[g]; }), dateQ = Object.keys(grp).some(function(g){ return SEARCH_BYDATE_G[g]; });   // v5.50
   items.forEach(function(it){
     var sx = searchIndex(it), sum = 0, fz = false, weak = false, broad = false;
     for (var i = 0; i < toks.length; i++) { var h = tokenHit(toks[i], sx), s = h.s; if (!s) return; if (s === FUZZY_SCORE) fz = true; if (s <= NOTE_SCORE) weak = true; if (h.broad) broad = true; sum += s; }
     var top = sx.name === whole || (whole.indexOf(' ') > 0 && sx.name.indexOf(whole + ' ') === 0) || (!!sx.nameT && (sx.nameT === whole || (whole.indexOf(' ') > 0 && sx.nameT.indexOf(whole + ' ') === 0)));   // she typed the place's name (English or translated)
     if (top) sum += 50;
     if (!fz) exact = true;
-    out.push({it:it, score:sum, fuzzy:fz, weak:weak, top:top, broad:broad});
+    out.push({it:it, score:sum, fuzzy:fz, weak:weak, top:top, broad:broad, spa:spaQ && isSpaItem(it), byDate:dateQ});
   });
   if (exact) out = out.filter(function(r){ return !r.fuzzy; });
   out.sort(function(a, b){ return b.score - a.score || (a.it.name < b.it.name ? -1 : a.it.name > b.it.name ? 1 : 0); });
@@ -7953,15 +8049,16 @@ function searchItems(items, q){ // [{it, score, fuzzy, weak, top}] best first (b
 function searchRank(c){ var k = c.st && c.st.key; if (k === 'season' || k === 'gone' || k === 'ended') return 2; return openThen(c) ? 0 : 1; }
 function searchSort(rows){ // rows: [{c, weak, top}]
   function d(c){ return c.dist === null || c.dist === undefined ? 1e9 : c.dist; }
+  function nx(c){ return c.st && c.st.open ? 0 : nextOpenMs(c); }   // v5.50: happening now first, then the next date
   return rows.sort(function(a, b){
     var ra = searchRank(a.c), rb = searchRank(b.c);
-    return (b.top ? 1 : 0) - (a.top ? 1 : 0) || (a.broad ? 1 : 0) - (b.broad ? 1 : 0) || (ra === 2 ? 1 : 0) - (rb === 2 ? 1 : 0) || (a.weak ? 1 : 0) - (b.weak ? 1 : 0) || ra - rb || d(a.c) - d(b.c) || (a.c.item.name < b.c.item.name ? -1 : a.c.item.name > b.c.item.name ? 1 : 0);
+    return (b.top ? 1 : 0) - (a.top ? 1 : 0) || (b.spa ? 1 : 0) - (a.spa ? 1 : 0) || (a.broad ? 1 : 0) - (b.broad ? 1 : 0) || (ra === 2 ? 1 : 0) - (rb === 2 ? 1 : 0) || (a.weak ? 1 : 0) - (b.weak ? 1 : 0) || (a.byDate && b.byDate ? nx(a.c) - nx(b.c) : 0) || ra - rb || d(a.c) - d(b.c) || (a.c.item.name < b.c.item.name ? -1 : a.c.item.name > b.c.item.name ? 1 : 0);
   });
 }
 
 /* Hash links: "#<id>" opens that place. Only plain "#name" hashes pass through claude.ai, so the id is the whole hash. */
 var HASH_WORDS = {selftest:1, tip:1, home:1, browse:1, map:1, been:1, saved:1, search:1};
-function hashItemId(hash){ var s = String(hash || '').replace(/^#/, ''); try { s = decodeURIComponent(s); } catch (e) {} if (/^[wft]_/i.test(s)) return '';   /* v5.35: "#t_..." is a trip invite */   // v5.8 (v5.11: "#f_..." is a friend invite): "#w_..." is a friend's list link, never a place
+function hashItemId(hash){ var s = String(hash || '').replace(/^#/, ''); try { s = decodeURIComponent(s); } catch (e) {} if (/^[wftvr]_/i.test(s)) return '';   /* v5.35: "#t_..." is a trip invite */   // v5.8 (v5.11: "#f_..." is a friend invite): "#w_..." is a friend's list link, never a place
   return (/^[A-Za-z0-9][A-Za-z0-9_.-]{1,80}$/.test(s) && !HASH_WORDS[s.toLowerCase()]) ? s : ''; }
 
 /* Share text and calendar entry */
@@ -7977,18 +8074,167 @@ function calEvent(c, link){ // when she'd be there: the time she is planning for
   if (st.open && st.closesAt && !st.endUnknown && st.closesAt > start && end > st.closesAt) end = st.closesAt;
   return {id:String(it.id), title:String(nameL(it)), start:start, end:end, where:String(it.address || ''), link:link || ''};
 }
-function icsFor(ev, stampMs){
-  var L = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Off-Grid//EN', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH', 'BEGIN:VEVENT',
-    'UID:' + ev.id + '-' + icsStamp(ev.start) + '@chicago-fun-finder', 'DTSTAMP:' + icsStamp(stampMs), 'DTSTART:' + icsStamp(ev.start), 'DTEND:' + icsStamp(ev.end), 'SUMMARY:' + icsEsc(ev.title)];
+function icsFor(ev, stampMs){ return icsWrap([ev], stampMs); }   // v5.50: one event (same text as before when it has no alarms)
+function icsWrap(evs, stampMs){ // v5.50: one calendar file with every event (the whole trip)
+  var L = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Off-Grid//EN', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH'];
+  evs.forEach(function(ev){ L = L.concat(vevLines(ev, stampMs)); });
+  L.push('END:VCALENDAR');
+  return L.join('\r\n') + '\r\n';
+}
+function vevLines(ev, stampMs){
+  var L = ['BEGIN:VEVENT', 'UID:' + ev.id + '-' + icsStamp(ev.start) + '@chicago-fun-finder', 'DTSTAMP:' + icsStamp(stampMs), 'DTSTART:' + icsStamp(ev.start), 'DTEND:' + icsStamp(ev.end), 'SUMMARY:' + icsEsc(ev.title)];
   if (ev.where) L.push('LOCATION:' + icsEsc(ev.where));
   if (ev.link) { L.push('URL:' + ev.link); L.push('DESCRIPTION:' + icsEsc(ev.link)); }
-  L.push('END:VEVENT', 'END:VCALENDAR');
-  return L.join('\r\n') + '\r\n';
+  (ev.alarms || []).forEach(function(a){ L.push('BEGIN:VALARM', 'ACTION:DISPLAY', 'DESCRIPTION:' + icsEsc(ev.title), a.abs ? 'TRIGGER;VALUE=DATE-TIME:' + icsStamp(a.abs) : 'TRIGGER:' + a.rel, 'END:VALARM'); });   // v5.50 (sim #2) reminders
+  L.push('END:VEVENT');
+  return L;
+}
+/* v5.50 (sim #2) reminders without a server: a calendar file whose events carry alarms (2 hours before + 9 am that day, city time).
+   The phone's own calendar rings them; nothing is sent anywhere. Not tested on a real iPhone (built, not tested). */
+var REMIND_MORNING_MIN = 540;
+function remindAlarms(ev, slug){ // pure: [{abs:ms} (9 am that day, only when it is still before the start and not the same moment as the 2-hour alert), {rel:'-PT2H'}]
+  var c = CITY_BY[slug] || CITY, k = withTZ(c.timezone, function(){ return cparts(ev.start).key; }), nine = fromCityTime(c.slug, k, REMIND_MORNING_MIN), out = [];
+  if (nine < ev.start && nine !== ev.start - 7200000) out.push({abs:nine});
+  out.push({rel:'-PT2H'});
+  return out;
+}
+function calDeliver(name, ics, ev, okMsg){ // the existing "Add to calendar" path: save the file, else (claude.ai) the copy sheet
+  Platform.saveFile(name, ics, 'text/calendar;charset=utf-8').then(function(saved){
+    if (saved) { toast(okMsg); return; }
+    openSmall('Add to calendar', function(){
+      var t = calText(ev, cparts(nowMs()).key);
+      $('pSmallBody').innerHTML = '<p class="p-note">A page inside Claude can\u2019t hand your phone a calendar file. Copy these details into a new event, or open Google Calendar with them filled in.</p><pre class="calbox">' + esc(t) + '</pre>' +
+        '<div class="linkrow"><button class="mini-btn" type="button" data-copy="' + esc(t) + '">' + glyphSvg('i-copy') + '<span>' + esc(tx('dt.copy', 'Copy')) + '</span></button><a class="mini-btn" href="' + esc(gcalLink(ev)) + '" target="_blank" rel="noopener">' + glyphSvg('i-cal') + 'Google Calendar</a></div>';
+    });
+  });
+}
+function remindMe(id){
+  var c = findComputed(id); if (!c) return;
+  var ev = calEvent(c, Platform.linkFor(id) || safeUrl(c.item.website)); ev.alarms = remindAlarms(ev, cityOf(c.item));
+  calDeliver(String(id).replace(/[^A-Za-z0-9_-]+/g, '-') + '-reminder.ics', icsFor(ev, Date.now()), ev, tx('v50.remindNote', 'Adds it to your calendar with alerts 2 hours before and at 9 am that day.'));
+}
+function tripIcsEvents(t, link){ // the trip's day-by-day plan (the same engine as "Generate itinerary") as events with alarms
+  var r = itinMake(t), out = [];
+  (r.days || []).forEach(function(d){ (d.stops || []).forEach(function(s){
+    var it = SID_INDEX[s.sid]; if (!it || !isKey(d.key)) return;
+    var st = fromCityTime(t.city, d.key, s.s), en = fromCityTime(t.city, d.key, Math.max(s.e, s.s + 15));
+    var ev = {id:String(it.id), title:String(nameL(it)), start:st, end:en, where:String(it.address || ''), link:(link ? link(it.id) : '') || safeUrl(it.website) || ''};
+    ev.alarms = remindAlarms(ev, t.city); out.push(ev);
+  }); });
+  return out;
+}
+function tripIcsSave(){
+  var t = tripFind(tripStore(), TRIP.cur); if (!t) return;
+  var evs = tripIcsEvents(t, function(id){ return Platform.linkFor(id); });
+  if (!evs.length) { toast(tripT('slEmpty2')); return; }
+  Platform.saveFile('trip-' + String(t.city).replace(/[^a-z0-9-]/g, '') + '-' + t.from + '.ics', icsWrap(evs, Date.now()), 'text/calendar;charset=utf-8').then(function(saved){
+    if (saved) toast(tx('v50.remindNote', 'Adds it to your calendar with alerts 2 hours before and at 9 am that day.'));
+    else openSmall(tx('v50.tripIcs', 'Whole trip to calendar'), function(){ $('pSmallBody').innerHTML = '<pre class="calbox">' + esc(evs.map(function(ev){ return calText(ev, cparts(nowMs()).key); }).join('\n\n')) + '</pre>'; });
+  });
+}
+/* v5.50 (sim #2) "Today from your saved / trip": on open, saved places and trip places that are open today or have an event today (this city only). */
+var TODAY_HIDE_KEY = 'og.today.hide.v1';
+function todayPicks(saved, trip, T, ctx){ // pure: [{c, trip}] (trip places first, at most 3)
+  var p = cparts(T), seen = {}, out = [];
+  function add(it, isTrip){
+    if (!it || seen[it.id] || out.length >= 3) return; seen[it.id] = 1;
+    var c = computeItem(it, T, ctx), st = c.st || {}; if (st.key === 'ended' || st.key === 'gone' || st.key === 'season') return;
+    var later = isNum(st.opensAt) && cparts(st.opensAt).key === p.key, evT = st.ev && isNum(st.ev.nextMs) && cparts(st.ev.nextMs).key === p.key;
+    if (!(st.open || later || evT)) return;
+    annotate(c, p); out.push({c:c, trip:!!isTrip});
+  }
+  (trip || []).forEach(function(it){ add(it, true); });
+  (saved || []).forEach(function(it){ add(it, false); });
+  return out;
+}
+function todayCardHTML(){
+  if (!DATA_LOADED || UI.planning || UI.anyDay) return '';
+  var T = nowMs(), tk = cparts(T).key; if (Platform.store.get(TODAY_HIDE_KEY, '') === tk) return '';
+  var here = function(it){ return it && cityOf(it) === CITY.slug; };
+  var saved = savedIds.map(findItem).filter(here), tr = tripCur(), trip = [];
+  if (tr && tr.city === CITY.slug && tk >= tr.from && tk <= tr.to) trip = tr.sids.map(function(s){ return SID_INDEX[s]; }).filter(here);
+  if (!saved.length && !trip.length) return '';
+  var L = todayPicks(saved, trip, T, ctxNow()); if (!L.length) return '';
+  var head = L.some(function(x){ return x.trip; }) ? tx('v50.todayTrip', 'Today on your trip') : tx('v50.todayH', 'Today from your saved');
+  return '<div class="today-card" role="region" aria-label="' + esc(head) + '"><div class="tc-h"><b>' + esc(head) + '</b><button class="tc-x" type="button" data-act="todayhide" aria-label="' + esc(tx('v50.todayHide', 'Hide for today')) + '">' + glyphSvg('i-close') + '</button></div><ul>' +
+    L.map(function(x){ var c = x.c; return '<li><button type="button" data-act="todayopen" data-v="' + esc(c.item.id) + '"><span class="tc-n">' + esc(shortName(c.item)) + '</span><span class="tc-s ' + esc(c.d.tone) + '">' + esc(trStatus(c.d.text)) + '</span></button></li>'; }).join('') + '</ul></div>';
 }
 function calText(ev, todayKey){ var q = cparts(ev.start); return ev.title + '\n' + fmtDayDate(q.key, todayKey) + ', ' + fmtTime(q.min) + ' \u2013 ' + fmtClock(ev.end) + ' (' + CITY.name + ' time)' +(ev.where ? '\n' + ev.where : '') + (ev.link ? '\n' + ev.link : ''); }
 function gcalLink(ev){ return 'https://calendar.google.com/calendar/render?action=TEMPLATE&text=' + encodeURIComponent(ev.title) + '&dates=' + icsStamp(ev.start) + '/' + icsStamp(ev.end) + (ev.where ? '&location=' + encodeURIComponent(ev.where) : '') + (ev.link ? '&details=' + encodeURIComponent(ev.link) : ''); }
 
-/* ================= spots for "where am I" (approximate points, typed from general knowledge: needs check) ================= */
+/* ================= v5.50 (sim #3) serverless group vote =================
+   "Ask the group" -> a link with the picks in the hash (#v_<city>_<sid.sid...>, short ids only). A friend opens it, taps yes / no on each,
+   "Send my votes" -> a link #r_<voter>_<sid>y.<sid>n... with a random per-device voter id (no name, email or location). The organizer opens
+   that link or pastes the returned links / text into "Add votes"; the tally lives in this device's localStorage only. The hash is never
+   sent to a server (the browser keeps it). The Google-sign-in polls are separate and unchanged. */
+var GV_VOTER_KEY = 'og.voter.v1', GV_TALLY_KEY = 'og.gvotes.v1', GV_MAX = 12, GV = {ask:null, mine:{}, reply:''};
+function gvNewId(){ var a = 'abcdefghijkmnpqrstuvwxyz23456789', v = '', r = null; try { r = new Uint8Array(8); crypto.getRandomValues(r); } catch (e) { r = null; } for (var i = 0; i < 8; i++) v += a.charAt((r ? r[i] : Math.floor(Math.random() * 256)) % a.length); return v; }
+function gvVoterId(){ var v = Platform.store.get(GV_VOTER_KEY, ''); if (!/^[a-z0-9]{6,12}$/.test(String(v))) { v = gvNewId(); Platform.store.set(GV_VOTER_KEY, v); } return v; }
+function gvBase(){ try { return String(location.href).split('#')[0]; } catch (e) { return ''; } }
+function gvSids(a){ var seen = {}; return (a || []).map(Number).filter(function(x){ if (!(x > 0 && x < 1e7 && Math.floor(x) === x) || seen[x]) return false; seen[x] = 1; return true; }).slice(0, GV_MAX); }
+function gvAskHash(sids, city){ var s = gvSids(sids); return s.length ? '#v_' + (CITY_BY[city] ? city : CITY.slug) + '_' + s.join('.') : ''; }
+function gvParseAsk(h){ var m = /^#?v_([a-z0-9-]{2,20})_(\d{1,7}(?:\.\d{1,7}){0,11})$/.exec(String(h || '')); return m ? {city:m[1], sids:gvSids(m[2].split('.'))} : null; }
+function gvReplyHash(voter, votes){ var k = Object.keys(votes || {}).filter(function(s){ return (votes[s] === 'y' || votes[s] === 'n') && gvSids([s]).length; }); return k.length && /^[a-z0-9]{6,12}$/.test(voter) ? '#r_' + voter + '_' + k.map(function(s){ return s + votes[s]; }).join('.') : ''; }
+function gvParseReplies(text){ // every "r_<voter>_<sid>y.<sid>n" in pasted links or text -> [{voter, votes:{sid:'y'|'n'}}]
+  var out = [], re = /r_([a-z0-9]{6,12})_(\d{1,7}[yn](?:\.\d{1,7}[yn]){0,11})/g, m;
+  while ((m = re.exec(String(text || ''))) !== null) { var v = {}; m[2].split('.').forEach(function(x){ v[+x.slice(0, -1)] = x.slice(-1); }); out.push({voter:m[1], votes:v}); }
+  return out;
+}
+function gvMerge(tally, replies){ // pure -> {tally, added}: the latest vote per voter and place counts once
+  var t = JSON.parse(JSON.stringify(tally || {})), n = 0;
+  (replies || []).forEach(function(r){ Object.keys(r.votes).forEach(function(s){ var row = t[s] || (t[s] = {}); if (row[r.voter] !== r.votes[s]) { row[r.voter] = r.votes[s]; n++; } }); });
+  return {tally:t, added:n};
+}
+function gvCount(tally, sid){ var row = (tally || {})[sid] || {}, y = 0, n = 0; Object.keys(row).forEach(function(k){ if (row[k] === 'y') y++; else if (row[k] === 'n') n++; }); return {y:y, n:n}; }
+function gvTally(){ var x = Platform.store.get(GV_TALLY_KEY, {}); return x && typeof x === 'object' && !Array.isArray(x) ? x : {}; }
+function gvAdd(text){ var r = gvMerge(gvTally(), gvParseReplies(text)); if (r.added) Platform.store.set(GV_TALLY_KEY, r.tally); return r.added; }
+function gvShare(url, text){
+  var done = function(){ toast(tx('v50.copied', 'Copied')); };
+  try { if (navigator.share && !Platform.inFrame) { navigator.share({text:text, url:url}).catch(function(){}); return; } } catch (e) {}
+  Platform.copy(url).then(done, function(){ toast(url); });
+}
+function gvLinkBox(url){ return '<input class="gv-link" type="text" readonly value="' + esc(url) + '" aria-label="Link" onfocus="this.select()">'; }
+function gvAskOpen(sids, city){ GV.ask = {sids:gvSids(sids), city:CITY_BY[city] ? city : CITY.slug}; openSmall(tx('v50.ask', 'Ask the group'), gvAskRender); }
+function gvAskRender(){
+  var a = GV.ask; if (!a) return; var url = gvBase() + gvAskHash(a.sids, a.city), T = gvTally();
+  var rows = a.sids.map(function(s){ var it = SID_INDEX[s]; if (!it) return ''; var k = gvCount(T, s); return '<li><span class="gv-n">' + esc(shortName(it)) + '</span><span class="gv-t">' + esc(tx('v50.tally', '{y} yes \u00b7 {n} no', {y:k.y, n:k.n})) + '</span></li>'; }).join('');
+  $('pSmallBody').innerHTML = '<div class="gv"><p class="p-note">' + esc(tx('v50.askNote', 'Friends tap yes or no, no sign-in. Their votes come back to you as a link.')) + '</p>' + gvLinkBox(url) +
+    '<div class="linkrow"><button class="mini-btn" type="button" data-gv="share">' + glyphSvg('i-share') + '<span>' + esc(i18L('dt.share', 'Share')) + '</span></button><button class="mini-btn" type="button" data-gv="copy">' + glyphSvg('i-copy') + '<span>' + esc(tx('v50.copyLink', 'Copy link')) + '</span></button></div>' +
+    '<ul class="gv-list">' + rows + '</ul>' +
+    '<label class="gv-lab" for="gvPaste">' + esc(tx('v50.addVotes', 'Add votes')) + '</label><textarea id="gvPaste" rows="3" placeholder="' + esc(tx('v50.pasteHint', 'Paste the links or messages friends sent back.')) + '"></textarea>' +
+    '<div class="linkrow"><button class="mini-btn" type="button" data-gv="add">' + glyphSvg('i-check') + '<span>' + esc(tx('v50.addVotes', 'Add votes')) + '</span></button></div><p class="small">' + esc(tx('v50.voteLocal', 'Votes are kept on this device only.')) + '</p></div>';
+}
+function gvVoteOpen(ask){ GV.ask = ask; GV.mine = {}; GV.reply = ''; openSmall(tx('v50.voteH', 'Vote on these picks'), gvVoteRender); }
+function gvVoteRender(){
+  var a = GV.ask; if (!a) return;
+  var rows = a.sids.map(function(s){ var it = SID_INDEX[s]; if (!it) return ''; var v = GV.mine[s] || '', g = genreOf(it);
+    return '<li class="gv-v" style="--c:' + genreColor(g) + '"><span class="pl-ph">' + kindSvg(g) + (firstPhoto(it) ? '<img src="' + esc(firstPhoto(it).file) + '" alt="" loading="lazy" data-fb="1">' : '') + '</span><span class="gv-n">' + esc(shortName(it)) + '<small>' + esc(rowWhatText(it)) + '</small></span>' +
+      '<span class="gv-yn"><button type="button" data-gv="y" data-v="' + s + '" aria-pressed="' + (v === 'y') + '">' + esc(tx('v50.yes', 'Yes')) + '</button><button type="button" data-gv="n" data-v="' + s + '" aria-pressed="' + (v === 'n') + '">' + esc(tx('v50.no', 'No')) + '</button></span></li>'; }).join('');
+  var any = Object.keys(GV.mine).length > 0;
+  $('pSmallBody').innerHTML = '<div class="gv"><ul class="gv-list">' + rows + '</ul>' + (GV.reply ? '<p class="p-note">' + esc(tx('v50.voteThanks', 'Thanks! Send this link back to the person who asked.')) + '</p>' + gvLinkBox(GV.reply) : '') +
+    '<div class="linkrow"><button class="btn-primary" type="button" data-gv="send"' + (any ? '' : ' disabled') + '>' + glyphSvg('i-send') + '<span>' + esc(tx('v50.send', 'Send my votes')) + '</span></button></div></div>';
+  wireImages($('pSmallBody'));
+}
+function rowWhatText(it){ var h = String(it.hook || ''); return h.length > 70 ? h.slice(0, 68) + '\u2026' : h; }
+function gvClick(b){
+  var a = b.getAttribute('data-gv'), v = +b.getAttribute('data-v');
+  if (b.hasAttribute('data-gvask')) { var ids = savedIds.filter(function(id){ var it = findItem(id); return it && cityOf(it) === CITY.slug; }).map(function(id){ return ID_SID[id]; }).filter(Boolean); gvAskOpen(ids, CITY.slug); return; }
+  if (a === 'share' || a === 'copy') { var url = gvBase() + gvAskHash(GV.ask.sids, GV.ask.city); if (a === 'share') gvShare(url, tx('v50.voteH', 'Vote on these picks')); else Platform.copy(url).then(function(){ toast(tx('v50.copied', 'Copied')); }, function(){ toast(url); }); return; }
+  if (a === 'add') { var n = gvAdd(($('gvPaste') || {}).value || ''); toast(n ? tx('v50.voteAdded', '{n} new votes added.', {n:n}) : tx('v50.voteNone', 'No new votes found in that text.')); gvAskRender(); return; }
+  if (a === 'y' || a === 'n') { GV.mine[v] = GV.mine[v] === a ? '' : a; if (!GV.mine[v]) delete GV.mine[v]; gvVoteRender(); return; }
+  if (a === 'send') { GV.reply = gvBase() + gvReplyHash(gvVoterId(), GV.mine); gvVoteRender(); gvShare(GV.reply, tx('v50.send', 'Send my votes')); }
+}
+document.addEventListener('click', function(e){ var b = e.target && e.target.closest ? e.target.closest('[data-gv],[data-gvask]') : null; if (b) { e.preventDefault(); gvClick(b); } });
+function gvHash(h){ // an incoming vote link (#v_) or a returned votes link (#r_)
+  (function w(){ if (!DATA_LOADED) { setTimeout(w, 200); return; }
+    try { history.replaceState(null, '', location.pathname + location.search); } catch (e) {}
+    var ask = gvParseAsk(h);
+    if (ask) { ask.sids = ask.sids.filter(function(s){ return SID_INDEX[s]; }); if (ask.sids.length) gvVoteOpen(ask); return; }
+    var rp = gvParseReplies(h); if (!rp.length) return;
+    var n = gvAdd(h); toast(n ? tx('v50.voteAdded', '{n} new votes added.', {n:n}) : tx('v50.voteNone', 'No new votes found in that text.'));
+    gvAskOpen(Object.keys(rp[0].votes).map(Number).filter(function(s){ return SID_INDEX[s]; }), CITY.slug);
+  })();
+}/* ================= spots for "where am I" (approximate points, typed from general knowledge: needs check) ================= */
 var SPOTS = CITY.spots;   // v5.48: the current city's spots (setCityCore), from cities/<slug>.json
 var QUICK_PICKS = CITY.picks.slice();
 
@@ -9037,8 +9283,8 @@ function thumbHTML(c, o){
   var it = c.item, g = c.genre || genreOf(it);
   if (o.date && isKey(o.date)) { var dd = dayDiff(c.st.p.key, o.date); return '<div class="thumb date"><small>' + (dd > 10 ? monShortL(+o.date.slice(5, 7) - 1) : dowShortL(wdOfKey(o.date))) + '</small><b>' + (+o.date.slice(8)) + '</b></div>'; }
   if (o.hollow) return '<div class="thumb hollow">' + kindSvg(g) + '</div>';
-  var ph = firstPhoto(it);
-  return '<div class="thumb">' + kindSvg(g) + (ph ? '<img src="' + esc(ph.file) + '" alt="" loading="lazy" data-fb="1">' : '') + '</div>';
+  var ph = firstPhoto(it), nph = ph ? itemPhotos(it).length : 0;   // v5.50 (sim #7): 2+ photos = a small count in the corner (the detail page has the gallery)
+  return '<div class="thumb' + (ph ? ' ph' : '') + '">' + kindSvg(g) + (ph ? '<img src="' + esc(ph.file) + '" alt="" loading="lazy" decoding="async" width="88" height="88" data-fb="1">' + (nph > 1 ? '<span class="th-n" aria-hidden="true">' + nph + '</span>' : '') : '') + '</div>';
 }
 function shortHood(h){ h = String(h || ''); return h.length > 34 ? h.split(/[\/(,]/)[0].trim() : h; }
 function phoneHTML(ph, telOk){ // number as selectable text + Copy; a tel: link only outside claude.ai / frames (Platform.telOk, tester M5)
@@ -9077,7 +9323,8 @@ function rowHTML(c, opt){
   var tags = '';
   tags += adultBadgeHTML(it, 'tag');   // v5.41-a: every adults_only / 21+ place (was is21 only)
   if (it.booking === 'required') tags += '<span class="tag book">' + esc(tx('tg.book', 'Book ahead')) + '</span>';
-  tags += ohBadgeHTML(it, 'tag');   // v5.21 Only in Chicago / Rare find / Chicago classic
+  tags += ohBadgeHTML(it, 'tag');
+  if (isNewThisWeek(it, cparts(nowMs()).key)) tags += '<span class="tag newwk">' + esc(tx('v50.newBadge', 'New')) + '</span>';   // v5.50 (sim #8)   // v5.21 Only in Chicago / Rare find / Chicago classic
   tags += dealBadgeHTML(c);   // v5.13
   var lim = c.lim || limitedPhase(c, p);
   if (!opt.badge && lim === 'now' && !opt.noBadge) tags += badgeHTML(untilBadge(c, c.tripDays ? tripBadgeP(c) : p));   // v5.46 (fix 2): a trip-days row counts from the first trip day still ahead, so "next" is inside the trip
@@ -9102,6 +9349,8 @@ function rowHTML(c, opt){
   var wxw = wxWarnFor(c); if (wxw) h += '<p class="wxw">' + esc(trStatus(wxw)) + '</p>';   // v5.20: only a bad weather fit gets a quiet line
   if (it.award_note) h += '<p class="award">' + esc(it.award_note) + '</p>';   // v5.10: "TERPECA 2026 finalist · Best of Morty 2025"
   var bnt = (c.bookTime || c.tripBook || (st.key === 'unknown' && !c.tripDays)) ? bookNoteL(it) : ''; if (bnt) h += '<p class="meta bnote"' + langAttr(bnt) + '>' + esc(bnt.v) + '</p>';   // v5.46: booking-only times say when (from hours_note: "Show nights are Sunday, Monday...")
+  var ses = opt.fbeen ? null : sessionsOf(it); if (ses) h += '<p class="meta sess"' + (LANG !== 'en' ? ' lang="en"' : '') + '>' + glyphSvg('i-clock') + '<span>' + esc(sessShort(ses.text)) + '</span></p>';   // v5.50 (sim #5): class / session times, one short line (the date it was read is on the detail page)
+  var ldl = opt.fbeen ? [] : localDealsOf(it); if (ldl.length) h += '<p class="meta ldeal"><b>' + esc(tx('v50.localDeal', 'Locals deal')) + '</b> <span' + (LANG !== 'en' ? ' lang="en"' : '') + '>' + esc(ldl[0].who) + '</span></p>';   // v5.50 (sim #8): a locals deal (kamaʻāina, military, residents)
   if (opt.book || c.bookTime) { var bl = bookingLink(it) || safeUrl(it.website); if (bl) h += '<div class="bookon" data-stop="1"><a class="mini-btn" href="' + esc(bl) + '" target="_blank" rel="noopener">' + esc(opt.book ? 'Book online' : c.bookTime.btn) + glyphSvg('i-ext') + '</a></div>'; }
   if (opt.note) { var fn = fitNote(c); if (fn && fn.warn) h += '<p class="fit warn">' + esc(fn.t) + '</p>'; }
   var tl = trustLineText(it, p); if (tl) h += '<p class="trustline"><i></i>' + esc(tl) + '</p>';
@@ -9110,7 +9359,8 @@ function rowHTML(c, opt){
   var saveBtn = '<button class="save" type="button" data-save="' + esc(it.id) + '" aria-pressed="' + sv + '" aria-label="' + esc(saveAria(sv, nameL(it))) + '">' + glyphSvg('i-bookmark') + '</button>';
   var fws = opt.nofriends ? [] : wlFriendsFor(it.id, opt.fexcept);   // v5.8: "Maya wants this too" = her initial under the bookmark
   if (fws.length) saveBtn = '<div class="rcol">' + saveBtn + avsHTML(fws, 's', wlWantsText(fws)) + '</div>';
-  return '<li class="row' + (hollow ? ' quiet' : '') + '" data-id="' + esc(it.id) + '" tabindex="0" style="--c:' + genreColor(g) + '">' + thumbHTML(c, {date:opt.date, hollow:hollow}) +
+  var thH = thumbHTML(c, {date:opt.date, hollow:hollow});   // v5.50: a row whose tile shows a photo gets the bigger photo box (.has-ph)
+  return '<li class="row' + (hollow ? ' quiet' : '') + (/ class="thumb ph"/.test(thH) ? ' has-ph' : '') + '" data-id="' + esc(it.id) + '" tabindex="0" style="--c:' + genreColor(g) + '">' + thH +
     '<div class="row-main">' + kick + '<div class="row-top"><h3>' + esc(nameL(it)) + '</h3>' + tags + '</div>' + rowWhatHTML(it) + h + '</div>' + saveBtn + '</li>';
 }
 /* v5.46 (her: "it says The Dragon Upstairs. I'm like, what the heck is that?"): every list row says what the thing is right under the
@@ -9540,7 +9790,7 @@ function searchListHTML(q){
     if (c.st.key === 'ended' || c.st.key === 'gone') return;
     if (!passFilters(c, SF)) { cut++; return; }   // v5.41-c (personas #9: Free + "cirque" showed $59-125 shows): Kids, Free, price and the other sticky chips stay on in search
     c.group = groupOf(c, S.f); annotate(c, p);
-    found.push({c:c, weak:r.weak, top:r.top, broad:r.broad});
+    found.push({c:c, weak:r.weak, top:r.top, broad:r.broad, spa:r.spa, byDate:r.byDate});
   });
   searchSort(found).slice(0, SEARCH_MAX).forEach(function(x){   // v5.37-b1: open at the chosen time, then closest first
     var c = x.c, sn = subName(c.item, c.genre);
@@ -10100,13 +10350,14 @@ function clearChips(){ // "Clear" above the list: every chip shown there goes (i
   if (lim) limOff(); else refresh();
   return a.length;
 }
-var SEARCH_STICKY = /^(?:who:|price:|pmax$|kids$|party$|io$|walkin$|stepFree$|sale$|ohere$|visit$|hide21$|notBeen$)/;   // the filters search keeps (not the radius, mode, open-now, interests or kinds)
+var SEARCH_STICKY = /^(?:who:|price:|pmax$|kids$|party$|io$|walkin$|stepFree$|sale$|ohere$|visit$|hide21$|notBeen$|newwk$)/;   // the filters search keeps (not the radius, mode, open-now, interests or kinds)
 function searchF(F){ return ext(F, {interests:{}, groups:{}, cats:{}, kind:'all', social:true, showGone:true, radius:0, reachAll:true, noTaste:true}); }   // pure: passFilters for search = only the sticky chips
 function renderHome(res, vm, picks){
   var root = $('homeRoot'); if (!root) return;
   var p = res.p, who = S.f.who, lab = locName(S.loc), acc = locRoughHint(S.loc), h = '', ttl = homeTitle(res);
   var ttlL = LANG === 'en' ? ttl : ttl === 'Three for right now' ? i18t('home.now') : ttl === 'Three for today' ? i18t('home.today') : ttl === 'Three for tonight' ? i18t('hc.ttlTonight') : ttl;   // v5.21 (other titles stay English for now)   // v5.11: "near Lincoln Park"; only a rough reading says so
   h += '<div class="hm-brandrow">' + brandHTML(24, 16) + homeIconsHTML(Acct.state, acctName(), Acct.user, acctType()) + '</div>';
+  h += todayCardHTML();   // v5.50 (sim #2)
   h += tripBarHTML();   // v5.26: trip mode on: "Oʻahu trip · from <home base>" + Exit   // v5.15: row 1 = the logo + the icon buttons; the title gets the full width below
   h += '<div class="hm-top"><div><h1 class="hm-title">' + esc(ttlL) + '</h1>' +
     '<button class="hm-sub" type="button" data-act="loc" aria-label="Where: ' + esc(nearWordsL(S.loc)) + (acc ? '. ' + esc(acc) : '') + '. Change"><span>' + (UI.tonight ? (UI.today ? '' : esc(tx('hc.from', 'from {t}', {t:fmtTime(TONIGHT_MIN, LANG)})) + ' · ') : UI.today ? homeWhenBit(ttl) : UI.anyDay ? esc(fmtDayDate(UI.anyDay, cparts(nowMs()).key)) + ' · any time · ' : UI.planning ? esc(fmtTime(p.min)) + ' · ' : '') + esc(nearWordsL(S.loc)) + (acc ? ' <small class="acc rough">' + esc(acc) + '</small>' : '') + '</span>' + glyphSvg('i-chev') + '</button></div>' + wxChipHTML() + '</div>';   // v5.20: the weather chip at the right end of the title row   // v5.12 account button: moved up into the brand row in v5.15
@@ -10329,6 +10580,7 @@ function renderSaved(){
   [['open', 'Open ' + planWhen(false)], ['later', UI.planning && !UI.today ? 'Later that day' : 'Later today'], ['season', seasonShelfTitle(cparts(T))], ['other', 'Other']].forEach(function(g){
     if (groups[g[0]].length) h += '<h3 class="sec-h"><span>' + g[1] + '</span><span>' + groups[g[0]].length + '</span></h3><ul class="rows">' + groups[g[0]].map(function(c){ return rowHTML(c, {}); }).join('') + '</ul>';
   });
+  if (items.filter(function(it){ return cityOf(it) === CITY.slug; }).length >= 2) h += '<div class="linkrow gv-ask"><button class="mini-btn" type="button" data-gvask="1">' + glyphSvg('i-people') + '<span>' + esc(tx('v50.ask', 'Ask the group')) + '</span></button></div>';   // v5.50 (sim #3)
   body.innerHTML = h + acH;
   wireImages(body);
 }
@@ -12663,7 +12915,7 @@ function computeTrip(it, T, ctx){ // -> the row for trip-days mode: the first tr
   it.__ct = {sig:sig, c:c};
   return c;
 }
-var TRIP_LOCALE = {en:'en-US', ru:'ru-RU', 'zh-Hans':'zh-Hans-CN', ko:'ko-KR'};
+var TRIP_LOCALE = {en:'en-US', ru:'ru-RU', 'zh-Hans':'zh-Hans-CN', ko:'ko-KR', ja:'ja-JP'};
 function tripFmt(key, o){ try { return new Intl.DateTimeFormat(TRIP_LOCALE[LANG] || 'en-US', ext(o, {timeZone:'UTC'})).format(new Date(keyToUTC(key))); } catch (e) { return o && o.weekday ? DOW_SHORT[wdOfKey(key)] : fmtDate(key, key); } }
 function tripRange(from, to){ var f = tripFmt(from, {month:'short', day:'numeric'}); if (from === to) return f; if (LANG === 'en' && from.slice(0, 7) === to.slice(0, 7)) return f + ' – ' + (+to.slice(8)); return f + ' – ' + tripFmt(to, {month:'short', day:'numeric'}); }
 function tripNorm(s){ s = String(s || '').toLowerCase(); try { s = s.normalize('NFD'); } catch (e) {} return s.replace(/[̀-ͯʻʼ'`]/g, ''); }   // "waikiki" finds Waikīkī
@@ -12778,8 +13030,8 @@ function tripPageHTML(t){
   h += tripHomeCardHTML(t.home, !tripCanEdit(tripRole(t), 'home'));
   if (!tripCanEdit(tripRole(t), 'party') && PARTY_BANDS[t.party]) h += '<p class="tp-note tp-pzro">' + glyphSvg('i-people') + esc(tx('ts.pzRo', 'Party of {n} · set by the trip\'s creator', {n:t.party})) + '</p>';   // v5.41-b (test M2): a member sees the party size read-only
   h += '<div id="tpSh" class="tp-sh">' + tripShInnerHTML(t) + '</div>';   // v5.35: Invite to trip, Who's going, the sync line
-  h += '<div class="gp-acts">' + (vs.length >= POLL_MIN ? '<button class="btn-primary gp-send" type="button" data-trip="vote">' + glyphSvg('i-share') + '<span>' + esc(grpT('sendT')) + '</span></button>' : '') +
-    '<button class="gp-save" type="button" data-trip="browse">' + glyphSvg('i-search') + '<span>' + esc(tripT('addPl')) + '</span></button></div>';
+  h += '<div class="gp-acts tp-acts">' + (vs.length >= POLL_MIN ? '<button class="btn-primary gp-send" type="button" data-trip="vote">' + glyphSvg('i-share') + '<span>' + esc(grpT('sendT')) + '</span></button>' : '') +
+    '<button class="gp-save" type="button" data-trip="browse">' + glyphSvg('i-search') + '<span>' + esc(tripT('addPl')) + '</span></button>' + (t.sids.length ? '<button class="gp-save" type="button" data-trip="ics">' + glyphSvg('i-cal') + '<span>' + esc(tx('v50.tripIcs', 'Whole trip to calendar')) + '</span></button>' + '<button class="gp-save" type="button" data-trip="ask">' + glyphSvg('i-people') + '<span>' + esc(tx('v50.ask', 'Ask the group')) + '</span></button>' : '') + '</div>';   // v5.50 (sim #2, #3)
   h += itinHTML(t);   // v5.27: Generate itinerary / the day-by-day plan
   var items = t.sids.map(function(s){ return SID_INDEX[s]; }).filter(Boolean);
   h += '<h3 class="sec-h gp-h"><span>' + esc(tripT('slT')) + '</span><span>' + items.length + '</span></h3>';
@@ -13238,6 +13490,8 @@ function tripClick(el){
     case 'openit': t0 = SID_INDEX[+v]; if (t0 && findItem(t0.id)) { closePanel('pTrip'); UI.sel = t0.id; recluster(); openDetail(t0.id); UI.tripReturn = true; } break;
     case 'browse': closePanel('pTrip'); toast(tripT('slEmpty2')); break;
     case 'vote': tripSendOpen(); break;
+    case 'ics': tripIcsSave(); break;   // v5.50
+    case 'ask': t0 = tripFind(tripStore(), TRIP.cur); if (t0) gvAskOpen(t0.sids.slice(), t0.city); break;   // v5.50 serverless vote
     case 'itgen': case 'itpick': case 'itmove': case 'itmv': case 'itrm': case 'itback': case 'itshare': case 'itvote': itinClick(a, v, el); break;
     case 'invite': tripInvite(); break;   // v5.35 shared trips
     case 'copylink': tripCopyLink(); break;
@@ -13917,8 +14171,26 @@ function miniGlAttach(c){
   });
 }
 function miniGlDrop(){ clearTimeout(MM.wait); clearTimeout(MM.timer); try { if (MM.map) MM.map.remove(); } catch (e) {} MM.map = null; MM.div = null; MM.key = ''; MM.state = ''; }
-function bookingLink(it){ // v4: a real booking or ticket link in the data, else the website when booking is required
-  return safeUrl(it.booking_url) || safeUrl(it.ticket_url) || (it.booking === 'required' ? safeUrl(it.website) : '');
+/* v5.50 (sim #5, #8): optional new fields. All render nothing when absent (no item has them on 2026-12-18). Pure. */
+function sessionsOf(it){ // sessions: {text, as_of, source_url} (an array: the first one with text)
+  var s = it && it.sessions; if (Array.isArray(s)) s = s.filter(function(x){ return x && typeof x.text === 'string' && x.text.trim(); })[0];
+  if (!s || typeof s !== 'object' || typeof s.text !== 'string' || !s.text.trim()) return null;
+  var a = String(s.as_of || '').slice(0, 10);
+  return {text:s.text.trim(), asOf:isKey(a) ? a : '', src:safeUrl(s.source_url)};
+}
+function sessShort(t){ t = String(t || '').replace(/\s+/g, ' ').trim(); if (t.length <= 64) return t; var c = t.slice(0, 62), sp = c.lastIndexOf(' '); return (sp > 30 ? c.slice(0, sp) : c).replace(/[\s,;:·–-]+$/, '') + '…'; }
+function localDealsOf(it){ // local_deals: [{who, deal, as_of, source_url}] (who = "Kamaʻāina", "Military", "Illinois residents")
+  return (Array.isArray(it && it.local_deals) ? it.local_deals : []).filter(function(x){ return x && typeof x.who === 'string' && x.who.trim() && typeof x.deal === 'string' && x.deal.trim(); })
+    .map(function(x){ var a = String(x.as_of || '').slice(0, 10); return {who:x.who.trim(), deal:x.deal.trim(), asOf:isKey(a) ? a : '', src:safeUrl(x.source_url)}; });
+}
+function isNewThisWeek(it, todayKey){ // added (YYYY-MM-DD) + added_exact true, within the last 7 days (today counts); a guessed date never counts
+  if (!it || it.added_exact !== true) return false;
+  var a = String(it.added || '').slice(0, 10); if (!isKey(a) || !isKey(todayKey)) return false;
+  var dd = dayDiff(a, todayKey); return dd >= 0 && dd <= 6;
+}
+function bookBtnHTML(it){ var u = safeUrl(it && it.book_url); return u ? '<a class="btn-primary" data-book="1" href="' + esc(u) + '" target="_blank" rel="noopener"><span class="bl">' + esc(tx('v50.book', 'Book')) + '</span>' + glyphSvg('i-ext') + '</a>' : ''; }   // v5.50 (sim #5): the detail bar's clear "Book" from book_url
+function bookingLink(it){ // v4: a real booking or ticket link in the data, else the website when booking is required. v5.50: book_url first
+  return safeUrl(it.book_url) || safeUrl(it.booking_url) || safeUrl(it.ticket_url) || (it.booking === 'required' ? safeUrl(it.website) : '');
 }
 function bookingWord(it){ return (it.kind === 'event' || it.category === 'show-comedy-music' || it.category === 'sports-watch') ? tx('dt.tickets', 'Tickets') : tx('dt.reserve', 'Reserve'); }
 /* ================= v5.29 Ask about this place ================= */
@@ -14201,7 +14473,7 @@ function renderDetail(c, keepScroll){
   // v5.18 (owner 2026-11-14): "I've been here" near the top, under the name; after a tap: optional thumbs + when (day, month, or "don't remember")
   var ck = checkinOf(it.id);
   h += '<div class="dt-acts top">' + (ck ? '' : '<button class="mini-btn been-go" type="button" data-been="add">' + glyphSvg('i-check') + esc(i18t('dt.been')) + '</button>') +
-    '<button class="mini-btn" type="button" data-cal="1">' + glyphSvg('i-cal') + esc(i18t('dt.cal')) + '</button>' + tripAddBtnHTML(it) + '</div>';   // v5.26 "Add to trip"
+    '<button class="mini-btn" type="button" data-cal="1">' + glyphSvg('i-cal') + esc(i18t('dt.cal')) + '</button>' + (it.kind === 'event' || isSaved(it.id) ? '<button class="mini-btn" type="button" data-remind="1">' + glyphSvg('i-clock') + esc(tx('v50.remind', 'Remind me')) + '</button>' : '') + tripAddBtnHTML(it) + '</div>';   // v5.50 (sim #2): Remind me = a calendar file with two alerts   // v5.26 "Add to trip"
   if (ck) h += beenBoxHTML(ck, todayKey);
   h += friendSayHTML(it);   // v5.19: friends' average + "What friends say" (anonymous)
   h += grBoxHTML(it);   // v5.22: the Google rating line, places only, on this page only
@@ -14252,6 +14524,7 @@ function renderDetail(c, keepScroll){
     if (hiP.length) h += '<ul class="hl" style="margin-top:14px"' + langAttr(hil) + '>' + hiP.map(function(o){ return '<li>' + glyphSvg(hlIcon(o.x)) + '<span' + (hiT && !o.t ? ' lang="en"' : '') + '>' + esc(o.t || fmt24Ranges(o.x)) + '</span></li>'; }).join('') + '</ul>';   // the icon follows the English line
     h += '</section>';
   }
+  h += newFieldsDetailHTML(it, todayKey);   // v5.50: class / session times (as of a date) and locals deals; nothing when the fields are absent
   if (it.kind === 'event') h += '<section class="dt-sec"><h2>' + esc(i18t('dt.dates')) + '</h2>' + eventDatesHTML(it, cparts(nowMs()), nowMs()) + '</section>';   // v5.10: every date from today (real now), never from the planned time
   // practical facts
   var io = it.indoor_outdoor ? tx('dt.io.' + it.indoor_outdoor, it.indoor_outdoor === 'both' ? 'indoor and outdoor' : it.indoor_outdoor) : '';
@@ -14313,6 +14586,7 @@ function renderDetail(c, keepScroll){
   // the bar under your thumb: main button (Tickets / Reserve when there is a booking link, else Directions) + Share + phone
   var bar = '', primary, book = bookingLink(it), isDir = false;
   if ((st.key === 'season' || st.key === 'gone' || st.key === 'ended') && web) primary = '<a class="btn-primary off" href="' + esc(web) + '" target="_blank" rel="noopener"><span class="bl">' + esc(i18L('dt.web', 'Check their website')) + '</span>' + glyphSvg('i-ext') + '</a>';
+  else if (bookBtnHTML(it)) primary = bookBtnHTML(it);   // v5.50 (sim #5): a clear "Book" from book_url
   else if (book) primary = '<a class="btn-primary" href="' + esc(book) + '" target="_blank" rel="noopener"><span class="bl">' + bookingWord(it) + '</span>' + glyphSvg('i-ext') + '</a>';
   else if (c.bookTime && web) primary = '<a class="btn-primary" href="' + esc(web) + '" target="_blank" rel="noopener"><span class="bl">' + esc(c.bookTime.btn) + '</span>' + glyphSvg('i-ext') + '</a>';   // v5.10: showtimes / book-a-time venues
   else if (tr.callFirst && it.phone && (st.key === 'unknown' || st.key === 'maybe' || (st.open && st.minsLeft !== null && st.minsLeft <= 120)))
@@ -14791,7 +15065,7 @@ function applyDraft(F, code){
     case 'io': F.io = v; break;
     case 'mode': F.mode = v; break;
     case 'radius': F.radius = +v; break;
-    case 'walkin': case 'stepFree': case 'hide21': case 'openNow': case 'fits': case 'notBeen': case 'sale': F[k] = !F[k]; break;   // v5.37-b4: + stepFree
+    case 'walkin': case 'stepFree': case 'hide21': case 'openNow': case 'fits': case 'notBeen': case 'sale': case 'newwk': F[k] = !F[k]; break;   // v5.37-b4: + stepFree
     case 'visit': case 'ohere': F.ohere = !(F.ohere || F.visit); F.visit = false; break;   // v5.39: one switch (Only in <city> or rare)
   }
   return F;
@@ -14811,7 +15085,8 @@ function renderFilters(){
   var h = '', L = function(k){ return esc(i18t(k)); };   // v5.21: headings and chip words in the picked language
   // v5.21 "Visiting Chicago" (only-here / classic places and the must-sees), first: it is a whole way of looking
   var ohOn = !!(F.ohere || F.visit), swv = ohOn || !zeroIf('ohere') ? sw('ohere', ohOn, L('f.ohere'), '') : '';   // v5.39 (her: "it's the same"): only "Only in <city> or rare", the Visiting switch is gone   // v5.37-b2: a switch with 0 results is left out
-  if (swv) h += '<div class="fsec fs-visit">' + swv + '</div>';   // v5.23: Only in Chicago / Rare find   // no helper line (owner: fewer words; the sheet test counts notes)
+  if (swv) h += '<div class="fsec fs-visit">' + swv + '</div>';
+  var nwTk = cparts(nowMs()).key, nwOn = !!F.newwk, swn = nwOn || (DATA_LOADED && DATA.some(function(x){ return isNewThisWeek(x, nwTk); }) && !zeroIf('newwk')) ? sw('newwk', nwOn, L('v50.newWeek'), '') : ''; if (swn) h += '<div class="fsec fs-new">' + swn + '</div>';   // v5.50 (sim #8): only when something was added this week (exact dates); hidden otherwise   // v5.23: Only in Chicago / Rare find   // no helper line (owner: fewer words; the sheet test counts notes)
   // v5.1 (tester L1): Who (Date / Friends / Solo) is on Home, so it is not repeated here. "Time I have" stays: it is the only place to turn it on.
   // v5.29: "How many of you?" (v5.33: 1 / 2 / 3-8 / 9+) and the occasions (Date, Friends, Solo, Birthday, Group: the same who{} Home uses)
   h += '<div class="fsec fs-who">' + H(L('pz.q'), 'who') + seg(PARTY_ORDER.map(function(b){ return ['party:' + b, esc(b), partyKey(F.party) === b]; })) +
@@ -14866,6 +15141,7 @@ function applyF(code){ // single filter change (pSmall panels, the "Make it 2 hr
     case 'anytime': { var dk = parseDT(S.pickAt), pk = cparts(nowMs()); S.when = 'pick'; S.pickAt = dk ? dk.key : pk.key; } break;
     case 'budget': if (v === 'off') S.budgetOn = false; else { S.budget = v === 'night' ? 'night' : +v; S.budgetOn = true; } break;
     case 'notBeen': F.notBeen = !F.notBeen; break;
+    case 'newwk': F.newwk = !F.newwk; break;   // v5.50
     case 'fits': F.fits = !F.fits; break;
     case 'openNow': F.openNow = !F.openNow; break;
     case 'radius': F.radius = +v; Platform.store.set('cff.radius.v3', F.radius); break;
@@ -16212,6 +16488,7 @@ function bindUI(){
   $('dtScroll').addEventListener('click', function(e){
     var id = UI.detailId; if (!id) return;
     var fwb = e.target.closest('[data-fw]'); if (fwb) { UI.friendReturn = false; closeDetail(); openFriendView(fwb.getAttribute('data-fw')); return; }   // v5.8
+    if (e.target.closest('[data-remind]')) { remindMe(id); return; }   // v5.50
     if (e.target.closest('[data-cal]')) { addToCalendar(id); return; }
     var ugb = e.target.closest('[data-dtgps]'); if (ugb) { dtUseMine(ugb); return; }   // v5.40
     var akb = e.target.closest('[data-ask]'); if (akb) { askRun(akb.getAttribute('data-ask')); return; }   // v5.29 ask chips
@@ -16427,6 +16704,8 @@ function onHomeClick(e){
     else if (a === 'retry') loadData();
     else if (a === 'clearall') { S.f = ext(appDefaultFilters(), {radius:S.f.radius, mode:S.f.mode}); S.budgetOn = false; selectGenre('', {keep:true}); }
     else if (a === 'clearsel') selectGenre('', {keep:true});   // v5: the "Play + Limited" chip on the home screen
+    else if (a === 'todayhide') { Platform.store.set(TODAY_HIDE_KEY, cparts(nowMs()).key); refresh(); }   // v5.50
+    else if (a === 'todayopen') { var tdv = act.getAttribute('data-v'); if (findItem(tdv)) openDetail(tdv); }
     return;
   }
   var card = t.closest('.card3[data-id]');
@@ -18093,7 +18372,7 @@ function runSelfTest0(){
     eq('8 tiles: Limited time + 7 kinds', $('tiles') ? $('tiles').querySelectorAll('.tile').length : -1, 8);
     ok('no chip row on the main screen', !document.getElementById('chips'), 'found #chips');
     ok('Relax glyph and genre colors are defined', !!document.getElementById('g-steam') && getComputedStyle(document.documentElement).getPropertyValue('--g-relax').trim() !== '', 'missing');
-    eq('version', VERSION, 'v5.49 (2026-12-10)');
+    eq('version', VERSION, 'v5.50 (2026-12-18)');
     ok('V542 nightclub with no posted age stays out of default picks', adultPick({item:{id:'t-club', tags:['nightlife','club'], age_note:'Age rules not posted'}}) && !isAdultOnly({id:'t-club', tags:['nightlife','club']}), 'club');
     ok('V542 a dance class is not a nightclub', !isClubNight({id:'t-dance', tags:['dance','salsa','class']}), 'dance');
     eq('previous version', VERSION_PREV, 'v5.31 (2026-11-15)');
@@ -19696,7 +19975,7 @@ function runSelfTestAsync(){ // checks that need promises or the map files
       ok('real data: ' + it.name + ' on Mon Nov 16 is "Opening soon" (' + c.d.text + ')', c.soonOpen && restGroupOf(ext(c, {group:'season'})) === 'opening', c.st.key + ' / ' + c.d.text);
     });
     var amk = findItem('ev-chicago-artisan-market-fulton-market-holiday');
-    if (amk) { var fdb = fewDates(amk, cparts(nowMs()).key); ok('real data: Artisan Market badge reads by its dates (' + (fdb ? fewDatesBadge(fdb, cparts(nowMs())).t : 'none') + ')', !!fdb, 'no few-dates badge'); }
+    if (amk) { var fdb = fewDates(amk, cparts(nowMs()).key); ok('real data: Artisan Market badge reads by its dates (' + (fdb ? (fewDatesBadge(fdb, cparts(nowMs())) || {t:'no badge today'}).t : 'none') + ')', !!fdb, 'no few-dates badge'); }
     var resE = runPipeline(DATA, T16, cL, F16), vE = buildView(resE, F16, 'play', 'escape'), nE = vE.kind && vE.kind.escape ? vE.kind.escape.length : 0, nPre = DATA.filter(function(it){ return /^Escape room:/.test(it.name || ''); }).length;
     R.push({ok:true, info:'', note:true, name:'real data: Animals & bugs members: ' + DATA.filter(function(it){ return genreOf(it) === 'nature' && subOf(it, 'nature') === 'animals'; }).map(function(it){ return it.name; }).join('; ')});
     var parkAnimals = DATA.filter(function(it){ return genreOf(it) === 'nature' && subOf(it, 'nature') === 'animals' && /\b(park|beach|trail)\b/i.test(it.name) && !/zoo|elk|butterfl|aquarium/i.test(it.name); }).map(function(it){ return it.name; });
@@ -20000,7 +20279,7 @@ function i18nSelfTest(ok, eq, info){
   var keepL = LANG, ph = '';
   try { LANG = 'ko'; ph = langPickerHTML(); } finally { LANG = keepL; }
   var order = (ph.match(/data-lang="([^"]+)"/g) || []).map(function(x){ return x.slice(11, -1); }).join();
-  eq('L2 picker lists English first, then ru, zh-Hans, ko (in Korean too)', order, 'en,ru,zh-Hans,ko');
+  eq('L2 picker lists English first, then ru, zh-Hans, ko' + (JA_READY ? ', ja' : ' (ja hidden until JA_READY)') + ' (in Korean too)', order, JA_READY ? 'en,ru,zh-Hans,ko,ja' : 'en,ru,zh-Hans,ko');   // v5.50: + Japanese (behind JA_READY)
   ok('L2 picker: in Korean it marks Korean as picked and keeps "Language" in English beside the Korean word', /data-lang="ko"[^>]*aria-pressed="true"/.test(ph) && /언어 · Language/.test(ph), ph.slice(0, 160));
   // per-field fallback
   var it = {id:'fx-l1', name:'Fixture Golf', hook:'Play 18 holes', description:'Open since 1999. $12 per person.', highlights:['About 2 hours', '$12 per person']};
@@ -20028,7 +20307,7 @@ function i18nSelfTest(ok, eq, info){
   ok('L4 status words: all ' + samples.length * 3 + ' samples translated in ru / zh-Hans / ko with every number kept', !badN.length, badN.slice(0, 3).join(' | '));
   eq('L4 English status words are untouched; an unknown part stays English', trStatus('Closes in 25 min', 'en') + ' | ' + trStatus('Weird thing · call first', 'ko'), 'Closes in 25 min | Weird thing · 먼저 전화해 보세요');
   eq('L4 UI strings: {x} is filled, an unknown key shows the key, not "undefined"', i18t('home.near', {x:'Pilsen'}, 'zh-Hans') + ' | ' + i18t('no.such.key', null, 'ru'), 'Pilsen 附近 | no.such.key');
-  var miss = []; Object.keys(STR).forEach(function(k){ if (STR[k].length !== 4 || STR[k].some(function(x){ return typeof x !== 'string' || !x; })) miss.push(k); });
+  var miss = []; Object.keys(STR).forEach(function(k){ if ((STR[k].length !== 4 && STR[k].length !== 5) || STR[k].some(function(x){ return typeof x !== 'string' || !x; })) miss.push(k); });
   ok('L5 string table: ' + Object.keys(STR).length + ' keys, each with English + ru + zh-Hans + ko (non-English unverified, needs native review)', !miss.length, miss.join());
   // Only in Chicago
   eq('O1 kinds only / rare / classic show a badge with the reason', ['only', 'rare', 'classic'].map(function(k){ return onlyHereOf({only_here:{kind:k, reason:'r'}}).kind; }).join(), 'only,rare,classic');
@@ -20628,7 +20907,7 @@ function v541cSelfTest(ok, eq, info){ // v5.41-c simpler Home (Vegas personas SY
     eq('V541C-13b Thu 2 pm and Sun 3 am (24-hour days): open, no last seating; Tue 11 pm: last seating 1:15 am', [sThu.open, !!sThu.lastEntryAt, sSun.open, !!sSun.lastEntryAt, !!sSun.entryPassed, sTue.lastEntryAt === fromChicago('2026-12-09', 75)].join(), 'true,false,true,false,false,true');
     eq('V541C-13c a bracket rule with no days on its line still applies every day; a rule naming its own days keeps them', [JSON.stringify(parseLastEntry('Daily 10 am-6 pm (last entry 5 pm).').def), Object.keys(parseLastEntry('Tue-Sun 10 am-5 pm (last entry Sat 4 pm).').days).join()].join(' | '), '[{"clock":1020}] | sat');
     // 8. version
-    ok('V541C-14 version is v5.41-c or later', /^v5\.4(1( |-[c-z])|[2-9])/.test(VERSION), VERSION);
+    ok('V541C-14 version is v5.41-c or later', (/^v5\.4(1( |-[c-z])|[2-9])/.test(VERSION) || /^v5\.[5-9]\d/.test(VERSION)), VERSION);
   } finally {
     LANG = kL; S.when = kW; S.pickAt = kP; S.f = kF; UI.nowOverride = kN; UI.q = kQ; S.budgetOn = kB; UI.homeCat = kHC;
     if (selCode(curSel()) !== kSel) selectGenre(kSel, {keep:true});
@@ -20921,6 +21200,95 @@ function v546SelfTestReal(ok, eq, note){ // v5.46 on the real Oʻahu list (ALL_D
     ok('V546-R2 search "fire" on Oʻahu finds the fire-knife luaus, the torch lighting and the Friday fireworks', want.every(function(id){ return hit.indexOf(id) >= 0; }), hit.length + ' hits; missing: ' + want.filter(function(id){ return hit.indexOf(id) < 0; }).join(','));
   } finally { UI.nowOverride = kN; LANG = kL; }
 }
+function v550SelfTest(ok, eq, note){ // v5.50 (sim fixes 9, 7, 5, 8, 2, 3, 6), made-up fixtures
+  var ids = function(rs){ return rs.map(function(r){ return r.it.name.replace('T550 ', '') + (r.broad ? '*' : ''); }).sort().join(', '); };
+  // slice 1 (#9): massage / spa / sauna -> spa places first; concerts by the next date
+  var spa = fx({name:'T550 Lani Spa', category:'unique-niche', tags:['spa', 'massage']}), spa2 = fx({name:'T550 Kai Day Spa', category:'unique-niche', tags:['spa', 'relaxing']}),
+    sau = fx({name:'T550 Lake Sauna', category:'unique-niche', tags:['sauna', 'cold-plunge']}), lounge = fx({name:'T550 Airport Lounge', category:'unique-niche', tags:['views'], description:'Free coffee and a chair massage while you wait.'}),
+    c1 = fx({name:'T550 Holiday Concert', category:'show-comedy-music', kind:'event', tags:['concert']}), c2 = fx({name:'T550 Jazz Concert', category:'show-comedy-music', kind:'event', tags:['concert']}), orch = fx({name:'T550 Symphony Pops', category:'show-comedy-music', kind:'event', tags:['orchestra']});
+  var S1 = [spa, spa2, sau, lounge, c1, c2, orch];
+  eq('V550-S1 "massage" finds the massage spa and the lounge directly, other spas as a wider match (*), never the sauna; "sauna" finds the sauna and the spas (via the app spa and sauna interest)', [ids(searchItems(S1, 'massage')), ids(searchItems(S1, 'sauna'))].join(' | '), 'Airport Lounge, Kai Day Spa*, Lani Spa | Kai Day Spa, Lake Sauna, Lani Spa');
+  var mk = function(r, open, dist, nxt){ return {c:{item:r.it, st:{key:open ? 'open' : 'closed', open:open, ev:nxt ? {nextMs:nxt} : null}, dist:dist}, weak:r.weak, top:r.top, broad:r.broad, spa:r.spa, byDate:r.byDate}; };
+  var sm = searchSort(searchItems(S1, 'massage').map(function(r){ return mk(r, /Lounge/.test(r.it.name), /Lounge/.test(r.it.name) ? 0.1 : 5); })).map(function(x){ return x.c.item.name.replace('T550 ', ''); });
+  eq('V550-S2 on screen "massage" lists spas first (direct, then wider), even when a non-spa is open and closer', sm.join(', '), 'Lani Spa, Kai Day Spa, Airport Lounge');
+  eq('V550-S3 "spa", "массаж", "マッサージ" and "сауна" find spa places (ru / ja words)', [searchItems(S1, 'spa').length, ids(searchItems(S1, 'массаж')), ids(searchItems(S1, 'マッサージ')), ids(searchItems(S1, 'сауна'))].join(' | '), '2 | Airport Lounge, Kai Day Spa*, Lani Spa | Airport Lounge, Kai Day Spa*, Lani Spa | Kai Day Spa, Lake Sauna, Lani Spa');
+  var day = 86400000, base = Date.UTC(2026, 11, 18, 18);
+  var cs = searchSort(searchItems(S1, 'concerts').map(function(r){ return mk(r, false, /Holiday/.test(r.it.name) ? 0.2 : 8, base + (/Holiday/.test(r.it.name) ? 9 : /Jazz/.test(r.it.name) ? 2 : 1) * day); })).map(function(x){ return x.c.item.name.replace('T550 ', '') + (x.broad ? '*' : ''); });
+  eq('V550-S4 "concerts" lists by the next date (soonest first, not the closest), the orchestra (wider match) after the concerts', cs.join(', '), 'Jazz Concert, Holiday Concert, Symphony Pops*');
+  var cs2 = searchSort(searchItems([c1, c2], 'concert').map(function(r){ return mk(r, /Holiday/.test(r.it.name), 3, base + 5 * day); })).map(function(x){ return x.c.item.name.replace('T550 ', ''); });
+  eq('V550-S5 a concert happening now comes before later ones; "concert" = "concerts" = "концерт"', [cs2.join(', '), ids(searchItems([c1, c2], 'концерт'))].join(' | '), 'Holiday Concert, Jazz Concert | Holiday Concert, Jazz Concert');
+  eq('V550-S6 the spa rows do not reorder other searches ("fire" rows carry no spa / date flag)', searchItems([spa, lounge], 'coffee').concat(searchItems([c1], 'holiday')).some(function(r){ return r.spa || r.byDate; }), false);
+  // slice 2 (#7): row photos
+  var T2 = evalTime(), cx2 = ctxNow(), p2 = cparts(T2), row = function(it, o){ var c = computeItem(it, T2, cx2); annotate(c, p2); return rowHTML(c, o || {}); };
+  var r1 = row(fx({name:'T550 One Photo', photos:[{file:'photos/t550-a.jpg'}]})), r2 = row(fx({name:'T550 Three Photos', photos:[{file:'photos/t550-a.jpg'}, {file:'photos/t550-b.jpg'}, {file:'photos/t550-c.jpg'}]})), r0 = row(fx({name:'T550 No Photo', photo_none_reason:'no usable photo'})), rx = row(fx({name:'T550 Outside link only', photos:[{file:'https://example.com/x.jpg'}]}));
+  eq('V550-P1 1 photo: a bigger fixed-size photo box (has-ph), lazy loading, width/height set, no count badge', [/class="row[^"]* has-ph"/.test(r1), /loading="lazy"/.test(r1), /width="88" height="88"/.test(r1), /th-n/.test(r1)].join(), 'true,true,true,false');
+  eq('V550-P2 3 photos: the same box with a "3" in the corner (the first file shown)', [/has-ph/.test(r2), (r2.match(/<span class="th-n"[^>]*>(\d+)<\/span>/) || [])[1], (r2.match(/<img src="([^"]+)"/) || [])[1]].join(), 'true,3,photos/t550-a.jpg');
+  eq('V550-P3 no photo (or only an outside link): today\'s 52 px kind tile, no <img>, no has-ph', [/has-ph|<img/.test(r0), /has-ph|<img/.test(rx), /class="thumb"/.test(r0)].join(), 'false,false,true');
+  var rq = row(fx({name:'T550 Closed for the season', photos:[{file:'photos/t550-a.jpg'}]}), {hollow:true});
+  eq('V550-P4 a "closed for the season" row keeps the hollow tile (no photo box)', [/has-ph/.test(rq), /thumb hollow/.test(rq)].join(), 'false,true');
+  // slice 3 (#5): sessions + Book
+  var sx3 = fx({name:'T550 Pottery Class', category:'classes-workshops', sessions:{text:'Wheel class Tue and Thu 6:30-8:30 pm; Sat 10 am-noon; first-timer taster Sundays at 2 pm (sells out)', as_of:'2026-12-15', source_url:'https://example.com/classes'}, book_url:'https://example.com/book'}), nx3 = fx({name:'T550 No Sessions', sessions:{text:'  '}}), ax3 = fx({name:'T550 Array Sessions', sessions:[{text:''}, {text:'Daily 9 am', as_of:'bad'}]});
+  var rs3 = row(sx3), rn3 = row(nx3), dh3 = newFieldsDetailHTML(sx3, '2026-12-18');
+  eq('V550-B1 sessions: a short one-line time on the row (clipped with …), nothing for blank sessions; an array uses the first with text', [/class="meta sess"/.test(rs3), /…<\/span><\/p>/.test(rs3), /sess/.test(rn3), sessionsOf(ax3) && sessionsOf(ax3).text, sessionsOf(ax3) && sessionsOf(ax3).asOf].join(), 'true,true,false,Daily 9 am,');
+  eq('V550-B2 detail: the full session text, "As of Dec 15" and the source domain; nothing at all when the field is absent', [dh3.indexOf('Sat 10 am-noon') > 0, /As of Dec 15/.test(dh3), /example\.com<\/a>/.test(dh3), newFieldsDetailHTML(fx({name:'T550 plain'}), '2026-12-18')].join(), 'true,true,true,');
+  eq('V550-B3 Book: book_url gives the detail bar a "Book" button and comes first in bookingLink; no book_url = no Book button (old logic)', [/data-book="1" href="https:\/\/example\.com\/book"[^>]*><span class="bl">Book</.test(bookBtnHTML(sx3)), bookingLink(ext(sx3, {booking_url:'https://other.example/x'})), bookBtnHTML(nx3), bookBtnHTML(fx({book_url:'javascript:alert(1)'})), bookingLink(fx({booking_url:'https://other.example/x'}))].join(), 'true,https://example.com/book,,,https://other.example/x');
+  // slice 4 (#8): New this week + Locals deal
+  var tk4 = cparts(nowMs()).key, n4 = fx({name:'T550 Brand New', added:addDays(tk4, -3), added_exact:true}), g4 = fx({name:'T550 Guessed Date', added:addDays(tk4, -1), added_exact:false}), o4 = fx({name:'T550 Last Month', added:addDays(tk4, -8), added_exact:true}), e4 = fx({name:'T550 Edge Day', added:addDays(tk4, -6), added_exact:true}), f4 = fx({name:'T550 Future', added:addDays(tk4, 2), added_exact:true}), z4 = fx({name:'T550 No Field'});
+  eq('V550-N1 New this week = added_exact true and added 0-6 days ago (today counts); a guessed date, 8 days ago, a future date or no field never count', [n4, g4, o4, e4, f4, z4].map(function(x){ return isNewThisWeek(x, tk4) ? 1 : 0; }).join(''), '100100');
+  var F4 = ext(defaultFilters(), {newwk:true, openNow:false, fits:false, radius:25}), got4 = runPipeline([n4, g4, o4, z4].map(function(x){ return fresh(x); }), evalTime(), ctxNow(), F4).all.map(function(c){ return c.item.name.replace('T550 ', ''); }).join();
+  eq('V550-N2 the New this week filter lists only the new one; its chip says "New this week" and removes cleanly; the row gets a "New" tag', [got4, appliedFilters(F4).map(function(a){ return a.label; }).indexOf('New this week') >= 0, removeFilter(F4, 'newwk').newwk, /tag newwk">New</.test(row(n4)), /newwk/.test(row(g4))].join('|'), 'Brand New|true|false|true|false');
+  var d4 = fx({name:'T550 Kamaaina Zoo', local_deals:[{who:'Kamaʻāina', deal:'$4 off adult entry with a Hawaii ID', as_of:'2026-12-10', source_url:'https://example.com/rates'}, {who:'', deal:'bad row'}]}), rd4 = row(d4), dd4 = newFieldsDetailHTML(d4, '2026-12-18');
+  eq('V550-N3 Locals deal: one line on the row ("Locals deal Kamaʻāina"), the deal + "As of" + source on the detail page; a row without who is dropped; nothing when absent', [/class="meta ldeal"><b>Locals deal<\/b> <span>Kamaʻāina</.test(rd4), /\$4 off adult entry/.test(dd4), /As of Dec 10/.test(dd4), localDealsOf(d4).length, /ldeal/.test(row(z4)), localDealsOf(fx({local_deals:'x'})).length].join(), 'true,true,true,1,false,0');
+  // slice 5 (#2): reminders (.ics alarms), whole trip, Today card
+  var e5 = {id:'t550-ev', title:'T550 Night Show', start:fromCityTime('chicago', '2026-12-20', 1140), end:fromCityTime('chicago', '2026-12-20', 1260), where:'1 Test St', link:''};
+  e5.alarms = remindAlarms(e5, 'chicago'); var ics5 = icsFor(e5, Date.UTC(2026, 11, 18));
+  eq('V550-R1 Remind me (Chicago, Sun 7 pm): two alerts, 9 am that day (15:00Z, CST) and 2 hours before; both in the .ics as VALARMs', [e5.alarms.length, (ics5.match(/BEGIN:VALARM/g) || []).length, ics5.indexOf('TRIGGER;VALUE=DATE-TIME:20261220T150000Z') > 0, ics5.indexOf('TRIGGER:-PT2H') > 0, /END:VALARM\r\nEND:VEVENT/.test(ics5)].join(), '2,2,true,true,true');
+  var e5b = {id:'x', title:'Early', start:fromCityTime('chicago', '2026-12-20', 510), end:fromCityTime('chicago', '2026-12-20', 600)}, e5c = {id:'y', title:'Oahu 10am', start:fromCityTime('oahu', '2026-12-20', 600), end:fromCityTime('oahu', '2026-12-20', 660)};
+  var a5c = remindAlarms(e5c, 'oahu');
+  eq('V550-R2 an 8:30 am start gets only the 2-hour alert (9 am is after it); an Oʻahu 10 am start gets 9 am Hawaii time (19:00Z)', [remindAlarms(e5b, 'chicago').map(function(a){ return a.rel || 'abs'; }).join('+'), a5c.length, a5c[0].abs ? icsStamp(a5c[0].abs) : ''].join(), '-PT2H,2,20261220T190000Z');
+  var w5 = icsWrap([e5, {id:'z', title:'Plain', start:e5.start + 864e5, end:e5.end + 864e5}], 0);
+  eq('V550-R3 the whole-trip file holds every event in one calendar; a plain "Add to calendar" event has no alarms (as before)', [(w5.match(/BEGIN:VEVENT/g) || []).length, (w5.match(/BEGIN:VCALENDAR/g) || []).length, /VALARM/.test(icsFor({id:'p', title:'p', start:e5.start, end:e5.end}, 0))].join(), '2,1,false');
+  var T5 = fromChicago(cparts(nowMs()).key, 720), cx5 = ctxNow(), allDay = {}; ['mon', 'tue', 'wed', 'thu', 'fri', 'sat', 'sun'].forEach(function(d){ allDay[d] = [['06:00', '23:00']]; });
+  var op5 = fx({name:'T550 Open All Day', hours:allDay}), un5 = fx({name:'T550 Hours Unknown'}), op6 = fx({name:'T550 Trip Place', hours:allDay}), sz5 = fx({name:'T550 Closed Season', hours:allDay, season:{open_from:'2027-05-01', open_to:'2027-09-30'}});
+  var tp5 = todayPicks([op5, un5, sz5], [op6], T5, cx5);
+  eq('V550-R4 Today card: open-today saved and trip places (trip first), never unknown hours or closed for the season; nothing when none', [tp5.map(function(x){ return x.c.item.name.replace('T550 ', '') + (x.trip ? '(trip)' : ''); }).join(', '), todayPicks([un5, sz5], [], T5, cx5).length].join(' | '), 'Trip Place(trip), Open All Day | 0');
+  // slice 6 (#3): serverless group vote
+  eq('V550-G1 ask link: #v_<city>_<sids> (no duplicates, no junk, short), read back the same; never taken for a place id', [gvAskHash([12, 45, 12, 'x', 78], 'oahu'), JSON.stringify(gvParseAsk('#v_oahu_12.45.78')), gvAskHash([12345, 23456, 34567, 45678, 56789, 67890, 78901, 89012, 90123, 11111, 22222, 33333, 44444], 'chicago').length <= 100, hashItemId('#v_oahu_12.45'), hashItemId('#r_abcdefgh_12y')].join(' | '), '#v_oahu_12.45.78 | {"city":"oahu","sids":[12,45,78]} | true |  | ');
+  var vid = gvNewId(), rh = gvReplyHash('abc234de', {12:'y', 45:'n', 99:'x'});
+  eq('V550-G2 votes link: #r_<random voter id>_<sid>y.<sid>n only (no name, email or place text); the id is 8 random letters / digits', [rh, /^[a-z0-9]{8}$/.test(vid), vid !== gvNewId(), /^#r_[a-z0-9]{6,12}_[0-9yn.]+$/.test(rh), gvReplyHash('Anna Smith', {12:'y'})].join(), '#r_abc234de_12y.45n,true,true,true,');
+  var paste = 'Anna: https://x.example/app/#r_abc234de_12y.45n\nBen voted https://x.example/app/#r_zzz999yy_12y.45y.78n thanks!\nnoise r_short_1y', m1 = gvMerge({}, gvParseReplies(paste)), m2 = gvMerge(m1.tally, gvParseReplies(paste)), m3 = gvMerge(m2.tally, gvParseReplies('#r_abc234de_45y'));
+  eq('V550-G3 Add votes: pasted links / text from 2 friends -> 5 votes; the same paste again adds 0; a changed vote replaces the old one; tally 12: 2 yes, 45: 2 yes 0 no', [gvParseReplies(paste).length, m1.added, m2.added, m3.added, JSON.stringify(gvCount(m3.tally, 12)), JSON.stringify(gvCount(m3.tally, 45)), JSON.stringify(gvCount(m3.tally, 78))].join(' | '), '2 | 5 | 0 | 1 | {"y":2,"n":0} | {"y":2,"n":0} | {"y":0,"n":1}');
+  // slice 7 (#6): Japanese
+  eq('V550-J1 Japanese is in the full language list; a ja-JP phone tag maps to ja; ?lang=ja / jp give ja only when JA_READY', [LANGS_ALL.map(function(l){ return l.code; }).join(','), String(langFromUrl('?lang=ja')), String(langFromUrl('?lang=jp')), langFromTag('ja-JP'), LANG_PARAM.ja].join(' | '), 'en,ru,zh-Hans,ko,ja | ' + (JA_READY ? 'ja | ja' : 'null | null') + ' | ja | ja');
+  if (!JA_READY) {
+    var jph = '', jkeep = LANG; try { jph = langPickerHTML(); } finally { LANG = jkeep; }
+    eq('V550-J6 ja hidden while JA_READY is false: not in the picker, ?lang=ja ignored, a stored ja opens English, setLang(ja) is refused', [LANGS.map(function(l){ return l.code; }).join(','), /data-lang="ja"/.test(jph), String(langFromUrl('?city=oahu&lang=ja')), detectLang('ja-JP', 'ja', '1'), langOn('ja'), langOn('ko')].join(' | '), 'en,ru,zh-Hans,ko | false | null | en | false | true');
+  }
+  eq('V550-J2 ja strings: translated rows show Japanese ({x} filled); rows without Japanese fall back to English, never empty or "undefined"', [i18t('dt.hours', null, 'ja'), i18t('home.near', {x:'Waikiki'}, 'ja'), i18t('v50.remind', null, 'ja'), i18t('hm.onlySel', {g:'Play'}, 'ja')].join(' | '), '営業時間 | Waikikiの近く | リマインド | Only Play');
+  eq('V550-J3 status words in ja stay English for now (no "undefined"); ru still translates', [trStatus('Open now · Closes in 25 min', 'ja'), tr30('Use my location', 'ja'), trStatus('Open now', 'ru')].join(' | '), 'Open now · Closes in 25 min | Use my location | Открыто сейчас');
+  var j4 = fx({id:'fx-ja4', name:'T550 Free Garden', hook:'A quiet garden with koi ponds.'}), pj = function(v, lg){ return placeTextWith(j4, 'hook', lg || 'ja', {'fx-ja4':{hook:v, hash:'H550'}}, {'fx-ja4':'H550'}).lang; };
+  eq('V550-J4 a ja place text must contain kana or kanji (kanji-only counts); Latin-only falls back to English; other languages unchanged', [pj('鯉の池がある静かな庭園。'), pj('コイのいる静かなガーデン'), pj('無料'), pj('A quiet garden with koi ponds.'), pj('Тихий сад с прудом.', 'ru')].join(), 'ja,ja,ja,en,ru');
+  var miss5 = Object.keys(STR550).filter(function(k){ var e = STR[k]; return !e || e.length !== 5 || e.some(function(x){ return !x; }) || (e[0].match(/\{\w+\}/g) || []).some(function(p){ return e[4].indexOf(p) < 0 || e[1].indexOf(p) < 0; }); });
+  eq('V550-J5 every new v5.50 string has en + ru + zh-Hans + ko + ja with the same {placeholders}; ' + Object.keys(STR_JA).length + ' older rows got Japanese', miss5.join(), '');
+}
+function v550SelfTestReal(ok, eq, note){ // v5.50 on the real list (ALL_DATA), clock pinned to Fri Dec 18 2026 noon Honolulu
+  var kN = UI.nowOverride, kL = LANG;
+  try {
+    LANG = 'en';
+    var T = Date.UTC(2026, 11, 18, 22, 0); UI.nowOverride = T;
+    var pick = function(city){ return ALL_DATA.filter(function(x){ return cityOf(x) === city; }); };
+    var CXW = {lat:21.2794, lng:-157.8286, budget:'any', mode:'car'}, CXL = {lat:36.1147, lng:-115.1728, budget:'any', mode:'car'};
+    var screen = function(list, q, cx){ return searchSort(searchItems(list, q).map(function(r){ return {c:computeItem(r.it, T, cx), weak:r.weak, top:r.top, broad:r.broad, spa:r.spa, byDate:r.byDate}; }).filter(function(x){ return x.c.st.key !== 'ended' && x.c.st.key !== 'gone'; })); };
+    var oahu = pick('oahu');
+    if (!oahu.length) { note('V550-R real-data checks skipped: no Oʻahu items'); return; }
+    var ms = screen(oahu, 'massage', CXW), nSpa = ms.filter(function(x){ return isSpaItem(x.c.item); }).length, firstNon = -1;
+    ms.forEach(function(x, i){ if (firstNon < 0 && !isSpaItem(x.c.item)) firstNon = i; });
+    ok('V550-R1 real Oʻahu "massage": ' + nSpa + ' spa places fill the top rows (' + ms.length + ' rows)', nSpa >= 3 && (firstNon < 0 || firstNon >= nSpa), ms.slice(0, 8).map(function(x){ return x.c.item.id; }).join(','));
+    var vegas = pick('vegas'), cl = screen(vegas.length ? vegas : ALL_DATA, 'concerts', CXL).filter(function(x){ return !x.broad && !x.weak && searchRank(x.c) < 2; }), bad = [];
+    for (var i = 1; i < cl.length; i++) { var a = cl[i - 1].c, b = cl[i].c, na = a.st.open ? 0 : nextOpenMs(a), nb = b.st.open ? 0 : nextOpenMs(b); if (na > nb) bad.push(a.item.id + '>' + b.item.id); }
+    ok('V550-R2 real "concerts" (Las Vegas): ' + cl.length + ' direct rows in next-date order', cl.length >= 2 && !bad.length, bad.slice(0, 4).join(' ; ') || ('rows ' + cl.length));
+  } finally { UI.nowOverride = kN; LANG = kL; }
+}
 function v549SelfTest(ok, eq){ // v5.49 search relevance: "fire" = fire shows first, "surf lesson" = lessons first (made-up fixtures)
   var luau = fx({name:'T549 Sunset Feast', category:'show-comedy-music', tags:['luau', 'fire-knife']}), torch = fx({name:'T549 Torch Lighting and Hula', category:'show-comedy-music', tags:['hula']}),
     fw = fx({name:'T549 Friday Fireworks', category:'seasonal', tags:['fireworks', 'free']}), spa = fx({name:'T549 Spa', category:'unique-niche', tags:['spa'], description:'Lomilomi, Thai massage and a fire-and-ice hot stone massage.'}),
@@ -21050,7 +21418,7 @@ function v541dSelfTest(ok, eq, info){ // v5.41-d picks + search (Vegas / Oʻahu 
       var cs = getComputedStyle(row);
       ok('V541D-6b on screen: the time row does not wrap and scrolls sideways; the ' + cats.length + ' kind tiles sit on one line', cs.flexWrap === 'nowrap' && /auto|scroll/.test(cs.overflowX) && Object.keys(tops).length === 1, cs.flexWrap + ' ' + cs.overflowX + ' tops ' + Object.keys(tops).join(','));
     } else info('V541D-6b Home is not on screen right now: the layout check runs in the real-data block');
-    ok('V541D-7 version is v5.41-d or later', /^v5\.4(1( |-[d-z])|[2-9])/.test(VERSION), VERSION);
+    ok('V541D-7 version is v5.41-d or later', (/^v5\.4(1( |-[d-z])|[2-9])/.test(VERSION) || /^v5\.[5-9]\d/.test(VERSION)), VERSION);
   } finally { LANG = kL; S.f = kF; UI.planning = kPl; }
 }
 function v541dSelfTestReal(ok, eq, note){ // v5.41-d on the real list (after the data has loaded): search words, Russian area names, the Home layout at phone size
@@ -21983,9 +22351,9 @@ function v522SelfTest(ok, eq){
   (function(){
     var bad = [], badN = [], short = [];
     Object.keys(STR).forEach(function(k){
-      var e = STR[k]; if (!Array.isArray(e) || e.length !== 4 || e.some(function(x){ return typeof x !== 'string' || !x; })) { short.push(k); return; }
+      var e = STR[k]; if (!Array.isArray(e) || (e.length !== 4 && e.length !== 5) || e.some(function(x){ return typeof x !== 'string' || !x; })) { short.push(k); return; }
       var ph = (e[0].match(/\{\w+\}/g) || []);
-      for (var i = 1; i < 4; i++) { if (ph.some(function(p){ return e[i].indexOf(p) < 0; })) bad.push(k + '#' + i); if (!numsKept(e[0], e[i])) badN.push(k + '#' + i); }
+      for (var i = 1; i < e.length; i++) { if (ph.some(function(p){ return e[i].indexOf(p) < 0; })) bad.push(k + '#' + i); if (!numsKept(e[0], e[i])) badN.push(k + '#' + i); }
     });
     eq('U1 every string-table entry has English + ru + zh-Hans + ko, none empty', short.join(), '');
     eq('U1 every translation keeps every {placeholder} of the English (counts and times come in only through them)', bad.join(), '');
@@ -22216,7 +22584,7 @@ function v540SelfTest(ok, eq, note){ // v5.40: the street mini-map (grid placeho
     ok('V540-14b ru city chips use the translated names, never "Chicago"', chips.indexOf('>Чикаго<') > 0 && chips.indexOf('>Chicago<') < 0, chips.replace(/<[^>]+>/g, ' '));
     var missA = []; Object.keys(CITY_BY).forEach(function(sl){ (CITY_BY[sl].picks || []).forEach(function(n){ ['ru', 'zh-Hans', 'ko'].forEach(function(l){ if (areaNameL(n, l) === n) missA.push(sl + ':' + n + ':' + l); }); }); });
     eq('V540-15 every quick-pick area chip has ru / zh / ko (unverified transliterations); en and unknown names unchanged; data-pick stays English', [missA.join(), areaNameL('The Strip', 'ru'), areaNameL('The Strip', 'en'), areaNameL('Nowhere Park', 'ru')].join(' | '), ' | Стрип | The Strip | Nowhere Park');
-    ok('V540-10 version is v5.40 or later', /^v5\.4\d/.test(VERSION), VERSION);
+    ok('V540-10 version is v5.40 or later', /^v5\.([4-9]\d)/.test(VERSION), VERSION);
   } finally { LANG = keep.L; S.loc = keep.loc; UI.sel = keep.sel; nameL = keep.nl; }
 }
 function v541SelfTest(ok, eq, note){ // v5.41-a (Vegas persona study, slice 1): 21+ out of the three + badge, one leave time in the card's mode, "Later or farther", show-status lines, "near you", translated area in the detail "from" line
@@ -22289,7 +22657,7 @@ function v541SelfTest(ok, eq, note){ // v5.41-a (Vegas persona study, slice 1): 
     var fwS = fromWordsL({src:'picked', label:'The Strip'}), lineS = i18L('tr.from', '{t} from {x}').replace('{t}', trStatus('12 min walk')).replace('{x}', fwS), lineG = tx('tr.fromYou', '{t} from you', {t:trStatus('12 min walk')});
     LANG = keep.L;
     eq('V541-10 ru detail "from" line: the area is translated ("от: Стрип"); a GPS reading with no area says "от вас"', [lineS, String(fromWordsL(gpsNone)), lineG, /fromWordsL\(S\.loc\)/.test(String(renderDetail))].join(' | '), '12 мин пешком от: Стрип | null | 12 мин пешком от вас | true');
-    ok('V541-11 version (v5.41 or later)', /^v5\.4[1-9]/.test(VERSION), VERSION);   // v5.41-b: any later slice
+    ok('V541-11 version (v5.41 or later)', /^v5\.(4[1-9]|[5-9]\d)/.test(VERSION), VERSION);   // v5.41-b: any later slice
   } finally { LANG = keep.L; S.loc = keep.loc; S.f = keep.f; UI.sub = keep.sub; UI.planning = keep.pl; S.budgetOn = keep.b; }
 }
 function v539SelfTestReal(ok, eq, note){ // v5.39 on the real list: per city at three times, count line = unique open rows; open + call first + longer trip + cutting close + not open = the whole city once
@@ -22337,7 +22705,7 @@ function v538SelfTest(ok, eq, note){ // v5.38: Russian plurals, thousands, ?lang
   eq('V538-9 the ' + Object.keys(STR38).length + ' new words (trip sharing, labels, gallery) have en / ru / zh-Hans / ko with the same {placeholders} (ru, zh, ko unverified)', bad.join(), '');
   var pl = [], re = /\{pl:([^|{}]+)\|/g; Object.keys(STR).forEach(function(k){ var s = STR[k][1] || '', m; re.lastIndex = 0; while ((m = re.exec(s))) if (!/^(\{\w+\}|\$\d)$/.test(m[1])) pl.push(k); });
   eq('V538-10 every Russian plural token counts a {placeholder}', pl.join(), '');
-  ok('V538-11 version (v5.40 or later)', /^v5\.4\d/.test(VERSION), VERSION);
+  ok('V538-11 version (v5.40 or later)', /^v5\.([4-9]\d)/.test(VERSION), VERSION);
   v538FixSelfTest(ok, eq);
 }
 function v538FixSelfTest(ok, eq){ // v5.38 fix pass: {pl:} never raw on screen, English leftovers in Russian, Thanksgiving "holiday hours not posted" (fixtures; nothing saved)
@@ -22551,6 +22919,8 @@ function i18nSelfTestAsync(ok, eq){
       try { v546SelfTestReal(ok, eq, note); } catch (e46r) { ok('v5.46 real-data checks: crashed', false, e46r && e46r.message ? e46r.message : String(e46r)); }
       try { v549SelfTest(ok, eq); } catch (e49s) { ok('v5.49 checks: crashed', false, e49s && e49s.message ? e49s.message : String(e49s)); }
       try { v549SelfTestReal(ok, eq, note); } catch (e49r) { ok('v5.49 real-data checks: crashed', false, e49r && e49r.message ? e49r.message : String(e49r)); }
+      try { v550SelfTest(ok, eq, note); } catch (e50s) { ok('V550 checks: crashed', false, e50s && e50s.stack ? e50s.stack : String(e50s)); }
+      try { v550SelfTestReal(ok, eq, note); } catch (e50r) { ok('V550 real-data checks: crashed', false, e50r && e50r.stack ? e50r.stack : String(e50r)); }
     });
   });
 }
@@ -22591,6 +22961,7 @@ function shotScrollTo(el){ // v5.19 screenshot hooks: scroll only the panel that
 function readHash(){
   var hsh = location.hash || '';
   if (/^#w_/.test(hsh)) { if (mapEl) wlOpen(hsh, 'hash'); return; }
+  if (/^#[vr]_/.test(hsh)) { if (mapEl) gvHash(hsh); return; }   // v5.50 serverless group vote
   if (/^#been=/.test(hsh)) { if (mapEl) beenOpen(hsh); return; }
   if (/^#poll=/.test(hsh)) { if (mapEl) pollOpen(hsh); return; }   // v5.13: a poll link (or the same link as a plain list without the vote server)
   if (/(?:^#|&)polldemo=1/.test(hsh) && mapEl) { PL.demo = true; setTimeout(function(){ var go = function(n){ if (DATA_LOADED) { var ss = DATA.filter(function(it){ return ID_SID[it.id] && firstPhoto(it); }).slice(0, 3).map(function(it){ return ID_SID[it.id]; }); PL.cur = {code:'0123456789ab', sids:ss, own:true}; PL.res = {counts:[3, 1, 0], total:4, mine:0, open:true}; PL.mine = 0; renderPoll(); openPanel('pPoll'); } else if (n < 100) setTimeout(function(){ go(n + 1); }, 200); }; go(0); }, 0); }   // testing hook: a poll with made-up votes (nothing sent)   // v5.11: her private one-time import link (confirm screen first)
@@ -23450,6 +23821,7 @@ function init(){
 }
 
 window.__cff = {
+  m550: {searchItems: function(l, q){ return searchItems(l, q); }, isSpaItem: isSpaItem, sessionsOf: sessionsOf, localDealsOf: localDealsOf, isNewThisWeek: isNewThisWeek, remindAlarms: remindAlarms, icsWrap: icsWrap, todayPicks: todayPicks, gvAskHash: gvAskHash, gvParseReplies: gvParseReplies, gvMerge: gvMerge, gvAskOpen: function(s, c){ gvAskOpen(s, c); }, gvVoteOpen: function(a){ gvVoteOpen(a); }},   // v5.50 test hook (read-only helpers)
   version: VERSION, appName: APP_NAME,
   m549: {searchItems: searchItems, searchSort: searchSort, tokenHit: tokenHit, all: function(){ return ALL_DATA; }},   // v5.49 (testing only): search probes on the real list
   m546: {ins: function(){ return {DATA:DATA, S:S, UI:UI, CITY:CITY, TRIP:TRIP, loaded:DATA_LOADED, runPipeline:runPipeline, computeItem:computeItem, passFilters:passFilters, reachOk:reachOk, evalTime:evalTime, ctxNow:ctxNow, refresh:refresh, detectLang:detectLang, langMigrate:langMigrate, LANG:LANG, LANG_KEY:LANG_KEY, LANG_PICK_KEY:LANG_PICK_KEY, store:Platform.store, tripActivate:tripActivate, tripOff:tripOff, tripsPut:tripsPut, tripStore:tripStore, tripCur:tripCur, homeWhenSet:homeWhenSet, pvOpen:pvOpen, showView:showView, openDetail:openDetail}; }},   // v5.46 (testing only): read-only handles for the local probes
