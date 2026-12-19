@@ -587,5 +587,588 @@
                             "source":  "blurb: description; price_unit: price_note (\u0027Adult or intermediate 3-race pack\u0027), highlights (\u0027individual racers\u0027)"
                         }
                     ]
+    },
+    {
+        "id":  "la-day-trips",
+        "format":  "list",
+        "title":  "{n} day trips from LA",
+        "theme":  "Any day · Day trip",
+        "intro":  "An island, the desert, snow, wine country and whale boats, each a drive or a ferry ride out of the city.",
+        "entries":  [
+                        {
+                            "place_id":  "la-lt1-catalina-island-avalon",
+                            "rank":  1,
+                            "blurb":  "A fast ferry from Long Beach to Avalon on Catalina Island, about an hour each way. In winter the first boat leaves at 6 am and the last regular boat back is 7:45 pm on most days, so you get a full day on the island.",
+                            "price_unit":  "person",
+                            "source":  "blurb: description, highlights; price_unit: price_note (\u0027adult 12-54 $103\u0027 round trip)"
+                        },
+                        {
+                            "place_id":  "la-lt1-joshua-tree-national-park",
+                            "rank":  2,
+                            "blurb":  "A huge desert national park about two and a half hours east, known for Joshua trees, boulder piles and dark night skies. It never closes, so stargazing after dark is a popular plan.",
+                            "price_unit":  "group",
+                            "source":  "blurb: description; price_unit: price_note (\u0027Private vehicle $30 for 7 days (covers everyone in the car)\u0027)"
+                        },
+                        {
+                            "place_id":  "la-lt1-palm-springs-aerial-tramway",
+                            "rank":  3,
+                            "blurb":  "A cable car from the desert floor in Palm Springs up into the San Jacinto mountains, where winter brings snow. The last car down is 9:30 pm, so you can catch the sunset from the top.",
+                            "price_unit":  "person",
+                            "source":  "blurb: description, hook; price_unit: price_note (\u0027Per person: adults $36.95\u0027)"
+                        },
+                        {
+                            "place_id":  "la-lt1-big-bear-snow-summit",
+                            "rank":  4,
+                            "blurb":  "Ski and snowboard right above the town of Big Bear Lake. Open every day through the holidays, with night sessions until 8:30 pm on many evenings (separate ticket).",
+                            "price_unit":  "unknown",
+                            "source":  "blurb: description, highlights; price_unit: price_note (\u0027Lift ticket prices change by date\u0027)"
+                        },
+                        {
+                            "place_id":  "la-lt1-dana-point-whale-watching",
+                            "rank":  5,
+                            "blurb":  "Two-hour whale and dolphin trips out of Dana Point Harbor all year. If the captain decides you didn\u0027t see a whale or a good dolphin show, you get a free return trip that never expires.",
+                            "price_unit":  "person",
+                            "source":  "blurb: description; price_unit: price_note (\u0027Per person ... adults 13+ $72.08\u0027)"
+                        },
+                        {
+                            "place_id":  "la-lt1-santa-barbara-zoo",
+                            "rank":  6,
+                            "blurb":  "A seaside zoo up the coast with penguins, otters and the California condor and island fox recovery programs. On winter evenings it hosts IllumaNature, a light show with its own ticket.",
+                            "price_unit":  "person",
+                            "source":  "blurb: description; price_unit: price_note (\u0027Adults 13+ $39.95\u0027)"
+                        },
+                        {
+                            "place_id":  "la-lt1-temecula-wilson-creek-winery",
+                            "rank":  7,
+                            "blurb":  "Walk-in tastings at a big Temecula Valley winery: $30 for six tastings, or book the seated Library tasting (21+) or a weekend winery tour.",
+                            "price_unit":  "person",
+                            "source":  "blurb: description; price_unit: price_note (\u0027Tasting room $30 per person\u0027)"
+                        },
+                        {
+                            "place_id":  "la-ln1-glen-ivy-hot-springs",
+                            "rank":  8,
+                            "blurb":  "A 14-acre hot springs day spa an hour from LA, with 19 mineral pools, saunas and Club Mud, a California red clay mud bath.",
+                            "price_unit":  "person",
+                            "source":  "blurb: description, hook; price_unit: price_note (\u0027Day pass from $75 per person\u0027)"
+                        },
+                        {
+                            "place_id":  "la-lt1-lake-arrowhead-queen",
+                            "rank":  9,
+                            "blurb":  "A 50-minute narrated cruise on Lake Arrowhead, the only way the general public can get out on this private mountain lake.",
+                            "price_unit":  "person",
+                            "source":  "blurb: description; price_unit: price_note (\u0027Per person: general 12-64 $34.95\u0027)"
+                        },
+                        {
+                            "place_id":  "la-lt1-ojai-meditation-mount",
+                            "rank":  10,
+                            "blurb":  "A quiet hilltop meditation center above the Ojai Valley, with gardens and paths usually open from noon until sunset. Register on its calendar before you drive up.",
+                            "price_unit":  "unknown",
+                            "source":  "blurb: description, highlights; price_unit: no price_note (run on donations)"
+                        }
+                    ]
+    },
+    {
+        "id":  "la-free-things",
+        "format":  "list",
+        "title":  "{n} free things to do in LA",
+        "theme":  "Any day · Free",
+        "intro":  "Hilltop art, Ice Age tar pits, a Kusama Infinity Room and a sidewalk of stars. Entry is free; some need a free reservation, and parking can cost extra.",
+        "entries":  [
+                        {
+                            "place_id":  "la-lc1-getty-center",
+                            "rank":  1,
+                            "blurb":  "A hilltop campus of modern architecture with art from the Middle Ages to today, sculpted gardens and big views over Los Angeles. Free with a timed reservation; parking is $25 per car ($15 after 3 pm).",
+                            "price_unit":  "free",
+                            "source":  "blurb: description, price_note; price_unit: price_note (\u0027Free admission with a timed-entry reservation\u0027)"
+                        },
+                        {
+                            "place_id":  "la-lc1-the-broad",
+                            "rank":  2,
+                            "blurb":  "A free downtown contemporary art museum, best known for Yayoi Kusama\u0027s Infinity Mirrored Room, which you step into on a separate timed ticket.",
+                            "price_unit":  "free",
+                            "source":  "blurb: description; price_unit: price_note (\u0027General admission is free\u0027)"
+                        },
+                        {
+                            "place_id":  "la-lc1-la-brea-tar-pits",
+                            "rank":  3,
+                            "blurb":  "The world\u0027s only active Ice Age fossil dig in a big city, where tar still bubbles up in the Lake Pit. The museum building is closed for renovation, but many outdoor areas and dig sites stay open.",
+                            "price_unit":  "free",
+                            "source":  "blurb: description; price_unit: price_note (\u0027The outdoor grounds are free to walk\u0027)"
+                        },
+                        {
+                            "place_id":  "la-lc1-getty-villa",
+                            "rank":  4,
+                            "blurb":  "Greek and Roman antiquities inside a re-created Roman country home near the ocean, with quiet gardens. Free with a timed reservation; closed Tuesdays.",
+                            "price_unit":  "free",
+                            "source":  "blurb: description, highlights; price_unit: price_note"
+                        },
+                        {
+                            "place_id":  "la-ld1-hollywood-walk-of-fame",
+                            "rank":  5,
+                            "blurb":  "More than 2,800 brass-and-terrazzo stars along Hollywood Boulevard and Vine Street. Look up your favorites, or catch a free star ceremony.",
+                            "price_unit":  "free",
+                            "source":  "blurb: description; price_unit: price_note (\u0027Free.\u0027)"
+                        },
+                        {
+                            "place_id":  "la-ld1-olvera-street",
+                            "rank":  6,
+                            "blurb":  "Known as the birthplace of Los Angeles: a tree-shaded brick lane of market stalls, taquitos and strolling mariachis next to Union Station. Free to stroll.",
+                            "price_unit":  "free",
+                            "source":  "blurb: description, highlights; price_unit: price_note (\u0027Free to stroll\u0027)"
+                        },
+                        {
+                            "place_id":  "la-ld1-union-station",
+                            "rank":  7,
+                            "blurb":  "Often called the last of the great train stations. Wander the grand waiting rooms and public art, or sign up for a free docent-led art and architecture tour.",
+                            "price_unit":  "free",
+                            "source":  "blurb: description, highlights; price_unit: price_note (\u0027Free to visit\u0027)"
+                        },
+                        {
+                            "place_id":  "la-lc1-hammer-museum",
+                            "rank":  8,
+                            "blurb":  "UCLA\u0027s free art museum in Westwood, with changing exhibitions and no reservation needed.",
+                            "price_unit":  "free",
+                            "source":  "blurb: description, hook; price_unit: price_note (\u0027Free.\u0027)"
+                        },
+                        {
+                            "place_id":  "la-ld1-roundhouse-aquarium-manhattan-beach-pier",
+                            "rank":  9,
+                            "blurb":  "A small free aquarium at the very end of the Manhattan Beach Pier, with hands-on exhibits about Southern California sea life. Pair it with a sunset stroll on the pier.",
+                            "price_unit":  "free",
+                            "source":  "blurb: description, highlights; price_unit: price_note (\u0027Free; donations welcome\u0027)"
+                        },
+                        {
+                            "place_id":  "la-ld1-lake-shrine",
+                            "rank":  10,
+                            "blurb":  "A peaceful meditation garden around a small lake just off Sunset near the ocean, with the Windmill Chapel. Free, but reserve ahead.",
+                            "price_unit":  "free",
+                            "source":  "blurb: description, highlights; price_unit: price_note (\u0027Free reservation\u0027)"
+                        }
+                    ]
+    },
+    {
+        "id":  "la-rainy-day",
+        "format":  "list",
+        "title":  "{n} things to do on a rainy day",
+        "theme":  "Any day · Indoors",
+        "intro":  "Bowling in a 1927 alley, a 24-hour Korean bathhouse, a potter\u0027s wheel and a dim museum of wonders, all under a roof.",
+        "entries":  [
+                        {
+                            "place_id":  "la-lg1-highland-park-bowl",
+                            "rank":  1,
+                            "blurb":  "Bowl in Los Angeles\u0027s oldest working alley, opened in 1927 and restored to its original look, then share wood-fired pizza and cocktails. All ages before 8 pm, 21+ after.",
+                            "price_unit":  "unknown",
+                            "source":  "blurb: description, highlights; price_unit: no price_note"
+                        },
+                        {
+                            "place_id":  "la-ln1-wi-spa",
+                            "rank":  2,
+                            "blurb":  "A four-level Korean jjimjilbang open around the clock, with five themed saunas from a 231-degree oak kiln to an ice room, a Korean restaurant and a rooftop terrace.",
+                            "price_unit":  "person",
+                            "source":  "blurb: description, highlights; price_unit: price_note (\u0027$40 per person daily admission\u0027)"
+                        },
+                        {
+                            "place_id":  "la-LO1-museum-of-jurassic-technology",
+                            "rank":  3,
+                            "blurb":  "A small, dimly lit Culver City museum of odd exhibits that blur real science, folklore and invention, with a tea room upstairs. No phones or photos inside.",
+                            "price_unit":  "person",
+                            "source":  "blurb: description, highlights; price_unit: price_note (\u0027Suggested admission: adults $15\u0027)"
+                        },
+                        {
+                            "place_id":  "la-LO1-dataland",
+                            "rank":  4,
+                            "blurb":  "Refik Anadol\u0027s museum of AI art at The Grand LA: five immersive galleries of huge, constantly changing artworks generated from nature data. Plan on 1.5 to 2 hours.",
+                            "price_unit":  "person",
+                            "source":  "blurb: description; price_unit: price_note (\u0027Tickets from $49\u0027)"
+                        },
+                        {
+                            "place_id":  "la-lc1-natural-history-museum",
+                            "rank":  5,
+                            "blurb":  "LA\u0027s big natural history museum in Exposition Park, with add-ons like the T. Rex 3D film and Dinosaur Encounters. A classic rainy-day or nerdy-date pick.",
+                            "price_unit":  "person",
+                            "source":  "blurb: description; price_unit: price_note (\u0027Adults $18\u0027)"
+                        },
+                        {
+                            "place_id":  "la-LO1-the-last-bookstore",
+                            "rank":  6,
+                            "blurb":  "A sprawling downtown bookstore with new, used and rare books, vinyl, art, hidden rooms and installations. Free to wander and easy to lose an hour in.",
+                            "price_unit":  "unknown",
+                            "source":  "blurb: description; price_unit: price_note (\u0027No entry fee is listed; you pay for what you buy\u0027)"
+                        },
+                        {
+                            "place_id":  "la-lk1-pot-drop-in-wheel",
+                            "rank":  7,
+                            "blurb":  "A one-time, 2-hour wheel-throwing lesson for total beginners, with an instructor and all materials included. It\u0027s BYOB; keeping a piece costs extra.",
+                            "price_unit":  "person",
+                            "source":  "blurb: description, highlights; price_unit: price_note (\u0027$39 per person for the lesson only\u0027)"
+                        },
+                        {
+                            "place_id":  "la-lg1-sender-one-lax",
+                            "rank":  8,
+                            "blurb":  "A climbing gym near LAX with 60-foot rope walls plus bouldering. No experience needed, and it\u0027s open until 11 pm on weekdays.",
+                            "price_unit":  "unknown",
+                            "source":  "blurb: description, highlights; price_unit: no price_note"
+                        },
+                        {
+                            "place_id":  "la-LO1-velaslavasay-panorama",
+                            "rank":  9,
+                            "blurb":  "Climb onto a round platform inside a hand-painted 360-degree panorama in the historic Union Theatre near USC. By hourly appointment, with a $7 suggested donation.",
+                            "price_unit":  "person",
+                            "source":  "blurb: description, highlights; price_unit: price_note (\u0027$7 suggested donation per ticket\u0027)"
+                        },
+                        {
+                            "place_id":  "la-lc1-aquarium-of-the-pacific",
+                            "rank":  10,
+                            "blurb":  "A big Long Beach aquarium with sea otters, sharks and sea jellies across its Tropical, Northern and Southern California galleries.",
+                            "price_unit":  "person",
+                            "source":  "blurb: description; price_unit: price_note (\u0027Per person: adults $49.95\u0027)"
+                        }
+                    ]
+    },
+    {
+        "id":  "la-holiday-lights",
+        "format":  "list",
+        "title":  "{n} holiday light walks",
+        "theme":  "Nov–Jan · Lights",
+        "intro":  "Glowing zoos, gardens and harbors around LA. Most run into early January; each one says when it ends.",
+        "dates":  [
+                      "2026-12-19",
+                      "2027-01-10"
+                  ],
+        "entries":  [
+                        {
+                            "place_id":  "la-le1-descanso-enchanted-forest-of-light",
+                            "rank":  1,
+                            "blurb":  "Through Jan 9 (closed Dec 25). A walk through Descanso\u0027s oak forest past glowing installations, Tom Fruin\u0027s stained-glass-style houses and a new laser show with a snowfall finale.",
+                            "price_unit":  "person",
+                            "source":  "blurb: description, season; price_unit: price_note (\u0027Non-members: adults $29-$52\u0027)"
+                        },
+                        {
+                            "place_id":  "la-le1-la-zoo-lights",
+                            "rank":  2,
+                            "blurb":  "Select evenings through Jan 10 (closed Dec 24, 25 and 31). The LA Zoo after dark, with projections, huge light sculptures, s\u0027mores, a carousel and a small ice rink.",
+                            "price_unit":  "person",
+                            "source":  "blurb: description, hours_note; price_unit: price_note (\u0027Tickets from $19 per person\u0027)"
+                        },
+                        {
+                            "place_id":  "la-le1-nhm-nighttales",
+                            "rank":  3,
+                            "blurb":  "Select nights through Jan 10. The Natural History Museum\u0027s galleries and gardens reimagined in light by artist Maggie West, with a 21+ bar and DJ sets on Fridays and Saturdays. Runs rain or shine.",
+                            "price_unit":  "person",
+                            "source":  "blurb: description, highlights, season; price_unit: price_note (\u0027Adults $30\u0027)"
+                        },
+                        {
+                            "place_id":  "la-le1-harbor-glow",
+                            "rank":  4,
+                            "blurb":  "Nightly through Jan 3, Christmas and New Year\u0027s Day included. A compact light walk among glowing trees by the water at San Pedro\u0027s West Harbor; most guests spend 30-40 minutes.",
+                            "price_unit":  "person",
+                            "source":  "blurb: description, highlights, hours_note; price_unit: price_note (\u0027Tickets from $19 per person\u0027)"
+                        },
+                        {
+                            "place_id":  "la-le1-tinker-bells-neverland-adventure",
+                            "rank":  5,
+                            "blurb":  "Nightly through Jan 3 (closed Dec 25). A one-way light trail at South Coast Botanic Garden that follows Peter Pan from the rooftops of London to Neverland.",
+                            "price_unit":  "unknown",
+                            "source":  "blurb: description, season; price_unit: no price_note"
+                        },
+                        {
+                            "place_id":  "la-le1-marina-lights-burton-chace-park",
+                            "rank":  6,
+                            "blurb":  "Free, Dec 7-31, 4-10 pm. Lights across ten waterfront acres of Burton Chace Park, and on New Year\u0027s Eve a free Glow Party with fireworks over the marina at midnight.",
+                            "price_unit":  "free",
+                            "source":  "blurb: description, highlights; price_unit: price_note (\u0027Free.\u0027)"
+                        },
+                        {
+                            "place_id":  "la-le1-enchant-christmas-santa-anita",
+                            "rank":  7,
+                            "blurb":  "Through Dec 27. A walk-through Christmas light maze billed as the world\u0027s largest, at Santa Anita Park, with a makers\u0027 village and add-ons like ice skating and a snow slide.",
+                            "price_unit":  "unknown",
+                            "source":  "blurb: description, season; price_unit: no price_note"
+                        },
+                        {
+                            "place_id":  "la-li1-illumanature-santa-barbara-zoo",
+                            "rank":  8,
+                            "blurb":  "Nightly through Jan 10 (closed Dec 24-25), a day trip up the coast. Giant lanterns and light displays of California\u0027s coast and landscapes at the Santa Barbara Zoo.",
+                            "price_unit":  "person",
+                            "source":  "blurb: description, season; price_unit: price_note (\u0027Adults $39.95 per person\u0027)"
+                        }
+                    ]
+    },
+    {
+        "id":  "la-new-years-eve-2026",
+        "format":  "list",
+        "title":  "New Year\u0027s Eve in LA: {n} ideas",
+        "theme":  "Dec 31 · New Year\u0027s Eve",
+        "intro":  "A free countdown on City Hall, fireworks from the water, a masquerade on the Queen Mary and shows that run to midnight.",
+        "dates":  [
+                      "2026-12-31"
+                  ],
+        "entries":  [
+                        {
+                            "place_id":  "la-le1-nyela-grand-park",
+                            "rank":  1,
+                            "blurb":  "Downtown\u0027s free New Year\u0027s Eve party in Grand Park, 8 pm to 1 am, with two music stages, DJs and food trucks. At midnight the countdown is projected onto City Hall. RSVP online.",
+                            "price_unit":  "free",
+                            "source":  "blurb: description, hours_note, price_note; price_unit: price_note (\u0027Free; RSVP online\u0027)"
+                        },
+                        {
+                            "place_id":  "la-li1-queen-mary-nye-masquerade",
+                            "rank":  2,
+                            "blurb":  "A masquerade across the Queen Mary\u0027s Art Deco ballrooms and lounges, with casino games and cocktails, ending with a balloon drop and 15 minutes of midnight fireworks over Long Beach Harbor.",
+                            "price_unit":  "person",
+                            "source":  "blurb: description, highlights; price_unit: price_note (\u0027General admission $175 in advance\u0027)"
+                        },
+                        {
+                            "place_id":  "la-ly1-harbor-breeze-nye-fireworks-cruise",
+                            "rank":  3,
+                            "blurb":  "A two-hour cruise on Long Beach Harbor, 10:30 pm to 12:30 am, timed so you are on the water for the midnight fireworks. All ages, with a cash bar.",
+                            "price_unit":  "person",
+                            "source":  "blurb: description, highlights; price_unit: price_note (\u0027From $65 per person\u0027)"
+                        },
+                        {
+                            "place_id":  "la-le1-marina-lights-burton-chace-park",
+                            "rank":  4,
+                            "blurb":  "A free family Glow Party in Burton Chace Park, 7 pm to midnight, with a fireworks countdown over the marina at 11:59 pm.",
+                            "price_unit":  "free",
+                            "source":  "blurb: description, highlights; price_unit: price_note (\u0027Free.\u0027)"
+                        },
+                        {
+                            "place_id":  "la-li1-laphil-yacht-rock-nye-christopher-cross",
+                            "rank":  5,
+                            "blurb":  "Christopher Cross plays his smooth hits with the Pacific Jazz Orchestra at Walt Disney Concert Hall at 7 pm: an early, dressy plan that still leaves time for a midnight toast.",
+                            "price_unit":  "person",
+                            "source":  "blurb: description, hours_note; price_unit: price_note (\u0027Tickets from $112 per person\u0027)"
+                        },
+                        {
+                            "place_id":  "la-li1-poncho-sanchez-nye-catalina",
+                            "rank":  6,
+                            "blurb":  "Grammy-winning Latin jazz from Poncho Sanchez at Catalina Jazz Club. Pick the 8:30 pm set or the 11 pm late show to dance straight into midnight.",
+                            "price_unit":  "person",
+                            "source":  "blurb: description, highlights; price_unit: price_note (\u0027Per person\u0027)"
+                        },
+                        {
+                            "place_id":  "la-li1-dynasty-typewriter-nye",
+                            "rank":  7,
+                            "blurb":  "Stand-up comics and a live band in the historic Hayworth theater: doors 8 pm, show 9 pm, with a champagne toast at midnight.",
+                            "price_unit":  "person",
+                            "source":  "blurb: description, hours_note; price_unit: price_note (\u0027$45.15 per ticket\u0027)"
+                        },
+                        {
+                            "place_id":  "la-lm1-teragram-ballroom",
+                            "rank":  8,
+                            "blurb":  "Dance Yourself Clean, a New Year\u0027s Eve dance party at 10 pm (21+) in a standing-room ballroom just west of downtown.",
+                            "price_unit":  "unknown",
+                            "source":  "blurb: description, hours_note, highlights; price_unit: no price_note"
+                        },
+                        {
+                            "place_id":  "la-lm1-moroccan-lounge",
+                            "rank":  9,
+                            "blurb":  "A New Year\u0027s Eve disco house party in a small Arts District club, doors 9 pm (21+).",
+                            "price_unit":  "unknown",
+                            "source":  "blurb: description, highlights, hours_note; price_unit: no price_note"
+                        },
+                        {
+                            "place_id":  "la-li1-snow-summit-nye-torchlight-parade",
+                            "rank":  10,
+                            "blurb":  "If you\u0027re up in Big Bear: free live music at the Snow Summit base area, then more than 200 skiers and snowboarders ride down the dark slope with torches shortly after 9 pm.",
+                            "price_unit":  "free",
+                            "source":  "blurb: description, highlights; price_unit: price_note (\u0027Free to watch\u0027)"
+                        }
+                    ]
+    },
+    {
+        "id":  "la-rose-parade-week",
+        "format":  "list",
+        "title":  "{n} ways to see the Rose Parade",
+        "theme":  "Dec 28 – Jan 3 · Pasadena",
+        "intro":  "Watch the floats get covered in flowers, see the bands and horses perform, catch the parade, then walk right up to the finished floats.",
+        "dates":  [
+                      "2026-12-28",
+                      "2027-01-03"
+                  ],
+        "entries":  [
+                        {
+                            "place_id":  "la-le1-rose-parade-2027",
+                            "rank":  1,
+                            "blurb":  "Fri Jan 1 at 8 am: floats covered entirely in flowers, marching bands and horse units along a 5.5-mile route on Colorado Boulevard. Watch free from the curb (curb camping from noon Dec 31) or from a reserved grandstand seat.",
+                            "price_unit":  "free",
+                            "source":  "blurb: description, highlights, hours_note; price_unit: price_note (\u0027Free from the curb\u0027)"
+                        },
+                        {
+                            "place_id":  "la-le1-rose-parade-decorating-places",
+                            "rank":  2,
+                            "blurb":  "Dec 28-30 only: walk through the decorating barns as pros and volunteers glue flowers and seeds onto the floats in their final days. Timed entry, online tickets only.",
+                            "price_unit":  "person",
+                            "source":  "blurb: description, highlights; price_unit: price_note (\u0027Dec 28-29 $26.50 per person\u0027)"
+                        },
+                        {
+                            "place_id":  "la-le1-floatfest",
+                            "rank":  3,
+                            "blurb":  "Jan 1 afternoon through Jan 3: the finished floats parked together so you can see every flower and seed from a few feet away. Float builders are often on hand.",
+                            "price_unit":  "person",
+                            "source":  "blurb: description, highlights; price_unit: price_note (\u0027$26.50 per person\u0027)"
+                        },
+                        {
+                            "place_id":  "la-le1-bandfest",
+                            "rank":  4,
+                            "blurb":  "Dec 29-30: the Rose Parade marching bands put on full field shows with dancers and color guard, a chance to see the whole routine instead of a few seconds as they pass.",
+                            "price_unit":  "person",
+                            "source":  "blurb: description, highlights; price_unit: price_note (\u0027$26.50 per person\u0027)"
+                        },
+                        {
+                            "place_id":  "la-le1-equestfest",
+                            "rank":  5,
+                            "blurb":  "Tue Dec 29 in Burbank: the parade\u0027s horse units, from trick riders to drill teams, in an arena show from noon to 2 pm, with a vendor court to wander and horses up close.",
+                            "price_unit":  "person",
+                            "source":  "blurb: description, highlights; price_unit: price_note (\u0027General admission $26.50\u0027)"
+                        }
+                    ]
+    },
+    {
+        "id":  "la-open-christmas-2026",
+        "format":  "list",
+        "title":  "Open on Christmas Day: {n} ideas",
+        "theme":  "Christmas Day · Out \u0026 about",
+        "intro":  "Each of these says it is open on Dec 25. Holiday hours can change, so check before you go.",
+        "dates":  [
+                      "2026-12-25"
+                  ],
+        "entries":  [
+                        {
+                            "place_id":  "la-le1-harbor-glow",
+                            "rank":  1,
+                            "blurb":  "Open every night including Christmas, when it keeps its Friday hours (5-10:30 pm): a light walk among glowing trees on the San Pedro waterfront.",
+                            "price_unit":  "person",
+                            "source":  "blurb: description, hours_note, hours fri 17:00-22:30; price_unit: price_note (\u0027Tickets from $19 per person\u0027)"
+                        },
+                        {
+                            "place_id":  "la-LF1-city-cruises-long-beach-christmas-dinner-cruise",
+                            "rank":  2,
+                            "blurb":  "A holiday buffet dinner cruise out of Long Beach\u0027s Rainbow Harbor, 5 to 7:30 pm (board at 4:30), with a live DJ, a full bar and Santa on board.",
+                            "price_unit":  "person",
+                            "source":  "blurb: description, hours_note; price_unit: price_note (\u0027From $142.06 per person\u0027)"
+                        },
+                        {
+                            "place_id":  "la-lg1-highland-park-bowl",
+                            "rank":  3,
+                            "blurb":  "Christmas Day hours are 8 pm to midnight: bowling in LA\u0027s oldest working alley, from 1927, with wood-fired pizza and cocktails.",
+                            "price_unit":  "unknown",
+                            "source":  "blurb: hours_note, description; price_unit: no price_note"
+                        },
+                        {
+                            "place_id":  "la-lt1-santa-barbara-zoo",
+                            "rank":  4,
+                            "blurb":  "Open 9:30 am to 3:30 pm on Christmas Day, if you feel like a drive up the coast to a seaside zoo.",
+                            "price_unit":  "person",
+                            "source":  "blurb: hours_note, highlights; price_unit: price_note (\u0027Adults 13+ $39.95\u0027)"
+                        },
+                        {
+                            "place_id":  "la-lt1-big-bear-snow-summit",
+                            "rank":  5,
+                            "blurb":  "Snow Summit is open daily through the holidays, Christmas Day included, with longer holiday hours.",
+                            "price_unit":  "unknown",
+                            "source":  "blurb: description; price_unit: price_note (\u0027Lift ticket prices change by date\u0027)"
+                        },
+                        {
+                            "place_id":  "la-lt1-palm-springs-aerial-tramway",
+                            "rank":  6,
+                            "blurb":  "The first tram up is at 8 am every day from Dec 19 to 31, and the last car down is 9:30 pm.",
+                            "price_unit":  "person",
+                            "source":  "blurb: hours_note; price_unit: price_note (\u0027Per person: adults $36.95\u0027)"
+                        },
+                        {
+                            "place_id":  "la-lt1-joshua-tree-national-park",
+                            "rank":  7,
+                            "blurb":  "The park is open 24 hours a day, every day of the year, and the gates stay open at night for stargazing.",
+                            "price_unit":  "group",
+                            "source":  "blurb: description, hours_note; price_unit: price_note (\u0027$30 for 7 days (covers everyone in the car)\u0027)"
+                        },
+                        {
+                            "place_id":  "la-ld1-hollywood-walk-of-fame",
+                            "rank":  8,
+                            "blurb":  "A public sidewalk, open any time: hunt for your favorite stars on Hollywood Boulevard.",
+                            "price_unit":  "free",
+                            "source":  "blurb: hours_note, hook; price_unit: price_note (\u0027Free.\u0027)"
+                        }
+                    ]
+    },
+    {
+        "id":  "la-with-kids",
+        "format":  "list",
+        "title":  "{n} things to do with kids",
+        "theme":  "Any day · Family",
+        "intro":  "Marionettes with ice cream, miniature trains, sloths, a space shuttle and dinosaurs.",
+        "entries":  [
+                        {
+                            "place_id":  "la-LO1-bob-baker-marionette-theater",
+                            "rank":  1,
+                            "blurb":  "A marionette theater putting on shows since 1963: about 100 puppets per show, performed in the round, and every show ends with free ice cream for everyone. Shows on Saturdays and Sundays.",
+                            "price_unit":  "unknown",
+                            "source":  "blurb: description, highlights; price_unit: price_note (\u0027Ticket prices are shown when you book\u0027)"
+                        },
+                        {
+                            "place_id":  "la-LX1-griffith-park-train-rides",
+                            "rank":  2,
+                            "blurb":  "Antique miniature trains that have carried riders in Griffith Park since 1948, over a mile of track, across a bridge and through an Old Western Town. Kids ride for $3.",
+                            "price_unit":  "person",
+                            "source":  "blurb: description, highlights, price_note; price_unit: price_note (\u0027adults $4, children 17 and under $3\u0027)"
+                        },
+                        {
+                            "place_id":  "la-LX1-travel-town-museum",
+                            "rank":  3,
+                            "blurb":  "A free railroad museum in Griffith Park with historic locomotives and rail cars, plus a miniature train that circles the grounds (paid separately).",
+                            "price_unit":  "free",
+                            "source":  "blurb: description, price_note; price_unit: price_note (\u0027Free; donations welcome\u0027)"
+                        },
+                        {
+                            "place_id":  "la-lc1-natural-history-museum",
+                            "rank":  4,
+                            "blurb":  "LA\u0027s big natural history museum, with add-ons like the T. Rex 3D film, Dinosaur Encounters and Animals Alive!. Children 3-12 are $7.",
+                            "price_unit":  "person",
+                            "source":  "blurb: description, price_note; price_unit: price_note"
+                        },
+                        {
+                            "place_id":  "la-LX1-wildlife-learning-center",
+                            "rank":  5,
+                            "blurb":  "Meet sloths, porcupines, tortoises and reptiles up close in Sylmar. On a 90-minute biologist-led tour you meet a sloth, touch a reptile and feed a porcupine.",
+                            "price_unit":  "person",
+                            "source":  "blurb: description; price_unit: price_note (\u0027adults $16; children ... $14\u0027)"
+                        },
+                        {
+                            "place_id":  "la-lc1-aquarium-of-the-pacific",
+                            "rank":  6,
+                            "blurb":  "A big Long Beach aquarium with sea otters, sharks and sea jellies. Reservations are required on weekends and holidays.",
+                            "price_unit":  "person",
+                            "source":  "blurb: description, hours_note; price_unit: price_note (\u0027children 3-11 $34.95\u0027)"
+                        },
+                        {
+                            "place_id":  "la-LX1-columbia-memorial-space-center",
+                            "rank":  7,
+                            "blurb":  "A hands-on space science center in Downey with the original full-scale Space Shuttle engineering prototype. Adults $5, kids $3.",
+                            "price_unit":  "person",
+                            "source":  "blurb: description, highlights; price_unit: price_note (\u0027Adults $5; children 4 and over ... $3\u0027)"
+                        },
+                        {
+                            "place_id":  "la-ld1-roundhouse-aquarium-manhattan-beach-pier",
+                            "rank":  8,
+                            "blurb":  "A small free aquarium at the end of the Manhattan Beach Pier, with hands-on exhibits about Southern California sea life.",
+                            "price_unit":  "free",
+                            "source":  "blurb: description; price_unit: price_note (\u0027Free; donations welcome\u0027)"
+                        },
+                        {
+                            "place_id":  "la-LF1-pirates-dinner-adventure-buena-park",
+                            "rank":  9,
+                            "blurb":  "Sword fights, acrobats and water stunts around a full-size pirate ship while you eat a three-course dinner, and your section cheers for its own pirate. Costumes are welcome.",
+                            "price_unit":  "unknown",
+                            "source":  "blurb: description; price_unit: no price_note"
+                        },
+                        {
+                            "place_id":  "la-lc1-lucas-museum",
+                            "rank":  10,
+                            "blurb":  "George Lucas\u0027s new museum of narrative art in Exposition Park, with galleries and theaters across three levels. Ages 0-17 are free with a timed ticket.",
+                            "price_unit":  "unknown",
+                            "source":  "blurb: description, age_note, price_note (\u0027Ages 0-17 free\u0027); price_unit: adult price not listed"
+                        }
+                    ]
     }
 ]

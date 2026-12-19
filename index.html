@@ -765,6 +765,21 @@ input.tin{height:48px;padding:0 12px}
 .tipmsg:empty{display:none}
 .tipmsg.ok{color:var(--open)}.tipmsg.warn{color:var(--soon)}
 .tipmsg .mini-btn{margin:8px 0 0;color:var(--ink)}
+/* v5.52 feedback box ("Seen an error or have an idea? Tell us"): footer link + sheet */
+.fb-foot{margin:0;padding:0 16px 28px;font:500 calc(13px*var(--ts,1))/1.5 var(--f-body);color:var(--ink-3)}
+.endnote + .fb-foot{margin-top:-30px}
+.trust-s .fb-foot{padding:10px 0 0}
+.fb-foot .linkbtn{text-align:left;min-height:44px}
+.fb-cnt{text-align:right;font:500 calc(12.5px*var(--ts,1)) var(--f-body);color:var(--ink-3);margin:4px 2px 0}
+.fb-cnt.max{color:var(--soon);font-weight:700}
+.fb-hp{position:absolute!important;left:-10000px!important;top:auto;width:1px;height:1px;overflow:hidden;opacity:0}
+.fb-place{display:flex;align-items:center;gap:8px;margin:10px 0 0;padding:6px 6px 6px 12px;border-radius:12px;background:var(--paper-2);font:600 calc(14px*var(--ts,1))/1.35 var(--f-body);color:var(--ink)}
+.fb-place span{flex:1;min-width:0;overflow-wrap:anywhere}
+.fb-x{flex:none;width:36px;height:36px;border:0;border-radius:10px;background:transparent;color:var(--ink-2);font:600 22px/1 var(--f-body);cursor:pointer}
+.fb-meta{margin:10px 0 0;font:500 calc(12.5px*var(--ts,1))/1.45 var(--f-body);color:var(--ink-3);overflow-wrap:anywhere}
+.fb-note{margin:6px 0 0;font:600 calc(13px*var(--ts,1))/1.45 var(--f-body);color:var(--ink-2)}
+.fb-send{width:100%;margin-top:14px}
+.fb-done{margin:6px 0 16px;font:600 calc(16px*var(--ts,1))/1.45 var(--f-body);color:var(--open)}
 .tiplist{list-style:none;margin:6px 0 0;padding:0;border-top:1px solid var(--rule)}
 .tiplist li{padding:10px 0;border-bottom:1px solid var(--rule);font:500 calc(13.5px*var(--ts,1))/1.4 var(--f-body);color:var(--ink-2);overflow-wrap:anywhere}
 .tiplist b{color:var(--ink);font-weight:600}
@@ -2378,6 +2393,7 @@ html[data-ts="xl"]{--ts:1.3}
   <section id="pAbout" class="panel tall" hidden role="dialog" aria-labelledby="pAboutTitle"><span class="grabber"></span><div class="p-head"><h2 class="p-title" id="pAboutTitle" tabindex="-1">About</h2><button class="p-close" type="button" data-close="pAbout" aria-label="Close"><svg class="i"><use href="#i-close"/></svg></button></div><div class="p-body about" id="pAboutBody"></div></section>
   <section id="pTheme" class="panel theme" hidden role="dialog" aria-labelledby="pThemeTitle"><span class="grabber"></span><div class="p-head"><h2 class="p-title" id="pThemeTitle" tabindex="-1">Theme</h2><button class="p-close" type="button" data-close="pTheme" aria-label="Close"><svg class="i"><use href="#i-close"/></svg></button></div><div class="p-body" id="pThemeBody"></div></section>
   <section id="pTip" class="panel" hidden role="dialog" aria-labelledby="pTipTitle"><span class="grabber"></span><div class="p-head"><h2 class="p-title" id="pTipTitle" tabindex="-1">Send a tip</h2><button class="p-close" type="button" data-close="pTip" aria-label="Close"><svg class="i"><use href="#i-close"/></svg></button></div><div class="p-body" id="pTipBody"></div><div class="p-foot"><button class="btn-primary" id="tipGo" type="button">Send tip</button></div></section>
+  <section id="pFb" class="panel" hidden role="dialog" aria-labelledby="pFbTitle"><span class="grabber"></span><div class="p-head"><h2 class="p-title" id="pFbTitle" tabindex="-1">Tell us</h2><button class="p-close" type="button" data-close="pFb" aria-label="Close"><svg class="i"><use href="#i-close"/></svg></button></div><div class="p-body" id="pFbBody"></div></section>
   <section id="pSurprise" class="panel board" hidden role="dialog" aria-labelledby="pSurpriseTitle"><span class="grabber"></span><div class="p-head"><h2 class="p-title vh" id="pSurpriseTitle" tabindex="-1">Surprise me</h2><span></span><button class="p-close" type="button" data-close="pSurprise" aria-label="Close"><svg class="i"><use href="#i-close"/></svg></button></div><div class="p-body" id="pSurpriseBody" aria-live="polite"></div></section>
   <section id="pPoll" class="panel tall" hidden role="dialog" aria-labelledby="pPollTitle"><span class="grabber"></span><div class="p-head"><h2 class="p-title" id="pPollTitle" tabindex="-1">Which one?</h2><button class="p-close" type="button" data-close="pPoll" aria-label="Close"><svg class="i"><use href="#i-close"/></svg></button></div><div class="p-body" id="pPollBody"></div></section>
   <section id="pWelcome" class="panel pop" hidden role="dialog" aria-labelledby="pWelcomeTitle"><span class="grabber"></span><div class="p-head has-ico"><span class="p-ico" aria-hidden="true"><svg viewBox="0 0 48 48"><use href="#brand-mark"/></svg></span><h2 class="p-title" id="pWelcomeTitle" tabindex="-1">Welcome to Off-Grid</h2><button class="p-close" type="button" data-close="pWelcome" aria-label="Close"><svg class="i"><use href="#i-close"/></svg></button></div><div class="p-body" id="pWelcomeBody"></div></section>
@@ -2395,7 +2411,8 @@ html[data-ts="xl"]{--ts:1.3}
 'use strict';
 
 var APP_NAME = 'Off-Grid';  // THE app name: page title, wordmark, About and the share text all read this one constant. The owner picked "Off-Grid" as the working name (2026-11-13).
-var VERSION = 'v5.51 (2026-12-18)';   // v5.51: Japanese fully on (UI tables, status words, trip / group / itinerary / About, city words).
+var VERSION = 'v5.52 (2026-12-19)';   // v5.52: feedback box (footer link -> sheet, hidden until feedback_ready()), Filters "With kids" heading hidden without chips.
+// was: v5.51 (2026-12-18);   // v5.51: Japanese fully on (UI tables, status words, trip / group / itinerary / About, city words).
 var VERSION_550 = 'v5.50 (2026-12-18)';   // v5.50: sim fixes 9 (massage / spa / sauna -> spas first, concerts by date), 7 (bigger row photos), 5 (sessions + Book), 8 (New this week, Locals deal), 2 (Remind me .ics, whole trip .ics, Today card), 3 (serverless Ask the group), 6 (Japanese)
 var VERSION_549 = 'v5.49 (2026-12-10)';   // v5.49: search 'fire' lists fire-knife luaus, fire shows and torch lighting first (fireworks after them; 'fire' in a description or note no longer counts); 'surf lesson' lists lessons first, plain surf spots (beaches, the Eddie) after them. v5.48: city kit - every city lives in cities/<slug>.json (built into CITIES by tools/build-site.ps1), no per-city branches in the code, About / search / taste deck words per city. v5.47: a first visit with nothing remembered starts in the city of the phone's time zone (Hawaii time -> Oʻahu), no location permission needed. v5.46: opens in English unless picked by hand; trip days time mode; kind lists show later today / coming up / check times; a what-it-is line on every row; our own photo viewer. v5.45: holiday_exempt (open-air place, no gate) keeps its weekly hours on major holidays; self-test V537B3-R3 runs at a fixed time. v5.44: 'Other days' / 'Not open now' open by default in every view and time chip; nightlife-tagged places stay out of Home's three and fillers unless Bars & nightlife is on. v5.43: Today list starts at the top after a change, shows tonight's events, folds 'Other days'; kind tiles never a dead-end 0 ('3 later' / '2 tmrw' / 'none yet'); '43 open · 214 in all'; Back after a search restores Home; round Map button at 320 px; self-tests in every language.   // v5.42: nightclubs (tag club / nightclub / dance-club) out of the default picks unless Bars & nightlife is on.   // v5.41-d: picks doable now or soon and from the chosen area first (then nearest), search words (ru / zh / ko, luau = lūʻau), Russian area names, Walk only far = drive time, compact Home. v5.41-c: simpler Home (one-tap time chips Now / Tonight / Tomorrow / This weekend / Pick a date, kind buttons that open the list, Kids / Free / Under $30 chips that stay on in the list and in search with a Clear link), last-entry notes in brackets apply only to the days on their line (Peppermill). v5.41-b: shared trips: pull + merge before every save (two people editing never lose places or plan days), owner can remove a member, party size owner-only, 'You were removed' / 'deleted' notices, malformed-link card, account sheet refresh, 'Shared trip' wording, ru/zh/ko join card, translated area in the detail kicker.   // v5.41-a: 21+ places never in the three unless Bars & nightlife is on + a 21+ badge on cards, rows and the detail; one leave-time line (walk time under 1 mi); 'Later or farther' heading with Opening soon apart from Open; show-status lines that don't contradict; 'near you' with GPS; translated area name in the detail 'from' line.   // v5.40: street mini-map in Getting there (grid + 'Map didn't load' on failure), walk first under 1 mi (same number as the card), translated names on map labels, holiday 'times not posted' row in ru/zh/ko, 'from the start point' + Use my location.   // v5.39: Home's list shows every open place (count = rows, Show all N) + Not open / the whole city; Blend card off Home; one Only-in switch; no preview banner; V537B3-R2 pick order.   // v5.37-b4: translation leftovers (ru / zh / ko: When sheet, banners, status bits, prices, stations, friend profile, username lines), city wording (search examples, About per city and per copy, phone location-blocked line), a Why? line under hours not confirmed / sources disagree / call first, Access line + Step-free chip, text size (Normal / Large / Larger), 44 px tap targets, map fits a city's places. v5.37-b3: picks (no place inside another, start area first, no unsure-end or card-game top pick, ideas follow their own times), walk time first under 1 mi + nearest CTA stop, quick time chips + city time label + 60 days ahead, real prices on every card, deal chips only on the chosen day + residents, counts match lists, past dates never listed. v5.37-b2: filters (Walk about 20 min, travel both ways in Time I have, Free chip + price by amount + $$$$, kids age bands, No 21+ via adults_only, no 0-result chips, Closest first in lists). v5.37-b1: nothing pops up on first open (sign-in at the first save, taste test = Home card only), language button on the first screen, search by whole words / word starts + synonyms + notes, results open-then-closest, one-tap neighborhood start, 320 px suggestions in view.   // v5.36: Las Vegas city (slug vegas, America/Los_Angeles), hidden while the file has 0 Vegas items. v5.35: shared trips with an invite link (#t_<token>, supabase/trips.sql). v5.34: the picked half of a would-you-rather counts as a liked place for "Save all"
 // v5.33:   // v5.33: party sizes 1 / 2 / 3-8 / 9+ (old 3-4 / 5-8 read as 3-8); "Save all" the places liked in the test (Result, taste profile, one-time pop-up for earlier tests)
@@ -2582,6 +2599,136 @@ var CITIES = /*@@CITIES@@*/[
     "neighborhoods": ["River North","The Loop","West Loop","Wicker Park","Lakeview","Hyde Park"],
     "categories": [],
     "neverFetch": [],
+    "tripFrom": null,
+    "tripTo": null
+  },
+  "personas": null,
+  "recheck": true
+},
+{
+  "slug": "la",
+  "name": "Los Angeles",
+  "names": {"ru":"Лос-Анджелес","zh-Hans":"洛杉矶","ko":"로스앤젤레스","ja":"Los Angeles"},
+  "timezone": "America/Los_Angeles",
+  "std": -8,
+  "dst": true,
+  "tzZones": [],
+  "tzUpgrade": false,
+  "center": {"lat":34.05162,"lng":-118.24559,"label":"Downtown LA"},
+  "sun": null,
+  "box": null,
+  "farMi": 115,
+  "maxBounds": [[-121.263,31.5516],[-115.2282,36.5516]],
+  "minZoom": 7,
+  "fit": [[34.6072,-118.9161],[33.4961,-117.5751]],
+  "fitToItems": true,
+  "viewbox": "-120.2572,35.7183,-116.234,32.385",
+  "proj": {"lat0":34.0516,"lng0":-120.2572,"top":35.7183},
+  "water": null,
+  "spots": [
+    {"name":"Downtown LA","lat":34.05162,"lng":-118.24559,"type":"Neighborhood"},
+    {"name":"Union Station","lat":34.05609,"lng":-118.23586,"type":"Landmark"},
+    {"name":"Walt Disney Concert Hall","lat":34.05543,"lng":-118.24996,"type":"Landmark"},
+    {"name":"Grand Central Market","lat":34.05086,"lng":-118.249,"type":"Landmark"},
+    {"name":"Crypto.com Arena","lat":34.04302,"lng":-118.26687,"type":"Landmark"},
+    {"name":"Little Tokyo","lat":34.04851,"lng":-118.23989,"type":"Neighborhood"},
+    {"name":"Arts District","lat":34.04124,"lng":-118.23445,"type":"Neighborhood"},
+    {"name":"Chinatown","lat":34.06384,"lng":-118.23587,"type":"Neighborhood"},
+    {"name":"Dodger Stadium","lat":34.07363,"lng":-118.23998,"type":"Landmark"},
+    {"name":"Echo Park","lat":34.07798,"lng":-118.25678,"type":"Neighborhood"},
+    {"name":"Silver Lake","lat":34.08965,"lng":-118.26937,"type":"Neighborhood"},
+    {"name":"Los Feliz","lat":34.10766,"lng":-118.28751,"type":"Neighborhood"},
+    {"name":"Griffith Observatory","lat":34.11821,"lng":-118.30037,"type":"Landmark"},
+    {"name":"Highland Park","lat":34.10995,"lng":-118.19698,"type":"Neighborhood"},
+    {"name":"Koreatown","lat":34.06179,"lng":-118.30545,"type":"Neighborhood"},
+    {"name":"Hollywood","lat":34.098,"lng":-118.32952,"type":"Neighborhood"},
+    {"name":"TCL Chinese Theatre","lat":34.10203,"lng":-118.34096,"type":"Landmark"},
+    {"name":"Hollywood Bowl","lat":34.11219,"lng":-118.33927,"type":"Landmark"},
+    {"name":"Hollywood Sign","lat":34.13406,"lng":-118.32165,"type":"Landmark"},
+    {"name":"Universal Studios Hollywood","lat":34.13922,"lng":-118.35527,"type":"Landmark"},
+    {"name":"West Hollywood","lat":34.0923,"lng":-118.36929,"type":"Neighborhood"},
+    {"name":"LACMA","lat":34.06369,"lng":-118.35883,"type":"Landmark"},
+    {"name":"Beverly Hills","lat":34.06965,"lng":-118.39631,"type":"Neighborhood"},
+    {"name":"Westwood","lat":34.06689,"lng":-118.43994,"type":"Neighborhood"},
+    {"name":"Getty Center","lat":34.07718,"lng":-118.474,"type":"Landmark"},
+    {"name":"Culver City","lat":34.02112,"lng":-118.39647,"type":"Neighborhood"},
+    {"name":"Leimert Park","lat":34.00844,"lng":-118.33145,"type":"Neighborhood"},
+    {"name":"SoFi Stadium","lat":33.9534,"lng":-118.339,"type":"Landmark"},
+    {"name":"Santa Monica","lat":34.01947,"lng":-118.49123,"type":"Neighborhood"},
+    {"name":"Santa Monica Pier","lat":34.00892,"lng":-118.49789,"type":"Beach or coast"},
+    {"name":"Venice","lat":33.99504,"lng":-118.46689,"type":"Neighborhood"},
+    {"name":"Venice Beach","lat":33.97996,"lng":-118.47012,"type":"Beach or coast"},
+    {"name":"Venice Canals","lat":33.98418,"lng":-118.46619,"type":"Landmark"},
+    {"name":"Getty Villa","lat":34.04498,"lng":-118.56409,"type":"Landmark"},
+    {"name":"Malibu","lat":34.03559,"lng":-118.68942,"type":"Beach or coast"},
+    {"name":"Airport (LAX)","lat":33.94215,"lng":-118.40883,"type":"Landmark"},
+    {"name":"Manhattan Beach","lat":33.88728,"lng":-118.41043,"type":"Beach or coast"},
+    {"name":"Hermosa Beach","lat":33.86378,"lng":-118.39921,"type":"Beach or coast"},
+    {"name":"Redondo Beach","lat":33.83983,"lng":-118.38459,"type":"Beach or coast"},
+    {"name":"San Pedro","lat":33.73585,"lng":-118.29229,"type":"Neighborhood"},
+    {"name":"Long Beach","lat":33.76902,"lng":-118.1916,"type":"Neighborhood"},
+    {"name":"Queen Mary","lat":33.75371,"lng":-118.19219,"type":"Landmark"},
+    {"name":"Pasadena","lat":34.14765,"lng":-118.14416,"type":"Neighborhood"},
+    {"name":"Rose Bowl","lat":34.16132,"lng":-118.16778,"type":"Landmark"},
+    {"name":"Glendale","lat":34.14694,"lng":-118.24785,"type":"Neighborhood"},
+    {"name":"Burbank","lat":34.18121,"lng":-118.3072,"type":"Neighborhood"},
+    {"name":"Studio City","lat":34.1484,"lng":-118.39619,"type":"Neighborhood"},
+    {"name":"North Hollywood","lat":34.16495,"lng":-118.37475,"type":"Neighborhood"},
+    {"name":"Sherman Oaks","lat":34.15087,"lng":-118.44899,"type":"Neighborhood"},
+    {"name":"Anaheim","lat":33.83475,"lng":-117.91173,"type":"Neighborhood"},
+    {"name":"Huntington Beach","lat":33.67822,"lng":-117.99999,"type":"Beach or coast"},
+    {"name":"Laguna Beach","lat":33.5427,"lng":-117.78537,"type":"Beach or coast"},
+    {"name":"Avalon (Catalina Island)","lat":33.34221,"lng":-118.32726,"type":"Neighborhood"},
+    {"name":"Ojai","lat":34.44805,"lng":-119.24289,"type":"Neighborhood"},
+    {"name":"Santa Barbara","lat":34.42213,"lng":-119.70267,"type":"Neighborhood"},
+    {"name":"Big Bear Lake","lat":34.24406,"lng":-116.91018,"type":"Neighborhood"},
+    {"name":"Palm Springs","lat":33.82463,"lng":-116.5403,"type":"Neighborhood"}
+  ],
+  "picks": ["Downtown LA","Hollywood","Santa Monica","Venice","Pasadena","Long Beach"],
+  "areaNames": {
+    "ru": {"Downtown LA":"Центр Лос-Анджелеса","Hollywood":"Голливуд","Santa Monica":"Санта-Моника","Venice":"Венис","Pasadena":"Пасадина","Long Beach":"Лонг-Бич"},
+    "zh-Hans": {"Downtown LA":"洛杉矶市中心","Hollywood":"好莱坞","Santa Monica":"圣莫尼卡","Venice":"威尼斯","Pasadena":"帕萨迪纳","Long Beach":"长滩"},
+    "ko": {"Downtown LA":"LA 다운타운","Hollywood":"할리우드","Santa Monica":"샌타모니카","Venice":"베니스","Pasadena":"패서디나","Long Beach":"롱비치"},
+    "ja": {"Downtown LA":"Downtown LA","Hollywood":"Hollywood","Santa Monica":"Santa Monica","Venice":"Venice","Pasadena":"Pasadena","Long Beach":"Long Beach"}
+  },
+  "aliases": null,
+  "inName": {"en":"in Los Angeles","ru":"в Лос-Анджелесе","zh-Hans":"洛杉矶","ko":"로스앤젤레스에서","ja":"Los Angeles"},
+  "mustSee": null,
+  "mustSeeRx": "",
+  "mustSeeFlags": "",
+  "outline": null,
+  "outlineRing": null,
+  "geoFiles": null,
+  "drawn": null,
+  "transit": {"name":"Metro","rail":"Metro Rail","station":"station","waitMin":10,"minPerMile":4,"maxMi":10},
+  "words": {
+    "credit": "© OpenStreetMap contributors",
+    "terms": null,
+    "termsUrl": null,
+    "termsLabel": null,
+    "sources": "Official venue and organizer sites, with Discover Los Angeles and editorial sites as leads. No automated collection from Instagram or Eventbrite. Each item lists its sources.",
+    "spotHint": "Neighborhood, beach or landmark",
+    "searchExamples": ["Comedy","tacos","Hollywood"],
+    "farFrom": "Los Angeles",
+    "noMatch": "No Los Angeles-area match",
+    "art": null,
+    "tr": {
+      "oh.only": ["Only in Los Angeles","Только в Лос-Анджелесе","洛杉矶独有","로스앤젤레스에만","Los Angelesだけ"],
+      "oh.classic": ["Los Angeles classic","Классика Лос-Анджелеса","洛杉矶经典","로스앤젤레스 클래식","Los Angelesの定番"],
+      "f.visit": ["Visiting Los Angeles","Гостям Лос-Анджелеса","游览洛杉矶","로스앤젤레스 여행","Los Angeles観光"],
+      "f.visitSub": ["Only-in-Los Angeles places and classic must-sees","Только в Лос-Анджелесе и главная классика","洛杉矶独有和必去经典","로스앤젤레스에만 있는 곳과 꼭 가 볼 명소","Los Angelesだけの場所と定番の名所"],
+      "f.ohere": ["Only in Los Angeles or rare","Только в Лос-Анджелесе и редкое","洛杉矶独有或罕见","로스앤젤레스에만 있거나 보기 드문 곳","Los Angelesだけ・めずらしいもの"],
+      "f.drive": ["Drive","На машине","开车","자동차","車"],
+      "q.ph": ["Comedy, tacos, Hollywood","Поиск: comedy, tacos, Hollywood","搜索：comedy、tacos、Hollywood","검색: comedy, tacos, Hollywood","検索：comedy、tacos、Hollywood"],
+      "ab.map": ["Street map: OpenFreeMap, © OpenStreetMap contributors. Start spots are approximate.","Карта улиц: OpenFreeMap, © участники OpenStreetMap. Стартовые точки приблизительные.","街道地图：OpenFreeMap，© OpenStreetMap 贡献者。起点位置是近似的。","거리 지도: OpenFreeMap, © OpenStreetMap 기여자. 출발 지점은 대략적이에요.","地図：OpenFreeMap、© OpenStreetMap 貢献者。出発地点はおおよそです。"]
+    }
+  },
+  "taste": null,
+  "holidays": {"base":"us-federal-closing","extra":[]},
+  "research": {
+    "neighborhoods": ["Downtown","Hollywood","Westside","Santa Monica & Venice","Beach Cities (South Bay)","The Valley","South LA","Pasadena","Long Beach","Malibu","Day trips"],
+    "categories": [],
+    "neverFetch": ["parks.ca.gov","lacity.gov","laparks.org","recreation.parks.lacity.gov","culture.lacity.gov","elpueblo.lacity.gov","musiccenter.org","santamonica.com","santabarbaraca.com","visitnewportbeach.com","californiasciencecenter.org","largo-la.com","huntington.org","theecho.com","lamag.com","la.smorgasburg.com","janm.org","nortonsimon.org","secretlosangeles.com"],
     "tripFrom": null,
     "tripTo": null
   },
@@ -6732,11 +6879,13 @@ var CITY_NAME_L = {}; CITIES.forEach(function(c){ CITY_NAME_L[c.slug] = [c.name,
 function cityNameL(slug, lang){ var l = isLang(lang) ? lang : LANG, s = slug || (CITY && CITY.slug) || DEFAULT_CITY, r = CITY_NAME_L[s]; return r ? r[LANG_IX[l]] || r[0] : (CITY && CITY.name) || 'Chicago'; }
 // v5.37-b4: status / price / station / residents words that B1-B3 added (checked by trStatus before its older rules)
 var PRICE_UNIT_L = {'per person':['$1 с человека', '每人 $1', '1인 $1'], 'per adult':['$1 за взрослого', '成人 $1', '성인 $1'], 'per car':['$1 за машину', '每车 $1', '차량당 $1'], 'per game':['$1 за игру', '每局 $1', '게임당 $1'],
-  'per hour':['$1 в час', '每小时 $1', '시간당 $1'], 'per group':['$1 за группу', '每组 $1', '그룹당 $1'], 'per couple':['$1 за пару', '每对 $1', '커플당 $1'], 'per attraction':['$1 за аттракцион', '每项 $1', '어트랙션당 $1'], 'per session':['$1 за сеанс', '每场 $1', '회당 $1'], 'per ticket':['$1 за билет', '每张票 $1', '티켓당 $1'], 'per ride':['$1 за поездку', '每次 $1', '1회 탑승 $1']};
+  'per hour':['$1 в час', '每小时 $1', '시간당 $1'], 'per group':['$1 за группу', '每组 $1', '그룹당 $1'], 'per couple':['$1 за пару', '每对 $1', '커플당 $1'], 'per attraction':['$1 за аттракцион', '每项 $1', '어트랙션당 $1'], 'per session':['$1 за сеанс', '每场 $1', '회당 $1'], 'per ticket':['$1 за билет', '每张票 $1', '티켓당 $1'], 'per ride':['$1 за поездку', '每次 $1', '1회 탑승 $1'],
+  'per vehicle':['$1 за машину', '每辆车 $1', '차량당 $1', '車1台あたり$1'], 'per lesson':['$1 за урок', '每节课 $1', '레슨당 $1', '1レッスンあたり$1'],
+  'per adult ride':['$1 за поездку для взрослого', '成人每次 $1', '성인 1회 탑승 $1', '大人1回乗車$1']};   // v5.52: LA units (ja given here, 4th slot)
 var RESIDENTS_L = {IL:['жителей Иллинойса', '伊利诺伊州居民', '일리노이 주민'], Chicago:['жителей Чикаго', '芝加哥居民', '시카고 주민']};
 function trStatus37(part, ix){ // -> the part in the language, or null (not one of these)
   var m;
-  if ((m = /^(\$[\d.,]+) (per [a-z]+)$/.exec(part)) && PRICE_UNIT_L[m[2]]) return PRICE_UNIT_L[m[2]][ix].replace('$1', function(){ return m[1]; });
+  if ((m = /^(\$[\d.,]+) (per [a-z]+(?: [a-z]+)?)$/.exec(part)) && PRICE_UNIT_L[m[2]]) /* v5.52: two-word units too ("per adult ride", LA) */ return PRICE_UNIT_L[m[2]][ix].replace('$1', function(){ return m[1]; });
   if ((m = /^(Free|Deal) for (IL|Chicago) residents$/.exec(part))) { var who = RESIDENTS_L[m[2]][ix]; return m[1] === 'Free' ? ['Бесплатно для ' + who, who + '免费', who + ' 무료', who + 'は無料'][ix] : ['Скидка для ' + who, who + '特惠', who + ' 할인', who + 'は割引'][ix]; }
   if ((m = /^(IL|Chicago) residents$/.exec(part))) return [RESIDENTS_L[m[1]][0].replace(/^жителей/, 'для жителей'), RESIDENTS_L[m[1]][1], RESIDENTS_L[m[1]][2], RESIDENTS_L[m[1]][3] + '向け'][ix];
   return null;
@@ -9407,7 +9556,7 @@ function bestRemoval(g, sub){ // "Remove Date (+3)": the applied filter whose re
 function endnoteHTML(lead){
   var fr = freshness(), p = cparts(nowMs());
   return '<p class="endnote">' + (lead ? esc(lead) + ' ' : '') + esc(tx('end.crow', 'Distances are as the crow flies; travel times are rough.')) + (fr.newest ? esc(tx('end.newest', ' Newest check {d}.', {d:fmtDate(fr.newest, p.key)})) : '') +
-    ' <button class="linkbtn" type="button" data-act="tip">' + esc(i18L('end.tip', 'Send a tip')) + '</button> · <button class="linkbtn" type="button" data-act="about">' + esc(i18L('end.about', 'About')) + '</button></p>';
+    ' <button class="linkbtn" type="button" data-act="tip">' + esc(i18L('end.tip', 'Send a tip')) + '</button> · <button class="linkbtn" type="button" data-act="about">' + esc(i18L('end.about', 'About')) + '</button></p>' + fbFootHTML();   // v5.52 feedback link
 }
 var ALL_CLOSED_MAX_OPEN = 2;   // "Almost everything is closed": nothing fits and at most 2 things are open at all
 function homeListHTML(vm, more){
@@ -10436,7 +10585,7 @@ function renderHome(res, vm, picks){
     h += tasteCardHTML();
     h += guidesHTML();   // v5.10 #86
     h += radarHTML(radarList(res.all.concat(res.beyond || []), cparts(nowMs())));   // v5.10 #26
-    h += '<p class="endnote">' + esc(i18L('end.rough', 'Travel times are rough.')) + ' <button class="linkbtn" type="button" data-act="tip">' + esc(i18L('end.tip', 'Send a tip')) + '</button> · <button class="linkbtn" type="button" data-act="about">' + esc(i18L('end.about', 'About')) + '</button>' + (wxDataOk() ? ' · ' + WX_ATTR_HTML : '') + '</p>';   // v5.20: Open-Meteo attribution whenever its data is on screen
+    h += '<p class="endnote">' + esc(i18L('end.rough', 'Travel times are rough.')) + ' <button class="linkbtn" type="button" data-act="tip">' + esc(i18L('end.tip', 'Send a tip')) + '</button> · <button class="linkbtn" type="button" data-act="about">' + esc(i18L('end.about', 'About')) + '</button>' + (wxDataOk() ? ' · ' + WX_ATTR_HTML : '') + '</p>' + fbFootHTML();   // v5.20: Open-Meteo attribution whenever its data is on screen
   }
   if (h === UI.homeHTML) return;   // nothing changed: leave the photos alone
   UI.homeHTML = h;
@@ -11698,6 +11847,7 @@ function renderPrivacy(){
   h += '<h3>Where</h3><p>In a database run by Supabase, in the United States. Off-Grid has no ads and never sells or shares your data.</p>';
   h += '<h3>Who sees it</h3><p>Only you. A friend you accept sees your character (one of 12), your saved places (if "Saved places" is on) and the places you\'ve visited with your stars, never the day (if "Places I\'ve been" is on; it starts off). Your one-line reviews show to those friends without your name. Nothing is public, and nobody can browse people. Someone you block can\'t find you, invite you or see anything.</p>';
   h += '<h3>Delete it</h3><p>' + (acctSignedIn() ? '<button class="linkbtn warn" type="button" data-acct="delete">Delete my account</button> removes your account and everything in it right away.' : 'Sign in, then Saved → Privacy → Delete my account removes your account and everything in it right away.') + ' Signing out keeps the copy on this device; clearing the browser\'s site data removes that.</p>';
+  if (FB && FB.ready) h += '<h3>' + esc(fbT('title')) + '</h3><p>' + esc(fbT('privacy')) + '</p>';   // v5.52: only while the feedback box is on
   $('pPrivacyBody').innerHTML = h;
 }
 function openPrivacy(){ renderPrivacy(); openPanel('pPrivacy'); }
@@ -14667,7 +14817,7 @@ function renderDetail(c, keepScroll){
   if (one && one !== tr.src) h += '<p class="one-src">Source: <a href="' + esc(one) + '" target="_blank" rel="noopener">' + esc(domainOf(one)) + '</a></p>';
   else if (!one) h += '<p>No sources recorded.</p>';
   if (it.coord_source === 'approximate') h += '<p>Map point is approximate.</p>';
-  h += '</section></div>';
+  h += fbFootHTML() + '</section></div>';   // v5.52 feedback link (attaches this place)
   sc.innerHTML = h;
   wireImages(sc);
   try { miniGlAttach(c); } catch (e) {}   // v5.40: the street mini-map on the website
@@ -14784,6 +14934,253 @@ function closeDetail(){
   if (UI.tripReturn && TRIP.mode === 'page') { UI.tripReturn = false; renderTrip(); openPanel('pTrip'); }   // v5.26: Back returns to the trip page
   UI.tripReturn = false;
   bkRelease();   // v5.24
+}
+
+/* ================= v5.52 feedback box ================= */
+/* Footer link "Seen an error or have an idea? Tell us" (Home, the list, a place page, About) -> a small sheet. Inserts one row into the
+   Supabase table feedback (supabase\feedback.sql) with the publishable (anon) key, named columns only. Shown only when the probe
+   rpc feedback_ready() answers true (no table yet, an error, claude.ai or a local file -> hidden). The app never reads feedback back.
+   Non-English strings: my own translations, unverified (need a native check). */
+var FB = {ready:false, mock:null, state:'form', sending:false, itemId:null, sid:null, sidOn:false, view:'home', draft:'', err:'', wired:false, last:null};
+var FB_MAX = 1000, FB_MIN = 5, FB_TOKEN_KEY = 'offgrid.fbtok.v1';
+var FB_COLS = ['text', 'sid', 'app_version', 'city', 'lang', 'view', 'width', 'token'];   // exactly the columns feedback.sql grants INSERT on
+var FB_LANGS = ['en', 'ru', 'zh-Hans', 'ko', 'ja'];
+var FB_STR = {
+  link:{en:'Seen an error or have an idea? Tell us', ru:'Нашли ошибку или есть идея? Напишите нам', 'zh-Hans':'发现错误或有好主意？告诉我们', ko:'오류를 발견했거나 아이디어가 있나요? 알려 주세요', ja:'間違いを見つけた？アイデアがある？お知らせください'},
+  title:{en:'Tell us', ru:'Напишите нам', 'zh-Hans':'告诉我们', ko:'알려 주세요', ja:'お知らせください'},
+  ph:{en:'What\'s wrong, or what would make it better?', ru:'Что не так или что можно улучшить?', 'zh-Hans':'哪里有问题，或者怎样能更好？', ko:'무엇이 잘못됐나요? 무엇이 더 좋아질까요?', ja:'どこが間違っていますか？どうすればもっと良くなりますか？'},
+  note:{en:'Please don\'t include personal info. Messages are deleted after 90 days.', ru:'Пожалуйста, не пишите личные данные. Сообщения удаляются через 90 дней.', 'zh-Hans':'请不要填写个人信息。留言会在 90 天后删除。', ko:'개인 정보는 적지 마세요. 메시지는 90일 후 삭제돼요.', ja:'個人情報は書かないでください。メッセージは90日後に削除されます。'},
+  place:{en:'About: {name}', ru:'О месте: {name}', 'zh-Hans':'关于：{name}', ko:'장소: {name}', ja:'対象：{name}'},
+  remove:{en:'Don\'t attach this place', ru:'Не прикреплять это место', 'zh-Hans':'不附上这个地点', ko:'이 장소는 빼기', ja:'この場所を外す'},
+  also:{en:'Also sent:', ru:'Также отправим:', 'zh-Hans':'一并发送：', ko:'함께 전송:', ja:'一緒に送る情報：'},
+  send:{en:'Send', ru:'Отправить', 'zh-Hans':'发送', ko:'보내기', ja:'送信'},
+  sending:{en:'Sending…', ru:'Отправляем…', 'zh-Hans':'正在发送…', ko:'보내는 중…', ja:'送信中…'},
+  thanks:{en:'Thanks! We read every message.', ru:'Спасибо! Мы читаем каждое сообщение.', 'zh-Hans':'谢谢！每条留言我们都会看。', ko:'고마워요! 모든 메시지를 읽어요.', ja:'ありがとうございます！メッセージはすべて読んでいます。'},
+  short:{en:'A few more words, please.', ru:'Напишите чуть подробнее.', 'zh-Hans':'请再多写几个字。', ko:'조금 더 적어 주세요.', ja:'もう少し詳しく書いてください。'},
+  offline:{en:'Couldn\'t send: you seem to be offline. Try again in a moment.', ru:'Не удалось отправить: похоже, нет интернета. Попробуйте чуть позже.', 'zh-Hans':'发送失败：似乎没有网络。请稍后再试。', ko:'보내지 못했어요. 인터넷 연결이 없는 것 같아요. 잠시 후 다시 시도해 주세요.', ja:'送信できませんでした。オフラインのようです。少し待ってからもう一度お試しください。'},
+  limit:{en:'Too many messages right now. Please try again later.', ru:'Сейчас слишком много сообщений. Попробуйте позже.', 'zh-Hans':'目前留言太多，请稍后再试。', ko:'지금은 메시지가 너무 많아요. 나중에 다시 시도해 주세요.', ja:'ただいまメッセージが多すぎます。しばらくしてからもう一度お試しください。'},
+  error:{en:'Something went wrong. Please try again later.', ru:'Что-то пошло не так. Попробуйте позже.', 'zh-Hans':'出了点问题，请稍后再试。', ko:'문제가 생겼어요. 나중에 다시 시도해 주세요.', ja:'問題が発生しました。しばらくしてからもう一度お試しください。'},
+  retry:{en:'Try again', ru:'Попробовать снова', 'zh-Hans':'重试', ko:'다시 시도', ja:'もう一度試す'},
+  close:{en:'Close', ru:'Закрыть', 'zh-Hans':'关闭', ko:'닫기', ja:'閉じる'},
+  privacy:{en:'A message you send with "Tell us" stores only what you typed plus the app version, city, language, screen and width, and a random code made by this browser. No name, email or IP address. Deleted after 90 days at most.',
+    ru:'Сообщение через «Напишите нам» хранит только ваш текст, версию приложения, город, язык, открытый раздел и ширину экрана, а также случайный код этого браузера. Без имени, почты и IP-адреса. Удаляется не позже чем через 90 дней.',
+    'zh-Hans':'通过“告诉我们”发送的留言只保存你写的文字，以及应用版本、城市、语言、页面、屏幕宽度和此浏览器生成的随机代码。不含姓名、邮箱或 IP 地址。最多 90 天后删除。',
+    ko:'"알려 주세요"로 보낸 메시지에는 입력한 내용과 앱 버전, 도시, 언어, 화면, 화면 너비, 이 브라우저가 만든 임의 코드만 저장돼요. 이름, 이메일, IP 주소는 저장하지 않아요. 최대 90일 후 삭제돼요.',
+    ja:'「お知らせください」で送ったメッセージには、入力した内容と、アプリのバージョン・都市・言語・画面・画面幅、このブラウザが作ったランダムなコードだけが保存されます。名前・メールアドレス・IPアドレスは保存しません。最長90日で削除されます。'}
+};
+function fbT(k, v, lang){
+  var r = FB_STR[k]; if (!r) return String(k);
+  var l = lang || LANG, s = r[l] || r.en;
+  if (v) s = s.replace(/\{(\w+)\}/g, function(m, x){ return v[x] !== undefined && v[x] !== null ? String(v[x]) : m; });
+  return s;
+}
+function fbToken(){ // random per browser, 16 letters/digits (not tied to a person); same alphabet as the poll voter id
+  var v = Platform.store.get(FB_TOKEN_KEY, ''); if (typeof v === 'string' && /^[A-Za-z0-9]{16}$/.test(v)) return v;
+  var a = [], i; try { var b = new Uint8Array(16); window.crypto.getRandomValues(b); for (i = 0; i < 16; i++) a.push(WL_A62.charAt(b[i] % 62)); } catch (e) { a = []; for (i = 0; i < 16; i++) a.push(WL_A62.charAt(Math.floor(Math.random() * 62))); }
+  v = a.join(''); Platform.store.set(FB_TOKEN_KEY, v); return v;
+}
+function fbLen(t){ try { return Array.from(String(t)).length; } catch (e) { return String(t).length; } }   // characters as the database counts them
+function fbCheck(text){ var t = String(text == null ? '' : text).trim(), n = fbLen(t); return n < FB_MIN ? 'short' : n > FB_MAX ? 'long' : ''; }
+function fbViewNow(){
+  var v = UI.detailId ? 'detail' : openStack.length ? String(openStack[openStack.length - 1]).replace(/^p(?=[A-Z])/, '').toLowerCase() : (UI.view || 'home');
+  return /^[A-Za-z0-9_-]{1,30}$/.test(v) ? v : 'other';
+}
+function fbWidth(){ var w = 0; try { w = window.innerWidth || document.documentElement.clientWidth || 0; } catch (e) {} return w; }
+function fbPayload(text, o){ // pure: the row to insert. Only the 8 granted columns; every value already in the shape feedback.sql checks (else null)
+  o = o || {};
+  function rx(v, re){ v = v === undefined || v === null ? '' : String(v); return re.test(v) ? v : null; }
+  var t = String(text == null ? '' : text).trim(); if (t.length > FB_MAX) t = t.slice(0, FB_MAX);
+  var sid = o.sidOn !== false && isNum(o.sid) && o.sid >= 1 && o.sid <= 100000 && Math.floor(o.sid) === o.sid ? o.sid : null;
+  var w = Math.round(+o.width || 0);
+  return {text:t, sid:sid, app_version:rx(String(VERSION).split(' ')[0], /^[0-9A-Za-z._-]{1,20}$/), city:rx(o.city !== undefined ? o.city : CITY && CITY.slug, /^[a-z0-9-]{1,30}$/),
+    lang:rx(o.lang || LANG, /^[A-Za-z-]{2,12}$/), view:rx(o.view, /^[A-Za-z0-9_-]{1,30}$/), width:w >= 100 && w <= 10000 ? w : null, token:rx(o.token, /^[A-Za-z0-9]{16}$/)};
+}
+function fbMetaLine(p){ return [p.app_version, p.city, p.lang, p.view, p.width ? p.width + ' px' : null].filter(function(x){ return x; }).join(' · '); }
+function fbFetch(path, body){ // the Supabase REST API with the publishable key (no supabase-js needed); FB.mock = screenshot hook only
+  if (FB.mock) { try { return Promise.resolve(FB.mock(path, body)); } catch (e) { return Promise.reject({message:'error'}); } }
+  if (!cloudHost()) return Promise.reject({message:'offline'});
+  try { if (navigator.onLine === false) return Promise.reject({message:'offline'}); } catch (e) {}
+  var ctl = null, tm = null; try { ctl = new AbortController(); tm = setTimeout(function(){ try { ctl.abort(); } catch (e) {} }, 8000); } catch (e) { ctl = null; }
+  var hd = {'apikey':SB_KEY, 'Content-Type':'application/json'}; if (path.indexOf('rpc/') !== 0) hd.Prefer = 'return=minimal';   // anon can't read the row back
+  return fetch(SB_URL + '/rest/v1/' + path, {method:'POST', headers:hd, body:JSON.stringify(body), signal:ctl ? ctl.signal : undefined}).then(function(r){
+    clearTimeout(tm);
+    return r.text().then(function(tx){ if (!r.ok) throw {message:r.status === 429 || /limit/i.test(tx) ? 'limit' : 'http ' + r.status}; if (!tx) return null; try { return JSON.parse(tx); } catch (e) { return null; } });
+  }, function(){ clearTimeout(tm); throw {message:'offline'}; });
+}
+function fbReadyFrom(res){ return res === true; }   // only a real true shows the link (false, null, an error page or a missing function -> hidden)
+function fbProbeVal(fetcher){ var f = fetcher || fbFetch; var p; try { p = Promise.resolve(f('rpc/feedback_ready', {})); } catch (e) { p = Promise.reject(e); } return p.then(fbReadyFrom, function(){ return false; }); }
+function fbProbe(){ return fbProbeVal().then(function(v){ fbSetReady(v); return v; }); }
+function fbSetReady(v){
+  v = !!v; var was = FB.ready; FB.ready = v;
+  if (was === v) return;
+  try { UI.homeHTML = null; refresh(); } catch (e) {}
+  try { if (UI.detailId) { var c = findComputed(UI.detailId); if (c) renderDetail(c, true); } } catch (e) {}
+  if (!v) { try { if (openStack.indexOf('pFb') >= 0) closePanel('pFb'); } catch (e) {} }
+}
+function fbErrKey(e){ var m = e && e.message; return m === 'limit' ? 'limit' : m === 'offline' ? 'offline' : 'error'; }
+function fbSend(text, hp, o, fetcher){ // -> Promise of 'ok' | 'dropped' (honeypot filled: nothing sent) | 'short' | 'long' | 'busy' | 'offline' | 'limit' | 'error'
+  if (hp !== undefined && hp !== null && String(hp) !== '') return Promise.resolve('dropped');
+  var c = fbCheck(text); if (c) return Promise.resolve(c);
+  if (FB.sending) return Promise.resolve('busy');
+  var row = fbPayload(text, o), f = fetcher || fbFetch, p;
+  if (!row.token) return Promise.resolve('error');
+  FB.sending = true;
+  try { p = Promise.resolve(f('feedback', row)); } catch (e) { p = Promise.reject(e); }
+  return p.then(function(){ return 'ok'; }, fbErrKey).then(function(r){ FB.sending = false; FB.last = row; return r; });
+}
+function fbFootHTML(){ return FB && FB.ready ? '<p class="fb-foot"><button class="linkbtn" type="button" data-fbo="1">' + esc(fbT('link')) + '</button></p>' : ''; }
+function fbItem(){ return FB.itemId ? findItem(FB.itemId) : null; }
+function fbCurRow(){ return fbPayload(FB.draft, {sid:FB.sid, sidOn:FB.sidOn, view:FB.view, width:fbWidth(), token:'x'}); }
+function fbRender(){
+  var b = $('pFbBody'); if (!b) return;
+  $('pFbTitle').textContent = fbT('title');
+  var cx = $('pFb').querySelector('.p-close'); if (cx) cx.setAttribute('aria-label', fbT('close'));
+  if (FB.state === 'thanks') {
+    b.innerHTML = '<p class="fb-done" role="status">' + esc(fbT('thanks')) + '</p><button class="btn-primary fb-send" type="button" data-fb="close">' + esc(fbT('close')) + '</button>';
+    return;
+  }
+  var it = FB.sidOn && FB.sid ? fbItem() : null, row = fbCurRow(), n = fbLen(FB.draft);
+  b.innerHTML = '<label class="vh" for="fbText">' + esc(fbT('title')) + '</label>' +
+    '<textarea class="tin" id="fbText" rows="5" maxlength="' + FB_MAX + '" placeholder="' + esc(fbT('ph')) + '"></textarea>' +
+    '<div class="fb-cnt' + (n >= FB_MAX ? ' max' : '') + '" id="fbCnt">' + n + '/' + FB_MAX + '</div>' +
+    '<input type="text" name="website" id="fbHp" class="fb-hp" tabindex="-1" autocomplete="off" aria-hidden="true">' +
+    (it ? '<p class="fb-place" id="fbPlace"><span>' + esc(fbT('place', {name:nameL(it)})) + ' · #' + FB.sid + '</span><button class="fb-x" type="button" data-fb="nosid" aria-label="' + esc(fbT('remove')) + '" title="' + esc(fbT('remove')) + '">&times;</button></p>' : '') +
+    '<p class="fb-meta" id="fbMeta">' + esc(fbT('also')) + ' ' + esc(fbMetaLine(row)) + '</p>' +
+    '<p class="fb-note" id="fbNote">' + esc(fbT('note')) + '</p>' +
+    '<div class="tipmsg' + (FB.err ? ' warn' : '') + '" id="fbMsg" role="status" aria-live="polite">' + (FB.err ? esc(fbT(FB.err)) : '') + '</div>' +
+    '<button class="btn-primary fb-send" id="fbSend" type="button" data-fb="send"' + (fbCheck(FB.draft) ? ' disabled' : '') + '>' + esc(fbT(FB.err && FB.err !== 'short' ? 'retry' : 'send')) + '</button>';
+  $('fbText').value = FB.draft;
+}
+function fbInput(){
+  var ta = $('fbText'); if (!ta) return;
+  FB.draft = ta.value; var n = fbLen(ta.value), c = $('fbCnt'), s = $('fbSend');
+  if (c) { c.textContent = n + '/' + FB_MAX; c.classList.toggle('max', n >= FB_MAX); }
+  if (s) s.disabled = !!fbCheck(ta.value) || FB.sending;
+}
+function fbGo(){
+  var ta = $('fbText'), hp = $('fbHp'), s = $('fbSend'); if (!ta) return;
+  FB.draft = ta.value;
+  if (s) { s.disabled = true; s.textContent = fbT('sending'); }
+  return fbSend(ta.value, hp ? hp.value : '', {sid:FB.sid, sidOn:FB.sidOn, view:FB.view, width:fbWidth(), token:fbToken()}).then(function(r){
+    if (r === 'busy') return r;
+    if (r === 'ok' || r === 'dropped') { FB.state = 'thanks'; FB.draft = ''; FB.err = ''; }
+    else FB.err = r === 'long' ? 'error' : r;   // 'short' | 'offline' | 'limit' | 'error': the text stays, the button says Try again
+    fbRender();
+    return r;
+  });
+}
+function fbWire(){
+  if (FB.wired) return; var p = $('pFb'); if (!p) return; FB.wired = true;
+  p.addEventListener('input', function(e){ if (e.target && e.target.id === 'fbText') fbInput(); });
+  p.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-fb]') : null; if (!b) return;
+    var a = b.getAttribute('data-fb');
+    if (a === 'send') fbGo();
+    else if (a === 'nosid') { var ta = $('fbText'); if (ta) FB.draft = ta.value; FB.sidOn = false; fbRender(); try { $('fbText').focus(); } catch (e2) {} }
+    else if (a === 'close') closePanel('pFb');
+  });
+}
+function fbOpen(){
+  if (!FB.ready) return false;
+  var id = UI.detailId;
+  FB.view = fbViewNow();
+  FB.itemId = id && ID_SID[id] ? id : null; FB.sid = FB.itemId ? ID_SID[FB.itemId] : null; FB.sidOn = !!FB.sid;
+  if (FB.state === 'thanks') { FB.state = 'form'; FB.draft = ''; }
+  FB.err = '';
+  fbWire(); fbRender(); openPanel('pFb');
+  return true;
+}
+document.addEventListener('click', function(e){ var t = e.target && e.target.closest ? e.target.closest('[data-fbo]') : null; if (t) { e.preventDefault(); e.stopPropagation(); fbOpen(); } }, true);
+setTimeout(function(){ if (!FB.mock) fbProbe(); }, 1500);   // website only (fbFetch refuses elsewhere -> stays hidden)
+function fbMockOn(fail){ // screenshot / test hook (#fbtest): a fake server (nothing is sent). fail = 'limit' | 'offline' makes the insert fail
+  FB.mock = function(path){ if (path === 'rpc/feedback_ready') return true; return fail ? Promise.reject({message:fail}) : null; };
+  fbSetReady(true);
+}
+function v552SelfTest(ok, eq, info){ // v5.52 feedback box (sync part) + the Filters "With kids" heading. Nothing is sent.
+  var K = {ready:FB.ready, state:FB.state, draft:FB.draft, err:FB.err, itemId:FB.itemId, sid:FB.sid, sidOn:FB.sidOn, view:FB.view};
+  try {
+    // 1. hidden unless the probe said true
+    FB.ready = false;
+    eq('V552-1a not ready (no table / error / claude.ai): no footer link, the sheet does not open', [fbFootHTML(), fbOpen(), $('pFb').hidden].join('|'), '|false|true');
+    ok('V552-1b not ready: no feedback link anywhere on the page right now', FB_REAL_READY() || document.querySelectorAll('[data-fbo]').length === 0, document.querySelectorAll('[data-fbo]').length + ' links');
+    eq('V552-1c probe answer: only a real true shows the link (false, null, "true", {}, an error page -> hidden)', [true, false, null, 'true', {}, undefined, 1].map(fbReadyFrom).join(), 'true,false,false,false,false,false,false');
+    FB.ready = true;
+    var fh = fbFootHTML();
+    ok('V552-1d ready: the footer link says "Seen an error or have an idea? Tell us"', /data-fbo="1"/.test(fh) && fh.indexOf('Seen an error or have an idea? Tell us') >= 0, fh);
+    // 2. length cap (1000) and minimum (5), counted as the database counts characters
+    var x1000 = new Array(1001).join('x'), x1001 = x1000 + 'x';
+    eq('V552-2a length: 4 short, padded 4 short, 5 ok, 1000 ok, 1001 too long, 3 emoji short', [fbCheck('abcd'), fbCheck('   abcd   '), fbCheck('abcde') || 'ok', fbCheck(x1000) || 'ok', fbCheck(x1001), fbCheck('😀😀😀')].join(), 'short,short,ok,ok,long,short');
+    eq('V552-2b the row never carries more than 1000 characters (1500 typed -> 1000)', fbPayload(x1000 + x1000.slice(0, 500), {token:'abcdefghABCDEFGH'}).text.length, 1000);
+    // the sheet: opens, textarea capped, counter, note, honeypot off-screen, Send off while empty, closes
+    FB.state = 'form'; FB.draft = '';
+    var opened = fbOpen(), ta = $('fbText'), hp = $('fbHp'), sb = $('fbSend'), nt = $('fbNote');
+    eq('V552-2c sheet opens: textarea maxlength 1000, counter 0/1000, Send disabled while empty', [opened, !$('pFb').hidden, ta && ta.maxLength, $('fbCnt') && $('fbCnt').textContent, sb && sb.disabled].join(), 'true,true,1000,0/1000,true');
+    ok('V552-2d privacy note is on the sheet', nt && nt.textContent === 'Please don\'t include personal info. Messages are deleted after 90 days.', nt ? nt.textContent : 'no note');
+    ta.value = 'The museum closes at 5 now'; fbInput();
+    eq('V552-2e typing: counter follows, Send turns on', [$('fbCnt').textContent, $('fbSend').disabled].join(), '26/1000,false');
+    // 3. honeypot field: present, off-screen, not tabbable, hidden from screen readers
+    var hcs = hp ? getComputedStyle(hp) : null;
+    ok('V552-3a honeypot input is there but off-screen, tabindex -1, aria-hidden', hp && hp.tabIndex === -1 && hp.getAttribute('aria-hidden') === 'true' && hp.getBoundingClientRect().right < 0 && hcs.position === 'absolute', hp ? hp.getBoundingClientRect().right + '' : 'none');
+    closePanel('pFb');
+    ok('V552-3b the sheet closes', openStack.indexOf('pFb') < 0, openStack.join());
+    // 4. payload: only the 8 granted columns, each in the database's shape or null
+    var p = fbPayload('  Hours look wrong  ', {sid:87, sidOn:true, view:'detail', width:390, token:'abcdefghABCDEFGH', city:'chicago', lang:'ja'});
+    eq('V552-4a payload has exactly the granted columns (no status, note, created_at, id)', Object.keys(p).sort().join(), FB_COLS.slice().sort().join());
+    eq('V552-4b values: trimmed text, sid, version, city, lang, view, width, token', [p.text, p.sid, p.app_version, p.city, p.lang, p.view, p.width, p.token].join('|'), 'Hours look wrong|87|' + String(VERSION).split(' ')[0] + '|chicago|ja|detail|390|abcdefghABCDEFGH');
+    var q = fbPayload('hello there', {sid:87, sidOn:false, view:'a b', width:50, token:'short', city:'Chi cago'});
+    eq('V552-4c removed place -> sid null; bad view / width / token / city -> null (never sent malformed)', [q.sid, q.view, q.width, q.token, q.city].join(), ',,,,');
+    eq('V552-4d bad sids -> null (0, 1.5, 100001, "87")', [0, 1.5, 100001, '87'].map(function(s){ return fbPayload('hello', {sid:s}).sid; }).join(), ',,,');
+    eq('V552-4e the token: 16 letters/digits, same on the next call', [/^[A-Za-z0-9]{16}$/.test(fbToken()), fbToken() === fbToken()].join(), 'true,true');
+    // 5. all 5 languages
+    var miss = [];
+    Object.keys(FB_STR).forEach(function(k){ var en = FB_STR[k].en, ph = (en.match(/\{\w+\}/g) || []).sort().join(); FB_LANGS.forEach(function(l){ var s = FB_STR[k][l]; if (typeof s !== 'string' || !s.trim() || /undefined/.test(s) || (s.match(/\{\w+\}/g) || []).sort().join() !== ph || (l !== 'en' && s === en)) miss.push(k + ':' + l); }); });
+    eq('V552-5a every feedback string has en + ru + zh-Hans + ko + ja, same {placeholders}, none left in English', miss.join(), '');
+    eq('V552-5b scripts: ru Cyrillic, zh Han, ko Hangul, ja kana', [/[Ѐ-ӿ]/.test(fbT('link', null, 'ru')), /[一-鿿]/.test(fbT('link', null, 'zh-Hans')), /[가-힯]/.test(fbT('link', null, 'ko')), /[぀-ヿ]/.test(fbT('note', null, 'ja'))].join(), 'true,true,true,true');
+    eq('V552-5c every language the app offers has the feedback strings', LANGS.map(function(l){ return l.code; }).filter(function(c){ return FB_LANGS.indexOf(c) < 0; }).join(), '');
+    FB.ready = false; renderPrivacy(); var pv0 = $('pPrivacyBody').innerHTML.indexOf('No name, email or IP address') < 0;
+    FB.ready = true; renderPrivacy(); var pv1 = $('pPrivacyBody').innerHTML.indexOf('No name, email or IP address. Deleted after 90 days at most.') >= 0;
+    FB.ready = K.ready; renderPrivacy();
+    eq('V552-7 Privacy page: the feedback paragraph (no name / email / IP, 90 days) shows only while the box is on', [pv0, pv1].join(), 'true,true');
+    // Filters: "With kids" heading only with chips (language-independent code path)
+    var ko = KID_ORDER, body = $('pFiltersBody');
+    try { KID_ORDER = []; renderFilters(); var noK = !body.querySelector('.fs-kids') && body.innerHTML.indexOf(esc(i18t('f.kids'))) < 0; } finally { KID_ORDER = ko; }
+    renderFilters(); var kc = body.querySelectorAll('.fs-kids .chip').length, kh = !!body.querySelector('.fs-kids .flabel');
+    eq('V552-6 Filters: no kid chips -> no "With kids" heading; with chips -> heading shown', [noK, kc > 0 ? kh : !kh].join(), 'true,true');
+  } finally { FB.ready = K.ready; FB.state = K.state; FB.draft = K.draft; FB.err = K.err; FB.itemId = K.itemId; FB.sid = K.sid; FB.sidOn = K.sidOn; FB.view = K.view; }
+}
+function FB_REAL_READY(){ return !!FB.mock; }   // the #fbtest hook turns the link on for screenshots; the not-ready DOM check is skipped then
+function fbSelfTestAsync(ok, eq){ // v5.52: the probe and the insert with fake servers (nothing is sent)
+  var calls = [];
+  function fk(ans){ return function(path, body){ calls.push({path:path, body:body}); return typeof ans === 'function' ? ans() : ans; }; }
+  var o = {sid:87, sidOn:true, view:'home', width:390, token:'abcdefghABCDEFGH'};
+  var keepSending = FB.sending; FB.sending = false;
+  return Promise.all([fbProbeVal(fk(true)), fbProbeVal(fk(false)), fbProbeVal(fk(null)), fbProbeVal(fk(function(){ return Promise.reject({message:'http 404'}); })), fbProbeVal(function(){ throw new Error('x'); }), fbProbeVal(fk('true'))]).then(function(r){
+    eq('V552-A1 probe (mocked): true -> shown; false / null / 404 (no table yet) / crash / "true" -> hidden', r.join(), 'true,false,false,false,false,false');
+    eq('V552-A1b the probe calls rpc/feedback_ready', calls[0] && calls[0].path, 'rpc/feedback_ready');
+    calls = [];
+    return fbSend('Real message here', 'http://spam.example', o, fk(null));
+  }).then(function(r){
+    eq('V552-A2 honeypot filled: shows thanks but sends nothing', [r, calls.length].join(), 'dropped,0');
+    return fbSend('abc', '', o, fk(null));
+  }).then(function(r){
+    eq('V552-A3 4 characters or fewer: not sent', [r, calls.length].join(), 'short,0');
+    return fbSend(new Array(1002).join('y'), '', o, fk(null));
+  }).then(function(r){
+    eq('V552-A3b over 1000 characters: not sent', [r, calls.length].join(), 'long,0');
+    return fbSend('  The zoo is free on Mondays  ', '', o, fk(null));
+  }).then(function(r){
+    var c = calls[0] || {}, b = c.body || {};
+    eq('V552-A4 insert (mocked): ok, table "feedback", body = only the 8 granted columns', [r, c.path, Object.keys(b).sort().join()].join('|'), 'ok|feedback|' + FB_COLS.slice().sort().join());
+    ok('V552-A4b no status / note / created_at / id in the body', !('status' in b) && !('note' in b) && !('created_at' in b) && !('id' in b), Object.keys(b).join());
+    return Promise.all([fbSend('Another message', '', o, fk(function(){ return Promise.reject({message:'limit'}); }))]);
+  }).then(function(r){
+    return fbSend('Another message', '', o, fk(function(){ return Promise.reject({message:'offline'}); })).then(function(r2){ return [r[0], r2]; });
+  }).then(function(r){
+    return fbSend('Another message', '', o, fk(function(){ return Promise.reject({message:'http 500'}); })).then(function(r3){ return r.concat([r3]); });
+  }).then(function(r){
+    eq('V552-A5 errors (mocked): rate limit -> limit, no network -> offline, server error -> error', r.join(), 'limit,offline,error');
+    eq('V552-A5b friendly words for each (en)', ['limit', 'offline', 'error'].map(function(k){ return fbT(k); }).join(' | '), 'Too many messages right now. Please try again later. | Couldn\'t send: you seem to be offline. Try again in a moment. | Something went wrong. Please try again later.');
+  }).then(function(){ FB.sending = keepSending; }, function(e){ FB.sending = keepSending; ok('V552 async checks: crashed', false, e && e.message ? e.message : String(e)); });
 }
 
 /* ================= panels ================= */
@@ -15179,10 +15576,11 @@ function renderFilters(){
   var nwTk = cparts(nowMs()).key, nwOn = !!F.newwk, swn = nwOn || (DATA_LOADED && DATA.some(function(x){ return isNewThisWeek(x, nwTk); }) && !zeroIf('newwk')) ? sw('newwk', nwOn, L('v50.newWeek'), '') : ''; if (swn) h += '<div class="fsec fs-new">' + swn + '</div>';   // v5.50 (sim #8): only when something was added this week (exact dates); hidden otherwise   // v5.23: Only in Chicago / Rare find   // no helper line (owner: fewer words; the sheet test counts notes)
   // v5.1 (tester L1): Who (Date / Friends / Solo) is on Home, so it is not repeated here. "Time I have" stays: it is the only place to turn it on.
   // v5.29: "How many of you?" (v5.33: 1 / 2 / 3-8 / 9+) and the occasions (Date, Friends, Solo, Birthday, Group: the same who{} Home uses)
+  var kidChips = chips(KID_ORDER.map(function(b){ return ['kids:' + b, esc(kidsLabel(b)), F.kids === b]; }));   // v5.52: no chips left -> no "With kids" heading either (all languages)
   h += '<div class="fsec fs-who">' + H(L('pz.q'), 'who') + seg(PARTY_ORDER.map(function(b){ return ['party:' + b, esc(b), partyKey(F.party) === b]; })) +
     '<div style="margin-top:8px">' + chips(OCCASIONS.map(function(k){ return ['who:' + k, L(k === 'birthday' || k === 'group' ? 'occ.' + k : 'who.' + k), !!F.who[k]]; })) + '</div>' +
     // v5.37-b2 kids age bands (kid_bands / age_min; adults-only places never show)
-    '<div class="fs-kids" style="margin-top:8px"><span class="flabel">' + L('f.kids') + '</span>' + chips(KID_ORDER.map(function(b){ return ['kids:' + b, esc(kidsLabel(b)), F.kids === b]; })) + '</div></div>';
+    (kidChips ? '<div class="fs-kids" style="margin-top:8px"><span class="flabel">' + L('f.kids') + '</span>' + kidChips + '</div>' : '') + '</div>';
   // v5.37-b2 price by amount (Free / under $15 / $30 / $60 / Any; places with no known price show only with Any), then the $ levels with $$$$
   var pm = priceMaxKey(F.pmax);
   h += '<div class="fsec fs-price">' + H(L('f.price'), 'price') + chips([['pmax:', L('f.any'), !pm, true]].concat(PRICE_MAX.map(function(v){ return ['pmax:' + v, esc(pmaxLabel(v)), pm === v]; }))) +
@@ -15345,6 +15743,7 @@ function renderAbout(){ // v5.31: every line through A31 (English exactly as bef
   h += '<h3>' + A('ab.srcH') + '</h3><p>' + A('ab.src') + '</p>';
   h += '<h3>' + A('ab.themeH') + '</h3><div id="aboutTheme">' + langPickerHTML() + themePickerHTML() + '</div>';
   h += '<h3>' + A('ab.testH') + '</h3><p><button class="mini-btn" type="button" data-act="selftest">' + A('ab.runST') + '</button></p><p>' + esc(VERSION) + A('ab.tz', {tz:TZ}) + (fmtParts ? '' : A('ab.noTz')) + '</p>';
+  h += fbFootHTML();   // v5.52 feedback link
   $('pAboutBody').innerHTML = h;
   $('pAboutTitle').textContent = A('ab.title', {app:APP_NAME});
 }
@@ -16899,6 +17298,7 @@ function runSelfTest0(){
   block('v5.41-c simpler Home (one-tap time chips, kind buttons, Kids / Free / price chips that stay on in the list and search, Clear) + Peppermill last seating', function(){ v541cSelfTest(ok, eq, info); });
   block('v5.41-d picks + search (now picks doable soon, area first then nearest, "nothing close" line, search words ru / zh / ko, ru area names, Walk only far = drive time, compact Home)', function(){ v541dSelfTest(ok, eq, info); });
   block('v5.36 Las Vegas (Pacific open-now, DST, city switch, spots, words, drawn map without an outline, hidden while the file has no Vegas items)', function(){ v536SelfTest(ok, eq, info); });
+  block('v5.52 feedback box (hidden until ready, length cap, honeypot, only the granted columns, 5 languages) + Filters "With kids" heading', function(){ v552SelfTest(ok, eq, info); });
 
   block('time zone', function(){
     eq('Chicago noon Jul 4 2026 = 17:00 UTC (CDT)', fromChicago('2026-07-04', 720), Date.UTC(2026, 6, 4, 17, 0));
@@ -18462,7 +18862,7 @@ function runSelfTest0(){
     eq('8 tiles: Limited time + 7 kinds', $('tiles') ? $('tiles').querySelectorAll('.tile').length : -1, 8);
     ok('no chip row on the main screen', !document.getElementById('chips'), 'found #chips');
     ok('Relax glyph and genre colors are defined', !!document.getElementById('g-steam') && getComputedStyle(document.documentElement).getPropertyValue('--g-relax').trim() !== '', 'missing');
-    eq('version', VERSION, 'v5.51 (2026-12-18)');
+    eq('version', VERSION, 'v5.52 (2026-12-19)');
     ok('V542 nightclub with no posted age stays out of default picks', adultPick({item:{id:'t-club', tags:['nightlife','club'], age_note:'Age rules not posted'}}) && !isAdultOnly({id:'t-club', tags:['nightlife','club']}), 'club');
     ok('V542 a dance class is not a nightclub', !isClubNight({id:'t-dance', tags:['dance','salsa','class']}), 'dance');
     eq('previous version', VERSION_PREV, 'v5.31 (2026-11-15)');
@@ -20011,6 +20411,7 @@ function runSelfTestAsync(){ // checks that need promises or the map files
   // (openDetail -> grPageChange), which on the live site landed inside that wait (GR11 failed live only).
   return grSelfTestAsync(ok, eq).then(function(){ return Promise.all([
     i18nSelfTestAsync(ok, eq),   // v5.21: the real i18n files (website builds only; skipped when they can't be fetched)
+    fbSelfTestAsync(ok, eq),   // v5.52: feedback probe + insert with fake servers
     wxSelfTestAsync(ok, eq),   // v5.20: weather fetch failures, malformed JSON, timeout, cache (fake fetch, fake storage; nothing sent)
     Platform.tips.sendWith(goodDb, tip, {writable:true}).then(function(r){
       eq('tip with the db: saved to the shared box', r.where, 'db');
@@ -20594,6 +20995,7 @@ function v537b4SelfTest(ok, eq, note){ // v5.37-b4: translation leftovers, city 
   var ub = []; Object.keys(units).forEach(function(u){ Ls.forEach(function(l){ var o = trStatus('$24 ' + u, l); if (eng(o) || o.indexOf('$24') < 0) ub.push(l + ':' + u + '=' + o); }); });
   ok('V537B4-1 every price unit in the list (' + Object.keys(units).length + ': ' + Object.keys(units).join(', ') + ') in ru / zh / ko, amount kept', !ub.length && Object.keys(units).length > 0, ub.slice(0, 4).join(' | '));
   eq('V537B4-1b "$32 per adult" / "$39 per person"', [trStatus('$32 per adult', 'ru'), trStatus('$39 per person', 'zh-Hans'), trStatus('$4.75 per attraction', 'ko'), trStatus('$32 per adult', 'en')].join(' | '), '$32 за взрослого | 每人 $39 | 어트랙션당 $4.75 | $32 per adult');
+  eq('V537B4-1c LA units "per vehicle" / "per lesson" in ru / zh / ko / ja', ['ru', 'zh-Hans', 'ko', 'ja'].map(function(l){ return trStatus('$24 per vehicle', l) + ' ; ' + trStatus('$90 per lesson', l); }).join(' | '), '$24 за машину ; $90 за урок | 每辆车 $24 ; 每节课 $90 | 차량당 $24 ; 레슨당 $90 | 車1台あたり$24 ; 1レッスンあたり$90');
   // B4-2 status bits from the persona study and B1-B3
   var bits = ['On then · till 5 pm', 'Open then', 'Opens in 8 min', 'Opens at 2 pm today', 'Next show at 10 pm today', 'Free today', 'Free Mon', 'Free tomorrow', 'Free for IL residents', 'Deal for Chicago residents', 'Free Tue · IL residents', 'Checked Nov 12 · call first', 'Sources disagree · call first', 'Call first', 'Not confirmed yet', 'Near Clark/Lake · Blue, Green · 4 min walk', 'Near Chicago stop · Red · 9 min walk', 'Closest L: Roosevelt · Red, Green, Orange · 18 min walk', '7 min walk · $32 per adult', 'Ending soon', 'Last day', 'Opens later', 'Closed for the season since Oct 1', 'Back next season', 'Windy: gusts 26 mph', 'Outdoors · rain likely', 'Very cold: feels 12°', '13 min by car/Uber'];
   var bb = []; Ls.forEach(function(l){ bits.forEach(function(s){ var o = trStatus(s, l).replace(/Chicago stop|Chicago/g, ''); if (eng(o)) bb.push(l + ': ' + s + ' -> ' + trStatus(s, l)); }); });
@@ -21495,8 +21897,10 @@ function v541dSelfTest(ok, eq, info){ // v5.41-d picks + search (Vegas / Oʻahu 
     eq('V541D-4 ru area names: Waikiki without macrons, Lake View, Kakaako, "Center Strip (Bellagio)", "Lisle (suburb)", "A / B"; unknown and en unchanged; zh folded; an unknown bracket is dropped', an.join(' | '), 'Вайкики | Вайкики | Лейквью | Какаако | Центр Стрипа (Белладжио) | Лайл (пригород) | Вайкики / Парк Капиолани | Zzz Town | Waikiki | 威基基 | Центр Стрипа');
     LANG = 'ru'; var nw = [nearWordsL({src:'pick', label:'Waikiki', lat:21.28, lng:-157.83}), nearWordsL({src:'pick', label:'Henderson', lat:36.03, lng:-114.98}), nearWordsL({src:'pick', label:'Wrigleyville', lat:41.948, lng:-87.656})].join(' | '); LANG = 'en';
     eq('V541D-4b ru Home "near" line: Waikiki, Henderson, Wrigleyville', nw, 'рядом: Вайкики | рядом: Хендерсон | рядом: Ригливилл');
-    var miss = []; CITIES.map(function(c){ return c.spots; }).forEach(function(L){ L.forEach(function(s){ if (/^L stop/.test(s.type)) return; if (areaNameL(s.name, 'ru') === s.name && !/^(UNLV|AREA15)$/.test(s.name)) miss.push(s.name); }); });
-    ok('V541D-4c every start spot of the three cities (not the L stops) has a Russian name', !miss.length, miss.join(', '));
+    var miss = [], ruC = I18N && I18N.cache && I18N.cache.ru ? (I18N.cache.ru.places || I18N.cache.ru) : null;   // v5.52: the city list comes from the city files; a city without ru text yet (LA) is skipped and named
+    var cs4 = CITIES.filter(function(c){ return trCityReady(c.slug, ruC) && !/^zz/.test(c.slug); }), sk4 = CITIES.filter(function(c){ return cs4.indexOf(c) < 0 && !/^zz/.test(c.slug); }).map(function(c){ return c.slug; });
+    cs4.map(function(c){ return c.spots; }).forEach(function(L){ (L || []).forEach(function(s){ if (/^L stop/.test(s.type)) return; if (areaNameL(s.name, 'ru') === s.name && !/^(UNLV|AREA15)$/.test(s.name)) miss.push(s.name); }); });
+    ok('V541D-4c every start spot of ' + cs4.map(function(c){ return c.slug; }).join(', ') + ' (not the L stops) has a Russian name' + (sk4.length ? '; not checked yet (no ru place text): ' + sk4.join(', ') : ''), !miss.length && ['chicago', 'oahu', 'vegas'].every(function(s){ return cs4.some(function(c){ return c.slug === s; }); }), miss.join(', '));
     // 5. walk / car: Walk only shows the drive time from about 1 mi or an hour; the card line leads with the walk under 1 mi
     var w1 = travel(0.5, 'walk'), w2 = travel(1.2, 'walk'), w3 = travel(30, 'walk'), t1 = travel(0.5, 'transit');
     eq('V541D-5 travel(Walk only): 0.5 mi = walk; 1.2 mi and 30 mi = the drive time (walk kept aside); Walk + CTA 0.5 mi = walk', [w1.how + w1.min, w2.how + w2.min + '/' + w2.walkMin, w3.how + w3.min, t1.how + t1.min].join(' '), 'walk13 drive13/31 drive58 walk13');
@@ -22280,7 +22684,8 @@ function v536SelfTest(ok, eq, info){ // v5.36: Las Vegas (Pacific time, city swi
   } else info('Intl has no America/Los_Angeles here: the built-in UTC-8 + US DST rule is used');
   var on = fxv({name:'Vegas late bar', hours:allDays(['18:00', '02:00'])}), T4 = Date.UTC(2026, 11, 13, 9, 0);   // 1:00 am Sun Dec 13 in Vegas (3 am Chicago)
   ok('V536-4 overnight hours in Vegas: an 18:00-02:00 bar is open at 1 am Vegas time (3 am in Chicago)', statusAt(on, T4).open === true, JSON.stringify({key:statusAt(on, T4).key}));
-  eq('V536-5 cityAt / nearestCity with Vegas: the Strip and Hoover Dam are vegas, Los Angeles is none, San Francisco is nearest Vegas', [cityAt(36.1126, -115.1767), cityAt(36.016, -114.7377), cityAt(0, -30), nearestCity(37.77, -122.42), cityAt(41.88, -87.63), cityAt(21.3, -157.85)].join(), 'vegas,vegas,,vegas,chicago,oahu');
+  var hasLA = !!CITY_BY.la;   // v5.52: the city list comes from the city files (LA added 2026-12-19): downtown LA is la when that file is loaded, and then San Francisco is nearest LA
+  eq('V536-5 cityAt / nearestCity with Vegas: the Strip and Hoover Dam are vegas, mid-ocean is none, downtown LA is ' + (hasLA ? 'la' : 'none') + ', San Francisco is nearest ' + (hasLA ? 'LA' : 'Vegas'), [cityAt(36.1126, -115.1767), cityAt(36.016, -114.7377), cityAt(0, -30), cityAt(34.0522, -118.2437), nearestCity(37.77, -122.42), cityAt(41.88, -87.63), cityAt(21.3, -157.85)].join(), ['vegas', 'vegas', '', hasLA ? 'la' : '', hasLA ? 'la' : 'vegas', 'chicago', 'oahu'].join());
   eq('V536-5 every Vegas spot is inside the Vegas radius; 20+ spots', [V.spots.every(function(s){ return inCityBox(s.lat, s.lng, V); }), V.spots.length >= 20].join(), 'true,true');
   ok('V536-5 every Vegas quick pick is a Vegas spot', V.picks.every(function(n){ return V.spots.some(function(s){ return s.name === n; }); }), V.picks.join());
   eq('V536-6 Vegas must-sees: Bellagio fountains, Fremont Street, Sphere count; a Chicago name does not; Chicago items still use the Chicago list', [visitorPick({name:'Fountains of Bellagio', city:'vegas'}), visitorPick({name:'Fremont Street Experience', city:'vegas'}), visitorPick({name:'Sphere', city:'vegas'}), visitorPick({name:'Navy Pier', city:'vegas'}), popKnownFor({city:'chicago'}) === CITY_BY.chicago.mustSeeRe].join(), 'true,true,true,false,true');
@@ -22568,10 +22973,22 @@ function grSelfTestAsync(ok, eq){
     restore();
   }, function(e){ restore(); ok('GR async checks ran', false, e && e.message ? e.message : String(e)); });
 }
+// v5.52 (tests only): is a city's place text translated into `lang` yet? Chicago, Oʻahu and Las Vegas always are (their checks stay strict);
+// a newer city (LA, 2026-12-19: English only for now) counts once at least half of its loaded items have an entry in that language's places.json.
+var TR_SHIPPED_CITIES = ['chicago', 'oahu', 'vegas'];
+function trCityReady(slug, trm){
+  if (TR_SHIPPED_CITIES.indexOf(slug) >= 0) return true;
+  if (!trm) return false;
+  var all = (typeof ALL_DATA !== 'undefined' && ALL_DATA) ? ALL_DATA : [], n = 0, t = 0;
+  all.forEach(function(it){ if (cityOf(it) !== slug) return; n++; if (Object.prototype.hasOwnProperty.call(trm, it.id)) t++; });
+  return n > 0 && t >= n * 0.5;
+}
 function v538RealRu(ok, eq, trm, hm){ // v5.38: the real Russian file: Cyrillic names (her decision B) show, and search still finds the English name
-  var all = (typeof ALL_DATA !== 'undefined' && ALL_DATA && ALL_DATA.length) ? ALL_DATA : DATA, n = 0, cyr = 0, pick = {};
+  var all = (typeof ALL_DATA !== 'undefined' && ALL_DATA && ALL_DATA.length) ? ALL_DATA : DATA, n = 0, cyr = 0, pick = {}, skip38 = {};
+  all = all.filter(function(it){ var c = cityOf(it); if (trCityReady(c, trm)) return true; skip38[c] = (skip38[c] || 0) + 1; return false; });   // v5.52: cities without ru place text yet (LA) are left out, and named below
+  if (Object.keys(skip38).length) ok('V538-R1 note: left out, ru place text not ready yet: ' + Object.keys(skip38).map(function(c){ return c + ' ' + skip38[c]; }).join(', ') + ' (expected for now)', true);
   all.forEach(function(it){ n++; var r = placeTextWith(it, 'name', 'ru', trm, hm); if (r.lang === 'ru' && /[а-яё]/i.test(r.v)) { cyr++; var c = cityOf(it); if (!pick[c] && it.name && /^[A-Za-z]/.test(it.name)) pick[c] = it; } });
-  ok('V538-R1 real ru: ' + cyr + ' of ' + n + ' items (all cities) show a fresh Cyrillic name', n > 0 && cyr >= n * 0.9, 'fewer than 90%: is en-hash.json current?');
+  ok('V538-R1 real ru: ' + cyr + ' of ' + n + ' items (every city with ru place text: ' + TR_SHIPPED_CITIES.concat(CITIES.map(function(c){ return c.slug; }).filter(function(s){ return TR_SHIPPED_CITIES.indexOf(s) < 0 && trCityReady(s, trm); })).join(', ') + ') show a fresh Cyrillic name', n > 0 && cyr >= n * 0.9, 'fewer than 90%: is en-hash.json current?');
   var c0 = I18N.cache.ru, h0 = I18N.hash, L0 = LANG, rows = [];
   try {
     LANG = 'ru'; I18N.cache.ru = {places:trm, n:Object.keys(trm).length}; I18N.hash = hm;
@@ -22977,7 +23394,8 @@ function i18nSelfTestAsync(ok, eq){
       } else note('C7 drawn-map check skipped (street map on, or the map files did not load)');
       // v5.36 Las Vegas on the loaded file: offered exactly when the file has Vegas items
       var nv36 = cityItems(ALL_DATA, 'vegas').length, oaN36 = cityItems(ALL_DATA, 'oahu').length;
-      eq('real data V536-11: Las Vegas is offered (chip, GPS) exactly when the file has Vegas items (' + nv36 + '); Chicago' + (oaN36 ? ' and Oʻahu' : '') + ' always listed', [cityChipsHTML().indexOf('data-city="vegas"') >= 0, cityAtOpen(36.1126, -115.1767) === 'vegas', openCities().map(function(c){ return c.slug; }).join()].join('|'), [nv36 > 0, nv36 > 0, ['chicago'].concat(oaN36 ? ['oahu'] : [], nv36 ? ['vegas'] : []).join()].join('|'));
+      eq('real data V536-11: Las Vegas is offered (chip, GPS) exactly when the file has Vegas items (' + nv36 + '); Chicago' + (oaN36 ? ' and Oʻahu' : '') + ' always listed', [cityChipsHTML().indexOf('data-city="vegas"') >= 0, cityAtOpen(36.1126, -115.1767) === 'vegas', openCities().map(function(c){ return c.slug; }).join()].join('|'), [nv36 > 0, nv36 > 0, CITIES.filter(function(c){ return c.slug === 'chicago' || cityItems(ALL_DATA, c.slug).length > 0; }).map(function(c){ return c.slug; }).join()].join('|'));   // v5.52: the list = Chicago + every city file that has items in the loaded data (was a fixed chicago,oahu,vegas)
+      note('real data V536-11: cities offered: ' + openCities().map(function(c){ return c.slug; }).join(', '));
       if (nv36) { var keep36 = CITY.slug, vg = null; try { setCityCore('vegas'); vg = {n:DATA.length, ok:DATA.every(function(it){ return cityOf(it) === 'vegas'; }), tz:TZ}; } finally { setCityCore(keep36); }
         ok('real data V536-12: the Vegas list = the file\'s Vegas items only (' + vg.n + '), Pacific time; Chicago back to ' + DATA.length, vg.ok && vg.n === nv36 && vg.tz === 'America/Los_Angeles' && CITY.slug === 'chicago' && DATA.length === cityItems(ALL_DATA, 'chicago').length, JSON.stringify(vg)); }
       else note('real data V536-12 skipped: no Vegas items in this file (the city stays hidden)');
@@ -23089,6 +23507,7 @@ function readHash(){
   if (/(?:^#|&)wxsheet=1/.test(hsh) && mapEl) (function w(n){ if (DATA_LOADED || n > 60) wxOpenSheet(); else setTimeout(function(){ w(n + 1); }, 200); })(0);   // v5.20 screenshot hook
   var lgm = /(?:^#|&)lang=(en|ru|zh-Hans|ko)\b/.exec(hsh); if (lgm) setLang(lgm[1], true);   // v5.21 testing hook (this visit only, not saved)
   var opm = /(?:^#|&)open=([A-Za-z0-9_.-]{2,80})/.exec(hsh); if (opm && mapEl) (function w(n){ if (DATA_LOADED) setTimeout(function(){ try { openDetail(opm[1]); } catch (e) {} }, 400); else if (n < 100) setTimeout(function(){ w(n + 1); }, 200); })(0);   // v5.28 screenshot hook: #...&open=<id> opens that place after the other hooks (lang, now, loc)
+  var fbm = /(?:^#|&)fbtest=(open|thanks|limit|offline|link)\b/.exec(hsh); if (fbm && mapEl) (function w(n){ if (DATA_LOADED && UI.lastVm) setTimeout(function(){ try { fbMockOn(fbm[1] === 'limit' || fbm[1] === 'offline' ? fbm[1] : ''); if (fbm[1] === 'link') return; fbOpen(); if (fbm[1] !== 'open') { $('fbText').value = 'The hours on this page look out of date.'; fbInput(); fbGo(); } } catch (e) {} }, 1200); else if (n < 100) setTimeout(function(){ w(n + 1); }, 200); })(0);   // v5.52 screenshot hook (fake server, nothing sent): #fbtest=open|thanks|limit|offline|link (with &open=<id> for a place)
   var akm = /(?:^#|&)ask=([^&]{1,200})/.exec(hsh); if (akm && opm && mapEl) (function w(n){ var box = $('askIn'); if (box && UI.detailId === opm[1]) { var q = ''; try { q = decodeURIComponent(akm[1].replace(/\+/g, ' ')); } catch (e) { q = akm[1]; } if (ASK_CANON[q]) askRun(q); else { box.value = q; askRun(null); } setTimeout(function(){ shotScrollTo($('askSec')); }, 150); } else if (n < 120) setTimeout(function(){ w(n + 1); }, 200); })(0);   // v5.29 screenshot hook: &ask=<question or chip key> (with &open=<id>)
   var skm = /(?:^#|&)skin=(night|sorbet)/.exec(hsh); if (skm) setSkin(skm[1], true);
   var thm = /(?:^#|&)mode=(auto|light|dark)/.exec(hsh); if (thm) setTheme(thm[1], true);
@@ -23916,6 +24335,7 @@ function init(){
 }
 
 window.__cff = {
+  m552: {FB: FB, fbT: fbT, fbCheck: fbCheck, fbPayload: fbPayload, fbProbeVal: fbProbeVal, fbSend: fbSend, fbOpen: fbOpen, fbMockOn: fbMockOn, fbFootHTML: fbFootHTML, FB_COLS: FB_COLS, FB_STR: FB_STR},   // v5.52 (testing only): the feedback box
   m550: {searchItems: function(l, q){ return searchItems(l, q); }, isSpaItem: isSpaItem, sessionsOf: sessionsOf, localDealsOf: localDealsOf, isNewThisWeek: isNewThisWeek, remindAlarms: remindAlarms, icsWrap: icsWrap, todayPicks: todayPicks, gvAskHash: gvAskHash, gvParseReplies: gvParseReplies, gvMerge: gvMerge, gvAskOpen: function(s, c){ gvAskOpen(s, c); }, gvVoteOpen: function(a){ gvVoteOpen(a); }},   // v5.50 test hook (read-only helpers)
   version: VERSION, appName: APP_NAME,
   m549: {searchItems: searchItems, searchSort: searchSort, tokenHit: tokenHit, all: function(){ return ALL_DATA; }},   // v5.49 (testing only): search probes on the real list

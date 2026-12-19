@@ -1,334 +1,604 @@
 {
-    "updated": "2026-11-14 (v2: longer 'why' for unusual places, built from guides.json; text only from each item's own fields in data/activities-public.json)",
-    "source": "data/activities-public.json",
-    "guides": [
-        {
-            "id": "first-date-under-30",
-            "title": "First date under $30 each",
-            "cover_photo_id": "pd-the-catcade",
-            "intro": "A Lincoln Park afternoon where only the cat lounge costs money (about $20 each). Take the bus or walk: zoo parking alone would blow the budget.",
-            "when": "Thu-Sun daytime",
-            "steps": [
-                {
-                    "activity_id": "pc-lincoln-park-conservatory",
-                    "why": "Warm tropical glasshouse; book your timed entry ahead. The glass conservatory was built in stages between 1890 and 1895, a short walk from the zoo.",
-                    "timing": "11 am, ~45 min",
-                    "source": "guides.json why + description"
-                },
-                {
-                    "activity_id": "pc-lincoln-park-zoo",
-                    "why": "Right next door; stroll the zoo, no ticket needed.",
-                    "timing": "12 pm, ~1.5 h",
-                    "source": "guides.json why (unchanged)"
-                },
-                {
-                    "activity_id": "ps-north-pond-nature-sanctuary",
-                    "why": "Quiet pond loop with a skyline-over-water view. The 13 acres of restored pond, wetland and prairie are a stop on the lakefront bird flyway, so watch for ducks and migrating birds.",
-                    "timing": "1:45 pm, ~30 min",
-                    "source": "guides.json why + description, highlights"
-                },
-                {
-                    "activity_id": "pd-the-catcade",
-                    "why": "Adoptable cats roaming among retro arcade games. It's a cat rescue lounge, so every cat you play with can be adopted through the rescue, and it also runs cat yoga.",
-                    "timing": "2:45 pm, ~1 h",
-                    "source": "guides.json why + description"
-                }
-            ]
-        },
-        {
-            "id": "rainy-day-loop",
-            "title": "Rainy day downtown",
-            "cover_photo_id": "pc-art-institute-of-chicago",
-            "intro": "Four indoor stops, all within a short walk of each other in the Loop.",
-            "when": "Any rainy Thu-Mon (not Nov 26, Dec 25, Jan 1)",
-            "steps": [
-                {
-                    "activity_id": "pc-art-institute-of-chicago",
-                    "why": "Join a daily guided tour, then roam.",
-                    "timing": "11 am, ~2.5 h",
-                    "source": "guides.json why (unchanged)"
-                },
-                {
-                    "activity_id": "pc-chicago-cultural-center",
-                    "why": "Look up at the Tiffany glass dome. The landmark was built over 100 years ago as the city's first public library and a Civil War memorial, and it has two stained-glass domes; the Tiffany one is in Preston Bradley Hall.",
-                    "timing": "1:45 pm, ~45 min",
-                    "source": "guides.json why + description, highlights"
-                },
-                {
-                    "activity_id": "ps-hwlc-winter-garden",
-                    "why": "Glass-roofed library hall, calm and full of daylight. It's on the top floor of the main public library, which calls it the building's architectural centerpiece, next to the Special Collections exhibit hall.",
-                    "timing": "2:45 pm, ~30 min",
-                    "source": "guides.json why + description, highlights"
-                },
-                {
-                    "activity_id": "pd-game-room-chicago-athletic",
-                    "why": "Pool and shuffleboard in a historic billiards room. It's the Chicago Athletic Association hotel's original billiards room, now a bar where you can also play chess and checkers over cocktails.",
-                    "timing": "3:30 pm, ~1.5 h",
-                    "source": "guides.json why + description, highlights"
-                }
-            ]
-        },
-        {
-            "id": "visiting-friends",
-            "title": "Friends in town",
-            "cover_photo_id": "ps-cloud-gate-millennium-park",
-            "intro": "The classic Chicago loop: skyline, river, the Bean, then a drink with a view.",
-            "when": "Any day (not Nov 16, Nov 26, Dec 24-25, Jan 1; call ahead on holidays)",
-            "steps": [
-                {
-                    "activity_id": "pc-chicago-architecture-center",
-                    "why": "Skyline models explain the towers you're about to see.",
-                    "timing": "1 pm, ~1 h",
-                    "source": "guides.json why (unchanged)"
-                },
-                {
-                    "activity_id": "ps-chicago-riverwalk",
-                    "why": "Walk the river canyon of famous buildings. The path runs 1.25 miles at water level along the main branch of the river, from Lake Street to the lakefront, through four districts.",
-                    "timing": "2:15 pm, ~45 min",
-                    "source": "guides.json why + description, highlights"
-                },
-                {
-                    "activity_id": "ps-cloud-gate-millennium-park",
-                    "why": "The Bean: the must-have group photo.",
-                    "timing": "3:15 pm, ~30 min",
-                    "source": "guides.json why (unchanged)"
-                },
-                {
-                    "activity_id": "pd-cindys-rooftop",
-                    "why": "Drinks over Millennium Park and the lake at sunset. The dining room sits under a glass atrium, so the view works all year.",
-                    "timing": "4 pm, ~1.5 h",
-                    "source": "guides.json why + description, highlights"
-                }
-            ]
-        },
-        {
-            "id": "late-night-river-north",
-            "title": "Late night in River North",
-            "cover_photo_id": "pc-andys-jazz-club",
-            "intro": "Jazz, a hidden speakeasy, then a piano bar that stays open until 4. All three are a few blocks apart.",
-            "when": "Fri-Sat nights (not Dec 25)",
-            "steps": [
-                {
-                    "activity_id": "pc-andys-jazz-club",
-                    "why": "Live jazz set in a classic River North club.",
-                    "timing": "8:15 pm set, ~75 min",
-                    "source": "guides.json why (unchanged)"
-                },
-                {
-                    "activity_id": "pc-the-drifter",
-                    "why": "Hidden Prohibition-era speakeasy; tarot-card menu, live acts. It's in the basement of the Green Door Tavern, the tarot-card menu rotates through more than 100 cocktails, and small live acts pop up through the evening.",
-                    "timing": "10 pm, ~1.5 h",
-                    "source": "guides.json why + description, highlights"
-                },
-                {
-                    "activity_id": "pd-redhead-piano-bar",
-                    "why": "Sing along at the piano into the small hours. It's a classic, dimly lit piano bar with live music seven nights a week: the cozy alternative to a loud club.",
-                    "timing": "11:45 pm, until late",
-                    "source": "guides.json why + description, highlights"
-                }
-            ]
-        },
-        {
-            "id": "free-hyde-park",
-            "title": "Free day in Hyde Park",
-            "cover_photo_id": "ev-teamlab-smart-museum",
-            "intro": "Digital art, a Japanese garden and a lake view, and none of it costs a cent.",
-            "when": "Tue-Sun daytime, until Feb 21 (not Nov 26-27, Dec 24-Jan 1)",
-            "steps": [
-                {
-                    "activity_id": "ev-teamlab-smart-museum",
-                    "why": "Immersive teamLab light rooms; no ticket needed. The Japanese digital-art collective, known for its light-and-projection rooms, is showing at the University of Chicago's Smart Museum of Art.",
-                    "timing": "11 am, ~1 h",
-                    "source": "guides.json why + description"
-                },
-                {
-                    "activity_id": "ps-garden-of-the-phoenix",
-                    "why": "Peaceful Japanese garden on Wooded Island. It stands where the US and Japan dedicated the Phoenix Pavilion for the 1893 World's Fair as a symbol of friendship; the present garden was dedicated in 1981. Expect it quiet and stark in winter.",
-                    "timing": "12:30 pm, ~30 min",
-                    "source": "guides.json why + description, highlights"
-                },
-                {
-                    "activity_id": "ps-promontory-point",
-                    "why": "Skyline across the lake from stone ledges. The man-made peninsula was designed by Alfred Caldwell; dress for wind, because the winter ice and waves are dramatic.",
-                    "timing": "1:30 pm, ~30 min",
-                    "source": "guides.json why + description, highlights"
-                }
-            ]
-        },
-        {
-            "id": "holiday-lights-night",
-            "title": "Holiday lights night",
-            "cover_photo_id": "ev-zoolights-lincoln-park-zoo",
-            "intro": "Warm up in a glasshouse, walk ZooLights, then thaw out with live blues.",
-            "when": "Thu-Sun, Nov 20-Jan 3 (not Nov 26, Dec 24-25)",
-            "steps": [
-                {
-                    "activity_id": "pc-lincoln-park-conservatory",
-                    "why": "Tropical plants before dark; reserve a free slot. The glass conservatory was built in stages between 1890 and 1895.",
-                    "timing": "3:45 pm, ~45 min",
-                    "source": "guides.json why + description"
-                },
-                {
-                    "activity_id": "ev-zoolights-lincoln-park-zoo",
-                    "why": "Walk the whole zoo wrapped in holiday lights.",
-                    "timing": "4:45 pm, ~1.5 h",
-                    "source": "guides.json why (unchanged)"
-                },
-                {
-                    "activity_id": "pc-kingston-mines",
-                    "why": "Two blues stages trading sets all night. An early acoustic set opens the night, then the North Stage and Main Stage alternate, so the music barely stops.",
-                    "timing": "7:30 pm, ~2 h",
-                    "source": "guides.json why + description"
-                }
-            ]
-        },
-        {
-            "id": "snowy-day-cozy",
-            "title": "Snowy-day cozy",
-            "cover_photo_id": "ig-snakes-and-lattes-chicago",
-            "intro": "Sweat, sip, play. A slow, warm day in Wicker Park and Logan Square.",
-            "when": "Sat-Sun",
-            "steps": [
-                {
-                    "activity_id": "pr-chicago-bath-house-red-square",
-                    "why": "Old-school Russian banya; bring a swimsuit. It has been on Division Street since 1906 (renovated in 2011), with a sauna, a lounge, and a restaurant and full bar. The classic add-on is a platza: soaked birch, oak or eucalyptus leaves used on you in the heat.",
-                    "timing": "10 am, ~3 h",
-                    "source": "guides.json why + description, highlights"
-                },
-                {
-                    "activity_id": "ps-katherine-anne-confections",
-                    "why": "Thick sipping chocolate and handmade marshmallows. Everything is handmade, including truffles and caramels with new flavors every week, and the shop says Fodor's named its European-style sipping chocolate one of the 15 best in America.",
-                    "timing": "1:30 pm, ~30 min",
-                    "source": "guides.json why + description, highlights"
-                },
-                {
-                    "activity_id": "ig-snakes-and-lattes-chicago",
-                    "why": "Walls of board games; staff help you pick.",
-                    "timing": "2:30 pm, ~2 h",
-                    "source": "guides.json why (unchanged)"
-                }
-            ]
-        },
-        {
-            "id": "sunday-reset",
-            "title": "Sunday reset",
-            "cover_photo_id": "pr-yoga-sound-bath-lakeview",
-            "intro": "Sound bath, lake air, a quiet walk, then an afternoon live set on the North Side (set times change; check the calendar).",
-            "when": "Sundays, until Dec 13",
-            "steps": [
-                {
-                    "activity_id": "pr-yoga-sound-bath-lakeview",
-                    "why": "Lie back while gongs and singing bowls wash over you. You lie on a mat while the practitioner layers crystal singing bowls, gongs, chimes and other tones.",
-                    "timing": "9 am, 1 h",
-                    "source": "guides.json why + description, highlights"
-                },
-                {
-                    "activity_id": "pc-montrose-point-bird-sanctuary",
-                    "why": "Lakefront loop through the famous Magic Hedge. Tens of thousands of migrating birds stop in this line of shrubs and trees each spring and fall, and over 300 species have been recorded, so bring binoculars.",
-                    "timing": "10:30 am, ~1 h",
-                    "source": "guides.json why + description, highlights"
-                },
-                {
-                    "activity_id": "ps-graceland-cemetery",
-                    "why": "Peaceful arboretum walk past famous architects' graves. The 150-year-old cemetery has a self-guided audio tour, so the walk doubles as an outdoor architecture and history lesson; it's still an active cemetery, so be respectful.",
-                    "timing": "1 pm, ~1 h",
-                    "source": "guides.json why + description, highlights"
-                },
-                {
-                    "activity_id": "pc-green-mill",
-                    "why": "Afternoon live set in Uptown's legendary jazz bar. The bar at Lawrence and Broadway is celebrating 40 years in its current form, with music that runs from early-evening sets to swing orchestras and very late jam sessions.",
-                    "timing": "3 pm, ~2 h",
-                    "source": "guides.json why + description"
-                }
-            ]
-        },
-        {
-            "id": "weird-and-wonderful",
-            "title": "Weird & wonderful",
-            "cover_photo_id": "ev-balloon-museum-emotionair-chicago",
-            "intro": "Bugs, giant balloons and a wall of pinball, all on Chicago's northwest side.",
-            "when": "Sat-Sun, until Jan 17",
-            "steps": [
-                {
-                    "activity_id": "pc-insect-asylum",
-                    "why": "Pinned insects and vintage taxidermy. The small, quirky Avondale museum has thousands of pinned insects on display, and it also runs classes such as beetle and insect pinning.",
-                    "timing": "12 pm, ~1 h",
-                    "source": "guides.json why + description, hook, highlights"
-                },
-                {
-                    "activity_id": "ev-balloon-museum-emotionair-chicago",
-                    "why": "Walk through and play in giant inflatable art. More than a dozen international artists made the installations, and each room is built around a feeling.",
-                    "timing": "1:30 pm, ~1.5 h",
-                    "source": "guides.json why + description"
-                },
-                {
-                    "activity_id": "pd-logan-arcade",
-                    "why": "Eighty-plus pinball machines in a Logan Square bar. The well-kept machines share the room with video arcade games, and regular community nights include a pinball league and a Killer Queen night.",
-                    "timing": "3:30 pm, ~1.5 h",
-                    "source": "guides.json why + description"
-                }
-            ]
-        },
-        {
-            "id": "group-birthday",
-            "title": "Group birthday",
-            "cover_photo_id": "fgr-punch-bowl-social-chicago",
-            "intro": "Axes, bowling and karaoke, then an arcade bar, all within a few blocks in the West Loop.",
-            "when": "Any evening; book axes and lanes ahead (not Nov 18, Nov 26, Dec 24-25; some stops 21+)",
-            "steps": [
-                {
-                    "activity_id": "pa-bad-axe-throwing-west-loop",
-                    "why": "A coach teaches you, then it's a lane battle.",
-                    "timing": "5 pm, ~1.5 h",
-                    "source": "guides.json why (unchanged)"
-                },
-                {
-                    "activity_id": "fgr-punch-bowl-social-chicago",
-                    "why": "Bowling, private karaoke rooms and darts in one place. The two-floor 'adult playground' also has an arcade, a 360-degree bar and a diner, so the group can hop between games all night.",
-                    "timing": "7 pm, ~2 h",
-                    "source": "guides.json why + description"
-                },
-                {
-                    "activity_id": "pa-emporium-fulton-market",
-                    "why": "Retro arcade and pinball to finish the night.",
-                    "timing": "9:30 pm, ~1.5 h",
-                    "source": "guides.json why (unchanged)"
-                }
-            ]
-        }
-    ],
-    "gaps": [
-        {
-            "guide": "first-date-under-30",
-            "need": "An evening date with a posted total price under $30. Bars and arcades list no drink prices, and the Green Mill cover varies."
-        },
-        {
-            "guide": "late-night-river-north",
-            "need": "Special late-night food (a night market or late food event that runs year-round). There is no eat step after 11 pm."
-        },
-        {
-            "guide": "snowy-day-cozy",
-            "need": "Snow play inside the city (a sledding hill or snow tubing). The only snow tubing is in Bartlett and Wilmot."
-        },
-        {
-            "guide": "free-hyde-park",
-            "need": "Free things after dark on weekdays. Art on theMART runs Thu-Sun only until Dec 27, and the fireworks are Saturdays only."
-        },
-        {
-            "guide": "holiday-lights-night",
-            "need": "A free light display inside the city on any night. The free ones are one night only (tree lighting, Mag Mile) or in the suburbs."
-        },
-        {
-            "guide": "sunday-reset",
-            "need": "Sound bath sessions after Dec 17 (schedule not posted), plus a special brunch or tea near Uptown."
-        },
-        {
-            "guide": "group-birthday",
-            "need": "Posted prices for axe throwing and karaoke rooms, so a group can budget."
-        },
-        {
-            "guide": "weird-and-wonderful",
-            "need": "A weekday version. Logan Arcade opens at 6 pm on weekdays, and the Busy Beaver Button Museum has no photo."
-        }
-    ]
+    "updated":  "2026-11-14 (v2: longer \u0027why\u0027 for unusual places, built from guides.json; text only from each item\u0027s own fields in data/activities-public.json)",
+    "source":  "data/activities-public.json",
+    "guides":  [
+                   {
+                       "id":  "first-date-under-30",
+                       "title":  "First date under $30 each",
+                       "cover_photo_id":  "pd-the-catcade",
+                       "intro":  "A Lincoln Park afternoon where only the cat lounge costs money (about $20 each). Take the bus or walk: zoo parking alone would blow the budget.",
+                       "when":  "Thu-Sun daytime",
+                       "steps":  [
+                                     {
+                                         "activity_id":  "pc-lincoln-park-conservatory",
+                                         "why":  "Warm tropical glasshouse; book your timed entry ahead. The glass conservatory was built in stages between 1890 and 1895, a short walk from the zoo.",
+                                         "timing":  "11 am, ~45 min",
+                                         "source":  "guides.json why + description"
+                                     },
+                                     {
+                                         "activity_id":  "pc-lincoln-park-zoo",
+                                         "why":  "Right next door; stroll the zoo, no ticket needed.",
+                                         "timing":  "12 pm, ~1.5 h",
+                                         "source":  "guides.json why (unchanged)"
+                                     },
+                                     {
+                                         "activity_id":  "ps-north-pond-nature-sanctuary",
+                                         "why":  "Quiet pond loop with a skyline-over-water view. The 13 acres of restored pond, wetland and prairie are a stop on the lakefront bird flyway, so watch for ducks and migrating birds.",
+                                         "timing":  "1:45 pm, ~30 min",
+                                         "source":  "guides.json why + description, highlights"
+                                     },
+                                     {
+                                         "activity_id":  "pd-the-catcade",
+                                         "why":  "Adoptable cats roaming among retro arcade games. It\u0027s a cat rescue lounge, so every cat you play with can be adopted through the rescue, and it also runs cat yoga.",
+                                         "timing":  "2:45 pm, ~1 h",
+                                         "source":  "guides.json why + description"
+                                     }
+                                 ]
+                   },
+                   {
+                       "id":  "rainy-day-loop",
+                       "title":  "Rainy day downtown",
+                       "cover_photo_id":  "pc-art-institute-of-chicago",
+                       "intro":  "Four indoor stops, all within a short walk of each other in the Loop.",
+                       "when":  "Any rainy Thu-Mon (not Nov 26, Dec 25, Jan 1)",
+                       "steps":  [
+                                     {
+                                         "activity_id":  "pc-art-institute-of-chicago",
+                                         "why":  "Join a daily guided tour, then roam.",
+                                         "timing":  "11 am, ~2.5 h",
+                                         "source":  "guides.json why (unchanged)"
+                                     },
+                                     {
+                                         "activity_id":  "pc-chicago-cultural-center",
+                                         "why":  "Look up at the Tiffany glass dome. The landmark was built over 100 years ago as the city\u0027s first public library and a Civil War memorial, and it has two stained-glass domes; the Tiffany one is in Preston Bradley Hall.",
+                                         "timing":  "1:45 pm, ~45 min",
+                                         "source":  "guides.json why + description, highlights"
+                                     },
+                                     {
+                                         "activity_id":  "ps-hwlc-winter-garden",
+                                         "why":  "Glass-roofed library hall, calm and full of daylight. It\u0027s on the top floor of the main public library, which calls it the building\u0027s architectural centerpiece, next to the Special Collections exhibit hall.",
+                                         "timing":  "2:45 pm, ~30 min",
+                                         "source":  "guides.json why + description, highlights"
+                                     },
+                                     {
+                                         "activity_id":  "pd-game-room-chicago-athletic",
+                                         "why":  "Pool and shuffleboard in a historic billiards room. It\u0027s the Chicago Athletic Association hotel\u0027s original billiards room, now a bar where you can also play chess and checkers over cocktails.",
+                                         "timing":  "3:30 pm, ~1.5 h",
+                                         "source":  "guides.json why + description, highlights"
+                                     }
+                                 ]
+                   },
+                   {
+                       "id":  "visiting-friends",
+                       "title":  "Friends in town",
+                       "cover_photo_id":  "ps-cloud-gate-millennium-park",
+                       "intro":  "The classic Chicago loop: skyline, river, the Bean, then a drink with a view.",
+                       "when":  "Any day (not Nov 16, Nov 26, Dec 24-25, Jan 1; call ahead on holidays)",
+                       "steps":  [
+                                     {
+                                         "activity_id":  "pc-chicago-architecture-center",
+                                         "why":  "Skyline models explain the towers you\u0027re about to see.",
+                                         "timing":  "1 pm, ~1 h",
+                                         "source":  "guides.json why (unchanged)"
+                                     },
+                                     {
+                                         "activity_id":  "ps-chicago-riverwalk",
+                                         "why":  "Walk the river canyon of famous buildings. The path runs 1.25 miles at water level along the main branch of the river, from Lake Street to the lakefront, through four districts.",
+                                         "timing":  "2:15 pm, ~45 min",
+                                         "source":  "guides.json why + description, highlights"
+                                     },
+                                     {
+                                         "activity_id":  "ps-cloud-gate-millennium-park",
+                                         "why":  "The Bean: the must-have group photo.",
+                                         "timing":  "3:15 pm, ~30 min",
+                                         "source":  "guides.json why (unchanged)"
+                                     },
+                                     {
+                                         "activity_id":  "pd-cindys-rooftop",
+                                         "why":  "Drinks over Millennium Park and the lake at sunset. The dining room sits under a glass atrium, so the view works all year.",
+                                         "timing":  "4 pm, ~1.5 h",
+                                         "source":  "guides.json why + description, highlights"
+                                     }
+                                 ]
+                   },
+                   {
+                       "id":  "late-night-river-north",
+                       "title":  "Late night in River North",
+                       "cover_photo_id":  "pc-andys-jazz-club",
+                       "intro":  "Jazz, a hidden speakeasy, then a piano bar that stays open until 4. All three are a few blocks apart.",
+                       "when":  "Fri-Sat nights (not Dec 25)",
+                       "steps":  [
+                                     {
+                                         "activity_id":  "pc-andys-jazz-club",
+                                         "why":  "Live jazz set in a classic River North club.",
+                                         "timing":  "8:15 pm set, ~75 min",
+                                         "source":  "guides.json why (unchanged)"
+                                     },
+                                     {
+                                         "activity_id":  "pc-the-drifter",
+                                         "why":  "Hidden Prohibition-era speakeasy; tarot-card menu, live acts. It\u0027s in the basement of the Green Door Tavern, the tarot-card menu rotates through more than 100 cocktails, and small live acts pop up through the evening.",
+                                         "timing":  "10 pm, ~1.5 h",
+                                         "source":  "guides.json why + description, highlights"
+                                     },
+                                     {
+                                         "activity_id":  "pd-redhead-piano-bar",
+                                         "why":  "Sing along at the piano into the small hours. It\u0027s a classic, dimly lit piano bar with live music seven nights a week: the cozy alternative to a loud club.",
+                                         "timing":  "11:45 pm, until late",
+                                         "source":  "guides.json why + description, highlights"
+                                     }
+                                 ]
+                   },
+                   {
+                       "id":  "free-hyde-park",
+                       "title":  "Free day in Hyde Park",
+                       "cover_photo_id":  "ev-teamlab-smart-museum",
+                       "intro":  "Digital art, a Japanese garden and a lake view, and none of it costs a cent.",
+                       "when":  "Tue-Sun daytime, until Feb 21 (not Nov 26-27, Dec 24-Jan 1)",
+                       "steps":  [
+                                     {
+                                         "activity_id":  "ev-teamlab-smart-museum",
+                                         "why":  "Immersive teamLab light rooms; no ticket needed. The Japanese digital-art collective, known for its light-and-projection rooms, is showing at the University of Chicago\u0027s Smart Museum of Art.",
+                                         "timing":  "11 am, ~1 h",
+                                         "source":  "guides.json why + description"
+                                     },
+                                     {
+                                         "activity_id":  "ps-garden-of-the-phoenix",
+                                         "why":  "Peaceful Japanese garden on Wooded Island. It stands where the US and Japan dedicated the Phoenix Pavilion for the 1893 World\u0027s Fair as a symbol of friendship; the present garden was dedicated in 1981. Expect it quiet and stark in winter.",
+                                         "timing":  "12:30 pm, ~30 min",
+                                         "source":  "guides.json why + description, highlights"
+                                     },
+                                     {
+                                         "activity_id":  "ps-promontory-point",
+                                         "why":  "Skyline across the lake from stone ledges. The man-made peninsula was designed by Alfred Caldwell; dress for wind, because the winter ice and waves are dramatic.",
+                                         "timing":  "1:30 pm, ~30 min",
+                                         "source":  "guides.json why + description, highlights"
+                                     }
+                                 ]
+                   },
+                   {
+                       "id":  "holiday-lights-night",
+                       "title":  "Holiday lights night",
+                       "cover_photo_id":  "ev-zoolights-lincoln-park-zoo",
+                       "intro":  "Warm up in a glasshouse, walk ZooLights, then thaw out with live blues.",
+                       "when":  "Thu-Sun, Nov 20-Jan 3 (not Nov 26, Dec 24-25)",
+                       "steps":  [
+                                     {
+                                         "activity_id":  "pc-lincoln-park-conservatory",
+                                         "why":  "Tropical plants before dark; reserve a free slot. The glass conservatory was built in stages between 1890 and 1895.",
+                                         "timing":  "3:45 pm, ~45 min",
+                                         "source":  "guides.json why + description"
+                                     },
+                                     {
+                                         "activity_id":  "ev-zoolights-lincoln-park-zoo",
+                                         "why":  "Walk the whole zoo wrapped in holiday lights.",
+                                         "timing":  "4:45 pm, ~1.5 h",
+                                         "source":  "guides.json why (unchanged)"
+                                     },
+                                     {
+                                         "activity_id":  "pc-kingston-mines",
+                                         "why":  "Two blues stages trading sets all night. An early acoustic set opens the night, then the North Stage and Main Stage alternate, so the music barely stops.",
+                                         "timing":  "7:30 pm, ~2 h",
+                                         "source":  "guides.json why + description"
+                                     }
+                                 ]
+                   },
+                   {
+                       "id":  "snowy-day-cozy",
+                       "title":  "Snowy-day cozy",
+                       "cover_photo_id":  "ig-snakes-and-lattes-chicago",
+                       "intro":  "Sweat, sip, play. A slow, warm day in Wicker Park and Logan Square.",
+                       "when":  "Sat-Sun",
+                       "steps":  [
+                                     {
+                                         "activity_id":  "pr-chicago-bath-house-red-square",
+                                         "why":  "Old-school Russian banya; bring a swimsuit. It has been on Division Street since 1906 (renovated in 2011), with a sauna, a lounge, and a restaurant and full bar. The classic add-on is a platza: soaked birch, oak or eucalyptus leaves used on you in the heat.",
+                                         "timing":  "10 am, ~3 h",
+                                         "source":  "guides.json why + description, highlights"
+                                     },
+                                     {
+                                         "activity_id":  "ps-katherine-anne-confections",
+                                         "why":  "Thick sipping chocolate and handmade marshmallows. Everything is handmade, including truffles and caramels with new flavors every week, and the shop says Fodor\u0027s named its European-style sipping chocolate one of the 15 best in America.",
+                                         "timing":  "1:30 pm, ~30 min",
+                                         "source":  "guides.json why + description, highlights"
+                                     },
+                                     {
+                                         "activity_id":  "ig-snakes-and-lattes-chicago",
+                                         "why":  "Walls of board games; staff help you pick.",
+                                         "timing":  "2:30 pm, ~2 h",
+                                         "source":  "guides.json why (unchanged)"
+                                     }
+                                 ]
+                   },
+                   {
+                       "id":  "sunday-reset",
+                       "title":  "Sunday reset",
+                       "cover_photo_id":  "pr-yoga-sound-bath-lakeview",
+                       "intro":  "Sound bath, lake air, a quiet walk, then an afternoon live set on the North Side (set times change; check the calendar).",
+                       "when":  "Sundays, until Dec 13",
+                       "steps":  [
+                                     {
+                                         "activity_id":  "pr-yoga-sound-bath-lakeview",
+                                         "why":  "Lie back while gongs and singing bowls wash over you. You lie on a mat while the practitioner layers crystal singing bowls, gongs, chimes and other tones.",
+                                         "timing":  "9 am, 1 h",
+                                         "source":  "guides.json why + description, highlights"
+                                     },
+                                     {
+                                         "activity_id":  "pc-montrose-point-bird-sanctuary",
+                                         "why":  "Lakefront loop through the famous Magic Hedge. Tens of thousands of migrating birds stop in this line of shrubs and trees each spring and fall, and over 300 species have been recorded, so bring binoculars.",
+                                         "timing":  "10:30 am, ~1 h",
+                                         "source":  "guides.json why + description, highlights"
+                                     },
+                                     {
+                                         "activity_id":  "ps-graceland-cemetery",
+                                         "why":  "Peaceful arboretum walk past famous architects\u0027 graves. The 150-year-old cemetery has a self-guided audio tour, so the walk doubles as an outdoor architecture and history lesson; it\u0027s still an active cemetery, so be respectful.",
+                                         "timing":  "1 pm, ~1 h",
+                                         "source":  "guides.json why + description, highlights"
+                                     },
+                                     {
+                                         "activity_id":  "pc-green-mill",
+                                         "why":  "Afternoon live set in Uptown\u0027s legendary jazz bar. The bar at Lawrence and Broadway is celebrating 40 years in its current form, with music that runs from early-evening sets to swing orchestras and very late jam sessions.",
+                                         "timing":  "3 pm, ~2 h",
+                                         "source":  "guides.json why + description"
+                                     }
+                                 ]
+                   },
+                   {
+                       "id":  "weird-and-wonderful",
+                       "title":  "Weird \u0026 wonderful",
+                       "cover_photo_id":  "ev-balloon-museum-emotionair-chicago",
+                       "intro":  "Bugs, giant balloons and a wall of pinball, all on Chicago\u0027s northwest side.",
+                       "when":  "Sat-Sun, until Jan 17",
+                       "steps":  [
+                                     {
+                                         "activity_id":  "pc-insect-asylum",
+                                         "why":  "Pinned insects and vintage taxidermy. The small, quirky Avondale museum has thousands of pinned insects on display, and it also runs classes such as beetle and insect pinning.",
+                                         "timing":  "12 pm, ~1 h",
+                                         "source":  "guides.json why + description, hook, highlights"
+                                     },
+                                     {
+                                         "activity_id":  "ev-balloon-museum-emotionair-chicago",
+                                         "why":  "Walk through and play in giant inflatable art. More than a dozen international artists made the installations, and each room is built around a feeling.",
+                                         "timing":  "1:30 pm, ~1.5 h",
+                                         "source":  "guides.json why + description"
+                                     },
+                                     {
+                                         "activity_id":  "pd-logan-arcade",
+                                         "why":  "Eighty-plus pinball machines in a Logan Square bar. The well-kept machines share the room with video arcade games, and regular community nights include a pinball league and a Killer Queen night.",
+                                         "timing":  "3:30 pm, ~1.5 h",
+                                         "source":  "guides.json why + description"
+                                     }
+                                 ]
+                   },
+                   {
+                       "id":  "group-birthday",
+                       "title":  "Group birthday",
+                       "cover_photo_id":  "fgr-punch-bowl-social-chicago",
+                       "intro":  "Axes, bowling and karaoke, then an arcade bar, all within a few blocks in the West Loop.",
+                       "when":  "Any evening; book axes and lanes ahead (not Nov 18, Nov 26, Dec 24-25; some stops 21+)",
+                       "steps":  [
+                                     {
+                                         "activity_id":  "pa-bad-axe-throwing-west-loop",
+                                         "why":  "A coach teaches you, then it\u0027s a lane battle.",
+                                         "timing":  "5 pm, ~1.5 h",
+                                         "source":  "guides.json why (unchanged)"
+                                     },
+                                     {
+                                         "activity_id":  "fgr-punch-bowl-social-chicago",
+                                         "why":  "Bowling, private karaoke rooms and darts in one place. The two-floor \u0027adult playground\u0027 also has an arcade, a 360-degree bar and a diner, so the group can hop between games all night.",
+                                         "timing":  "7 pm, ~2 h",
+                                         "source":  "guides.json why + description"
+                                     },
+                                     {
+                                         "activity_id":  "pa-emporium-fulton-market",
+                                         "why":  "Retro arcade and pinball to finish the night.",
+                                         "timing":  "9:30 pm, ~1.5 h",
+                                         "source":  "guides.json why (unchanged)"
+                                     }
+                                 ]
+                   },
+                   {
+                       "id":  "la-weird-culver-city",
+                       "title":  "Weird \u0026 wonderful Culver City",
+                       "cover_photo_id":  "la-lc1-wende-museum",
+                       "intro":  "A working movie lot, a free Cold War museum and a dim cabinet-of-wonders museum, all within about a mile of each other in Culver City.",
+                       "when":  "Fridays (the Wende is closed Dec 24 - Jan 1)",
+                       "steps":  [
+                                     {
+                                         "activity_id":  "la-LO1-sony-pictures-studio-tour",
+                                         "why":  "A two-hour guided walk of the working Sony lot, past soundstages where The Wizard of Oz, Men in Black and Spider-Man were made. Weekdays only and booked ahead; parking is free in the Overland Avenue structure.",
+                                         "timing":  "10:30 am, ~2 h",
+                                         "source":  "description, highlights (Mon-Fri tours incl. 10:30 am)"
+                                     },
+                                     {
+                                         "activity_id":  "la-lc1-wende-museum",
+                                         "why":  "A free museum, archive and community center about the Cold War, with exhibitions and open-storage displays.",
+                                         "timing":  "1 pm, ~1 h",
+                                         "source":  "description, highlights; hours Fri 10:00-17:00"
+                                     },
+                                     {
+                                         "activity_id":  "la-LO1-museum-of-jurassic-technology",
+                                         "why":  "A small, dimly lit museum of odd exhibits that blur real science, folklore and invention, so you leave not quite sure what you just saw. No phones or photos inside, and the Tula Tea Room upstairs is open during museum hours. Booking a timed ticket ahead is recommended.",
+                                         "timing":  "2:30 pm, ~1.5 h",
+                                         "source":  "description, highlights; hours Fri 14:00-20:00"
+                                     }
+                                 ]
+                   },
+                   {
+                       "id":  "la-bunker-hill-date",
+                       "title":  "Downtown date: art, then the LA Phil",
+                       "cover_photo_id":  "la-lm1-walt-disney-concert-hall",
+                       "intro":  "Ride a 1901 funicular up Bunker Hill, step into the Kusama Infinity Room, then hear the LA Phil. All three are a few minutes\u0027 walk apart.",
+                       "when":  "Thursday evenings with an LA Phil concert (The Broad is open until 8 pm on Thursdays)",
+                       "steps":  [
+                                     {
+                                         "activity_id":  "la-LO1-angels-flight",
+                                         "why":  "A tiny orange funicular, first opened in 1901, up the steep slope of Bunker Hill from Hill Street (across from Grand Central Market) to California Plaza. $1.50 each way, or a $3 souvenir round-trip ticket to keep.",
+                                         "timing":  "4:30 pm, ~10 min",
+                                         "source":  "description, highlights; hours daily 06:45-22:00"
+                                     },
+                                     {
+                                         "activity_id":  "la-lc1-the-broad",
+                                         "why":  "Free contemporary art on Grand Avenue, best known for Yayoi Kusama\u0027s Infinity Mirrored Room, which needs its own timed ticket. Last entry is 30 minutes before closing.",
+                                         "timing":  "4:45 pm, ~1.5 h",
+                                         "source":  "description, highlights, hours_note; hours Thu 11:00-20:00"
+                                     },
+                                     {
+                                         "activity_id":  "la-lm1-walt-disney-concert-hall",
+                                         "why":  "The LA Phil\u0027s downtown home hall, an easy classic date night. Many evening concerts start 7:30-8 pm; book seats ahead and check the calendar.",
+                                         "timing":  "7:30 pm, concert",
+                                         "source":  "description, hours_note"
+                                     }
+                                 ]
+                   },
+                   {
+                       "id":  "la-rainy-museum-row",
+                       "title":  "Rainy day on Museum Row",
+                       "cover_photo_id":  "la-lc1-academy-museum",
+                       "intro":  "Cars, movies and art in three big museums next to each other on Wilshire in the Miracle Mile, all indoors.",
+                       "when":  "Any rainy Mon or Thu-Sun (Academy Museum closed Tuesdays, LACMA Wednesdays; not Dec 25)",
+                       "steps":  [
+                                     {
+                                         "activity_id":  "la-lc1-petersen-automotive-museum",
+                                         "why":  "Three floors of car galleries in the red building wrapped in steel ribbons, plus the Vault underneath: a separate ticket into a hidden collection of 250+ rotating cars. Last Vault entry is 5 pm.",
+                                         "timing":  "10 am, ~1.5 h",
+                                         "source":  "description, highlights, hours_note; hours daily 10:00-18:00"
+                                     },
+                                     {
+                                         "activity_id":  "la-lc1-academy-museum",
+                                         "why":  "The Academy\u0027s museum of moviemaking, with exhibitions on films and filmmakers, screenings and the glass-domed Dolby Family Terrace. Right next to LACMA and the Petersen; 17 and under free.",
+                                         "timing":  "12 pm, ~2 h",
+                                         "source":  "description, highlights; hours 10:00-18:00, closed Tue"
+                                     },
+                                     {
+                                         "activity_id":  "la-lc1-lacma",
+                                         "why":  "The largest art museum in the western US, now centered on Peter Zumthor\u0027s David Geffen Galleries, opened in 2026. Timed-entry slots can sell out, so book ahead.",
+                                         "timing":  "2:30 pm, ~2 h",
+                                         "source":  "description, hours_note; hours 11:00-18:00 (Fri to 20:00, Sat-Sun to 19:00), closed Wed"
+                                     }
+                                 ]
+                   },
+                   {
+                       "id":  "la-free-downtown",
+                       "title":  "Free day downtown",
+                       "cover_photo_id":  "la-ld1-olvera-street",
+                       "intro":  "Start where LA began, then cross to two free art museums on Grand Avenue. Nothing costs money to get in; The Broad and MOCA need free tickets.",
+                       "when":  "Wed-Sun (not Dec 25 or Jan 1)",
+                       "steps":  [
+                                     {
+                                         "activity_id":  "la-ld1-olvera-street",
+                                         "why":  "Known as the birthplace of Los Angeles: a tree-shaded brick lane of painted market stalls, created in 1930, with taquitos, strolling mariachis and folk dancers. Free to stroll.",
+                                         "timing":  "10:30 am, ~45 min",
+                                         "source":  "description, highlights, price_note"
+                                     },
+                                     {
+                                         "activity_id":  "la-LX1-italian-american-museum",
+                                         "why":  "A free museum in the Italian Hall, built in 1908 and among the oldest remaining buildings of LA\u0027s historic Little Italy, with an award-winning exhibition on Italian American history.",
+                                         "timing":  "11:15 am, ~45 min",
+                                         "source":  "description, highlights; hours Wed-Sun 10:00-15:00"
+                                     },
+                                     {
+                                         "activity_id":  "la-lc1-the-broad",
+                                         "why":  "Free contemporary art, best known for Kusama\u0027s Infinity Mirrored Room (its own timed ticket). Without an advance ticket, the standby line usually gets in within 15-30 minutes on weekdays.",
+                                         "timing":  "1 pm, ~1.5 h",
+                                         "source":  "description, highlights, hours_note"
+                                     },
+                                     {
+                                         "activity_id":  "la-lc1-moca-grand-avenue",
+                                         "why":  "Changing contemporary art exhibitions right across the street from The Broad, so the two make an easy free double. Reserve a free ticket ahead.",
+                                         "timing":  "2:45 pm, ~1 h",
+                                         "source":  "description, price_note; hours Tue-Fri 11:00-17:00, Sat-Sun to 18:00"
+                                     }
+                                 ]
+                   },
+                   {
+                       "id":  "la-first-time-hollywood",
+                       "title":  "First time in LA: Hollywood",
+                       "cover_photo_id":  "la-LO1-paramount-pictures-studio-tour",
+                       "intro":  "A real studio lot, the historic cemetery next door, the Walk of Fame, and a picnic under the Hollywood Sign before sunset.",
+                       "when":  "Any day except Dec 24-25 and Jan 1 (no Paramount tours)",
+                       "steps":  [
+                                     {
+                                         "activity_id":  "la-LO1-paramount-pictures-studio-tour",
+                                         "why":  "A guided tour of the working Paramount lot on Melrose: the Prop Warehouse, the New York Backlot, the Bronson Gate and soundstages, where you may pass crews at work. Arrive 30 minutes early; guests 18+ need photo ID.",
+                                         "timing":  "10 am, ~2 h",
+                                         "source":  "description, highlights, hours_note"
+                                     },
+                                     {
+                                         "activity_id":  "la-LO1-hollywood-forever-cemetery",
+                                         "why":  "A historic cemetery next to Paramount, with over fifty acres of green space, historic mausoleums and a view of the Hollywood sign. Visitors may walk the grounds from dawn to dusk.",
+                                         "timing":  "12:30 pm, ~1 h",
+                                         "source":  "description, hours_note"
+                                     },
+                                     {
+                                         "activity_id":  "la-ld1-hollywood-walk-of-fame",
+                                         "why":  "The world\u0027s most famous sidewalk: more than 2,800 brass-and-terrazzo stars along Hollywood Boulevard and Vine Street. Look up your favorites in the online directory.",
+                                         "timing":  "2 pm, ~1 h",
+                                         "source":  "description, highlights"
+                                     },
+                                     {
+                                         "activity_id":  "la-ld1-lake-hollywood-park",
+                                         "why":  "A grassy hillside park with a close-up view of the Hollywood Sign. Bring a picnic and a blanket for the classic sign photo; it\u0027s open until sunset.",
+                                         "timing":  "3:30 pm, until sunset",
+                                         "source":  "description, hours_note (sunrise to sunset)"
+                                     }
+                                 ]
+                   },
+                   {
+                       "id":  "la-venice-to-santa-monica",
+                       "title":  "Venice to Santa Monica beach day",
+                       "cover_photo_id":  "la-ld1-venice-beach-boardwalk",
+                       "intro":  "LA\u0027s best people-watching, little bridges over the Venice canals, then a sunset walk on the sand by the Santa Monica Pier.",
+                       "when":  "Any dry day",
+                       "steps":  [
+                                     {
+                                         "activity_id":  "la-ld1-venice-beach-boardwalk",
+                                         "why":  "One of LA\u0027s best people-watching strips: shops and cafes on one side, street performers, artists and fortune tellers on the other, right beside the beach.",
+                                         "timing":  "11 am, ~1.5 h",
+                                         "source":  "description, highlights"
+                                     },
+                                     {
+                                         "activity_id":  "la-ld1-venice-canals",
+                                         "why":  "Man-made canals built to recreate the look of Venice, Italy, with small arched footbridges, little boats and canal-side homes. A slow, photogenic stroll.",
+                                         "timing":  "1:30 pm, ~45 min",
+                                         "source":  "description, highlights"
+                                     },
+                                     {
+                                         "activity_id":  "la-ly1-santa-monica-state-beach",
+                                         "why":  "More than three miles of sand by the Santa Monica Pier, with volleyball courts and a walking path. Great for a sunset walk.",
+                                         "timing":  "3:30 pm, until sunset",
+                                         "source":  "description, highlights, hours_note (sunrise to sunset)"
+                                     }
+                                 ]
+                   },
+                   {
+                       "id":  "la-descanso-lights-night",
+                       "title":  "Holiday lights night at Descanso",
+                       "cover_photo_id":  "la-le1-descanso-enchanted-forest-of-light",
+                       "intro":  "Rose gardens and oak woodland in the afternoon, then the same forest lit up with glowing art after dark. Day and night tickets are separate.",
+                       "when":  "Through Jan 9, 2027 (not Dec 25)",
+                       "steps":  [
+                                     {
+                                         "activity_id":  "la-ln1-descanso-gardens",
+                                         "why":  "A large public garden with cultivated gardens, a rose garden and nearly wild natural landscape to wander. A calm, pretty date walk with free parking.",
+                                         "timing":  "2:30 pm, ~2 h",
+                                         "source":  "description, highlights; hours daily 09:00-17:00"
+                                     },
+                                     {
+                                         "activity_id":  "la-le1-descanso-enchanted-forest-of-light",
+                                         "why":  "Descanso\u0027s 10th season of after-dark light art: Tom Fruin\u0027s stained-glass-style houses, giant koi in the Japanese garden and a new laser show with a snowfall finale. Timed entry; dinner at Farmhouse can be booked.",
+                                         "timing":  "5:30 pm, ~1.5 h",
+                                         "source":  "description, highlights, hours_note (nightly 17:30-22:00 Nov 22 - Jan 9, closed Dec 25)"
+                                     }
+                                 ]
+                   },
+                   {
+                       "id":  "la-exposition-park-kids",
+                       "title":  "Museum day with kids in Exposition Park",
+                       "cover_photo_id":  "la-lc1-natural-history-museum",
+                       "intro":  "Dinosaurs in the morning, George Lucas\u0027s new museum after lunch, both in Exposition Park. Kids 17 and under get into the Lucas Museum free.",
+                       "when":  "Any day but Tuesday (not Dec 25, Dec 31 or Jan 1)",
+                       "steps":  [
+                                     {
+                                         "activity_id":  "la-lc1-natural-history-museum",
+                                         "why":  "LA\u0027s big natural history museum, with add-ons like the T. Rex 3D film, Dinosaur Encounters and Animals Alive!. Children 3-12 are $7, adults $18.",
+                                         "timing":  "10 am, ~2.5 h",
+                                         "source":  "description, highlights, price_note; hours daily 09:30-17:00"
+                                     },
+                                     {
+                                         "activity_id":  "la-lc1-lucas-museum",
+                                         "why":  "The new Lucas Museum of Narrative Art, a futuristic curving building with galleries, exhibitions and theaters across three levels. Everyone needs a timed ticket; ages 0-17 are free.",
+                                         "timing":  "1:30 pm, ~2 h",
+                                         "source":  "description, highlights, age_note; hours closed Tue, last entry 45 min before closing"
+                                     }
+                                 ]
+                   },
+                   {
+                       "id":  "la-long-beach-waterfront",
+                       "title":  "Long Beach waterfront day",
+                       "cover_photo_id":  "la-lc1-aquarium-of-the-pacific",
+                       "intro":  "Whales in the morning, sea otters and sharks at midday, then a drink aboard the Queen Mary, all around the Long Beach harbor.",
+                       "when":  "Weekends in gray whale season, Dec-Apr (not Dec 25)",
+                       "steps":  [
+                                     {
+                                         "activity_id":  "la-ly1-harbor-breeze-long-beach-whale-watching",
+                                         "why":  "A 2.5-hour whale and dolphin cruise out of Rainbow Harbor, narrated by Aquarium naturalists. December to April is gray whale season; sightings aren\u0027t guaranteed.",
+                                         "timing":  "9 am, ~2.5 h",
+                                         "source":  "description, highlights, price_note (December weekend 9 am trips)"
+                                     },
+                                     {
+                                         "activity_id":  "la-lc1-aquarium-of-the-pacific",
+                                         "why":  "Next to the whale boats: sea otters, sharks and sea jellies across the Tropical, Northern and Southern California galleries. Reservations are required on weekends and holidays.",
+                                         "timing":  "12 pm, ~2.5 h",
+                                         "source":  "description, hours_note; hours daily 09:00-18:00"
+                                     },
+                                     {
+                                         "activity_id":  "la-ly1-shoreline-village-long-beach",
+                                         "why":  "A Cape Cod-style waterfront village on Rainbow Harbor with a boardwalk, an arcade, shops and harbor-view restaurants.",
+                                         "timing":  "3 pm, ~1 h",
+                                         "source":  "description, highlights; hours daily 10:00-21:00"
+                                     },
+                                     {
+                                         "activity_id":  "la-LO1-queen-mary",
+                                         "why":  "The historic ocean liner docked for good in Long Beach. Every ship admission includes a tour; stay for a drink in the Art Deco Observation Bar. Anyone going aboard needs a ticket, a hotel booking or a restaurant reservation.",
+                                         "timing":  "4:30 pm, ~2 h",
+                                         "source":  "description, highlights; hours daily 10:00-20:00"
+                                     }
+                                 ]
+                   },
+                   {
+                       "id":  "la-santa-barbara-zoo-lanterns",
+                       "title":  "Santa Barbara day trip: zoo by day, lanterns by night",
+                       "cover_photo_id":  "la-li1-illumanature-santa-barbara-zoo",
+                       "intro":  "A drive up the coast to the seaside zoo, then the same zoo lit up with giant lanterns after dark. Day and evening are separate tickets.",
+                       "when":  "Through Jan 10, 2027 (IllumaNature is closed Dec 24-25)",
+                       "steps":  [
+                                     {
+                                         "activity_id":  "la-lt1-santa-barbara-zoo",
+                                         "why":  "The city\u0027s zoo near the beach, with keeper talks through the day, penguins, otters and the California condor and island fox recovery programs. Ticket sales end one hour before closing.",
+                                         "timing":  "12:30 pm, ~3 h",
+                                         "source":  "description, highlights; hours daily 09:30-17:00"
+                                     },
+                                     {
+                                         "activity_id":  "la-li1-illumanature-santa-barbara-zoo",
+                                         "why":  "An after-dark walk through the zoo lit with giant lanterns and light displays of California\u0027s coast, with an optional ride on the IllumaNature Express train. Runs rain or shine; the gate reopens at 5 pm.",
+                                         "timing":  "5 pm, ~1.5 h",
+                                         "source":  "description, highlights, hours_note (nightly 17:00-21:00 through Jan 10)"
+                                     }
+                                 ]
+                   }
+               ],
+    "gaps":  [
+                 {
+                     "guide":  "first-date-under-30",
+                     "need":  "An evening date with a posted total price under $30. Bars and arcades list no drink prices, and the Green Mill cover varies."
+                 },
+                 {
+                     "guide":  "late-night-river-north",
+                     "need":  "Special late-night food (a night market or late food event that runs year-round). There is no eat step after 11 pm."
+                 },
+                 {
+                     "guide":  "snowy-day-cozy",
+                     "need":  "Snow play inside the city (a sledding hill or snow tubing). The only snow tubing is in Bartlett and Wilmot."
+                 },
+                 {
+                     "guide":  "free-hyde-park",
+                     "need":  "Free things after dark on weekdays. Art on theMART runs Thu-Sun only until Dec 27, and the fireworks are Saturdays only."
+                 },
+                 {
+                     "guide":  "holiday-lights-night",
+                     "need":  "A free light display inside the city on any night. The free ones are one night only (tree lighting, Mag Mile) or in the suburbs."
+                 },
+                 {
+                     "guide":  "sunday-reset",
+                     "need":  "Sound bath sessions after Dec 17 (schedule not posted), plus a special brunch or tea near Uptown."
+                 },
+                 {
+                     "guide":  "group-birthday",
+                     "need":  "Posted prices for axe throwing and karaoke rooms, so a group can budget."
+                 },
+                 {
+                     "guide":  "weird-and-wonderful",
+                     "need":  "A weekday version. Logan Arcade opens at 6 pm on weekdays, and the Busy Beaver Button Museum has no photo."
+                 }
+             ]
 }
