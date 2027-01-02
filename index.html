@@ -1,6 +1,6 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow"></head><body>
 <title>Off-Grid</title>
-<meta name="theme-color" content="#0B0A10">
+<meta name="theme-color" content="#0B0E16">
 <meta name="description" content="Fun that's open now, near you.">
 <link rel="icon" type="image/svg+xml" href="/off-grid/icons/favicon.svg">
 <link rel="icon" type="image/png" sizes="32x32" href="/off-grid/icons/favicon-32.png">
@@ -15,7 +15,8 @@
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Off-Grid logo">
 <meta name="twitter:card" content="summary_large_image">
-<link id="cffFonts" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500..700&family=Geist:wght@400..700&display=swap">
+<link id="cffFonts" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geologica:wght@400..700&display=swap">
+<link rel="preload" as="image" href="photos/hero/hero-dusk-phone-750x1000.jpg" media="(max-width:767px)">
 <script>
 /* v5.9 boot (design/2026-11-13-themes-v2-spec.md section 6): set the skin, mode and map setting before first paint, so the wrong theme never flashes.
    Storage keys (JSON, as Platform.store writes them): cff.skin night|sorbet (a saved v1 "clear" or "bold" counts as night), cff.theme auto|light|dark, cff.map standard|themed. */
@@ -29,11 +30,11 @@
   var skin = (lk === 'light' || (lk === 'auto' && !pd)) ? 'sorbet' : 'night', th = skin === 'sorbet' ? 'light' : null;
   d.setAttribute('data-skin', skin); d.setAttribute('data-map', mp);
   if (th) d.setAttribute('data-theme', th);
-  var fonts = {night:'family=Unbounded:wght@500..700&family=Geist:wght@400..700', sorbet:'family=Fredoka:wght@500..700&family=Figtree:wght@400..800'};
+  var fonts = {night:'family=Geologica:wght@400..700', sorbet:'family=Geologica:wght@400..700'};   // v5.55 design preview: one family (Geologica, has Cyrillic) in every mode
   try { var lk = document.getElementById('cffFonts'); if (lk) lk.href = 'https://fonts.googleapis.com/css2?' + fonts[skin] + '&display=swap'; } catch (e) {}
   try {
     var dark = skin === 'night' || th === 'dark' || (th !== 'light' && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
-    var m = document.querySelector('meta[name="theme-color"]'); if (m) m.setAttribute('content', skin === 'night' ? '#0B0A10' : dark ? '#16131C' : '#FCFAFF');
+    var m = document.querySelector('meta[name="theme-color"]'); if (m) m.setAttribute('content', skin === 'night' ? '#0B0E16' : dark ? '#0B0E16' : '#F5F3EF');
   } catch (e) {}
 })();
 </script>
@@ -55,18 +56,18 @@
 }
 /* Night: always dark (default when data-skin is missing). Category colors = v1 Night dark. */
 :root, [data-skin="night"]{
-  --paper:#0B0A10; --paper-2:#15131D; --paper-3:#1C1A26; --ink:#F7F5FC; --ink-2:#BDB8CC; --ink-3:#948EA6;
-  --rule:#24212E; --rule-strong:#363247;
-  --accent:#C6FF3D; --on-accent:#0B0A10; --accent-text:#C6FF3D; --accent-soft:#2C3A0E; --accent-ring:transparent; --lt-bg:#29131D;
-  --hero:radial-gradient(120% 90% at 0% 0%,rgba(139,92,246,.30),transparent 60%),radial-gradient(90% 80% at 100% 0%,rgba(255,95,210,.16),transparent 62%);
-  --surprise:linear-gradient(120deg,#C6FF3D 0%,#5EF2D6 100%); --on-surprise:#0B0A10; --surprise-shadow:0 0 20px rgba(198,255,61,.35);
+  --paper:#0B0E16; --paper-2:#1A1F30; --paper-3:#121624; --ink:#F4F1EA; --ink-2:#CFC9BE; --ink-3:#9A968F;
+  --rule:rgba(255,240,220,.10); --rule-strong:rgba(255,240,220,.18);
+  --accent:#FFB547; --on-accent:#15110A; --accent-text:#FFB547; --accent-soft:#3A2A12; --accent-ring:transparent; --lt-bg:#2A2016;
+  --hero:none;
+  --surprise:linear-gradient(120deg,#FFB547 0%,#FFB547 100%); --on-surprise:#15110A; --surprise-shadow:none;
   --shadow:rgba(0,0,0,.60); --scrim:rgba(0,0,0,.65); --glow:0 0 20px; --card-shade:35%;
   --elev-1:none; --elev-2:0 -1px 0 var(--rule),0 -16px 48px rgba(0,0,0,.55);
   --open:#3BD98E; --open-bg:#142C26; --soon:#FFB547; --soon-bg:#33261A; --closed:#948EA6; --closed-bg:#15131D;
   --g-limited:#FF4F6E; --g-play:#5AA2FF; --g-look:#B98CFF; --g-nature:#9BE35A; --g-eat:#FFC83D; --g-shows:#FF5FD2; --g-make:#FF8A3D; --g-relax:#3BE3E8; --on-cat:#0B0A10;
-  --f-display:"Unbounded",ui-sans-serif,-apple-system,"Segoe UI",Roboto,sans-serif;
-  --f-body:"Geist",ui-sans-serif,-apple-system,"Segoe UI",Roboto,sans-serif;
-  --display-wt:600; --display-ls:-.01em;
+  --f-display:Geologica,system-ui,-apple-system,"Segoe UI","PingFang SC","Hiragino Sans","Apple SD Gothic Neo","Noto Sans CJK",sans-serif;
+  --f-body:Geologica,system-ui,-apple-system,"Segoe UI","PingFang SC","Hiragino Sans","Apple SD Gothic Neo","Noto Sans CJK",sans-serif;
+  --display-wt:700; --display-ls:-.02em;
   --f-card:var(--f-body); --card-wt:650; --card-ls:-.01em;
   --r-tile:20px; --r-card:24px; --r-sheet:28px; --r-btn:999px; --r-thumb:16px; --r-chip:999px;
   --tint-on:14%; --tile-rest:var(--paper-2);
@@ -75,19 +76,19 @@
 }
 /* Sorbet light */
 [data-skin="sorbet"]{
-  --paper:#FCFAFF; --paper-2:#F3EFFA; --paper-3:#FFFFFF; --ink:#211B2C; --ink-2:#544C62; --ink-3:#675F75;
-  --rule:#EAE4F2; --rule-strong:#D9D0E6;
-  --accent:#211B2C; --on-accent:#FFFFFF; --accent-text:#A82E58; --accent-soft:#F6E3EC; --accent-ring:transparent; --lt-bg:#F7EAF0;
-  --hero:radial-gradient(110% 90% at 0% 0%,rgba(255,196,163,.55),transparent 60%),radial-gradient(90% 80% at 100% 0%,rgba(200,166,255,.45),transparent 62%);
-  --surprise:linear-gradient(120deg,#FFC4A3 0%,#FF9ECF 55%,#C8A6FF 100%); --on-surprise:#2A1020; --surprise-shadow:0 8px 24px rgba(255,120,170,.28);
+  --paper:#F5F3EF; --paper-2:#EAE6DF; --paper-3:#FFFFFF; --ink:#14161F; --ink-2:#4A4D57; --ink-3:#5F626C;
+  --rule:rgba(20,22,31,.10); --rule-strong:rgba(20,22,31,.18);
+  --accent:#FFB547; --on-accent:#15110A; --accent-text:#8A4B00; --accent-soft:#F6E6CC; --accent-ring:transparent; --lt-bg:#F3E8DA;
+  --hero:none;
+  --surprise:linear-gradient(120deg,#FFB547 0%,#FFB547 100%); --on-surprise:#15110A; --surprise-shadow:none;
   --shadow:rgba(60,40,100,.10); --scrim:rgba(33,27,44,.36); --glow:0 0 0; --card-shade:0%;
   --elev-1:0 1px 2px rgba(60,40,100,.06),0 8px 24px rgba(60,40,100,.08); --elev-2:0 -12px 40px rgba(60,40,100,.12);
   --open:#15744A; --open-bg:#DFF0E7; --soon:#995208; --soon-bg:#F8EADF; --closed:#675F75; --closed-bg:#F3EFFA;
   --g-limited:#BC2843; --g-play:#3A5CCC; --g-look:#6A33B8; --g-nature:#3A7218; --g-eat:#856310; --g-shows:#A82A80; --g-make:#9E4418; --g-relax:#176C80; --on-cat:#FFFFFF;
-  --f-display:"Fredoka",ui-rounded,-apple-system,"Segoe UI",Roboto,sans-serif;
-  --f-body:"Figtree",ui-sans-serif,-apple-system,"Segoe UI",Roboto,sans-serif;
-  --display-wt:600; --display-ls:0;
-  --f-card:var(--f-display); --card-wt:600; --card-ls:0;
+  --f-display:Geologica,system-ui,-apple-system,"Segoe UI","PingFang SC","Hiragino Sans","Apple SD Gothic Neo","Noto Sans CJK",sans-serif;
+  --f-body:Geologica,system-ui,-apple-system,"Segoe UI","PingFang SC","Hiragino Sans","Apple SD Gothic Neo","Noto Sans CJK",sans-serif;
+  --display-wt:700; --display-ls:-.02em;
+  --f-card:var(--f-body); --card-wt:650; --card-ls:-.01em;
   --r-tile:20px; --r-card:28px; --r-sheet:32px; --r-btn:999px; --r-thumb:18px; --r-chip:999px;
   --tint-on:10%; --tile-rest:var(--paper-3);
   --hm-title:30px; --sentence:28px; --card-t:19px; --row-t:17px; --tile-n:20px;
@@ -95,10 +96,10 @@
 }
 /* Sorbet dark: explicit Dark, and Auto on a dark phone */
 :root[data-theme="dark"][data-skin="sorbet"], :root[data-theme="dark"] [data-skin="sorbet"]{
-  --paper:#16131C; --paper-2:#201C28; --paper-3:#27222F; --ink:#F7F2FB; --ink-2:#C0B7CC; --ink-3:#9C93AA;
-  --rule:#2F2939; --rule-strong:#433B50;
-  --accent:#F7F2FB; --on-accent:#16131C; --accent-text:#FF9EC4; --accent-soft:#43283A; --lt-bg:#36242C;
-  --hero:radial-gradient(110% 90% at 0% 0%,rgba(255,158,207,.20),transparent 60%),radial-gradient(90% 80% at 100% 0%,rgba(200,166,255,.18),transparent 62%);
+  --paper:#0B0E16; --paper-2:#1A1F30; --paper-3:#121624; --ink:#F4F1EA; --ink-2:#CFC9BE; --ink-3:#9A968F;
+  --rule:rgba(255,240,220,.10); --rule-strong:rgba(255,240,220,.18);
+  --accent:#FFB547; --on-accent:#15110A; --accent-text:#FFB547; --accent-soft:#3A2A12; --lt-bg:#2A2016;
+  --hero:none;
   --shadow:rgba(0,0,0,.50); --scrim:rgba(0,0,0,.55); --card-shade:35%;
   --elev-1:none; --elev-2:0 -1px 0 var(--rule),0 -16px 40px rgba(0,0,0,.5);
   --open:#6FD9AC; --open-bg:#203530; --soon:#F3BE6A; --soon-bg:#3A2F25; --closed:#9C93AA; --closed-bg:#201C28;
@@ -107,10 +108,10 @@
 }
 @media (prefers-color-scheme: dark){
   :root:not([data-theme="light"])[data-skin="sorbet"], :root:not([data-theme="light"]) [data-skin="sorbet"]{
-    --paper:#16131C; --paper-2:#201C28; --paper-3:#27222F; --ink:#F7F2FB; --ink-2:#C0B7CC; --ink-3:#9C93AA;
-    --rule:#2F2939; --rule-strong:#433B50;
-    --accent:#F7F2FB; --on-accent:#16131C; --accent-text:#FF9EC4; --accent-soft:#43283A; --lt-bg:#36242C;
-    --hero:radial-gradient(110% 90% at 0% 0%,rgba(255,158,207,.20),transparent 60%),radial-gradient(90% 80% at 100% 0%,rgba(200,166,255,.18),transparent 62%);
+    --paper:#0B0E16; --paper-2:#1A1F30; --paper-3:#121624; --ink:#F4F1EA; --ink-2:#CFC9BE; --ink-3:#9A968F;
+    --rule:rgba(255,240,220,.10); --rule-strong:rgba(255,240,220,.18);
+    --accent:#FFB547; --on-accent:#15110A; --accent-text:#FFB547; --accent-soft:#3A2A12; --lt-bg:#2A2016;
+    --hero:none;
     --shadow:rgba(0,0,0,.50); --scrim:rgba(0,0,0,.55); --card-shade:35%;
     --elev-1:none; --elev-2:0 -1px 0 var(--rule),0 -16px 40px rgba(0,0,0,.5);
     --open:#6FD9AC; --open-bg:#203530; --soon:#F3BE6A; --soon-bg:#3A2F25; --closed:#9C93AA; --closed-bg:#201C28;
@@ -1293,7 +1294,7 @@ body{background:var(--paper)}
 @media (max-width:359px){ .fab,.icon-btn{width:44px;height:44px} .hm-icons{gap:4px} }
 
 /* ================= v5.15 logo: concept 1 "Pop-out" (design/2026-11-14-logo-spec.md §2-§4, decision at its end) ================= */
-:root{--brand-acc:var(--accent-text)}
+:root{--brand-acc:#C6FF3D} [data-skin="sorbet"]{--brand-acc:#A82E58} :root[data-theme="dark"][data-skin="sorbet"]{--brand-acc:#FF9EC4}   /* v5.55 design preview: the logo keeps its v5.54 colours (spec 7: logo unchanged) although the accent is now amber */
 .brand-lk{display:inline-flex;align-items:center;gap:6px;color:var(--ink);flex:none;line-height:0;white-space:nowrap}
 .brand-lk svg{display:block;flex:none;overflow:visible}
 .hm-brandrow{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:48px}
@@ -2224,7 +2225,462 @@ html[data-ts="xl"]{--ts:1.3}
 .why[open] summary{min-height:32px}
 .why p{margin:0 0 6px}
 .hl li.acc span span[lang="en"]{font-style:normal}
-@media (max-width:359px){#mapBack{font-size:0;gap:0;padding-left:12px;padding-right:12px}#mapBack .i{margin:0}}   /* 320 px: the Back word goes (icon + label stay), so the city chip is never cut ("hicago") */</style>
+@media (max-width:359px){#mapBack{font-size:0;gap:0;padding-left:12px;padding-right:12px}#mapBack .i{margin:0}}   /* 320 px: the Back word goes (icon + label stay), so the city chip is never cut ("hicago") */
+/* ================= v5.55 design preview: "Dusk" Home (design/2027-01-01-home-redesign-spec.md) ================= */
+/* Tokens (spec 3.1-3.6). The part of Home over the photo (.hm-hero.dusk) keeps these in every mode; below it, the page tokens (light or dark). */
+:root{--night-0:#0B0E16;--night-1:#121624;--night-2:#1A1F30;--amber:#FFB547;--on-amber:#15110A;
+  --glass:rgba(16,19,30,.72);--glass-solid:rgba(16,19,30,.94);--glass-edge:rgba(255,240,220,.14);--glass-lit:rgba(255,240,220,.24);--glow-warm:rgba(255,181,71,.10);
+  --s-4:4px;--s-8:8px;--s-16:16px;--s-24:24px;--s-32:32px;--s-48:48px;--s-64:64px;--edge:16px;
+  --dur-press:120ms;--dur-enter:240ms;--dur-photo:400ms}
+@media (min-width:768px){ :root{--edge:24px} }
+.dusk{--paper:#0B0E16;--paper-2:#1A1F30;--paper-3:#121624;--ink:#F4F1EA;--ink-2:#CFC9BE;--ink-3:#9A968F;--rule:rgba(255,240,220,.10);--rule-strong:rgba(255,240,220,.18);
+  --accent:#FFB547;--on-accent:#15110A;--accent-text:#FFB547;--brand-acc:#C6FF3D;--open:#FFB547;--soon:#FFB547;--closed:#CFC9BE;color:var(--ink);color-scheme:dark}
+.home :focus-visible{outline:2px solid var(--amber)!important;outline-offset:2px}
+
+/* the page and the hero box */
+.home{background-color:var(--paper);background-image:none;padding:calc(var(--sat) + 16px) calc(var(--edge) + var(--sar)) calc(96px + var(--sab)) calc(var(--edge) + var(--sal))}
+.home .hero{position:absolute;top:0;left:0;right:0;height:calc(var(--sat) + 680px);z-index:0;overflow:hidden;pointer-events:none;
+  background-color:#0B0E16;background-image:radial-gradient(120% 60% at 70% 100%,rgba(255,181,71,.28),transparent 60%)}
+.home .hero-sky{position:absolute;left:0;right:0;bottom:0;width:100%;height:100%;display:block}
+.home .hero-ph img{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%;opacity:0;transition:opacity var(--dur-photo) var(--ease-snap)}
+.home .hero.on .hero-ph img{opacity:1}
+.home .hero.on .hero-sky{visibility:hidden}
+.home.hero-off .hero-ph{display:none}
+.home.hero-off .hero-sky{visibility:visible!important}
+.home.hero-off .hm-credit{display:none}
+.home .hero::before{content:"";position:absolute;left:0;right:0;top:0;height:calc(var(--sat) + 120px);z-index:2;background:linear-gradient(180deg,rgba(11,14,22,.55) 0,rgba(11,14,22,0) 100%)}
+.home .hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:200px;z-index:2;background:radial-gradient(80% 40% at 50% 100%,var(--glow-warm),transparent),linear-gradient(180deg,rgba(11,14,22,0) 0,var(--paper) 100%)}
+.home .hm-hero{position:relative;z-index:1}
+#homeRoot{position:relative;z-index:1}
+@media (max-width:359px){ .home .hero{height:calc(var(--sat) + 560px)} }
+
+/* top row: the logo and 5 round glass icon buttons */
+.home .hm-brandrow{min-height:48px;gap:8px}
+.home .hm-icons{gap:8px}
+.home .hm-icons .icon-btn{width:44px;height:44px;border-radius:999px;background:var(--glass);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);box-shadow:0 8px 16px -8px rgba(0,0,0,.5),inset 0 0 0 1px var(--glass-edge);color:var(--ink)}
+.home .hm-icons .icon-btn .i{width:20px;height:20px;stroke-width:1.75}
+.home .hm-icons .lang-btn{font:600 calc(13px*var(--ts,1))/16px var(--f-body)}
+.home .hm-icons .count{background:var(--ink);color:var(--night-0);font:600 calc(11px*var(--ts,1))/16px var(--f-body);min-width:16px;height:16px;border-radius:999px}
+.home .hm-icons .reqdot{background:var(--ink)}
+.home .tp-bar{min-height:48px;margin:8px 0 0;padding:0 8px 0 16px;border-radius:999px;background:var(--glass);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);box-shadow:inset 0 0 0 1px var(--glass-edge);color:var(--ink);font:400 calc(16px*var(--ts,1))/24px var(--f-body)}
+.home .tp-bar .tp-bx{font:600 calc(13px*var(--ts,1))/16px var(--f-body);color:var(--ink);background:none;border:0;min-height:44px;padding:0 8px}
+
+/* headline, where line, weather (spec 5.1): the sky gap, then Display 44/48 */
+.home .hm-top{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"t t" "s w";align-items:center;column-gap:8px;margin-top:56px}
+.home .hm-top > div:first-child{display:contents}
+.home .hm-title{grid-area:t;margin:0;max-width:358px;font:700 calc(44px*var(--ts,1))/calc(48px*var(--ts,1)) var(--f-display);letter-spacing:-.02em;color:var(--ink);text-shadow:0 2px 24px rgba(0,0,0,.45);text-wrap:balance}
+.home .hm-sub{grid-area:s;min-height:44px;margin:8px 0 0;padding:0;gap:4px;font:400 calc(16px*var(--ts,1))/24px var(--f-body);color:var(--ink-2);text-shadow:0 1px 8px rgba(0,0,0,.5)}
+.home .hm-sub .i{width:16px;height:16px;stroke-width:1.75}
+.home .hm-top .wx-chip{grid-area:w;margin:8px 0 0;height:44px;min-width:44px;padding:0 0 0 8px;background:none;border:0;box-shadow:none;color:var(--ink);font:600 calc(16px*var(--ts,1))/24px var(--f-body);gap:4px;text-shadow:0 1px 8px rgba(0,0,0,.5)}
+.home .hm-top .wx-chip span{font:500 calc(13px*var(--ts,1))/16px var(--f-body);color:var(--ink-2)}
+@media (max-height:699px){ .home .hm-top{margin-top:48px} }   /* 56 on phones (not the spec's 96): the self-test V541D-R4 needs pick #1's name on the first screen at 390 x 844 */
+@media (max-width:359px){ .home .hm-title{font-size:clamp(36px,11.2vw,44px);line-height:1.1} }
+
+/* glass panels (spec 3.5, 6) */
+.home .glass{position:relative;background:var(--glass);-webkit-backdrop-filter:blur(24px) saturate(140%);backdrop-filter:blur(24px) saturate(140%);border:1px solid var(--glass-edge);border-top-color:var(--glass-lit);border-radius:24px;box-shadow:0 24px 48px -16px rgba(0,0,0,.60),inset 0 1px 0 rgba(255,240,220,.06);padding:16px;overflow:hidden}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){ .home .glass,.home .hm-icons .icon-btn,.home .tp-bar,.map-pill{background:var(--glass-solid)} }
+.home .gA{margin-top:16px}
+.home .gB{margin-top:16px}
+[data-skin="sorbet"] .home .gB{background:var(--glass-solid)}   /* Light: most of Panel B lies below the photo, over light paper; a near-solid dusk fill keeps ink-2 readable */
+
+/* Panel A: chip rows and the kinds */
+.home .gA .hm-ctl{margin-top:0;gap:8px}
+.home .gA .hm-ctl + .hm-ctl{margin-top:8px}
+.home .gA .qchip{min-height:44px;height:44px;border-radius:999px;border:1px solid var(--glass-edge);background:rgba(255,240,220,.06);color:var(--ink);font:600 calc(16px*var(--ts,1))/24px var(--f-body);padding:0 16px;transition:transform var(--dur-press) var(--ease-snap)}
+.home .gA .qchip[aria-pressed="true"]{background:var(--ink);color:var(--night-0);border-color:var(--ink)}
+.home .gA .qchip:active{transform:scale(.97)}
+html[lang="ru"] .home .gA .hm-scroll .qchip{padding:0 16px}
+@media (max-width:359px){ html[lang="ru"] .home .gA .qchip{font-size:calc(13px*var(--ts,1));padding:0 8px} html[lang="ru"] .home .gA .hm-ctl{gap:8px} }
+.home .gA .hm-only{margin-top:8px}
+.home .gA .hm-cats{margin:16px -16px 0;padding:16px 16px 0;border-top:1px solid var(--rule);gap:8px}
+.home .gA .hm-cat{min-width:64px;min-height:56px;height:56px;padding:0 4px;border:0;border-radius:12px;background:none;color:var(--ink-2);gap:4px;font:500 calc(13px*var(--ts,1))/16px var(--f-body);transition:transform var(--dur-press) var(--ease-snap)}
+.home .gA .hm-cat svg{width:24px;height:24px;color:var(--ink-2)}
+.home .gA .hm-cat.zero{opacity:.4}
+.home .gA .hm-cat.zero svg{opacity:1}
+.home .gA .hm-cat.zero span{color:var(--ink-2)}
+@media (max-width:359px){ .home .gA .hm-cat{min-width:56px} }
+@media (min-width:768px) and (hover:hover) and (pointer:fine){ .home .gA .hm-cats{margin:16px 0 0;padding:16px 0 0} }
+
+/* Panel B: notices, the lead pick, picks 2 and 3 (spec 5.3) */
+.home .gB .band,.home .gB .tk-hiding,.home .gB .hm-far{margin:0 0 8px;padding:0;border-radius:0;background:none;box-shadow:none;color:var(--ink-2);font:500 calc(13px*var(--ts,1))/16px var(--f-body)}
+.home .gB .strip{margin:0 0 8px;width:100%;height:auto;min-height:44px;padding:0;background:none;box-shadow:none;border-radius:0;color:var(--ink);font:600 calc(13px*var(--ts,1))/16px var(--f-body)}
+.home .gB .cards3{margin:8px 0 0;display:block}
+.home .gB .cards3:first-child{margin-top:0}
+.home .card3{height:auto;min-height:0;border-radius:0;overflow:visible;background:none;color:var(--ink);isolation:auto}
+.home .card3::after{display:none}
+.home .card3 .c3-kind{display:none}
+.home .card3 > img,.home .card3 > .cover{position:absolute;top:0;left:0;right:0;bottom:auto;width:100%;height:auto;aspect-ratio:2/1;border-radius:16px;object-fit:cover;z-index:1}
+.home .card3 > .cover{background:var(--night-2);overflow:hidden;z-index:0}
+.home .card3 > .cover svg{position:absolute;left:50%;top:50%;right:auto;bottom:auto;width:32px;height:32px;margin:-16px 0 0 -16px;color:var(--ink-3);stroke:currentColor;stroke-width:1.75}
+.home .card3:first-child{padding-top:50%}
+.home .card3 .c3-btns{top:8px;right:8px;gap:8px}
+.home .card3 .c3-btn{width:44px;height:44px;border-radius:999px;background:var(--glass);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);box-shadow:0 8px 16px -8px rgba(0,0,0,.5),inset 0 0 0 1px var(--glass-edge);color:var(--ink)}
+.home .card3 .c3-btn[aria-pressed="true"] svg{fill:currentColor}
+.home .card3 .been-mark{top:8px;left:8px;z-index:3;background:var(--glass);color:var(--ink);font:500 calc(13px*var(--ts,1))/16px var(--f-body);padding:4px 8px;border-radius:999px}
+.home .card3 .c3-deal{top:8px;left:8px;background:var(--ink);color:var(--night-0);font:600 calc(13px*var(--ts,1))/16px var(--f-body);padding:4px 8px;border-radius:999px}
+.home .card3 .c3-deal.low{top:40px;left:8px}
+.home .card3 .c3-text{position:relative;left:auto;right:auto;bottom:auto;z-index:2;margin:16px 0 0;padding:0;text-shadow:none}
+.home .card3 .c3-text p{margin-right:0}
+.home .card3 .c3-text .oh-b,.home .card3 .c3-text .b21{display:inline;padding:0;margin:0 8px 0 0;border-radius:0;background:none;box-shadow:none;color:var(--ink);font:600 calc(13px*var(--ts,1))/16px var(--f-body)}
+.home .card3 h3{margin:4px 0 0;font:700 calc(24px*var(--ts,1))/calc(32px*var(--ts,1)) var(--f-body);letter-spacing:-.01em;color:var(--ink);-webkit-line-clamp:2}
+.home .card3 .c3-hook{margin:4px 0 0;font:400 calc(16px*var(--ts,1))/24px var(--f-body);color:var(--ink-2);opacity:1;white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.home .card3 .c3-facts{margin:8px 0 0;font:600 calc(13px*var(--ts,1))/16px var(--f-body);color:var(--ink)}
+.home .card3 .c3-facts .dot{width:8px;height:8px;margin-right:4px;background:var(--ink-3)}
+.home .card3 .c3-facts .dot.open,.home .card3 .c3-facts .dot.soon{background:var(--amber)}
+.home .card3 .c3-stn,.home .card3 .c3-leave,.home .card3 .c3-fr,.home .card3 .c3-why{margin:4px 0 0;font:500 calc(13px*var(--ts,1))/16px var(--f-body);color:var(--ink-2);opacity:1}
+.home .card3 .tk-lean{z-index:3}
+/* picks 2 and 3: compact rows (thumb 72, text, Save + Share stacked) */
+.home .card3 + .card3{margin-top:16px;padding:16px 52px 0 88px;min-height:112px;border-top:1px solid var(--rule)}
+.home .card3 + .card3 > img,.home .card3 + .card3 > .cover{top:16px;width:72px;height:72px;aspect-ratio:auto;border-radius:12px}
+.home .card3 + .card3 .c3-btns{top:16px;right:0;flex-direction:column}
+.home .card3 + .card3 .c3-text{margin:0}
+.home .card3 + .card3 h3{font:600 calc(16px*var(--ts,1))/24px var(--f-body);letter-spacing:0}
+.home .card3 + .card3 .c3-hook{font:500 calc(13px*var(--ts,1))/16px var(--f-body);-webkit-line-clamp:1}
+.home .card3 + .card3 .c3-text .oh-b,.home .card3 + .card3 .c3-text .b21{font-size:calc(13px*var(--ts,1))}
+.home .card3 + .card3 .been-mark,.home .card3 + .card3 .c3-deal{top:auto;bottom:auto;left:0;position:relative;display:inline-block;margin:0 0 4px}
+/* empty and loading inside Panel B */
+.home .gB .empty{padding:0}
+.home .gB .empty h3{margin:0;font:700 calc(24px*var(--ts,1))/32px var(--f-body);color:var(--ink)}
+.home .gB .empty p{margin:8px 0 0;font:400 calc(16px*var(--ts,1))/24px var(--f-body);color:var(--ink-2)}
+.home .gB .empty .btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.home .gB .empty .btns > *{min-height:44px;border-radius:999px;background:none;border:1px solid var(--glass-edge);color:var(--ink)}
+.home .gB .loading{padding:0;margin:0;font:500 calc(13px*var(--ts,1))/16px var(--f-body);color:var(--ink-2)}
+
+/* below Panel B: the one amber button, then plain sections on the page background */
+.home .hm-btn{height:48px;margin-top:8px;border:0;border-radius:16px;background:none;box-shadow:none;color:var(--ink);font:600 calc(16px*var(--ts,1))/24px var(--f-body);transition:transform var(--dur-press) var(--ease-snap)}
+.home .hm-btn.dark{height:56px;margin-top:16px;background:var(--amber);color:var(--on-amber);border:0}
+.home .hm-btn:active{transform:scale(.97)}
+.home .hm-few{margin:8px 0 0;font:500 calc(13px*var(--ts,1))/16px var(--f-body);color:var(--ink-2)}
+.home .hm-few .linkbtn{color:var(--ink);font:600 calc(13px*var(--ts,1))/16px var(--f-body);min-height:44px}
+.home .hm-sec{margin:48px 0 0}
+.home .hm-sec h2{margin:0 0 16px;font:700 calc(24px*var(--ts,1))/32px var(--f-body);color:var(--ink)}
+.home .tk-card,.home #tasteCard{margin-top:48px}
+.home .endnote{margin:48px 0 0;padding:0;font:500 calc(13px*var(--ts,1))/16px var(--f-body);color:var(--ink-3)}
+.home .endnote .linkbtn,.home .fb-foot .linkbtn{color:var(--ink-2);font:500 calc(13px*var(--ts,1))/16px var(--f-body);min-height:44px}
+.home .hm-credit{margin:8px 0 0;font:400 calc(11px*var(--ts,1))/16px var(--f-body);color:var(--ink-3)}
+.home .hm-credit .linkbtn{font:400 calc(11px*var(--ts,1))/16px var(--f-body);color:var(--ink-3);min-height:44px;text-align:left}
+
+/* the Map pill: glass, 48 tall, bottom-right (spec 5.1) */
+.map-pill{height:48px;padding:0 16px;border-radius:999px;background:var(--glass);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);color:#F4F1EA;box-shadow:0 8px 16px -8px rgba(0,0,0,.5),inset 0 0 0 1px var(--glass-edge);font:600 calc(16px*var(--ts,1))/24px var(--f-body);bottom:calc(16px + var(--sab))}
+.map-pill .i{width:24px;height:24px;stroke-width:1.75}
+@media (max-width:360px){ .map-pill{width:48px;padding:0;justify-content:center;font-size:0;gap:0} }
+
+/* laptop (option B of spec 5.4: the photo fills the Home column, the map stays on the right) */
+@media (min-width:768px){ .home .hero{height:max(760px,100vh)} .home .hero-ph img{object-position:60% 40%} .home .hm-title{max-width:none} }
+@media (min-width:1024px){ .home .hm-title{font-size:calc(56px*var(--ts,1));line-height:calc(56px*var(--ts,1))} .home .gA,.home .gB{margin-top:24px} }
+
+/* motion (spec 3.6): Panels A and B rise 8 px once per page load; off under reduced motion */
+@keyframes hmRise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.home.hm-anim .gA{animation:hmRise var(--dur-enter) var(--ease-snap) both}
+.home.hm-anim .gB{animation:hmRise var(--dur-enter) var(--ease-snap) 40ms both}
+@media (prefers-reduced-motion:reduce){
+  .home .hero-ph img{transition:none;opacity:1}
+  .home.hm-anim .gA,.home.hm-anim .gB{animation:none}
+  .home .gA .qchip,.home .gA .hm-cat,.home .hm-btn{transition:none}
+  .home .gA .qchip:active,.home .gA .hm-cat:active,.home .hm-btn:active{transform:none}
+}
+
+/* ================= v5.55 design preview, step 2: "Dusk" on every other screen (design/2027-01-01-home-redesign-spec.md section 12) ================= */
+/* One warm accent (amber) = the one main action per screen; "open" uses the same amber dot as Home; kind colours only on small dots. Sizes: 44 / 24 / 16 / 13 / 11. Spacing: 4 / 8 / 16 / 24 / 32 / 48. */
+:root,[data-skin="night"]{--open:#FFB547;--open-bg:rgba(255,181,71,.12);--closed:#9A968F;--g-limited:#F4F1EA}
+:root[data-theme="dark"][data-skin="sorbet"],:root[data-theme="dark"] [data-skin="sorbet"]{--open:#FFB547;--open-bg:rgba(255,181,71,.12);--closed:#9A968F;--g-limited:#F4F1EA}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"])[data-skin="sorbet"],:root:not([data-theme="light"]) [data-skin="sorbet"]{--open:#FFB547;--open-bg:rgba(255,181,71,.12);--closed:#9A968F;--g-limited:#F4F1EA} }
+[data-skin="sorbet"]{--open:#8A4B00;--open-bg:#F6E6CC;--g-limited:#14161F;--glass:rgba(245,243,239,.80);--glass-solid:rgba(245,243,239,.96);--glass-edge:rgba(20,22,31,.10);--glass-lit:rgba(20,22,31,.14)}
+:root[data-theme="dark"][data-skin="sorbet"],:root[data-theme="dark"] [data-skin="sorbet"]{--glass:rgba(16,19,30,.72);--glass-solid:rgba(16,19,30,.94);--glass-edge:rgba(255,240,220,.14);--glass-lit:rgba(255,240,220,.24)}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"])[data-skin="sorbet"],:root:not([data-theme="light"]) [data-skin="sorbet"]{--glass:rgba(16,19,30,.72);--glass-solid:rgba(16,19,30,.94);--glass-edge:rgba(255,240,220,.14);--glass-lit:rgba(255,240,220,.24)} }
+.dusk,.home .hm-hero{--glass:rgba(16,19,30,.72);--glass-solid:rgba(16,19,30,.94);--glass-edge:rgba(255,240,220,.14);--glass-lit:rgba(255,240,220,.24)}
+#app :focus-visible{outline-color:var(--amber)}
+
+/* ---- shared: every sheet is one glass sheet (12, "Sheets and panels") ---- */
+.panel,.panel.board,.panel.theme,.panel#pAbout{background-color:var(--glass-solid);background-image:none;-webkit-backdrop-filter:blur(24px) saturate(140%);backdrop-filter:blur(24px) saturate(140%);border-radius:24px 24px 0 0;border:1px solid var(--glass-edge);border-bottom:0;border-top-color:var(--glass-lit);box-shadow:0 -24px 48px -16px rgba(0,0,0,.55);color:var(--ink)}
+.scrim{-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.panel .grabber,.sheet .grabber{width:40px;height:4px;border-radius:2px;background:var(--rule-strong)}
+.panel .grabber{margin:8px auto 0}
+.p-head{gap:16px;padding:8px 16px 8px 24px}
+.p-title,.panel.loc .p-title{font:700 calc(24px*var(--ts,1))/calc(32px*var(--ts,1)) var(--f-display);letter-spacing:-.01em;color:var(--ink)}
+.p-close,.panel.board .p-close{width:44px;height:44px;border-radius:999px;background:color-mix(in srgb,var(--ink) 8%,transparent);box-shadow:inset 0 0 0 1px var(--glass-edge);color:var(--ink)}
+.p-close .i{stroke-width:1.75}
+.p-body{padding:8px 24px 24px}
+.p-foot{padding:16px 16px calc(16px + var(--sab));border-top:1px solid var(--rule);background:transparent}
+.p-foot.two{gap:8px}
+.btn-primary,.hm-btn.dark{height:56px;border-radius:999px;border:0;background:var(--amber);color:var(--on-amber);font:600 calc(16px*var(--ts,1))/24px var(--f-body);box-shadow:none}
+.btn-primary.off,.btn-primary.zero{background:color-mix(in srgb,var(--ink) 8%,transparent);color:var(--ink);border:1px solid var(--rule-strong)}
+.btn-primary.danger{background:var(--ink);color:var(--paper)}
+.btn-2{height:56px;padding:0 16px;border:0;border-radius:999px;background:none;color:var(--ink);font:600 calc(16px*var(--ts,1))/24px var(--f-body)}
+.btn-outline{height:48px;border-radius:999px;border:1px solid var(--rule-strong);background:none;color:var(--ink);font:600 calc(16px*var(--ts,1))/24px var(--f-body)}
+.mini-btn{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--rule-strong);background:none;color:var(--ink);font:600 calc(13px*var(--ts,1))/16px var(--f-body);gap:8px}
+.mini-btn .i{width:16px;height:16px;stroke-width:1.75}
+.linkbtn{font-weight:600}
+/* chips: one style everywhere (ink pill when picked, never a colour) */
+.chip,.sc,.qchip,.mfbtn{min-height:44px;height:auto;padding:0 16px;border-radius:999px;border:1px solid var(--rule-strong);background:color-mix(in srgb,var(--ink) 4%,transparent);color:var(--ink);font:600 calc(13px*var(--ts,1))/16px var(--f-body);gap:8px}
+.chip[aria-pressed="true"],.sc[aria-pressed="true"],.qchip[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.qchip{padding:0 12px}
+.sc b{color:var(--ink-2);font-weight:500}
+.mfbtn{border:0;background:none;padding:0 8px}
+.mfbtn .n{background:var(--ink);color:var(--paper)}
+/* segmented controls (12): one track, a pill for the picked part, no amber */
+.seg,.seg.th-seg{border:0;border-radius:999px;padding:0;background:color-mix(in srgb,var(--ink) 6%,transparent);overflow:hidden;gap:0}
+.seg button,.seg.th-seg button{min-height:44px;border:0;border-radius:999px;background:none;color:var(--ink-2);font:600 calc(13px*var(--ts,1))/16px var(--f-body)}
+.seg button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+/* toggles (12): outline when off, ink when on, no green */
+.switch{background:transparent;box-shadow:inset 0 0 0 1.5px var(--ink-2)}
+.switch::after{top:5px;left:5px;width:22px;height:22px;background:var(--ink-2);box-shadow:none}
+.switch[aria-pressed="true"]{background:var(--ink);box-shadow:none}
+.switch[aria-pressed="true"]::after{background:var(--paper)}
+.sw-row{font:600 calc(16px*var(--ts,1))/24px var(--f-body)}
+.sw-row small{font:400 calc(13px*var(--ts,1))/16px var(--f-body);color:var(--ink-2)}
+/* section labels inside sheets and pages: Label 13, ink-2, sentence case */
+.sec-h,.dt-sec h2,.fsec h3,.th-lab,.ty-lab{font:600 calc(13px*var(--ts,1))/16px var(--f-body);letter-spacing:0;text-transform:none;color:var(--ink-2)}
+.p-note{font:400 calc(16px*var(--ts,1))/24px var(--f-body);color:var(--ink-2)}
+.th-note,.th-foot,.crow{font:400 calc(13px*var(--ts,1))/16px var(--f-body);color:var(--ink-2)}
+/* toasts: a glass pill */
+.toast{min-height:48px;padding:12px 24px;border-radius:24px;background:var(--glass-solid);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);color:var(--ink);box-shadow:inset 0 0 0 1px var(--glass-edge),0 8px 24px rgba(0,0,0,.4);font:400 calc(16px*var(--ts,1))/24px var(--f-body)}
+/* dialogs / confirms (12.18): one small glass card in the middle */
+#pSmall:has(.confirm2){left:16px;right:16px;bottom:auto;top:50%;max-width:343px;margin:0 auto;border-radius:24px;border-bottom:1px solid var(--glass-edge);transform:translateY(-50%) scale(.96);opacity:0;transition:opacity .2s,transform .2s}
+#pSmall.on:has(.confirm2){transform:translateY(-50%);opacity:1}
+#pSmall:has(.confirm2) .grabber{display:none}
+#pSmall:has(.confirm2) .p-body{padding:0 24px 24px}
+.confirm2{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.confirm2 .btn-primary{flex:1 1 100%}
+.confirm2 .mini-btn{flex:1 1 100%;border:0;min-height:48px;font-size:calc(16px*var(--ts,1))}
+/* welcome pop-up: no purple logo tile (the drawn name in the title stays) */
+.p-head.has-ico .p-ico{display:none}
+.pop .p-title small.wl{font:400 calc(16px*var(--ts,1))/24px var(--f-body);color:var(--ink-2)}
+
+/* ---- 12.1 List / Browse ---- */
+.sheet{background-image:none}
+.bw-top .field input{height:48px;border-radius:24px;background:var(--paper-2);border:1px solid var(--rule);font:400 calc(16px*var(--ts,1))/24px var(--f-body)}
+.tiles{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:8px 16px 0;-webkit-overflow-scrolling:touch}
+.tiles::-webkit-scrollbar{display:none}
+.tile,.tile.zero{flex:none;flex-direction:row;align-items:center;justify-content:flex-start;gap:8px;height:44px;padding:0 16px 0 12px;border-radius:999px;border:1px solid var(--rule-strong);background:transparent;box-shadow:none}
+.tile .top{display:contents}
+.tile .gl,.tile.zero .gl{order:0;width:20px;height:20px;color:var(--ink-2)}
+.tile .gl svg{width:20px;height:20px}
+.tile .nm{order:1;font:600 calc(13px*var(--ts,1))/16px var(--f-body);color:var(--ink);letter-spacing:0}
+.tile .num{order:2;font:500 calc(13px*var(--ts,1))/16px var(--f-body);color:var(--ink-2)}
+.tile .num .nq{font:500 calc(11px*var(--ts,1))/16px var(--f-body);color:var(--ink-3);margin-left:4px}
+.tile.zero .nm,.tile.zero .num{color:var(--ink-3)}
+.tile .ltd{position:static;order:3;min-width:0;height:auto;padding:0;background:none;color:var(--ink-2);font:500 calc(11px*var(--ts,1))/16px var(--f-body)}
+.tile[aria-pressed="true"],.tile.zero[aria-pressed="true"],.tile.lt[aria-pressed="true"],.tile.lt.zero[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);box-shadow:none}
+.tile[aria-pressed="true"] .nm,.tile[aria-pressed="true"] .num,.tile[aria-pressed="true"] .gl,.tile[aria-pressed="true"] svg,.tile.lt[aria-pressed="true"] .num,.tile.lt[aria-pressed="true"] .nm,.tile.lt[aria-pressed="true"] svg{color:var(--paper)}
+.tile[aria-pressed="true"]::after{display:none}
+.tiles.has-pick .tile:not([aria-pressed="true"]) .gl{opacity:1}
+@media (min-width:900px), (hover:hover) and (pointer:fine){ .tiles{flex-wrap:wrap;overflow-x:visible} }
+.subchips{gap:8px;padding:8px 16px 0}
+.resline{padding:16px 16px 8px;font:500 calc(13px*var(--ts,1))/16px var(--f-body);color:var(--ink-2)}
+.resline b{font:700 calc(24px*var(--ts,1))/32px var(--f-display);color:var(--ink);letter-spacing:-.01em}
+.applied{gap:8px;padding:0 16px 8px}
+.applied button{height:32px;padding:0 8px 0 16px;border-radius:999px;background:color-mix(in srgb,var(--ink) 8%,transparent);font:600 calc(13px*var(--ts,1))/16px var(--f-body)}
+.band,.band.info{margin:8px 16px 0;padding:0 0 0 24px;border-radius:0;background:none;color:var(--ink-2);font:500 calc(13px*var(--ts,1))/16px var(--f-body);position:relative}
+.band::before{content:"i";position:absolute;left:0;top:0;width:16px;height:16px;border-radius:50%;box-shadow:inset 0 0 0 1.5px var(--ink-2);font:700 11px/16px var(--f-body);text-align:center;color:var(--ink-2)}
+.strip{margin:16px 16px 0;width:calc(100% - 32px);height:auto;min-height:48px;padding:0;border-radius:0;background:none;box-shadow:none;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);font:500 calc(13px*var(--ts,1))/16px var(--f-body)}
+.strip .stub{border-right:1px solid var(--rule);padding-right:8px;font:600 calc(13px*var(--ts,1))/16px var(--f-body);color:var(--ink-2)}
+.strip .tx b{font-weight:600}
+.strip .end{color:var(--ink);font-weight:600}
+.sortsw{display:flex;gap:0;margin:8px 16px 0;padding:0;border-radius:999px;background:color-mix(in srgb,var(--ink) 6%,transparent);width:max-content;max-width:calc(100% - 32px)}
+.sortsw .chip{min-height:44px;border:0;background:none;color:var(--ink-2);font-size:calc(13px*var(--ts,1))}
+.sortsw .chip[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+.sec-h{padding:24px 16px 8px}
+.rk{font:500 calc(13px*var(--ts,1))/16px var(--f-body);letter-spacing:0;text-transform:none;color:var(--ink-2)}
+.rk > span:last-child{font:500 calc(13px*var(--ts,1))/16px var(--f-body)}
+.row{gap:16px;padding:16px 8px 16px 16px}
+.row h3,.row.none h3{font:600 calc(16px*var(--ts,1))/24px var(--f-body);letter-spacing:0}
+.row.has-ph{--thw:72px}
+.row.has-ph>.thumb,.thumb{border-radius:12px}
+.rwhat,.meta{font:400 calc(13px*var(--ts,1))/16px var(--f-body);color:var(--ink-2)}
+.status{font:600 calc(13px*var(--ts,1))/16px var(--f-body)}
+.status.open,.status.soon{color:var(--ink)}
+.status.open .dot,.status.soon .dot{background:var(--amber)}
+.until,.until.hot{padding:0;border:0;border-radius:0;background:none;color:var(--ink);font:600 calc(13px*var(--ts,1))/16px var(--f-body);letter-spacing:0;text-transform:none}
+.tag{font:500 calc(11px*var(--ts,1))/16px var(--f-body);padding:0 8px;border-radius:999px;border:1px solid var(--rule-strong);color:var(--ink-2)}
+.tag.deal,.tag.book{border-color:var(--rule-strong);color:var(--ink)}
+.oh-b,.oh-b.rare,.oh-b.classic{padding:0;border-radius:0;background:none;color:var(--ink);font:600 calc(13px*var(--ts,1))/16px var(--f-body)}
+.trustline{font:500 calc(13px*var(--ts,1))/16px var(--f-body);color:var(--ink-2)}
+.hint .i{color:var(--ink-2)}
+/* map button on Browse, zoom, the floating round buttons: glass */
+.fab,.pillbtn,.icon-btn,.zoomctl button{background:var(--glass);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);box-shadow:0 8px 16px -8px rgba(0,0,0,.5),inset 0 0 0 1px var(--glass-edge);color:var(--ink);border:0}
+.fab .i,.icon-btn .i,.pillbtn .i{stroke-width:1.75}
+.fab.on{color:var(--amber)}
+
+/* ---- 12.2 Map ---- */
+.mk-body{width:32px;height:32px;background:#F4F1EA;color:#0B0E16;border:2px solid #F4F1EA;box-shadow:0 0 0 2px var(--amber),0 4px 12px rgba(0,0,0,.45)}
+.mk.sm .mk-body{width:26px;height:26px}
+.mk.hollow .mk-body,.mk.unk .mk-body,.mk.shut .mk-body{background:#F4F1EA;color:#0B0E16;border:2px solid #F4F1EA;box-shadow:0 4px 12px rgba(0,0,0,.45)}
+.mk.hollow,.mk.unk,.mk.shut{opacity:.6}
+.mk::before{display:none}
+.mk::after{width:8px;height:8px;margin-left:-4px;bottom:2px;border:0;background:var(--c)}
+.mk.sel .mk-body{box-shadow:0 0 0 2px var(--amber),0 0 0 5px rgba(255,181,71,.35),0 6px 14px rgba(0,0,0,.5)}
+.mk-label{background:var(--glass-solid);color:var(--ink);box-shadow:inset 0 0 0 1px var(--glass-edge),0 8px 16px rgba(0,0,0,.35);border-radius:12px;padding:8px;font:600 calc(13px*var(--ts,1))/16px var(--f-body)}
+.mk-label .o{color:var(--amber)}
+.cluster{background:#F4F1EA;color:#0B0E16}
+.mapcard{background:var(--glass-solid);-webkit-backdrop-filter:blur(24px);backdrop-filter:blur(24px);border-radius:24px;box-shadow:0 24px 48px -16px rgba(0,0,0,.6),inset 0 0 0 1px var(--glass-edge)}
+.mapcard b{font:600 calc(16px*var(--ts,1))/24px var(--f-body)}
+
+/* ---- 12.3 Place detail: the photo is the hero, the name sits on its scrim ---- */
+.dt-photo{height:min(56vh,560px);min-height:300px;background:var(--night-2)}
+.dt-photo::after{content:"";position:absolute;left:0;right:0;bottom:0;height:60%;z-index:2;pointer-events:none;background:linear-gradient(180deg,rgba(11,14,22,0) 0,rgba(11,14,22,.55) 55%,var(--paper) 100%)}
+.dt-slide .photo-credit,.dt-photo .photo-credit{z-index:3;bottom:128px;font:400 calc(11px*var(--ts,1))/16px var(--f-body);color:#CFC9BE}
+.dt-dots{z-index:3;bottom:136px}
+.dt-body{margin-top:-120px;background:transparent;border-radius:0;padding:0 var(--edge) 24px;z-index:3}
+.dt-body .grabber{display:none}
+.dt-kicker{font:500 calc(13px*var(--ts,1))/16px var(--f-body);letter-spacing:0;text-transform:none;color:var(--ink-2);text-shadow:0 1px 8px rgba(0,0,0,.5)}
+.dt-title,.dt-title.long{margin:8px 0 8px;font:700 calc(44px*var(--ts,1))/calc(48px*var(--ts,1)) var(--f-display);letter-spacing:-.02em;text-transform:none;text-shadow:0 2px 24px rgba(0,0,0,.45);text-wrap:balance}
+.dt-title.long{font-size:calc(32px*var(--ts,1));line-height:calc(40px*var(--ts,1))}
+@media (max-width:360px){ .dt-title{font-size:calc(36px*var(--ts,1));line-height:calc(40px*var(--ts,1))} .dt-title.long{font-size:calc(28px*var(--ts,1));line-height:calc(32px*var(--ts,1))} }
+.dt-addr{font:400 calc(13px*var(--ts,1))/16px var(--f-body);color:var(--ink-2)}
+.dt-status{margin-top:16px;padding:16px;border-radius:24px;background:var(--glass);-webkit-backdrop-filter:blur(24px) saturate(140%);backdrop-filter:blur(24px) saturate(140%);border:1px solid var(--glass-edge);border-top-color:var(--glass-lit);box-shadow:0 24px 48px -16px rgba(0,0,0,.5)}
+.dt-status .big{font:700 calc(24px*var(--ts,1))/32px var(--f-display);color:var(--ink)}
+.dt-status .big.open,.dt-status .big.soon{color:var(--ink)}
+.dt-status .big .dot{width:8px;height:8px}
+.dt-status .big.open .dot,.dt-status .big.soon .dot{background:var(--amber)}
+.dt-status .big.closed .dot{background:var(--ink-3)}
+.dt-status .subline,.dt-status .aside{font:400 calc(16px*var(--ts,1))/24px var(--f-body);color:var(--ink-2);margin-top:8px}
+.dt-status .warnline{font:600 calc(13px*var(--ts,1))/16px var(--f-body);color:var(--ink);margin-top:8px}
+.trust{margin-top:24px;padding:16px 0;gap:16px}
+.stamp,.stamp.fresh,.stamp.stale{border-color:var(--ink-3);color:var(--ink-2)}
+.stamp.fresh{border-color:var(--amber);color:var(--ink)}
+.trust h3{font:600 calc(16px*var(--ts,1))/24px var(--f-body)}
+.trust p{font:400 calc(13px*var(--ts,1))/16px var(--f-body)}
+.dt-sec{margin-top:32px}
+.dt-sec h2{margin:0 0 8px}
+.dt-sec p{font:400 calc(16px*var(--ts,1))/24px var(--f-body)}
+.hl li{font:400 calc(16px*var(--ts,1))/24px var(--f-body);gap:8px}
+.hl li .i{color:var(--ink-2);stroke-width:1.75}
+.hours{font:400 calc(16px*var(--ts,1))/24px var(--f-body)}
+.hours td{padding:8px 0}
+.hours tr.today td:first-child::after{font:600 calc(11px*var(--ts,1))/16px var(--f-body);letter-spacing:0;text-transform:none;padding:0 8px;border-radius:999px}
+.dt-deal{border-radius:16px;background:color-mix(in srgb,var(--ink) 6%,transparent)}
+.dt-deal b{color:var(--ink)}
+.been-box{border-radius:16px;background:color-mix(in srgb,var(--ink) 6%,transparent)}
+.been-box .bb-l{color:var(--ink)}
+.dt-bar{padding:16px 16px calc(16px + var(--sab));gap:8px;background:var(--glass-solid);-webkit-backdrop-filter:blur(24px);backdrop-filter:blur(24px);border-top:1px solid var(--glass-edge)}
+.dt-bar .btn-primary{height:56px}
+.btn-sq{height:56px;min-width:56px;border-radius:999px;border:0;background:color-mix(in srgb,var(--ink) 8%,transparent);box-shadow:inset 0 0 0 1px var(--glass-edge);color:var(--ink);font:500 calc(11px*var(--ts,1))/16px var(--f-body);padding:0 8px}
+.btn-sq .i{width:20px;height:20px;stroke-width:1.75}
+.dt-top .fab{width:44px;height:44px}
+
+/* ---- 12.4-12.6 Filters, Location, When ---- */
+.fsec{padding-top:24px}
+.fsec + .fsec{border-top:1px solid var(--rule)}
+.panel.loc.first .p-title{font:700 calc(44px*var(--ts,1))/calc(48px*var(--ts,1)) var(--f-display);letter-spacing:-.02em}
+.p-body input[type="date"],.p-body input[type="datetime-local"],.p-body input[type="text"],.p-body input[type="search"],.p-body textarea,.field input{min-height:48px;border-radius:16px;background:var(--paper-2);border:1px solid var(--rule);color:var(--ink);font:400 calc(16px*var(--ts,1))/24px var(--f-body)}
+
+/* ---- 12.7 Saved: the empty state ---- */
+.empty h3,.empty h4,.fr-none{font:700 calc(24px*var(--ts,1))/32px var(--f-display);letter-spacing:-.01em;color:var(--ink)}
+.empty p{font:400 calc(16px*var(--ts,1))/24px var(--f-body);color:var(--ink-2)}
+
+/* ---- 12.8 Trip: night poster with the warm glow, no orange gradient ---- */
+.tp-poster,.tp-poster[data-city]{background:radial-gradient(90% 70% at 70% 100%,rgba(255,181,71,.30),transparent 60%),radial-gradient(60% 50% at 20% 0%,rgba(255,240,220,.06),transparent 70%),#0B0E16;color:#F4F1EA;box-shadow:inset 0 0 0 1px var(--glass-edge)}
+.tp-bar,.tp-bar[data-city]{background:var(--glass);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);box-shadow:inset 0 0 0 1px var(--glass-edge);color:var(--ink)}
+.it-gen{background:color-mix(in srgb,var(--ink) 5%,transparent);border-color:var(--rule)}
+.gcover,.ga-hero,.gtcover,.ncover,.lph{background:radial-gradient(90% 70% at 70% 100%,rgba(255,181,71,.22),transparent 60%),var(--night-2)}
+.thumb,.cover{background:var(--night-2);color:var(--ink-3)}
+
+/* ---- 12.9 Theme ---- */
+.th-mini{box-shadow:inset 0 0 0 1px var(--rule-strong)}
+.th-sw button[aria-pressed="true"] .th-mini{box-shadow:0 0 0 2px var(--pg-paper),0 0 0 4px var(--ink)}
+.th-lab{margin:24px 0 8px}
+
+/* ---- 12.11 About / tip / feedback: body 16/24, 24 between paragraphs ---- */
+.p-body.about p{font:400 calc(16px*var(--ts,1))/24px var(--f-body);margin:0 0 16px}
+.p-body.about h3{font:600 calc(13px*var(--ts,1))/16px var(--f-body);color:var(--ink-2);margin:24px 0 8px;letter-spacing:0;text-transform:none}
+
+/* ---- 12.13 Taste deck: no lime; answers read as ink / amber on glass ---- */
+.taste{--rail-bg:var(--glass);--rail-ring:var(--glass-edge);--rail-ico:#F4F1EA;--sw-yes:#F4F1EA;--sw-yes-on:#0B0E16;--sw-no:#CFC9BE;--sw-no-on:#0B0E16;--sw-love:#FFB547;--sw-love-on:#15110A;--sw-never:#121624;--sw-never-on:#F4F1EA}
+[data-skin="sorbet"] .taste{--sw-yes:#14161F;--sw-yes-on:#FFFFFF;--sw-love:#FFB547;--sw-love-on:#15110A}
+.tk-card[data-dir="yes"]{box-shadow:0 12px 32px rgb(0 0 0 / .18),inset 0 0 0 3px var(--ink)}
+.tk-stamp.yes{color:#F4F1EA}.tk-stamp.love{color:#FFB547}
+.tk-b.yes{background:var(--ink);color:var(--paper)}
+.tk-tile.on{box-shadow:0 0 0 3px var(--ink)}
+.tk-tick{background:var(--ink);color:var(--paper)}
+.taste input[type="range"]{accent-color:var(--ink)}
+
+/* ---- 12.16 Surprise: the name is the hero ---- */
+.board-k{font:600 calc(13px*var(--ts,1))/16px var(--f-body);letter-spacing:0;text-transform:none;color:var(--ink-2)}
+.board-name span{font:700 calc(44px*var(--ts,1))/calc(48px*var(--ts,1)) var(--f-display);letter-spacing:-.02em;text-transform:none;color:var(--ink)}
+@media (max-width:360px){ .board-name span{font-size:calc(36px*var(--ts,1));line-height:calc(40px*var(--ts,1))} }
+.board-line{font:400 calc(16px*var(--ts,1))/24px var(--f-body);color:var(--ink-2)}
+.board-line.warn{color:var(--ink);font-weight:600}
+.board-btns{gap:8px;margin-top:24px}
+.board-btns .go{height:56px;border-radius:999px;background:var(--amber);color:var(--on-amber);box-shadow:none;font:600 calc(16px*var(--ts,1))/24px var(--f-body)}
+.board-btns .no{height:56px;border-radius:999px;background:none;color:var(--ink);font:600 calc(16px*var(--ts,1))/24px var(--f-body)}
+.surprise .disc{background:var(--amber);color:var(--on-amber)}
+
+/* ---- 12.17 Poll: rows without boxes, a 2 px ink rule for mine / the leader ---- */
+.pl-card{gap:16px;padding:16px 0 16px 16px;border:0;border-left:2px solid transparent;border-radius:0;background:none;box-shadow:none;border-bottom:1px solid var(--rule)}
+.pl-card.mine,.pl-card.lead{border-left-color:var(--ink)}
+.pl-card h3{font:600 calc(16px*var(--ts,1))/24px var(--f-body)}
+.pl-bar{height:auto;margin:8px 0 0;padding-bottom:8px;border-radius:0;background:none;overflow:visible}
+.pl-bar::after{content:"";position:absolute;left:0;right:0;bottom:0;height:4px;border-radius:2px;background:color-mix(in srgb,var(--ink) 12%,transparent)}
+.pl-bar i,.pl-card.lead .pl-bar i{top:auto;bottom:0;height:4px;border-radius:2px;background:var(--ink);z-index:1}
+.pl-bar span{padding:0;font:500 calc(13px*var(--ts,1))/16px var(--f-body);color:var(--ink-2)}
+.pl-vote{border-radius:999px;border:1px solid var(--ink);font:600 calc(16px*var(--ts,1))/24px var(--f-body)}
+.pl-vote[aria-pressed="true"]{background:var(--amber);border-color:var(--amber);color:var(--on-amber)}
+.pl-facts .dot.open,.pl-facts .dot.soon{background:var(--amber)}
+
+/* 12.14 taste result: the character name is the hero (Display 44); its colour becomes a soft glow on night instead of a flat block */
+.ty-hero{background:radial-gradient(70% 60% at 60% 70%,color-mix(in srgb,var(--type) 50%,transparent),transparent 72%),radial-gradient(90% 50% at 50% 100%,rgba(255,181,71,.12),transparent 70%),#121624;border-radius:0 0 24px 24px}
+.ty-name{font:700 calc(44px*var(--ts,1))/calc(48px*var(--ts,1)) var(--f-display);letter-spacing:-.02em}
+@media (max-width:359px){ .ty-name{font-size:calc(36px*var(--ts,1));line-height:calc(40px*var(--ts,1))} }
+.ty-kinds{font:400 calc(13px*var(--ts,1))/16px var(--f-body)}
+.ty-foot{background:var(--glass-solid);-webkit-backdrop-filter:blur(24px);backdrop-filter:blur(24px);border-top:1px solid var(--glass-edge);padding:16px 16px calc(16px + var(--sab))}
+.ty-foot .btn-primary{height:56px}
+
+/* 12.12 guides: the cover is the hero, the title sits on its scrim in Display 44, numbered stops in ink (amber only on the one action) */
+.ga-circ,.ga-psave{background:var(--glass);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);box-shadow:0 8px 16px -8px rgba(0,0,0,.5),inset 0 0 0 1px var(--glass-edge);color:var(--ink)}
+.ga-psave{width:44px;height:44px}
+.ga-hero{aspect-ratio:auto;height:min(56vh,520px);min-height:280px}
+.ga-hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:60%;z-index:1;pointer-events:none;background:linear-gradient(180deg,rgba(11,14,22,0) 0,rgba(11,14,22,.55) 55%,var(--paper) 100%)}
+.ga-body{position:relative;z-index:2;margin-top:-96px;padding:0 var(--edge) 0}
+.ga-kick{font:500 calc(13px*var(--ts,1))/16px var(--f-body);letter-spacing:0;text-transform:none;color:var(--ink-2)}
+.ga-body h1,[data-skin="night"] .ga-body h1{margin:8px 0 0;font:700 calc(44px*var(--ts,1))/calc(48px*var(--ts,1)) var(--f-display);letter-spacing:-.02em;text-shadow:0 2px 24px rgba(0,0,0,.45)}
+@media (max-width:359px){ .ga-body h1,[data-skin="night"] .ga-body h1{font-size:calc(36px*var(--ts,1));line-height:calc(40px*var(--ts,1))} }
+.ga-when,.ga-sum,.gart .s{font:600 calc(13px*var(--ts,1))/16px var(--f-body)}
+.gart .s.open,.gart .s.soon{color:var(--ink)}
+.ga-sum .dot,.gart .s.open .dot,.gart .s.soon .dot{color:var(--amber)}
+.ga-intro{margin:16px 0 0;font:400 calc(16px*var(--ts,1))/24px var(--f-body)}
+.le{padding:24px 0}
+.le.hot .lph{box-shadow:0 0 0 2px var(--ink)}
+.le.pulse .lph{box-shadow:0 0 0 4px var(--ink)}
+.rank{font:700 calc(24px*var(--ts,1))/32px var(--f-display);color:var(--ink)}
+.gart .age{border-radius:999px;font:500 calc(11px*var(--ts,1))/16px var(--f-body);padding:0 8px}
+.gst .rail b{background:var(--ink);color:var(--paper);font:700 calc(13px*var(--ts,1))/calc(28px*var(--ts,1)) var(--f-body)}
+.glab{font:600 calc(13px*var(--ts,1))/16px var(--f-body);color:var(--ink-2)}
+
+/* 12.15 weather: the temperature is the hero; hourly strip without boxes; shared toggles */
+.wx-now > b{font:700 calc(44px*var(--ts,1))/calc(48px*var(--ts,1)) var(--f-display);letter-spacing:-.02em}
+.wx-cond{font:600 calc(16px*var(--ts,1))/24px var(--f-body)}
+.wx-det,.wx-foot,.wx-off.small{font:400 calc(13px*var(--ts,1))/16px var(--f-body);color:var(--ink-2)}
+.wx-hours{gap:8px;margin:16px 0 8px}
+.wx-hours li{background:none;border-radius:0;font:500 calc(13px*var(--ts,1))/16px var(--f-body);color:var(--ink-2)}
+.wx-hours b{font:600 calc(16px*var(--ts,1))/24px var(--f-body)}
+.wx-hours small{font:500 calc(13px*var(--ts,1))/16px var(--f-body)}
+.wx-days button{font:400 calc(16px*var(--ts,1))/24px var(--f-body)}
+.wx-sw{font:600 calc(16px*var(--ts,1))/24px var(--f-body)}
+.wx-sw i{width:52px;height:32px;border-radius:16px;background:transparent;box-shadow:inset 0 0 0 1.5px var(--ink-2)}
+.wx-sw i::after{top:5px;left:5px;width:22px;height:22px;background:var(--ink-2)}
+.wx-sw[aria-checked="true"] i{background:var(--ink);box-shadow:none}
+.wx-sw[aria-checked="true"] i::after{background:var(--paper);transform:translateX(20px)}
+/* the last uppercase, tracked labels become Label 13 sentence case */
+.fsec-h,.tp-k,.it-dw,.it-orl,.tp-res .tp-rh,.kicker,.both .k{font:600 calc(13px*var(--ts,1))/16px var(--f-body);letter-spacing:0;text-transform:none}
+
+/* When sheet: the long explanation reads as one small label; the (i) stays in words */
+#pSmallBody .hint{font:400 calc(13px*var(--ts,1))/16px var(--f-body);color:var(--ink-2);margin:16px 0 0}
+.flabel{font:600 calc(13px*var(--ts,1))/16px var(--f-body);color:var(--ink-2);letter-spacing:0;text-transform:none}
+/* detail: "I've been here" is a secondary ink outline pill; amber stays for the one main action in the bar */
+.dt-acts .mini-btn{min-height:44px}
+.dt-acts .been-go{background:none;color:var(--ink);border:1px solid var(--ink)}
+
+/* Home taste card (leftover from step 1): Start is ink, not amber (the amber stays on "Browse everything") */
+.tcard{gap:16px;padding:16px;border-radius:24px;background:color-mix(in srgb,var(--ink) 5%,transparent);box-shadow:inset 0 0 0 1px var(--rule)}
+.tcard h3{font:600 calc(16px*var(--ts,1))/24px var(--f-body)}
+.tcard p{font:400 calc(13px*var(--ts,1))/16px var(--f-body)}
+.tcard .acts{margin-top:16px}
+.tcard .go{height:44px;padding:0 24px;background:var(--ink);color:var(--paper);font:600 calc(16px*var(--ts,1))/24px var(--f-body)}
+.tcard .no{font:600 calc(13px*var(--ts,1))/16px var(--f-body);text-decoration:none}
+
+@media (prefers-reduced-motion:reduce){ #pSmall:has(.confirm2){transition:none} }
+</style>
 <meta name="claude:viewport-fit-sides" content="cover">
 
 <!-- glyph + icon symbols (copied from design/mockup.html, plus list/close/globe/info) -->
@@ -2275,16 +2731,16 @@ html[data-ts="xl"]{--ts:1.3}
     <symbol id="i-check" viewBox="0 0 24 24"><path d="M4.5 12.5l5 5 10-11"/></symbol>
     <symbol id="i-up" viewBox="0 0 24 24"><path d="M7.5 10.5 11 3.6a2.1 2.1 0 0 1 2.6 2.4l-.7 3.5h5a2 2 0 0 1 2 2.4l-1.1 6a2.5 2.5 0 0 1-2.4 2.1H7.5zM7.5 10.5H4V20h3.5"/></symbol>
     <symbol id="i-down" viewBox="0 0 24 24"><g transform="rotate(180 12 12)"><path d="M7.5 10.5 11 3.6a2.1 2.1 0 0 1 2.6 2.4l-.7 3.5h5a2 2 0 0 1 2 2.4l-1.1 6a2.5 2.5 0 0 1-2.4 2.1H7.5zM7.5 10.5H4V20h3.5"/></g></symbol>
-    <!-- v5.4 kind icons (owner 2026-11-13: "the icon itself is the shape"): solid silhouettes, each a different object, holes cut with evenodd.
+    <!-- v5.55 design preview (spec 7): the kind icons are line icons now (same ids, one stroke 1.75, currentColor). Was (v5.4): solid silhouettes, each a different object, holes cut with evenodd.
          Every part carries its own fill/stroke, so they draw the same inside outline-styled svgs. Used by the tiles, pins, thumbs and cards. -->
-    <symbol id="k-limited" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M3.5 5.5h17A1.5 1.5 0 0 1 22 7v2.8a2.2 2.2 0 0 0 0 4.4V17a1.5 1.5 0 0 1-1.5 1.5h-17A1.5 1.5 0 0 1 2 17v-2.8a2.2 2.2 0 0 0 0-4.4V7a1.5 1.5 0 0 1 1.5-1.5zM14.6 7.5h1.6v2.3h-1.6zM14.6 10.85h1.6v2.3h-1.6zM14.6 14.2h1.6v2.3h-1.6z"/></symbol>
-    <symbol id="k-play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 6h10c3.3 0 5 2.5 5.6 6.2l.7 4.2c.4 2.4-2.3 3.6-4 1.9l-2.5-2.5H7.2l-2.5 2.5c-1.7 1.7-4.4.5-4-1.9l.7-4.2C2 8.5 3.7 6 7 6zM6 8.4h1.7v1.75h1.75v1.7H7.7v1.75H6v-1.75H4.25v-1.7H6zM17.5 12.4a1.3 1.3 0 1 0-2.6 0a1.3 1.3 0 1 0 2.6 0zM19.9 10a1.3 1.3 0 1 0-2.6 0a1.3 1.3 0 1 0 2.6 0z"/></symbol>
-    <symbol id="k-look" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M12 2.2l9.8 5.2v1.8H2.2V7.4zM13 6.3a1 1 0 1 0-2 0a1 1 0 1 0 2 0zM3.6 10.4H7v7.2H3.6zM10.3 10.4h3.4v7.2h-3.4zM17 10.4h3.4v7.2H17zM2.2 18.6h19.6v2.6H2.2z"/></symbol>
-    <symbol id="k-nature" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M4.6 19.4C4.6 9.8 10 3.6 20.6 3.4C20.4 14 14.2 19.4 4.6 19.4zM7.4 17.6l9-9 .8.8-9 9z"/><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="M3 21l3.2-3.2"/></symbol>
-    <symbol id="k-eat" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M2.8 3.5h18.4l-8.1 9.3v5.9h3.6a1.3 1.3 0 0 1 1.3 1.3v1.2H6v-1.2a1.3 1.3 0 0 1 1.3-1.3h3.6v-5.9zM17 6.6a1.4 1.4 0 1 0-2.8 0a1.4 1.4 0 1 0 2.8 0z"/></symbol>
-    <symbol id="k-shows" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M12 2a3.6 3.6 0 0 1 3.6 3.6v4.8a3.6 3.6 0 0 1-7.2 0V5.6A3.6 3.6 0 0 1 12 2zM10.1 5.9h3.8v1.3h-3.8zM10.1 8.5h3.8v1.3h-3.8z"/><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="M5.2 11a6.8 6.8 0 0 0 13.6 0M12 18v3.2M8.2 21.4h7.6"/></symbol>
-    <symbol id="k-make" viewBox="0 0 24 24"><g transform="rotate(45 12 12)" fill="currentColor" stroke="none"><path d="M9.3 4.4V3.7a2.7 2.7 0 0 1 5.4 0v.7z"/><rect x="9.3" y="5.8" width="5.4" height="10.4"/><path d="M9.3 17.5h5.4L12 23z"/></g></symbol>
-    <symbol id="k-relax" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M2 10.8h20v1.4c0 4.2-3.2 6.8-7.2 6.8H9.2C5.2 19 2 16.4 2 12.2z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M6.6 19l-1 2.4M17.4 19l1 2.4M8 8.4c-1.2-1.3 1.2-2.2 0-3.4s1.2-2.2 0-3.4M12 8.4c-1.2-1.3 1.2-2.2 0-3.4s1.2-2.2 0-3.4M16 8.4c-1.2-1.3 1.2-2.2 0-3.4s1.2-2.2 0-3.4"/></symbol>
+    <symbol id="k-limited" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 7h17v3.2a1.8 1.8 0 0 0 0 3.6V17h-17v-3.2a1.8 1.8 0 0 0 0-3.6z"/><path d="M14.5 7.5v1.5M14.5 11.2v1.6M14.5 15v1.5"/></g></symbol>
+    <symbol id="k-play" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 7h9a4.5 4.5 0 0 1 4.4 3.6l.9 4.6a2.2 2.2 0 0 1-3.8 1.9L15.6 15H8.4L6 17.1a2.2 2.2 0 0 1-3.8-1.9l.9-4.6A4.5 4.5 0 0 1 7.5 7z"/><path d="M7.5 9.6v3.2M5.9 11.2h3.2M15.6 10.2h.01M17.8 12.2h.01"/></g></symbol>
+    <symbol id="k-look" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 9h17M4.5 9 12 4l7.5 5M6 9v8M10 9v8M14 9v8M18 9v8M3.5 17.5h17M3 20.5h18"/></g></symbol>
+    <symbol id="k-nature" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19.5C5 10 10.5 4.5 20 4.5 20 14 14.5 19.5 5 19.5z"/><path d="M5 19.5 13 11.5M3.5 21 5 19.5"/></g></symbol>
+    <symbol id="k-eat" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4.5h16l-8 8.5z"/><path d="M12 13v7.5M8 20.5h8M7 7.5h10M15.5 4.5l2.5-2.5"/></g></symbol>
+    <symbol id="k-shows" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M8.5 21h7"/></g></symbol>
+    <symbol id="k-make" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l4.2-1L19 8.2 15.8 5 5 15.8z"/><path d="M13.8 7l3.2 3.2"/></g></symbol>
+    <symbol id="k-relax" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 17.5c2.8 2 14.2 2 17 0"/><path d="M8 14c-1.6-1.8 1.6-3.2 0-5s1.6-3.2 0-5M12 14c-1.6-1.8 1.6-3.2 0-5s1.6-3.2 0-5M16 14c-1.6-1.8 1.6-3.2 0-5s1.6-3.2 0-5"/></g></symbol>
     <symbol id="i-palette" viewBox="0 0 24 24"><path d="M12 3.5a8.5 8.5 0 0 0 0 17c1.3 0 1.9-.8 1.9-1.7 0-1.1-.9-1.5-.9-2.5 0-1 .8-1.7 1.9-1.7h2.2a3.4 3.4 0 0 0 3.4-3.4C20.5 7 16.7 3.5 12 3.5z"/><circle cx="7.6" cy="11.6" r="1.2" fill="currentColor"/><circle cx="10" cy="7.6" r="1.2" fill="currentColor"/><circle cx="14.6" cy="7.6" r="1.2" fill="currentColor"/></symbol>
     <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="3.8"/><path d="M4.5 20.2c1.2-3.6 4.1-5.5 7.5-5.5s6.3 1.9 7.5 5.5"/></symbol>
     <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20.3S3.8 15.4 3.8 9.4A4.3 4.3 0 0 1 12 7.3a4.3 4.3 0 0 1 8.2 2.1c0 6-8.2 10.9-8.2 10.9z"/></symbol>
@@ -2341,7 +2797,8 @@ html[data-ts="xl"]{--ts:1.3}
     <div class="applied" id="applied" hidden></div>
     <div class="sh-scroll" id="sheetScroll"><div id="listRoot"><p class="loading">Loading...</p></div></div>
   </section>
-  <section id="home" class="home" aria-label="Three picks"><div id="homeRoot"><p class="loading">Loading...</p></div></section>
+  <section id="home" class="home" aria-label="Three picks"><div class="hero" aria-hidden="true"><svg class="hero-sky" viewBox="0 0 390 600" preserveAspectRatio="xMidYMax slice" focusable="false"><g fill="#070A14"><path d="M0 600V452h34v-40h30v40h22V380h40v220z"/><rect x="132" y="318" width="34" height="282" rx="17"/><rect x="176" y="300" width="34" height="300" rx="17"/><path d="M222 600V404h46V358h36v242z"/><path d="M314 600V430h30v-34h46v204z"/></g><g fill="#FFB547" opacity=".5"><rect x="44" y="424" width="2" height="3"/><rect x="100" y="396" width="2" height="3"/><rect x="112" y="430" width="2" height="3"/><rect x="142" y="342" width="2" height="3"/><rect x="154" y="376" width="2" height="3"/><rect x="146" y="410" width="2" height="3"/><rect x="186" y="330" width="2" height="3"/><rect x="198" y="360" width="2" height="3"/><rect x="190" y="402" width="2" height="3"/><rect x="236" y="420" width="2" height="3"/><rect x="252" y="446" width="2" height="3"/><rect x="286" y="374" width="2" height="3"/><rect x="294" y="414" width="2" height="3"/><rect x="330" y="446" width="2" height="3"/><rect x="356" y="412" width="2" height="3"/><rect x="372" y="440" width="2" height="3"/></g></svg><picture class="hero-ph"><source media="(min-width:768px)" srcset="photos/hero/hero-dusk-wide-1440x960.jpg" width="1440" height="960"><img id="heroImg" src="photos/hero/hero-dusk-phone-750x1000.jpg" width="750" height="1000" alt="" fetchpriority="high" decoding="async" onload="this.parentNode.parentNode.classList.add('on')" onerror="document.getElementById('home').classList.add('hero-off')"></picture></div><div id="homeRoot"><p class="loading">Loading...</p></div></section>
+  <script>/* v5.55 design preview (spec 4.4): no hero photo after 8 s (slow phone, the claude.ai copy) = the drawn dusk skyline */ setTimeout(function(){ try { var im = document.getElementById('heroImg'); if (im && !(im.complete && im.naturalWidth > 0)) document.getElementById('home').classList.add('hero-off'); } catch (e) {} }, 8000);</script>
   <div class="mapbar"><button class="pillbtn" id="mapBack" type="button" aria-label="Back"><svg class="i"><use href="#i-back"/></svg>Back</button><button class="pillbtn" id="mapList" type="button"><svg class="i"><use href="#i-list"/></svg>List</button><button class="fab" id="mapTheme" type="button" data-act="theme" aria-label="Theme"><svg class="i"><use href="#i-palette"/></svg></button></div>
   <button class="mapcard" id="mapCard" type="button" hidden></button>
   <span class="mapcredit">Map data: City of Chicago</span>
@@ -2411,7 +2868,8 @@ html[data-ts="xl"]{--ts:1.3}
 'use strict';
 
 var APP_NAME = 'Off-Grid';  // THE app name: page title, wordmark, About and the share text all read this one constant. The owner picked "Off-Grid" as the working name (2026-11-13).
-var VERSION = 'v5.54 (2027-01-01)';   // v5.54: self-test only: V537B3-R1 allows an unsure-end event on top when nothing else is open (late night); V550-R4 uses a fixed plain day (failed on New Year's Day).
+var VERSION = 'v5.55 (2027-01-01)';   // v5.55 design preview: Dusk Home (design/2027-01-01-home-redesign-spec.md); not released
+var VERSION_554 = 'v5.54 (2027-01-01)';   // v5.54: self-test only: V537B3-R1 allows an unsure-end event on top when nothing else is open (late night); V550-R4 uses a fixed plain day (failed on New Year's Day).
 // was:   // v5.53: idea "through <date>" no longer reads as next year's date in early January (Riverwalk idea showed after Dec 27).
 // was:   // v5.52: feedback box (footer link -> sheet, hidden until feedback_ready()), Filters "With kids" heading hidden without chips.
 // was: v5.51 (2026-12-18);   // v5.51: Japanese fully on (UI tables, status words, trip / group / itinerary / About, city words).
@@ -6883,11 +7341,13 @@ function cityNameL(slug, lang){ var l = isLang(lang) ? lang : LANG, s = slug || 
 var PRICE_UNIT_L = {'per person':['$1 с человека', '每人 $1', '1인 $1'], 'per adult':['$1 за взрослого', '成人 $1', '성인 $1'], 'per car':['$1 за машину', '每车 $1', '차량당 $1'], 'per game':['$1 за игру', '每局 $1', '게임당 $1'],
   'per hour':['$1 в час', '每小时 $1', '시간당 $1'], 'per group':['$1 за группу', '每组 $1', '그룹당 $1'], 'per couple':['$1 за пару', '每对 $1', '커플당 $1'], 'per attraction':['$1 за аттракцион', '每项 $1', '어트랙션당 $1'], 'per session':['$1 за сеанс', '每场 $1', '회당 $1'], 'per ticket':['$1 за билет', '每张票 $1', '티켓당 $1'], 'per ride':['$1 за поездку', '每次 $1', '1회 탑승 $1'],
   'per vehicle':['$1 за машину', '每辆车 $1', '차량당 $1', '車1台あたり$1'], 'per lesson':['$1 за урок', '每节课 $1', '레슨당 $1', '1レッスンあたり$1'],
-  'per adult ride':['$1 за поездку для взрослого', '成人每次 $1', '성인 1회 탑승 $1', '大人1回乗車$1']};   // v5.52: LA units (ja given here, 4th slot)
+  'per adult ride':['$1 за поездку для взрослого', '成人每次 $1', '성인 1회 탑승 $1', '大人1回乗車$1'],
+  'per lane':['$1 за дорожку', '每条球道 $1', '레인당 $1', 'レーン1本あたり$1'], 'per tasting':['$1 за дегустацию', '每次品尝 $1', '시식 1회 $1', '1回の試食$1'],
+  'per bay per hour':['$1 за отсек в час', '每个打位每小时 $1', '베이당 시간당 $1', '1ベイ1時間あたり$1'], 'per person per game':['$1 с человека за игру', '每人每局 $1', '1인 게임당 $1', '1人1ゲームあたり$1']};   // v5.55: LA staples units (bowling, golf bays, tastings)   // v5.52: LA units (ja given here, 4th slot)
 var RESIDENTS_L = {IL:['жителей Иллинойса', '伊利诺伊州居民', '일리노이 주민'], Chicago:['жителей Чикаго', '芝加哥居民', '시카고 주민']};
 function trStatus37(part, ix){ // -> the part in the language, or null (not one of these)
   var m;
-  if ((m = /^(\$[\d.,]+) (per [a-z]+(?: [a-z]+)?)$/.exec(part)) && PRICE_UNIT_L[m[2]]) /* v5.52: two-word units too ("per adult ride", LA) */ return PRICE_UNIT_L[m[2]][ix].replace('$1', function(){ return m[1]; });
+  if ((m = /^(\$[\d.,]+) (per [a-z]+(?: [a-z]+){0,3})$/.exec(part)) && PRICE_UNIT_L[m[2]]) /* v5.52: two-word units too ("per adult ride", LA) */ return PRICE_UNIT_L[m[2]][ix].replace('$1', function(){ return m[1]; });
   if ((m = /^(Free|Deal) for (IL|Chicago) residents$/.exec(part))) { var who = RESIDENTS_L[m[2]][ix]; return m[1] === 'Free' ? ['Бесплатно для ' + who, who + '免费', who + ' 무료', who + 'は無料'][ix] : ['Скидка для ' + who, who + '特惠', who + ' 할인', who + 'は割引'][ix]; }
   if ((m = /^(IL|Chicago) residents$/.exec(part))) return [RESIDENTS_L[m[1]][0].replace(/^жителей/, 'для жителей'), RESIDENTS_L[m[1]][1], RESIDENTS_L[m[1]][2], RESIDENTS_L[m[1]][3] + '向け'][ix];
   return null;
@@ -8716,7 +9176,7 @@ var MAP_ROLES = { // role: [std-light, std-dark, night, sorbet-light, sorbet-dar
   roadText:['#474C54', '#B0B6BE', '#CEC8DE', '#544A62', '#C6BDD2'], roadHalo:['#FFFFFF', '#202226', '#100E18', '#FFFFFF', '#1C1923'],
   placeText:['#3A3F46', '#C3C8CE', '#ECE8F5', '#352D40', '#E8E1EF'], hoodText:['#656A73', '#8E949C', '#A79FBD', '#70667E', '#A399B0'],
   placeHalo:['rgba(255,255,255,.9)', 'rgba(32,34,38,.9)', 'rgba(16,14,24,.9)', 'rgba(255,255,255,.9)', 'rgba(28,25,35,.9)'],
-  waterText:['#1F5585', '#7FA0C8', '#8FA6FF', '#42529A', '#9DAAEA'], ring:['#2E6BD8', '#8AB4F8', '#C6FF3D', '#A82E58', '#FF9EC4'],
+  waterText:['#1F5585', '#7FA0C8', '#8FA6FF', '#42529A', '#9DAAEA'], ring:['#2E6BD8', '#8AB4F8', '#FFB547', '#A82E58', '#FF9EC4'],
   cta:[0.62, 0.58, 0.58, 0.62, 0.58]
 };
 var MAP_PAL = {};
@@ -10534,11 +10994,12 @@ function renderHome(res, vm, picks){
   var root = $('homeRoot'); if (!root) return;
   var p = res.p, who = S.f.who, lab = locName(S.loc), acc = locRoughHint(S.loc), h = '', ttl = homeTitle(res);
   var ttlL = LANG === 'en' ? ttl : ttl === 'Three for right now' ? i18t('home.now') : ttl === 'Three for today' ? i18t('home.today') : ttl === 'Three for tonight' ? i18t('hc.ttlTonight') : ttl;   // v5.21 (other titles stay English for now)   // v5.11: "near Lincoln Park"; only a rough reading says so
+  h += '<div class="hm-hero dusk">';   // v5.55 design preview: the part over the photo (top row, headline, Panels A and B) keeps the Dusk tokens in every mode
   h += '<div class="hm-brandrow">' + brandHTML(24, 16) + homeIconsHTML(Acct.state, acctName(), Acct.user, acctType()) + '</div>';
   h += todayCardHTML();   // v5.50 (sim #2)
   h += tripBarHTML();   // v5.26: trip mode on: "Oʻahu trip · from <home base>" + Exit   // v5.15: row 1 = the logo + the icon buttons; the title gets the full width below
   h += '<div class="hm-top"><div><h1 class="hm-title">' + esc(ttlL) + '</h1>' +
-    '<button class="hm-sub" type="button" data-act="loc" aria-label="Where: ' + esc(nearWordsL(S.loc)) + (acc ? '. ' + esc(acc) : '') + '. Change"><span>' + (UI.tonight ? (UI.today ? '' : esc(tx('hc.from', 'from {t}', {t:fmtTime(TONIGHT_MIN, LANG)})) + ' · ') : UI.today ? homeWhenBit(ttl) : UI.anyDay ? esc(fmtDayDate(UI.anyDay, cparts(nowMs()).key)) + ' · any time · ' : UI.planning ? esc(fmtTime(p.min)) + ' · ' : '') + esc(nearWordsL(S.loc)) + (acc ? ' <small class="acc rough">' + esc(acc) + '</small>' : '') + '</span>' + glyphSvg('i-chev') + '</button></div>' + wxChipHTML() + '</div>';   // v5.20: the weather chip at the right end of the title row   // v5.12 account button: moved up into the brand row in v5.15
+    '<button class="hm-sub" type="button" data-act="loc" aria-label="Where: ' + esc(nearWordsL(S.loc)) + (acc ? '. ' + esc(acc) : '') + '. Change">' + glyphSvg('i-pin') + '<span>' + (UI.tonight ? (UI.today ? '' : esc(tx('hc.from', 'from {t}', {t:fmtTime(TONIGHT_MIN, LANG)})) + ' · ') : UI.today ? homeWhenBit(ttl) : UI.anyDay ? esc(fmtDayDate(UI.anyDay, cparts(nowMs()).key)) + ' · any time · ' : UI.planning ? esc(fmtTime(p.min)) + ' · ' : '') + esc(nearWordsL(S.loc)) + (acc ? ' <small class="acc rough">' + esc(acc) + '</small>' : '') + '</span>' + glyphSvg('i-chev') + '</button></div>' + wxChipHTML() + '</div>';   // v5.20: the weather chip at the right end of the title row   // v5.12 account button: moved up into the brand row in v5.15
   // v5.37-b2: a "Free" chip on Home (persona study: 11 wanted it), and a chip that is off and would show 0 at the chosen time is left out
   var hzT = res.T, hzC = ctxNow(), hzS = curSel();
   var homeZero = function(F2){ return DATA_LOADED && countView(DATA, hzT, ext(hzC, {mode:F2.mode}), F2, hzS, UI.sub) === 0; };
@@ -10548,22 +11009,26 @@ function renderHome(res, vm, picks){
     return !homeZero(ext(S.f, {who:w2}));
   }).map(function(x){ return '<button class="qchip" type="button" data-who="' + x[0] + '" aria-pressed="' + !!who[x[0]] + '">' + esc(i18t(x[1])) + '</button>'; }).join('');   // v5.21: words in the picked language
   // v5.41-c (Vegas personas SYNTHESIS #1-#3): one-tap time chips first, then who + Kids / Free / price (one shared filter state), then the kinds
+  h += '<div class="glass gA">';   // v5.55 Panel A (choose): when, who / price, the Only chip, the kinds
   h += homeWhenHTML();
   whoChips += homeFiltHTML(homeZero);
   if (whoChips) h += '<div class="hm-ctl hm-scroll hm-who" role="group" aria-label="Who is coming, kids and price">' + whoChips + '</div>';
-  h += homeCatsHTML(vm);
   var hsel = selCode(curSel());   // v5: the kinds picked in Browse also narrow the three; one chip says so and clears it
-  if (hsel) h += '<div class="hm-ctl"><button class="qchip selchip" type="button" data-act="clearsel" aria-pressed="true" aria-label="Only ' + esc(genreShort(hsel)) + '. Show everything">' + esc(LANG === 'en' ? 'Only ' + genreShort(hsel) : tx('hm.onlySel', 'Only {g}', {g:String(hsel).split('+').map(genreShortL).join(', ')})) + glyphSvg('i-close') + '</button></div>';
+  if (hsel) h += '<div class="hm-ctl hm-only"><button class="qchip selchip" type="button" data-act="clearsel" aria-pressed="true" aria-label="Only ' + esc(genreShort(hsel)) + '. Show everything">' + esc(LANG === 'en' ? 'Only ' + genreShort(hsel) : tx('hm.onlySel', 'Only {g}', {g:String(hsel).split('+').map(genreShortL).join(', ')})) + glyphSvg('i-close') + '</button></div>';
+  h += homeCatsHTML(vm);
+  h += '</div>';   // v5.55: end of Panel A
   if (!DATA_LOADED) {
-    h += dataWaitHTML();
+    h += '<div class="glass gB">' + dataWaitHTML() + '</div></div>';   // v5.55 Panel B holds the loading state; the second close ends .hm-hero
   } else {
     var hol = holidayName(p.key);
     var browseBtn = '<button class="hm-btn dark" type="button" data-act="browse">' + esc(i18t('home.browse')) + glyphSvg('i-right') + '</button>';   // v5.39: placed right under the three
+    h += '<div class="glass gB">';   // v5.55 Panel B (the three): notices, the lead pick, picks 2 and 3 (or the empty box)
     h += bandsHTML(p, false);   // v5.37-b4: holiday + past time in the picked language
     if (picks.length) {
       var hw = hardHidingWords(); if (hw.length) h += '<p class="band info tk-hiding">' + esc(tx('tk.hiding', 'Hiding {x}', {x:hw.map(function(w){ return tx('tk.hw.' + w, w); }).join(', ')})) + ' · <button class="linkbtn" type="button" data-act="tasteprof">' + esc(tx('tk.change', 'Change')) + '</button></p>';   // v5.12: a hard no is hiding things
       var farL = threeFarLine(picks, S.loc); if (farL) h += '<p class="hm-few hm-far">' + esc(farL) + '</p>';   // v5.41-d (personas #4: "say so when nothing is close")
       h += '<ul class="cards3">' + picks.map(cardHTML).join('') + '</ul>';
+      h += '</div></div>';   // v5.55: end of Panel B and of .hm-hero
       h += browseBtn;   // v5.39 (her: "The button see everything on home page is below blend... too much going on"): right under the three
       if (UI.threeN > picks.length) h += '<button class="hm-btn" type="button" data-act="more3">' + esc(i18t('home.more3')) + '</button>';
       // v5.39: the Blend card left Home (it stays on the friend's profile and in the account sheet); coupleHomeHTML() is kept for them
@@ -10579,6 +11044,7 @@ function renderHome(res, vm, picks){
       if (hsel) btn += ' ' + actBtn({attr:'data-act="clearsel"', label:LANG !== 'en' ? he551('he.showAll') : 'Show everything'});   // v5.1 (tester H1): clear the pick
       if (whoOn) btn += ' ' + actBtn({attr:'data-act="clearall"', label:LANG !== 'en' ? he551('he.clear') : 'Clear my filters'});
       h += '<div class="empty"><h3>' + esc(e.title) + '</h3>' + (e.body ? '<p>' + esc(e.body) + '</p>' : '') + '<div class="btns">' + btn + '</div></div>';
+      h += '</div></div>';   // v5.55: end of Panel B and of .hm-hero
       h += browseBtn;   // v5.39: right under the empty block
       h += homeHolHTML(vm, []);   // v5.38 fix
     }
@@ -10587,12 +11053,25 @@ function renderHome(res, vm, picks){
     h += tasteCardHTML();
     h += guidesHTML();   // v5.10 #86
     h += radarHTML(radarList(res.all.concat(res.beyond || []), cparts(nowMs())));   // v5.10 #26
-    h += '<p class="endnote">' + esc(i18L('end.rough', 'Travel times are rough.')) + ' <button class="linkbtn" type="button" data-act="tip">' + esc(i18L('end.tip', 'Send a tip')) + '</button> · <button class="linkbtn" type="button" data-act="about">' + esc(i18L('end.about', 'About')) + '</button>' + (wxDataOk() ? ' · ' + WX_ATTR_HTML : '') + '</p>' + fbFootHTML();   // v5.20: Open-Meteo attribution whenever its data is on screen
+    h += '<p class="endnote">' + esc(i18L('end.rough', 'Travel times are rough.')) + ' <button class="linkbtn" type="button" data-act="tip">' + esc(i18L('end.tip', 'Send a tip')) + '</button> · <button class="linkbtn" type="button" data-act="about">' + esc(i18L('end.about', 'About')) + '</button>' + (wxDataOk() ? ' · ' + WX_ATTR_HTML : '') + '</p>' + fbFootHTML() + heroCreditHTML();   // v5.55: the hero photo credit (spec 5.1)   // v5.20: Open-Meteo attribution whenever its data is on screen
   }
   if (h === UI.homeHTML) return;   // nothing changed: leave the photos alone
   UI.homeHTML = h;
   root.innerHTML = h;
   wireImages(root);
+  homeEnterOnce();   // v5.55 (spec 3.6): Panels A and B rise once per page load, never on re-renders
+}
+var HERO_ITEM = 'pd-lh-rooftop-londonhouse';   // v5.55 design preview: the item the Home hero photo is cut from (its credit opens it)
+function heroCreditHTML(){ // v5.55 (spec 5.1): Micro credit under the footer; a tap opens that place when it is in the list. English first (new key hm.heroCredit)
+  var w = tx('hm.heroCredit', 'Top photo: LondonHouse Chicago · Amy Ulivieri');
+  return '<p class="hm-credit">' + (findItem(HERO_ITEM) ? '<button class="linkbtn" type="button" data-open="' + HERO_ITEM + '">' + esc(w) + '</button>' : esc(w)) + '</p>';
+}
+function homeEnterOnce(){ // adds .hm-anim to #home for the first render with data only (not under reduced motion), then takes it off
+  if (UI.homeEntered || !DATA_LOADED) return false;
+  UI.homeEntered = true;
+  var hm = $('home'); if (!hm || reduceMotion()) return false;
+  hm.classList.add('hm-anim'); setTimeout(function(){ hm.classList.remove('hm-anim'); }, 700);
+  return true;
 }
 // v5.23 (her ask): the list keeps its place. A re-render (e.g. after "I've been here") puts each scroller back where it was;
 // callers that want the top still set scrollTop = 0 after refresh(). Opening a place page remembers the list spot and closing it puts it back.
@@ -15811,7 +16290,7 @@ function submitTip(){
    cff.skin night|sorbet (default night; a saved v1 'clear' or 'bold' counts as night), cff.theme auto|light|dark (unchanged; Night ignores it
    but never overwrites it, so going back to Sorbet restores her mode), cff.map standard|themed (default standard). The boot script in the
    head sets the same attributes before first paint. */
-var SKIN_FONTS = {night:'family=Unbounded:wght@500..700&family=Geist:wght@400..700', sorbet:'family=Fredoka:wght@500..700&family=Figtree:wght@400..800'};
+var SKIN_FONTS = {night:'family=Geologica:wght@400..700', sorbet:'family=Geologica:wght@400..700'};   // v5.55 design preview (spec 3.4 + 10): one family in every mode; the cffFonts link id stays
 var THEME_SAVED = true;   // false when storage refused a write ("Only for this visit.")
 function normSkin(v){ return v === 'sorbet' ? 'sorbet' : 'night'; }
 function normMode(v){ return v === 'light' || v === 'dark' ? v : 'auto'; }
@@ -15819,7 +16298,7 @@ function normMapMode(v){ return v === 'themed' ? 'themed' : 'standard'; }
 function currentSkin(){ return normSkin(document.documentElement.getAttribute('data-skin')); }
 function currentMode(){ return normMode(document.documentElement.getAttribute('data-theme')); }   // the attribute is the truth (set from cff.theme at boot)
 function fontsHref(skin){ return 'https://fonts.googleapis.com/css2?' + SKIN_FONTS[normSkin(skin)] + '&display=swap'; }
-function themeColorNow(){ try { return getComputedStyle(document.documentElement).getPropertyValue('--paper').trim() || '#0B0A10'; } catch (e) { return '#0B0A10'; } }
+function themeColorNow(){ try { return getComputedStyle(document.documentElement).getPropertyValue('--paper').trim() || '#0B0E16'; } catch (e) { return '#0B0E16'; } }
 function afterThemeChange(){
   var m = document.querySelector('meta[name="theme-color"]'); if (m) m.setAttribute('content', themeColorNow());
   applyMapTokens(); glApplyTheme();
@@ -18269,7 +18748,31 @@ function runSelfTest0(){
       eq('live street map: painted with the variant that should show', GLM.variant, mapVariant());
     } else info('street map not running here (' + (GLM.why || GLM.state) + '): the live-layer checks run on the website with #map=gl');
   });
-  block('v5.9 skins (Night, Sorbet) and the theme picker', function(){
+  block('v5.55 design preview: Dusk Home (hero, 2 glass panels, line icons, one font, amber)', function(){ // design/2027-01-01-home-redesign-spec.md
+    var de = document.documentElement, hm = $('home'), hero = hm && hm.querySelector('.hero'), pic = hero && hero.querySelector('picture.hero-ph img');
+    ok('V555-1 the hero sits in the static #home before #homeRoot (re-renders never reload it)', !!hero && hero.nextElementSibling === $('homeRoot') && !!pic && pic.getAttribute('alt') === '', hero ? hero.outerHTML.slice(0, 80) : 'no hero');
+    ok('V555-2 the hero photo is local (photos/hero/), the phone crop + a wide source for 768 px and up', !!pic && /^photos\/hero\/hero-dusk-phone-750x1000\.jpg$/.test(pic.getAttribute('src')) && !!hero.querySelector('source[media="(min-width:768px)"]'), pic ? pic.getAttribute('src') : '');
+    ok('V555-3 the drawn dusk skyline is there for when the photo fails (no purple)', !!hero && !!hero.querySelector('svg.hero-sky') && !/8B5CF6|139,\s*92,\s*246/i.test(hero.innerHTML), '');
+    eq('V555-4 no purple-pink glow: --hero is none', getComputedStyle(de).getPropertyValue('--hero').trim(), 'none');
+    ok('V555-5 one font family (Geologica) in the link and both skins', /family=Geologica/.test($('cffFonts').getAttribute('href')) && /Geologica/.test(getComputedStyle(de).getPropertyValue('--f-body')) && /Geologica/.test(getComputedStyle(de).getPropertyValue('--f-display')) && fontsHref('sorbet') === fontsHref('night'), $('cffFonts').getAttribute('href'));
+    var kinds = ['k-limited', 'k-play', 'k-look', 'k-nature', 'k-eat', 'k-shows', 'k-make', 'k-relax'], solid = kinds.filter(function(id){ var s = document.getElementById(id); return !s || /fill="currentColor"/.test(s.innerHTML) || !/stroke="currentColor"/.test(s.innerHTML); });
+    ok('V555-6 the 8 kind icons are line icons under the same ids (no solid fills)', !solid.length, solid.join(', '));
+    ok('V555-7 kindSvg() still points at the same ids', kindSvg('play').indexOf('#k-play') >= 0 && kindSvg('shows').indexOf('#k-shows') >= 0, kindSvg('play'));
+    eq('V555-8 the one accent is amber', getComputedStyle(de).getPropertyValue('--accent').trim().toUpperCase(), '#FFB547');
+    var src = String(renderHome);
+    ok('V555-9 renderHome wraps the controls in Panel A and the three in Panel B (2 glass panels)', /class="glass gA"/.test(src) && /class="glass gB"/.test(src) && (src.match(/class="glass /g) || []).length === 3, (src.match(/class="glass [a-zA-Z]+"/g) || []).join(' '));
+    var hr = $('homeRoot'), np = hr ? hr.querySelectorAll('.glass').length : 0;
+    ok('V555-10 Home on screen has exactly 2 glass panels (A, B), when the list has loaded', !DATA_LOADED || np === 2, np + ' panels');
+    ok('V555-11 the part over the photo keeps the Dusk tokens in Light too (.hm-hero.dusk)', !DATA_LOADED || !!(hr && hr.querySelector('.hm-hero.dusk .hm-brandrow') && hr.querySelector('.hm-hero.dusk .hm-title') && hr.querySelector('.hm-hero.dusk .gB')), '');
+    var kids = hr ? ['.hm-brandrow .brand-lk', '.hm-icons [data-act="theme"]', '.hm-icons [data-act="search"]', '.hm-sub[data-act="loc"]', '.hm-when [data-hwhen="now"]', '#hmDate', '.hm-cats [data-hcat]', '[data-act="browse"]', '.endnote [data-act="tip"]', '.endnote [data-act="about"]'].filter(function(q){ return !hr.querySelector(q); }) : ['no homeRoot'];
+    ok('V555-12 every Home control is still there (logo, theme, search, where, when, date, kinds, browse, tip, about)', !DATA_LOADED || !kids.length, kids.join(', '));
+    ok('V555-13 the hero credit is one line with the photographer; it opens that place when it is in the list', /Amy Ulivieri/.test(heroCreditHTML()) && (!findItem(HERO_ITEM) || heroCreditHTML().indexOf('data-open="' + HERO_ITEM + '"') >= 0), heroCreditHTML().slice(0, 120));
+    ok('V555-14 the entrance runs once per page load (a second call does nothing)', homeEnterOnce() === false, '');
+    ok('V555-15 reduced motion: the CSS turns the panel rise and the photo fade off', /prefers-reduced-motion:reduce\)\{\s*\.home \.hero-ph img\{transition:none;opacity:1\}/.test(document.querySelector('style').textContent), '');
+    var lead = hr && hr.querySelector('.cards3 .card3'), kb = lead && lead.querySelector('.c3-kind');
+    ok('V555-16 the lead pick has no black kind badge (the kind is said in words)', !lead || !kb || getComputedStyle(kb).display === 'none', '');
+    ok('V555-17 version is v5.55 or later', /^v5\.(5[5-9]|[6-9]\d)/.test(VERSION), VERSION);
+  });  block('v5.9 skins (Night, Sorbet) and the theme picker', function(){
     var de = document.documentElement, k = {skin:de.getAttribute('data-skin'), theme:de.getAttribute('data-theme'), map:de.getAttribute('data-map')};
     function paper(){ return getComputedStyle(de).getPropertyValue('--paper').trim().toUpperCase(); }
     function restore(){ de.setAttribute('data-skin', k.skin || 'night'); if (k.theme === null) de.removeAttribute('data-theme'); else de.setAttribute('data-theme', k.theme); de.setAttribute('data-map', k.map || 'standard'); afterThemeChange(); }
@@ -18278,21 +18781,21 @@ function runSelfTest0(){
       eq('skin names: clear and bold from v1 become Night', ['night', 'sorbet', 'clear', 'bold', '', null, 'x'].map(normSkin).join(), 'night,sorbet,night,night,night,night,night');
       eq('map setting: Standard unless Themed', ['themed', 'standard', '', null, 'retro'].map(normMapMode).join(), 'themed,standard,standard,standard,standard');
       setSkin('night', true); setTheme('light', true);
-      eq('Night with Mode Light is still dark (paper)', paper(), '#0B0A10');
+      eq('Night with Mode Light is still dark (paper, v5.55 Dusk night-0)', paper(), '#0B0E16');
       eq('Night: themeIsDark() is true even with Mode Light', themeIsDark(), true);
       setSkin('sorbet', true);
-      eq('Sorbet light paper', paper(), '#FCFAFF');
+      eq('Sorbet light paper (v5.55 Dusk light)', paper(), '#F5F3EF');
       eq('Sorbet light: themeIsDark() false', themeIsDark(), false);
       setTheme('dark', true);
-      eq('Sorbet dark paper', paper(), '#16131C');
+      eq('Sorbet dark paper (v5.55: Dusk night-0)', paper(), '#0B0E16');
       setMapMode('themed', true); eq('Sorbet dark + Themed map = sorbet-dark', mapVariant(), 'sorbet-dark');
       setMapMode('standard', true); eq('Sorbet dark + Standard map = std-dark', mapVariant(), 'std-dark');
       eq('the drawn map takes the same palette (lake = water)', getComputedStyle($('app')).getPropertyValue('--lake').trim().toUpperCase(), MAP_PAL['std-dark'].water);
-      ok('fonts follow the skin (Fredoka + Figtree for Sorbet)', /Fredoka/.test($('cffFonts').getAttribute('href')) && /Figtree/.test($('cffFonts').getAttribute('href')), $('cffFonts').getAttribute('href'));
-      eq('theme-color follows the paper', document.querySelector('meta[name="theme-color"]').getAttribute('content').toUpperCase(), '#16131C');
+      ok('one font family in Light too (v5.55: Geologica, no Fredoka / Figtree)', /Geologica/.test($('cffFonts').getAttribute('href')) && !/Fredoka|Figtree/.test($('cffFonts').getAttribute('href')), $('cffFonts').getAttribute('href'));
+      eq('theme-color follows the paper', document.querySelector('meta[name="theme-color"]').getAttribute('content').toUpperCase(), '#0B0E16');
       setTheme('auto', true); setSkin('night', true);
-      ok('fonts follow the skin (Unbounded + Geist for Night)', /Unbounded/.test($('cffFonts').getAttribute('href')) && /Geist/.test($('cffFonts').getAttribute('href')), $('cffFonts').getAttribute('href'));
-      ok('no Big Shoulders anywhere (display face is Unbounded / Fredoka)', !/Shoulders/i.test(getComputedStyle(de).getPropertyValue('--f-display')) && !/Shoulders/i.test(String(document.querySelector('style') && document.querySelector('style').textContent).slice(0, 4000)), getComputedStyle(de).getPropertyValue('--f-display'));
+      ok('one font family in Dark (v5.55: Geologica, no Unbounded / Geist)', /Geologica/.test($('cffFonts').getAttribute('href')) && !/Unbounded|Geist/.test($('cffFonts').getAttribute('href')), $('cffFonts').getAttribute('href'));
+      ok('no Big Shoulders anywhere (display face is Geologica since v5.55)', !/Shoulders/i.test(getComputedStyle(de).getPropertyValue('--f-display')) && !/Shoulders/i.test(String(document.querySelector('style') && document.querySelector('style').textContent).slice(0, 4000)), getComputedStyle(de).getPropertyValue('--f-display'));
       var host = document.createElement('div'); host.style.cssText = 'position:absolute;visibility:hidden;left:-9999px;top:0;width:390px';
       host.innerHTML = '<p class="kicker">a</p><h3 class="sec-h">b</h3><p class="rk">c</p><span class="tag">d</span><span class="until">e</span><span class="strip"><span class="stub">f</span></span><div class="dt-sec"><h2>g</h2></div><p class="flabel">h</p><div class="tile zero">i</div><div class="mk hollow"><div class="mk-body">j</div></div><span class="thumb hollow">k</span>';
       $('app').appendChild(host);
@@ -18319,7 +18822,7 @@ function runSelfTest0(){
       eq('migration of old saves', [lookFromSaved(null, 'night', 'light'), lookFromSaved(null, 'sorbet', 'light'), lookFromSaved(null, 'sorbet', 'dark'), lookFromSaved(null, 'sorbet', 'auto'), lookFromSaved(null, null, null), lookFromSaved('auto', 'night', null), lookFromSaved(null, 'clear', null)].join(), 'dark,light,dark,auto,dark,auto,dark');
       var keepLook = LOOK; setLook('light', true); var pdL = paper();
       setLook('dark', true); var skD = currentSkin(); LOOK = keepLook;
-      eq('setLook: Light paints Sorbet light, Dark paints Night', pdL + '|' + skD, '#FCFAFF|night');
+      eq('setLook: Light paints Sorbet light, Dark paints Night', pdL + '|' + skD, '#F5F3EF|night');   // v5.55 design preview: the Dusk light paper
       pick.innerHTML = themePickerHTML(); ok('Auto shows its one-line note only when picked', (LOOK === 'auto') === (pick.textContent.indexOf('Auto follows') >= 0), pick.textContent.slice(0, 80));      var mem = {}, fakeLS = {getItem:function(x){ return Object.prototype.hasOwnProperty.call(mem, x) ? mem[x] : null; }, setItem:function(x, v){ mem[x] = String(v); }, removeItem:function(x){ delete mem[x]; }};
       var st2 = Platform.makeStore(fakeLS); st2.set('cff.skin', 'sorbet'); st2.set('cff.map', 'themed');
       eq('the choice is stored as JSON the boot script reads', mem['cff.skin'] + '|' + mem['cff.map'], '"sorbet"|"themed"');
@@ -18550,8 +19053,8 @@ function runSelfTest0(){
     eq('every icon is drawn in the page', missing.join(), '');
     var marks = icons.map(function(id){ var s = document.getElementById(id); return s ? s.innerHTML.replace(/\s+/g, ' ') : ''; });
     eq('no two icons have the same drawing', uniq(marks), 8);
-    var notSolid = icons.filter(function(id){ var s = document.getElementById(id); return !s || !s.querySelector('[fill="currentColor"]'); });
-    eq('every icon is a solid silhouette (filled, not a thin outline)', notSolid.join(), '');
+    var notLine = icons.filter(function(id){ var s = document.getElementById(id); return !s || !!s.querySelector('[fill="currentColor"]') || !s.querySelector('[stroke="currentColor"]'); });   // v5.55 design preview (spec 7): line icons replace the v5.4 solid silhouettes
+    eq('every icon is a line icon (one stroke, no solid fill; was: solid silhouettes until v5.54)', notLine.join(), '');
     eq('shapes: ' + KIND_IDS.map(function(k){ return genreShort(k) + '=' + KIND_SHAPE[k]; }).join(', '), uniq(shapes), 8);
     [['night', 'dark', 'Night'], ['sorbet', 'light', 'Sorbet light'], ['sorbet', 'dark', 'Sorbet dark']].forEach(function(sk){   // v5.9: per skin
       var th = sk[2], C = kindColorsFor(sk[1], sk[0]), bad = [], pairs = [], minD = 999, minPair = '';
@@ -18864,7 +19367,7 @@ function runSelfTest0(){
     eq('8 tiles: Limited time + 7 kinds', $('tiles') ? $('tiles').querySelectorAll('.tile').length : -1, 8);
     ok('no chip row on the main screen', !document.getElementById('chips'), 'found #chips');
     ok('Relax glyph and genre colors are defined', !!document.getElementById('g-steam') && getComputedStyle(document.documentElement).getPropertyValue('--g-relax').trim() !== '', 'missing');
-    eq('version', VERSION, 'v5.54 (2027-01-01)');
+    eq('version', VERSION, 'v5.55 (2027-01-01)');
     ok('V542 nightclub with no posted age stays out of default picks', adultPick({item:{id:'t-club', tags:['nightlife','club'], age_note:'Age rules not posted'}}) && !isAdultOnly({id:'t-club', tags:['nightlife','club']}), 'club');
     ok('V542 a dance class is not a nightclub', !isClubNight({id:'t-dance', tags:['dance','salsa','class']}), 'dance');
     eq('previous version', VERSION_PREV, 'v5.31 (2026-11-15)');
@@ -19305,14 +19808,15 @@ function runSelfTest0(){
     eq('no interest chips on the main screen (only in More filters)', sheetInt, 0);
   });
 
-  block('v3.1 tiles: 4 x 2 grid, all 8 visible, no sideways scroll', function(){
-    var el = $('tiles');
-    eq('the tile row is a grid of 4 columns', el ? getComputedStyle(el).display + ' ' + getComputedStyle(el).gridTemplateColumns.split(' ').length : '', 'grid 4');
+  block('v3.1 tiles (v5.55 Dusk, spec 12.1: one chip row instead of the 4 x 2 grid; wraps with a mouse, scrolls sideways on touch)', function(){
+    var el = $('tiles'), mouse = !!(window.matchMedia && (matchMedia('(hover:hover) and (pointer:fine)').matches || matchMedia('(min-width:900px)').matches));
+    eq('the kind row is one flex chip row (was a grid of 4 columns)', el ? getComputedStyle(el).display : '', 'flex');
+    if (el && !mouse) { eq('touch: the chip row scrolls sideways', getComputedStyle(el).overflowX, 'auto'); R.push({ok:true, info:'', name:'touch layout: the wrap checks below apply with a mouse only', note:true}); return; }
     if (!el || !el.clientWidth) { R.push({ok:true, info:'', name:'tile sizes not measurable here (sheet hidden): run at 320/375/390 px without #selftest to see them', note:true}); return; }
     eq('no sideways scrolling', el.scrollWidth <= el.clientWidth + 1, true);
     var rows = {}, clipped = [], outside = [], W = document.documentElement.clientWidth;
     Array.prototype.forEach.call(el.querySelectorAll('.tile'), function(t){ var r = t.getBoundingClientRect(); rows[Math.round(r.top)] = (rows[Math.round(r.top)] || 0) + 1; if (r.right > W + 0.5 || r.left < -0.5) outside.push(t.getAttribute('data-tile')); var nm = t.querySelector('.nm'); if (nm && nm.scrollWidth > nm.clientWidth + 1) clipped.push(t.getAttribute('data-tile')); });
-    eq('2 rows of 4', Object.keys(rows).map(function(k){ return rows[k]; }).join(), '4,4');
+    eq('all 8 kinds shown (wrapped rows)', Object.keys(rows).reduce(function(a, k){ return a + rows[k]; }, 0), 8);
     eq('every tile inside the screen (' + W + ' px)', outside.join(), '');
     eq('no tile name cut off', clipped.join(), '');
     eq('Limited time first', el.querySelector('.tile') ? el.querySelector('.tile').getAttribute('data-tile') : '', 'limited');
@@ -23032,7 +23536,7 @@ function v539SelfTest(ok, eq, note){ // v5.39: Home's full list (count = rows, S
     eq('V539-7 an old saved visit:true = Only in Chicago or rare (same filter, one chip)', [passFilters(computeItem(fx({name:'Navy Pier'}), T, ctx), ext(Fo, {radius:25})), passFilters(computeItem(fx({name:'Tiny', only_here:{kind:'only', reason:'r'}}), T, ctx), ext(Fo, {radius:25})), appliedFilters(Fo).filter(function(a){ return a.code === 'ohere' || a.code === 'visit'; }).length].join(), 'false,true,1');
     // Home: no Blend card; "Browse everything" right under the three
     var srcH = String(renderHome);
-    ok('V539-8 Home no longer adds the Blend card, and Browse everything comes right after the three cards', srcH.indexOf('h += coupleHomeHTML') < 0 && /picks\.map\(cardHTML\)\.join\(''\) \+ '<\/ul>';\s*h \+= browseBtn;/.test(srcH), '');
+    ok('V539-8 Home no longer adds the Blend card, and Browse everything comes right after the three cards', srcH.indexOf('h += coupleHomeHTML') < 0 && /picks\.map\(cardHTML\)\.join\(''\) \+ '<\/ul>';\s*h \+= '<\/div><\/div>';[^\n]*\n\s*h \+= browseBtn;/.test(srcH), '');
     LANG = 'ru';
     var ruAll = tx('hm.showAll', 'Show all {n}', {n:21}) + ' / ' + tx('hm.showAll', 'Show all {n}', {n:22}) + ' / ' + tx('hm.showAll', 'Show all {n}', {n:25}), ruNot = tx('hm.notOpen', 'Not open {w}', {w:openWhenL()});
     LANG = keep.L;
