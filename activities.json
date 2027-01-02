@@ -132846,16 +132846,9 @@
         "duration_minutes":  120,
         "min_minutes":  120,
         "hours":  null,
-        "hours_note":  "Fri Jan 1, 2027. The parade starts at 8:00 and takes about two hours to pass any point. Crossing Colorado Blvd by car closes at 6:00; grandstand ticket holders near the start should be seated by 6:30-8:00 depending on location.",
         "closed_dates":  [
 
                          ],
-        "event_dates":  [
-                            {
-                                "start":  "2027-01-01",
-                                "end":  "2027-01-01"
-                            }
-                        ],
         "end_date_confirmed":  true,
         "season":  null,
         "booking":  "free on the curb; grandstand seats need tickets",
@@ -132915,6 +132908,13 @@
                              "saved_file":  "data\\raw\\pages\\LE1\\visitpasadena-roseparade.html"
                          }
                      ],
+        "event_dates":  [
+                            {
+                                "start":  "2027-01-02",
+                                "end":  "2027-01-02"
+                            }
+                        ],
+        "hours_note":  "Moved by the storm: now Sat Jan 2, 2027. The parade starts at 8:00 and takes about two hours to pass any point. Check tournamentofroses.com for street closure and seating times on the new day.",
         "sid":  943,
         "photos":  [
                        {
@@ -133320,13 +133320,6 @@
                  ],
         "hook":  "Walk right up to the Rose Parade floats after the parade",
         "description":  "After the parade, the finished Rose Parade floats are parked together so you can walk within a few feet of them and see every flower and seed up close. Float builders are often on hand to talk about their work.",
-        "highlights":  [
-                           "Jan 1 afternoon through Jan 3",
-                           "Early viewing Jan 2, 7-9 am, for seniors and people with mobility disabilities",
-                           "Walk has a moderate incline",
-                           "Free shuttle from Pasadena City College",
-                           "Online tickets only"
-                       ],
         "address":  "Sierra Madre Blvd and Washington Blvd, Pasadena, CA",
         "neighborhood":  "Pasadena",
         "lat":  34.1613523,
@@ -133342,36 +133335,9 @@
         "duration_minutes":  null,
         "min_minutes":  60,
         "hours":  null,
-        "hours_note":  "Jan 1 13:30-17:00; Jan 2 9:00-17:00 (7:00-9:00 for seniors and people with mobility disabilities only); Jan 3 9:00-16:00. Ticket sales end 15:00 each day; last entry 16:00 (Jan 3: 15:00).",
         "closed_dates":  [
 
                          ],
-        "date_hours":  {
-                           "2027-01-01":  [
-                                              [
-                                                  "13:30",
-                                                  "17:00"
-                                              ]
-                                          ],
-                           "2027-01-02":  [
-                                              [
-                                                  "07:00",
-                                                  "17:00"
-                                              ]
-                                          ],
-                           "2027-01-03":  [
-                                              [
-                                                  "09:00",
-                                                  "16:00"
-                                              ]
-                                          ]
-                       },
-        "event_dates":  [
-                            {
-                                "start":  "2027-01-01",
-                                "end":  "2027-01-03"
-                            }
-                        ],
         "end_date_confirmed":  true,
         "season":  null,
         "booking":  "tickets online only",
@@ -133427,6 +133393,33 @@
                              "saved_file":  "data\\raw\\pages\\LE1\\vp-floatfest.html"
                          }
                      ],
+        "event_dates":  [
+                            {
+                                "start":  "2027-01-02",
+                                "end":  "2027-01-03"
+                            }
+                        ],
+        "date_hours":  {
+                           "2027-01-02":  [
+                                              [
+                                                  "13:00",
+                                                  "17:00"
+                                              ]
+                                          ],
+                           "2027-01-03":  [
+                                              [
+                                                  "09:00",
+                                                  "16:00"
+                                              ]
+                                          ]
+                       },
+        "hours_note":  "Moved by the storm: no Floatfest on Jan 1. Sat Jan 2 13:00-17:00 (ticket sales end 15:30, last entry 16:00); Sun Jan 3 9:00-16:00 (ticket sales end 14:30, last entry 15:00).",
+        "highlights":  [
+                           "Sat Jan 2 afternoon and Sun Jan 3 (not Jan 1)",
+                           "Walk has a moderate incline",
+                           "Free shuttle from Pasadena City College",
+                           "Online tickets only"
+                       ],
         "sid":  947,
         "photos":  [
 
