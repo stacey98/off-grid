@@ -122785,7 +122785,11 @@
                      ],
         "sid":  871,
         "photos":  [
-
+                       {
+                           "file":  "photos/la-lm1-troubadour-1.jpg",
+                           "credit":  "Troubadour (official site)",
+                           "page_url":  "https://www.troubadour.com/"
+                       }
                    ]
     },
     {
@@ -123044,7 +123048,21 @@
                      ],
         "sid":  873,
         "photos":  [
-
+                       {
+                           "file":  "photos/la-lm1-lodge-room-1.jpg",
+                           "credit":  "Lodge Room (official site)",
+                           "page_url":  "https://www.lodgeroomhlp.com/venue/"
+                       },
+                       {
+                           "file":  "photos/la-lm1-lodge-room-2.jpg",
+                           "credit":  "Lodge Room (official site)",
+                           "page_url":  "https://www.lodgeroomhlp.com/venue/"
+                       },
+                       {
+                           "file":  "photos/la-lm1-lodge-room-3.jpg",
+                           "credit":  "Lodge Room (official site)",
+                           "page_url":  "https://www.lodgeroomhlp.com/venue/"
+                       }
                    ]
     },
     {
@@ -123653,7 +123671,11 @@
                      ],
         "sid":  878,
         "photos":  [
-
+                       {
+                           "file":  "photos/la-lm1-catalina-jazz-club-1.jpg",
+                           "credit":  "Catalina Jazz Club (official site)",
+                           "page_url":  "https://catalinajazzclub.com/venue-rental-filming/"
+                       }
                    ]
     },
     {
@@ -133427,7 +133449,11 @@
                        ],
         "sid":  947,
         "photos":  [
-
+                       {
+                           "file":  "photos/la-le1-floatfest-1.jpg",
+                           "credit":  "Visit Pasadena (official tourism site, Floatfest event page)",
+                           "page_url":  "https://www.visitpasadena.com/events/floatfest/"
+                       }
                    ]
     },
     {
@@ -137476,7 +137502,16 @@
                      ],
         "sid":  975,
         "photos":  [
-
+                       {
+                           "file":  "photos/la-LF1-626-night-market-arcadia-1.jpg",
+                           "credit":  "626 Night Market (official site)",
+                           "page_url":  "https://626nightmarket.com/"
+                       },
+                       {
+                           "file":  "photos/la-LF1-626-night-market-arcadia-2.jpg",
+                           "credit":  "626 Night Market (official site)",
+                           "page_url":  "https://626nightmarket.com/"
+                       }
                    ]
     },
     {
@@ -137974,7 +138009,16 @@
                      ],
         "sid":  979,
         "photos":  [
-
+                       {
+                           "file":  "photos/la-LF1-pirates-dinner-adventure-buena-park-1.jpg",
+                           "credit":  "Pirates Dinner Adventure (official site)",
+                           "page_url":  "https://www.piratesdinneradventure.com/ca/about-us"
+                       },
+                       {
+                           "file":  "photos/la-LF1-pirates-dinner-adventure-buena-park-2.jpg",
+                           "credit":  "Pirates Dinner Adventure (official site)",
+                           "page_url":  "https://www.piratesdinneradventure.com/ca/about-us"
+                       }
                    ]
     },
     {
@@ -139431,7 +139475,16 @@
                      ],
         "sid":  990,
         "photos":  [
-
+                       {
+                           "file":  "photos/la-lk1-dancer-university-free-salsa-bachata-1.jpg",
+                           "credit":  "Dancer University (official site)",
+                           "page_url":  "https://danceruniversity.com/"
+                       },
+                       {
+                           "file":  "photos/la-lk1-dancer-university-free-salsa-bachata-2.jpg",
+                           "credit":  "Dancer University (official site)",
+                           "page_url":  "https://danceruniversity.com/"
+                       }
                    ]
     },
     {
@@ -139742,7 +139795,16 @@
                      ],
         "sid":  992,
         "photos":  [
-
+                       {
+                           "file":  "photos/la-lk1-iao-perfume-making-classes-1.jpg",
+                           "credit":  "Institute for Art and Olfaction (official site)",
+                           "page_url":  "https://artandolfaction.com/"
+                       },
+                       {
+                           "file":  "photos/la-lk1-iao-perfume-making-classes-2.jpg",
+                           "credit":  "Institute for Art and Olfaction (official site)",
+                           "page_url":  "https://artandolfaction.com/"
+                       }
                    ]
     },
     {
@@ -139978,7 +140040,16 @@
                      ],
         "sid":  994,
         "photos":  [
-
+                       {
+                           "file":  "photos/la-lk1-the-association-cocktail-classes-1.jpg",
+                           "credit":  "The Association / Circa 93 (official site)",
+                           "page_url":  "https://www.circa93.com/live-djs-best-parties-downtown-la/"
+                       },
+                       {
+                           "file":  "photos/la-lk1-the-association-cocktail-classes-2.jpg",
+                           "credit":  "The Association / Circa 93 (official site)",
+                           "page_url":  "https://www.circa93.com/live-djs-best-parties-downtown-la/"
+                       }
                    ]
     },
     {
@@ -140162,7 +140233,11 @@
         "added":  "2026-12-19",
         "sid":  995,
         "photos":  [
-
+                       {
+                           "file":  "photos/la-li1-hidden-worlds-laika-1.jpg",
+                           "credit":  "Academy Museum of Motion Pictures (official site)",
+                           "page_url":  "https://www.academymuseum.org/visit"
+                       }
                    ]
     },
     {
@@ -140350,7 +140425,11 @@
         "added":  "2026-12-19",
         "sid":  996,
         "photos":  [
-
+                       {
+                           "file":  "photos/la-li1-the-horror-show-academy-museum-1.jpg",
+                           "credit":  "Academy Museum of Motion Pictures (official site)",
+                           "page_url":  "https://www.academymuseum.org/visit"
+                       }
                    ]
     },
     {
@@ -140904,7 +140983,11 @@
         "added":  "2026-12-19",
         "sid":  1000,
         "photos":  [
-
+                       {
+                           "file":  "photos/la-li1-laphil-yacht-rock-nye-christopher-cross-1.jpg",
+                           "credit":  "LA Phil (official site)",
+                           "page_url":  "https://www.laphil.com/events/a-yacht-rock-nye-with-christopher-cross"
+                       }
                    ]
     },
     {
@@ -141022,7 +141105,16 @@
         "added":  "2026-12-19",
         "sid":  1001,
         "photos":  [
-
+                       {
+                           "file":  "photos/la-li1-laphil-harding-leads-strauss-1.jpg",
+                           "credit":  "LA Phil (official site)",
+                           "page_url":  "https://www.laphil.com/events/daniel-harding-leads-strauss"
+                       },
+                       {
+                           "file":  "photos/la-li1-laphil-harding-leads-strauss-2.jpg",
+                           "credit":  "LA Phil (official site)",
+                           "page_url":  "https://www.laphil.com/events/daniel-harding-leads-strauss"
+                       }
                    ]
     },
     {
@@ -141141,7 +141233,11 @@
         "added":  "2026-12-19",
         "sid":  1002,
         "photos":  [
-
+                       {
+                           "file":  "photos/la-li1-poncho-sanchez-nye-catalina-1.jpg",
+                           "credit":  "Catalina Jazz Club (official site)",
+                           "page_url":  "https://catalinajazzclub.com/venue-rental-filming/"
+                       }
                    ]
     },
     {
@@ -141250,7 +141346,11 @@
         "added":  "2026-12-19",
         "sid":  1003,
         "photos":  [
-
+                       {
+                           "file":  "photos/la-li1-stanley-jordan-trio-catalina-1.jpg",
+                           "credit":  "Catalina Jazz Club (official site)",
+                           "page_url":  "https://catalinajazzclub.com/venue-rental-filming/"
+                       }
                    ]
     },
     {
@@ -141351,7 +141451,11 @@
         "added":  "2026-12-19",
         "sid":  1004,
         "photos":  [
-
+                       {
+                           "file":  "photos/la-ld1-dynasty-typewriter-1.jpg",
+                           "credit":  "Dynasty Typewriter (official site)",
+                           "page_url":  "https://www.dynastytypewriter.com/gettinghere"
+                       }
                    ]
     },
     {
@@ -141473,7 +141577,16 @@
         "added":  "2026-12-19",
         "sid":  1005,
         "photos":  [
-
+                       {
+                           "file":  "photos/la-li1-dina-martina-christmas-show-1.jpg",
+                           "credit":  "Dynasty Typewriter (official site)",
+                           "page_url":  "https://www.dynastytypewriter.com/dinamartina"
+                       },
+                       {
+                           "file":  "photos/la-li1-dina-martina-christmas-show-2.jpg",
+                           "credit":  "Dynasty Typewriter (official site)",
+                           "page_url":  "https://www.dynastytypewriter.com/"
+                       }
                    ]
     },
     {
@@ -141706,7 +141819,11 @@
         "added":  "2026-12-19",
         "sid":  1007,
         "photos":  [
-
+                       {
+                           "file":  "photos/la-li1-night-dive-aquarium-of-the-pacific-1.jpg",
+                           "credit":  "Aquarium of the Pacific (official site)",
+                           "page_url":  "https://www.aquariumofpacific.org/"
+                       }
                    ]
     },
     {
@@ -141825,7 +141942,16 @@
                      ],
         "sid":  1008,
         "photos":  [
-
+                       {
+                           "file":  "photos/la-lt1-catalina-island-avalon-1.jpg",
+                           "credit":  "Catalina Express (official site)",
+                           "page_url":  "https://catalinaexpress.com/"
+                       },
+                       {
+                           "file":  "photos/la-lt1-catalina-island-avalon-2.jpg",
+                           "credit":  "Catalina Express (official site)",
+                           "page_url":  "https://catalinaexpress.com/"
+                       }
                    ]
     },
     {
@@ -142011,7 +142137,16 @@
                      ],
         "sid":  1009,
         "photos":  [
-
+                       {
+                           "file":  "photos/la-lt1-joshua-tree-national-park-1.jpg",
+                           "credit":  "National Park Service (official site)",
+                           "page_url":  "https://www.nps.gov/jotr/planyourvisit/index.htm"
+                       },
+                       {
+                           "file":  "photos/la-lt1-joshua-tree-national-park-2.jpg",
+                           "credit":  "National Park Service (official site)",
+                           "page_url":  "https://www.nps.gov/jotr/planyourvisit/index.htm"
+                       }
                    ]
     },
     {
@@ -144810,7 +144945,11 @@
         "only_here":  null,
         "sid":  1028,
         "photos":  [
-
+                       {
+                           "file":  "photos/la-ly1-holidays-at-shoreline-village-boat-parade-1.jpg",
+                           "credit":  "Shoreline Village (official site)",
+                           "page_url":  "https://shorelinevillage.com/"
+                       }
                    ]
     },
     {
@@ -146035,7 +146174,11 @@
                      },
         "sid":  1037,
         "photos":  [
-
+                       {
+                           "file":  "photos/la-LX1-travel-town-museum-1.jpg",
+                           "credit":  "Travel Town Museum (official site)",
+                           "page_url":  "https://traveltown.org/historyandlearning/the-trains-at-travel-town/"
+                       }
                    ]
     },
     {
@@ -146203,7 +146346,21 @@
                      },
         "sid":  1038,
         "photos":  [
-
+                       {
+                           "file":  "photos/la-LX1-griffith-park-train-rides-1.jpg",
+                           "credit":  "Griffith Park \u0026 Southern Railroad (official site)",
+                           "page_url":  "https://www.griffithparktrainrides.com/"
+                       },
+                       {
+                           "file":  "photos/la-LX1-griffith-park-train-rides-2.jpg",
+                           "credit":  "Griffith Park \u0026 Southern Railroad (official site)",
+                           "page_url":  "https://www.griffithparktrainrides.com/"
+                       },
+                       {
+                           "file":  "photos/la-LX1-griffith-park-train-rides-3.jpg",
+                           "credit":  "Griffith Park \u0026 Southern Railroad (official site)",
+                           "page_url":  "https://www.griffithparktrainrides.com/"
+                       }
                    ]
     },
     {
@@ -146485,7 +146642,11 @@
                      },
         "sid":  1040,
         "photos":  [
-
+                       {
+                           "file":  "photos/la-LX1-museum-of-tolerance-1.jpg",
+                           "credit":  "Museum of Tolerance (official site)",
+                           "page_url":  "https://museumoftolerance.com/"
+                       }
                    ]
     },
     {
@@ -146633,7 +146794,11 @@
                      },
         "sid":  1041,
         "photos":  [
-
+                       {
+                           "file":  "photos/la-LX1-columbia-memorial-space-center-1.jpg",
+                           "credit":  "Columbia Memorial Space Center (official site)",
+                           "page_url":  "https://www.columbiaspacescience.org/"
+                       }
                    ]
     },
     {
@@ -147358,7 +147523,11 @@
                      },
         "sid":  1046,
         "photos":  [
-
+                       {
+                           "file":  "photos/la-LX1-international-printing-museum-1.jpg",
+                           "credit":  "International Printing Museum (official site)",
+                           "page_url":  "https://www.printmuseum.org/"
+                       }
                    ]
     },
     {
@@ -149902,7 +150071,11 @@
                      ],
         "sid":  1063,
         "photos":  [
-
+                       {
+                           "file":  "photos/la-lv1-tempest-freerunning-academy-valley-1.jpg",
+                           "credit":  "Tempest Freerunning Academy (official site)",
+                           "page_url":  "https://www.tempestacademy.com/valley"
+                       }
                    ]
     },
     {
@@ -150403,7 +150576,11 @@
                      ],
         "sid":  1067,
         "photos":  [
-
+                       {
+                           "file":  "photos/la-lw1-egyptian-theatre-1.jpg",
+                           "credit":  "Netflix (theatre owner, official newsroom)",
+                           "page_url":  "https://about.netflix.com/en/news/the-egyptian-theatre-reopening-november-9"
+                       }
                    ]
     },
     {
@@ -150619,7 +150796,11 @@
                      ],
         "sid":  1069,
         "photos":  [
-
+                       {
+                           "file":  "photos/la-lw1-laugh-factory-hollywood-1.jpg",
+                           "credit":  "Laugh Factory (official site)",
+                           "page_url":  "https://www.laughfactory.com/clubs/hollywood"
+                       }
                    ]
     },
     {
@@ -151188,7 +151369,11 @@
                      ],
         "sid":  1073,
         "photos":  [
-
+                       {
+                           "file":  "photos/la-lw1-smc-planetarium-1.jpg",
+                           "credit":  "Santa Monica College Planetarium (official site)",
+                           "page_url":  "https://www.smc.edu/community/planetarium/"
+                       }
                    ]
     },
     {
@@ -151326,7 +151511,16 @@
                      ],
         "sid":  1074,
         "photos":  [
-
+                       {
+                           "file":  "photos/la-le1-uvsa-tet-festival-2027-1.jpg",
+                           "credit":  "UVSA Tet Festival (official site)",
+                           "page_url":  "https://tetfestival.org/village/"
+                       },
+                       {
+                           "file":  "photos/la-le1-uvsa-tet-festival-2027-2.jpg",
+                           "credit":  "UVSA Tet Festival (official site)",
+                           "page_url":  "https://tetfestival.org/village/"
+                       }
                    ]
     },
     {
@@ -153634,7 +153828,11 @@
         "added":  "2027-01-02",
         "sid":  1089,
         "photos":  [
-
+                       {
+                           "file":  "photos/la-le2-hammer-oriol-vilanova-1.jpg",
+                           "credit":  "Hammer Museum (official site)",
+                           "page_url":  "https://hammer.ucla.edu/exhibitions/upcoming"
+                       }
                    ]
     },
     {
@@ -153966,7 +154164,11 @@
         "added":  "2027-01-02",
         "sid":  1091,
         "photos":  [
-
+                       {
+                           "file":  "photos/la-le2-broad-has-the-myth-been-shattered-1.jpg",
+                           "credit":  "The Broad (official site); photo Joshua White",
+                           "page_url":  "https://www.thebroad.org/art/collection-exhibitions/has-myth-been-shattered"
+                       }
                    ]
     },
     {
@@ -154124,7 +154326,16 @@
         "added":  "2027-01-02",
         "sid":  1092,
         "photos":  [
-
+                       {
+                           "file":  "photos/la-le2-petersen-fast-furious-legacy-1.jpg",
+                           "credit":  "Petersen Automotive Museum (official site)",
+                           "page_url":  "https://petersen.org/pages/petersen-exhibit/a-fast-furious-legacy-25-years-of-automotive-icons"
+                       },
+                       {
+                           "file":  "photos/la-le2-petersen-fast-furious-legacy-2.jpg",
+                           "credit":  "Petersen Automotive Museum (official site)",
+                           "page_url":  "https://petersen.org/pages/petersen-exhibit/a-fast-furious-legacy-25-years-of-automotive-icons"
+                       }
                    ]
     },
     {
@@ -154787,7 +154998,21 @@
         "added":  "2027-01-02",
         "sid":  1096,
         "photos":  [
-
+                       {
+                           "file":  "photos/la-le2-nhm-orcas-1.jpg",
+                           "credit":  "Natural History Museum of Los Angeles County (official site)",
+                           "page_url":  "https://nhm.org/orcas-our-shared-future-exhibition"
+                       },
+                       {
+                           "file":  "photos/la-le2-nhm-orcas-2.jpg",
+                           "credit":  "Natural History Museum of Los Angeles County (official site)",
+                           "page_url":  "https://nhm.org/orcas-our-shared-future-exhibition"
+                       },
+                       {
+                           "file":  "photos/la-le2-nhm-orcas-3.jpg",
+                           "credit":  "Natural History Museum of Los Angeles County (official site)",
+                           "page_url":  "https://nhm.org/orcas-our-shared-future-exhibition"
+                       }
                    ]
     },
     {
@@ -154957,7 +155182,16 @@
         "added":  "2027-01-02",
         "sid":  1097,
         "photos":  [
-
+                       {
+                           "file":  "photos/la-le2-autry-life-liberty-los-angeles-1.jpg",
+                           "credit":  "Autry Museum of the American West (official site)",
+                           "page_url":  "https://theautry.org/exhibitions/life-liberty-and-los-angeles"
+                       },
+                       {
+                           "file":  "photos/la-le2-autry-life-liberty-los-angeles-2.jpg",
+                           "credit":  "Autry Museum of the American West (official site)",
+                           "page_url":  "https://theautry.org/exhibitions/life-liberty-and-los-angeles"
+                       }
                    ]
     },
     {
@@ -155125,7 +155359,11 @@
         "added":  "2027-01-02",
         "sid":  1098,
         "photos":  [
-
+                       {
+                           "file":  "photos/la-li1-hidden-worlds-laika-1.jpg",
+                           "credit":  "Academy Museum of Motion Pictures (official site)",
+                           "page_url":  "https://www.academymuseum.org/visit"
+                       }
                    ]
     },
     {
@@ -155293,7 +155531,11 @@
         "added":  "2027-01-02",
         "sid":  1099,
         "photos":  [
-
+                       {
+                           "file":  "photos/la-le2-academy-ponyo-1.jpg",
+                           "credit":  "Academy Museum of Motion Pictures (official site)",
+                           "page_url":  "https://www.academymuseum.org/visit"
+                       }
                    ]
     },
     {
@@ -155763,7 +156005,11 @@
         "added":  "2027-01-01",
         "sid":  1102,
         "photos":  [
-
+                       {
+                           "file":  "photos/la-le3-pete-escovedo-catalina-1.jpg",
+                           "credit":  "Catalina Jazz Club (official site)",
+                           "page_url":  "https://catalinajazzclub.com/venue-rental-filming/"
+                       }
                    ]
     },
     {
@@ -155875,7 +156121,11 @@
         "added":  "2027-01-01",
         "sid":  1103,
         "photos":  [
-
+                       {
+                           "file":  "photos/la-le3-jason-marsalis-catalina-1.jpg",
+                           "credit":  "Catalina Jazz Club (official site)",
+                           "page_url":  "https://catalinajazzclub.com/venue-rental-filming/"
+                       }
                    ]
     },
     {
@@ -155991,7 +156241,11 @@
         "added":  "2027-01-01",
         "sid":  1104,
         "photos":  [
-
+                       {
+                           "file":  "photos/la-le3-simon-phillips-70th-catalina-1.jpg",
+                           "credit":  "Catalina Jazz Club (official site)",
+                           "page_url":  "https://catalinajazzclub.com/venue-rental-filming/"
+                       }
                    ]
     },
     {
@@ -156110,7 +156364,11 @@
         "added":  "2027-01-01",
         "sid":  1105,
         "photos":  [
-
+                       {
+                           "file":  "photos/la-le3-patti-austin-valentines-catalina-1.jpg",
+                           "credit":  "Catalina Jazz Club (official site)",
+                           "page_url":  "https://catalinajazzclub.com/venue-rental-filming/"
+                       }
                    ]
     },
     {
@@ -156233,7 +156491,11 @@
         "added":  "2027-01-01",
         "sid":  1106,
         "photos":  [
-
+                       {
+                           "file":  "photos/la-le3-bob-james-catalina-1.jpg",
+                           "credit":  "Catalina Jazz Club (official site)",
+                           "page_url":  "https://catalinajazzclub.com/venue-rental-filming/"
+                       }
                    ]
     },
     {
@@ -156330,7 +156592,11 @@
         "added":  "2027-01-01",
         "sid":  1107,
         "photos":  [
-
+                       {
+                           "file":  "photos/la-le3-ultimate-improv-patton-oswalt-dynasty-1.jpg",
+                           "credit":  "Dynasty Typewriter (official site)",
+                           "page_url":  "https://www.dynastytypewriter.com/"
+                       }
                    ]
     },
     {
@@ -156428,7 +156694,11 @@
         "added":  "2027-01-01",
         "sid":  1108,
         "photos":  [
-
+                       {
+                           "file":  "photos/la-le3-labyrinth-bowie-80th-dynasty-1.jpg",
+                           "credit":  "Dynasty Typewriter (official site)",
+                           "page_url":  "https://www.dynastytypewriter.com/"
+                       }
                    ]
     },
     {
@@ -156530,7 +156800,11 @@
         "added":  "2027-01-01",
         "sid":  1109,
         "photos":  [
-
+                       {
+                           "file":  "photos/la-le3-george-lucas-talk-show-dynasty-1.jpg",
+                           "credit":  "Dynasty Typewriter (official site)",
+                           "page_url":  "https://www.dynastytypewriter.com/"
+                       }
                    ]
     },
     {
@@ -156626,7 +156900,11 @@
         "added":  "2027-01-01",
         "sid":  1110,
         "photos":  [
-
+                       {
+                           "file":  "photos/la-le3-tinder-live-valentines-dynasty-1.jpg",
+                           "credit":  "Dynasty Typewriter (official site)",
+                           "page_url":  "https://www.dynastytypewriter.com/"
+                       }
                    ]
     },
     {
@@ -157000,7 +157278,16 @@
         "added":  "2027-01-01",
         "sid":  1113,
         "photos":  [
-
+                       {
+                           "file":  "photos/la-le3-hollywood-farmers-market-1.jpg",
+                           "credit":  "Food Access LA / Hollywood Farmers Market (official site)",
+                           "page_url":  "https://foodaccessla.org/hollywood"
+                       },
+                       {
+                           "file":  "photos/la-le3-hollywood-farmers-market-2.jpg",
+                           "credit":  "Food Access LA / Hollywood Farmers Market (official site)",
+                           "page_url":  "https://foodaccessla.org/hollywood"
+                       }
                    ]
     },
     {
@@ -157099,7 +157386,16 @@
         "added":  "2027-01-01",
         "sid":  1114,
         "photos":  [
-
+                       {
+                           "file":  "photos/la-le3-golden-dragon-parade-2027-1.jpg",
+                           "credit":  "Chinese Chamber of Commerce of Los Angeles (official site)",
+                           "page_url":  "https://www.lachinesechamber.org/golden-dragon/photos"
+                       },
+                       {
+                           "file":  "photos/la-le3-golden-dragon-parade-2027-2.jpg",
+                           "credit":  "Chinese Chamber of Commerce of Los Angeles (official site)",
+                           "page_url":  "https://www.lachinesechamber.org/golden-dragon/photos"
+                       }
                    ]
     },
     {
@@ -157259,7 +157555,16 @@
                      },
         "sid":  1115,
         "photos":  [
-
+                       {
+                           "file":  "photos/la-le3-the-abbey-weho-1.jpg",
+                           "credit":  "The Abbey (official site)",
+                           "page_url":  "https://theabbeyweho.com/our-story/"
+                       },
+                       {
+                           "file":  "photos/la-le3-the-abbey-weho-2.jpg",
+                           "credit":  "The Abbey (official site)",
+                           "page_url":  "https://theabbeyweho.com/our-story/"
+                       }
                    ]
     },
     {
@@ -157643,7 +157948,16 @@
                      ],
         "sid":  1117,
         "photos":  [
-
+                       {
+                           "file":  "photos/la-le4-balboa-fun-zone-1.jpg",
+                           "credit":  "Balboa Fun Zone (official site)",
+                           "page_url":  "https://www.balboafunzone.com/"
+                       },
+                       {
+                           "file":  "photos/la-le4-balboa-fun-zone-2.jpg",
+                           "credit":  "Balboa Fun Zone (official site)",
+                           "page_url":  "https://www.balboafunzone.com/"
+                       }
                    ]
     },
     {
@@ -158961,154 +159275,6 @@
                    ]
     },
     {
-        "id":  "la-ls1-mb2-raceway-sylmar",
-        "city":  "la",
-        "name":  "MB2 Raceway Sylmar",
-        "kind":  "place",
-        "category":  "racing-karting",
-        "genre":  "play",
-        "tags":  [
-                     "go-karts",
-                     "racing",
-                     "indoor",
-                     "friends",
-                     "laser-tag",
-                     "axe-throwing"
-                 ],
-        "hook":  "Walk-in electric kart racing in the Valley",
-        "description":  "An indoor electric go-kart track in the San Fernando Valley built for people who want to actually race, with a technical circuit and a leaderboard to settle who is fastest. Walk in, get your racing license and you are on the track; adult races are 15 laps and junior races 12 laps. Laser tag and axe throwing are on site if your group wants to keep going.",
-        "highlights":  [
-                           "Walk-in racing, no reservation needed",
-                           "Adult races 15 laps, junior races 12 laps",
-                           "Laser tag and axe throwing on site",
-                           "Adults: 57 in tall and 12+; juniors: 48 in tall"
-                       ],
-        "address":  "13943 Balboa Blvd, Sylmar, CA 91342",
-        "neighborhood":  "Sylmar (The Valley)",
-        "lat":  34.321682956072,
-        "lng":  -118.490045392718,
-        "geo_match":  "13943 BALBOA BLVD, SYLMAR, CA, 91342",
-        "indoor_outdoor":  "indoor",
-        "duration_minutes":  null,
-        "min_minutes":  45,
-        "hours":  {
-                      "mon":  [
-                                  [
-                                      "12:00",
-                                      "22:00"
-                                  ]
-                              ],
-                      "tue":  [
-                                  [
-                                      "12:00",
-                                      "22:00"
-                                  ]
-                              ],
-                      "wed":  [
-                                  [
-                                      "12:00",
-                                      "22:00"
-                                  ]
-                              ],
-                      "thu":  [
-                                  [
-                                      "12:00",
-                                      "22:00"
-                                  ]
-                              ],
-                      "fri":  [
-                                  [
-                                      "12:00",
-                                      "00:00"
-                                  ]
-                              ],
-                      "sat":  [
-                                  [
-                                      "11:00",
-                                      "00:00"
-                                  ]
-                              ],
-                      "sun":  [
-                                  [
-                                      "11:00",
-                                      "21:00"
-                                  ]
-                              ]
-                  },
-        "closed_dates":  [
-
-                         ],
-        "date_hours":  {
-
-                       },
-        "booking":  "walk-in",
-        "age_note":  "Adult races: at least 57 in tall and 12 years old. Junior races: at least 48 in tall. Axe throwing 18+, or 16 with a guardian.",
-        "phone":  "818-364-8000",
-        "website":  "https://mb2raceway.com/go-karts-los-angeles/",
-        "source_urls":  [
-                            "https://mb2raceway.com/go-karts-los-angeles/"
-                        ],
-        "good_for":  [
-                         "friends",
-                         "date",
-                         "family"
-                     ],
-        "weather":  {
-                        "wind_sensitive":  false,
-                        "snow_friendly":  false,
-                        "rain_ok":  true
-                    },
-        "photo_none_reason":  "only WebP photos on the page",
-        "price_from":  26.99,
-        "price_from_usd":  26.99,
-        "price_known":  true,
-        "price_unit":  "per person",
-        "price_level":  "$$",
-        "price_note":  "Per driver: 1 race $26.99, 2 races $49.99, 3 races $64.99. Laser tag $10 a game; axe throwing $12 per 30 minutes.",
-        "verified":  {
-                         "status":  "unverified",
-                         "checked_on":  "2027-01-02",
-                         "evidence_url":  "https://mb2raceway.com/go-karts-los-angeles/"
-                     },
-        "evidence":  [
-                         {
-                             "field":  "hours",
-                             "quote":  "\"dayOfWeek\": \"Friday\", \"opens\": \"12:00\", \"closes\": \"23:59\"",
-                             "url":  "https://mb2raceway.com/go-karts-los-angeles/",
-                             "saved_file":  "data\\raw\\pages\\LS1\\mb2-sylmar.html"
-                         },
-                         {
-                             "field":  "hours",
-                             "quote":  "\"dayOfWeek\": \"Sunday\", \"opens\": \"11:00\", \"closes\": \"21:00\"",
-                             "url":  "https://mb2raceway.com/go-karts-los-angeles/",
-                             "saved_file":  "data\\raw\\pages\\LS1\\mb2-sylmar.html"
-                         },
-                         {
-                             "field":  "price",
-                             "quote":  "A single race is $26.99, two races $49.99, and three races $64.99 per driver.",
-                             "url":  "https://mb2raceway.com/go-karts-los-angeles/",
-                             "saved_file":  "data\\raw\\pages\\LS1\\mb2-sylmar.html"
-                         },
-                         {
-                             "field":  "age",
-                             "quote":  "Adult racers must be at least 57 inches and 12 years old.",
-                             "url":  "https://mb2raceway.com/go-karts-los-angeles/",
-                             "saved_file":  "data\\raw\\pages\\LS1\\mb2-sylmar.html"
-                         },
-                         {
-                             "field":  "address",
-                             "quote":  "13943 Balboa Blvd",
-                             "url":  "https://mb2raceway.com/go-karts-los-angeles/",
-                             "saved_file":  "data\\raw\\pages\\LS1\\mb2-sylmar.html"
-                         }
-                     ],
-        "added":  "2027-01-02",
-        "sid":  1127,
-        "photos":  [
-
-                   ]
-    },
-    {
         "id":  "la-ls1-neon-retro-arcade-pasadena",
         "city":  "la",
         "name":  "Neon Retro Arcade (Pasadena)",
@@ -159533,7 +159699,11 @@
         "added":  "2027-01-02",
         "sid":  1130,
         "photos":  [
-
+                       {
+                           "file":  "photos/la-ls1-camelot-golfland-anaheim-1.jpg",
+                           "credit":  "Camelot Golfland (official site)",
+                           "page_url":  "https://www.golfland.com/anaheim/plan-your-visit/attractions/"
+                       }
                    ]
     },
     {
@@ -159797,7 +159967,16 @@
         "added":  "2027-01-02",
         "sid":  1132,
         "photos":  [
-
+                       {
+                           "file":  "photos/la-ls1-round1-puente-hills-1.jpg",
+                           "credit":  "Round1 USA (official site)",
+                           "page_url":  "https://www.round1usa.com/activities-list/bowling"
+                       },
+                       {
+                           "file":  "photos/la-ls1-round1-puente-hills-2.jpg",
+                           "credit":  "Round1 USA (official site)",
+                           "page_url":  "https://www.round1usa.com/book-a-party"
+                       }
                    ]
     },
     {
@@ -160011,17 +160190,8 @@
                         "snow_friendly":  true,
                         "rain_ok":  false
                     },
-        "price_from":  125,
-        "price_from_usd":  125,
-        "price_known":  true,
         "price_unit":  "per person",
         "price_level":  "$$$",
-        "price_note":  "Zipline tour from $125 per person.",
-        "verified":  {
-                         "status":  "unverified",
-                         "checked_on":  "2027-01-02",
-                         "evidence_url":  "https://actiontourscalifornia.com/"
-                     },
         "evidence":  [
                          {
                              "field":  "hours",
@@ -160049,6 +160219,15 @@
                          }
                      ],
         "added":  "2027-01-02",
+        "price_from":  null,
+        "price_from_usd":  null,
+        "price_known":  false,
+        "price_note":  "Price shown when you book.",
+        "verified":  {
+                         "status":  "unverified",
+                         "checked_on":  "2027-01-02",
+                         "evidence_url":  "https://actiontourscalifornia.com/"
+                     },
         "sid":  1134,
         "photos":  [
                        {
@@ -160399,7 +160578,21 @@
         "added":  "2027-01-02",
         "sid":  1136,
         "photos":  [
-
+                       {
+                           "file":  "photos/la-ls2-sandbox-vr-culver-city-1.jpg",
+                           "credit":  "Sandbox VR (official site)",
+                           "page_url":  "https://sandboxvr.com/los-angeles/culver-city"
+                       },
+                       {
+                           "file":  "photos/la-ls2-sandbox-vr-culver-city-2.jpg",
+                           "credit":  "Sandbox VR (official site)",
+                           "page_url":  "https://sandboxvr.com/los-angeles/culver-city"
+                       },
+                       {
+                           "file":  "photos/la-ls2-sandbox-vr-culver-city-3.jpg",
+                           "credit":  "Sandbox VR (official site)",
+                           "page_url":  "https://sandboxvr.com/los-angeles/culver-city"
+                       }
                    ]
     },
     {
@@ -160533,7 +160726,16 @@
         "added":  "2027-01-02",
         "sid":  1137,
         "photos":  [
-
+                       {
+                           "file":  "photos/la-ls2-sandbox-vr-woodland-hills-1.jpg",
+                           "credit":  "Sandbox VR (official site)",
+                           "page_url":  "https://sandboxvr.com/los-angeles/woodland-hills"
+                       },
+                       {
+                           "file":  "photos/la-ls2-sandbox-vr-woodland-hills-2.jpg",
+                           "credit":  "Sandbox VR (official site)",
+                           "page_url":  "https://sandboxvr.com/los-angeles/woodland-hills"
+                       }
                    ]
     },
     {
@@ -160681,7 +160883,16 @@
         "added":  "2027-01-02",
         "sid":  1138,
         "photos":  [
-
+                       {
+                           "file":  "photos/la-ls2-sandbox-vr-cerritos-1.jpg",
+                           "credit":  "Sandbox VR (official site)",
+                           "page_url":  "https://sandboxvr.com/los-angeles/cerritos"
+                       },
+                       {
+                           "file":  "photos/la-ls2-sandbox-vr-cerritos-2.jpg",
+                           "credit":  "Sandbox VR (official site)",
+                           "page_url":  "https://sandboxvr.com/los-angeles/cerritos"
+                       }
                    ]
     },
     {
@@ -161901,11 +162112,6 @@
                         "rain_ok":  true
                     },
         "photo_none_reason":  "site blocks us (its photos sit on an image host we do not fetch)",
-        "verified":  {
-                         "status":  "unverified",
-                         "checked_on":  "2027-01-02",
-                         "evidence_url":  "https://www.arcaneescaperooms.com/"
-                     },
         "evidence":  [
                          {
                              "field":  "award",
@@ -161938,6 +162144,11 @@
                              "saved_file":  "data\\raw\\pages\\LS3\\arcane-faq.html"
                          }
                      ],
+        "verified":  {
+                         "status":  "verified",
+                         "checked_on":  "2027-01-02",
+                         "evidence_url":  "https://www.arcaneescaperooms.com/"
+                     },
         "sid":  1148,
         "photos":  [
 
@@ -162084,7 +162295,16 @@
                      ],
         "sid":  1149,
         "photos":  [
-
+                       {
+                           "file":  "photos/la-ls3-cross-roads-weeping-witch-1.jpg",
+                           "credit":  "Cross Roads Escape Games (official site)",
+                           "page_url":  "https://crossroadsescapegames.com/"
+                       },
+                       {
+                           "file":  "photos/la-ls3-cross-roads-weeping-witch-2.jpg",
+                           "credit":  "Cross Roads Escape Games (official site)",
+                           "page_url":  "https://crossroadsescapegames.com/"
+                       }
                    ]
     },
     {
@@ -162798,7 +163018,21 @@
                      ],
         "sid":  1154,
         "photos":  [
-
+                       {
+                           "file":  "photos/la-ls3-splitsville-anaheim-1.jpg",
+                           "credit":  "Splitsville Luxury Lanes (official site)",
+                           "page_url":  "https://www.splitsvillelanes.com/location/anaheim/"
+                       },
+                       {
+                           "file":  "photos/la-ls3-splitsville-anaheim-2.jpg",
+                           "credit":  "Splitsville Luxury Lanes (official site)",
+                           "page_url":  "https://www.splitsvillelanes.com/location/anaheim/"
+                       },
+                       {
+                           "file":  "photos/la-ls3-splitsville-anaheim-3.jpg",
+                           "credit":  "Splitsville Luxury Lanes (official site)",
+                           "page_url":  "https://www.splitsvillelanes.com/location/anaheim/"
+                       }
                    ]
     },
     {
@@ -163657,7 +163891,11 @@
         "added":  "2027-01-02",
         "sid":  1161,
         "photos":  [
-
+                       {
+                           "file":  "photos/la-ls4-boobietrap-illusion-1.jpg",
+                           "credit":  "Illusion Magic Lounge (official site)",
+                           "page_url":  "https://illusionmagiclounge.com/"
+                       }
                    ]
     },
     {
@@ -164287,7 +164525,11 @@
         "added":  "2027-01-02",
         "sid":  1166,
         "photos":  [
-
+                       {
+                           "file":  "photos/la-ls4-magic-at-the-majestic-1.jpg",
+                           "credit":  "David Minkin (official site)",
+                           "page_url":  "https://davidminkin.com/"
+                       }
                    ]
     },
     {
@@ -165519,7 +165761,16 @@
         "added":  "2027-01-02",
         "sid":  1176,
         "photos":  [
-
+                       {
+                           "file":  "photos/la-ls5-chocolate-dispensary-tastings-1.jpg",
+                           "credit":  "The Chocolate Dispensary (official site)",
+                           "page_url":  "https://www.chocolatedispensary.com/"
+                       },
+                       {
+                           "file":  "photos/la-ls5-chocolate-dispensary-tastings-2.jpg",
+                           "credit":  "The Chocolate Dispensary (official site)",
+                           "page_url":  "https://www.chocolatedispensary.com/"
+                       }
                    ]
     }
 ]
